@@ -1,0 +1,35 @@
+# Independent review of EX-GC64
+
+**GC64 establishes that changing the orbital source from canonical link momentum (P) to the local-tick energy current produces a reproducible change in the moving-pair force.** It also confirms GC63's hybrid spin-source prediction at two axial positions. For a general source law two questions remain open: why the absolute force ratio changes with well depth, and why a probe in the equatorial plane distinguishes sources whose integrated dipoles agree so closely. Five of six registered predictions passed. Three gated checks passed and the mirror check was report-only. [Plan](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/spec/EX-GC64_plan.md) · [Experiment report](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/EX-GC64_note.md)
+
+## What transfers in the moving-pair test
+
+I independently fitted the pair-minus-single transverse momentum histories to a quadratic and used the linear coefficient to reconstruct the normalized force ratio R. Unity is the target for this boost test. The table uses the registered common P rest-force denominator. The last column repeats the fit using only times 2 through 8.
+
+| Well depth | R, momentum rule | R, local-tick source | Difference | Difference, shorter fit |
+|---|---:|---:|---:|---:|
+| Half | 1.00315 | 1.00850 | +0.00536 | +0.00536 |
+| Base | 0.99863 | 1.00411 | +0.00547 | +0.00546 |
+| Double | 0.98973 | 0.99544 | +0.00571 | +0.00566 |
+
+The change attributable to the source varies by only 0.00035 across the three depths. The absolute local-tick result varies by 0.01306 and crosses unity. Thus at shallow depth replacing P moves the force farther from the target, and at double depth it brings it closer. The result supports portability of the *difference* and calls for a separate explanation of the shared depth dependence. Most runs share P's rest-force denominator. The counted rule's own rest force was checked at base depth, where it differs by just 0.0051%. Tests of absolute accuracy at other depths should include their own rest controls. [Force scoring](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/src/exgc64_summary.py) · [Independent-fit records](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/recompute.json)
+
+The narrower packet and reversed boost pass their transfer bands. Halving the time step changes the base counted R by only 0.00000136. The half-speed difference is consistent with quadratic speed scaling, although its tolerance of 0.0015 also admits zero for a prediction of about 0.00137. The observed nonzero difference is more informative than that pass alone. Identical initial strength at different depths is expected because the flat current uses the same packets and does not read the lapse. The evolved force comparison supplies the independent evidence. The factor four remains an input to the field law. [Implementation](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/src/exgc64.py) · [Scorecard](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/summary.json)
+
+## What reciprocity costs
+
+Using the same flat energy-current operator to generate and feel the shift gives R = 1.00927, an offset of +0.01063 from P, inside the registered band around +0.00855. This supports a cost to replacing the operator at both ends in this configuration. **3.71 is an estimated effective strength**, obtained by squaring the initial single-end reduction. The experiment measured a force at one multiplier. It did not sweep the multiplier to locate the value that restores R = 1. The proposed value near 4.3 would restore the estimated canonical strength under that scaling; the canonical benchmark itself varies with depth. Flat-lapse operator identity with GC55 is a good implementation check. GC64 saves momentum histories, so it supplies no new energy-drift measurement in its evolving wells. A direct energy-exchange test would be needed to attach a numerical conservation advantage to this particular run. [Reciprocal implementation and run](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/src/exgc64.py) · [Reciprocal result](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/EX-GC64_R_base_2.json)
+
+## What the spin detector resolves
+
+The hybrid holds the spin contribution from square faces fixed and replaces only the orbital link current. Its dipole is 0.99304 times the original PS dipole. Its measured precession ratios are 0.99183 and 0.99231 on axis, both in the frozen 0.990–0.996 band. At the same distance of 16 sites the equatorial probe gives 0.98574. Independently fitting the first and second halves of the saved source-odd angles gave **0.98552 and 0.98556** in the plane. Both miss the lower bound, while both axial halves pass. The discrepancy survives the time-window check. It is an effect relative to the original PS probe rate; these ratios do not measure absolute error against GR. [Saved spin histories](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/EX-GC64_spin.json)
+
+The GC63 mirror discrepancy also receives a good control. Reflecting the packet and transforming its spinor reproduces the reflected link current to roughly machine precision. Keeping spin up while reversing momentum prepares a different state, and compensated summation leaves a residual in the smaller box. That resolves the symmetry-test design. The detailed size dependence of the residual would require a controlled box sequence. [Mirror checks](https://github.com/RichardBenear/Model-Gc/blob/df8fb5d/results/EX-GC64/EX-GC64_checks.json)
+
+## Recommended next steps
+
+1. **Explain the equatorial failure before changing a coefficient.** Compute the probe-density-weighted rotation and shear of both static fields, apply GC60's frozen coefficients separately to each, and predict the hybrid/PS ratio before re-evolving the probe. Read spin and total angular momentum together at 16 sites and at a greater equatorial distance. This separates the failure of integrated dipole scaling from any additional detector discrepancy.
+2. **Separate well depth from the finite box.** Repeat shallow and deep runs at two box sizes with fixed packet width, physical separation and fit window. Give P and the counted source their own rest controls, and report absolute R alongside their difference. This tests whether proximity to unity survives a change of boundary distance.
+3. **Test reciprocity directly before choosing 4.3.** Record matter–field energy exchange for the mixed and reciprocal rules in the same nonuniform well. If the goal is a microscopic origin for four, tally directed events independently of the force measurement and use their normalization to predict a held-out force. The existing force comparison cannot select a unique event interpretation.
+
+Reviewed experiment revision df8fb5d, including the plan, implementation, scorer, recomputation script and saved results. The force and spin fits above are reanalyses of the archived histories. I did not rerun the simulations.
