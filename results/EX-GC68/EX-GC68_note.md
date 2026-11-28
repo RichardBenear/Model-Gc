@@ -68,3 +68,10 @@ The cleanest next test of the coupling itself is not this pair at all. It is a d
 
 - None in procedure. P4 and P5 failed at V = 0.3 as registered.
 - The γ_E and ⟨v⟩ inputs were computed while writing the plan, before any pair run, and are recorded there.
+
+## Review notes (2026-11-28, after `review/EX-GC68_codex_review.md`)
+
+- "About half of 4.26 comes from how the speed is defined" goes further than the data. The data show normalization sensitivity (4.28 → 4.14). Assigning the change physically needs an independent force-transformation benchmark.
+- "No single λ makes R = 1 at every speed" needs an accuracy target. One frozen 4.26 gives 1.00067, 1.00050 and 0.99691, a largest error of 0.31%.
+- The D3 shift-on versus shift-off difference (−0.0315) is an operational comparison. It is not a pure shift-sector term.
+- The recompute's D3 uses the nominal factor 2.25 under γ_E as well. With the measured velocity ratio, as the plan specifies, D(4) is −0.00138 instead of −0.00121. The conclusion is unchanged.
