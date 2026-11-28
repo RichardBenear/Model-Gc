@@ -2,12 +2,11 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.6, draft (2026-11-28). Research record through EX-GC66; EX-GC67 running, and Section 11.7 is to be
-completed when it reports.**
+**Version 0.6, draft (2026-11-28). Research record through EX-GC67.**
 PI: Richard Benear. Drafted by Claude (Anthropic) from the records in this repository; a review by ChatGPT / Codex is
 planned before the PI decides whether to freeze it. v0.5 (through EX-GC35O) was frozen on 2026-11-24 at revision 7.
 This v0.6 adds a short account of the ChatGPT hypergraph explorations EX-GC35P–X (Section 10.9) and a new Section 11
-on gravity as event counting (EX-GC36–66): light's factor 2 from two-site coincidences, relativistic matter, the link
+on gravity as event counting (EX-GC36–67): light's factor 2 from two-site coincidences, relativistic matter, the link
 shift and its strength, and a coincidence-rate weight that removes a depth-dependent boost error. It updates the
 abstract, findings, evolution diagram, status and direction sections, and the appendices. The changes are listed in
 Appendix C. Earlier versions are kept unchanged (`paper/Model_Gc_white_paper_draft_v0.1.md`,
@@ -91,7 +90,7 @@ discrete lattice of tokens.
   Projected reciprocal scalar runs reduce the tidal error under spacing refinement. The full static Skyrme source remains above its compatibility gate. The linear scalar–metric stencil also supports a fixed local event schedule without a barrier (EX-GC35).
 
   *Imposed:* the shared geometry, the clock rule, and the gravitational action and stencils. A fully varied, reciprocal knot–geometry system and a microscopic origin for the coupling remain open.
-- **Gravity as event counting (EX-GC36–66).** The programme then looked for a mechanism rather than a geometry.
+- **Gravity as event counting (EX-GC36–67).** The programme then looked for a mechanism rather than a geometry.
   *Demonstrated* on lattices, all exploratory:
   - if clocks are one-site events at rate N and signals need two neighbouring sites to fire together (rate
     N_xN_y), light bends with GR's factor 2 (2.04) and no metric is assumed (EX-GC37B);
@@ -104,7 +103,8 @@ discrete lattice of tokens.
     depth-dependent boost error across a factor 4 in well depth (EX-GC66).
 
   *Imposed:* the counting rule, the field laws, the shift multiplier λ = 4 and the spin term. A remaining offset,
-  equivalent to λ ≈ 4.26, may be a property of this lattice rather than of the coupling (EX-GC67, running). Why
+  equivalent to λ ≈ 4.26, predicts held-out depths and survives a finer lattice, but part of it depends on
+  boost in a way a λ error does not (EX-GC67). Why
   coincidences, why 4, a single energy-conserving interaction with the weight, and strong fields are not shown.
 
 ---
@@ -126,7 +126,7 @@ discrete lattice of tokens.
 | Two-site event coincidences (signal rate N_xN_y) give light deflection with GR's factor 2 without an assumed metric; slowness transport gives PPN β = 1 | Demonstrated on lattices and a random network (exploratory) | EX-GC37B, 40B, 41, 49 |
 | One declared model (Dirac matter, coincidence-carried slowness, light) gives Newton's law with G fixed, light's factor 2, β ≈ 1 and one light cone | Demonstrated (exploratory); four registered clauses failed, including the probe fall and the field speed (1.08) | EX-GC48–51 |
 | A momentum-sourced link shift removes the scalar model's preferred frame (R 1.115 → 0.9986) and, as local order-free events, gives frame dragging and spin–spin precession at free-space GR's strength to ~1% | Demonstrated (exploratory); λ = 4 and the spin term imposed | EX-GC52–61 |
-| Weighting the momentum source by the two-site coincidence rate N_xN_{x+a} makes the boost test depth-independent (residual slope 37× smaller with the full fit, 4.5× with t ≥ 2) | Demonstrated (exploratory); exponent not pinned at 2; remaining offset ≈ λ 4.26 under test | EX-GC65, 66 (67 running) |
+| Weighting the momentum source by the two-site coincidence rate N_xN_{x+a} makes the boost test depth-independent (residual slope 37× smaller with the full fit, 4.5× with t ≥ 2) | Demonstrated (exploratory); exponent not pinned at 2; remaining offset ≈ λ 4.26 transfers in depth and resolution, not in boost | EX-GC65–67 |
 | The original shift kinetic action has an exponentially growing vacuum mode (the re-slicing direction, off the lattice axes), so the linear dynamics is not stable GR | Found by ChatGPT's review, confirmed post hoc; growth rate ≈ 1.4–2.1 k, not shrinking with spacing | EX-GC34E (post hoc) |
 
 ---
@@ -795,7 +795,7 @@ order-independent.
 Causal invariance under contested inputs therefore remains open. Section 11 took the event picture in a different
 direction: fixed local events whose *rates* carry the geometry.
 
-## 11. Gravity as event counting (EX-GC36–66)
+## 11. Gravity as event counting (EX-GC36–67)
 
 From EX-GC36 the programme turned from building a geometry to looking for a *mechanism*: a rule on a discrete substrate from which the weak-field metric follows, rather than one that is assumed. The working hypothesis was one that 35I/35O had suggested. Clocks are events, the lapse N is an event rate, and propagation is carried by coincidences of events. Each step below asks what that hypothesis gives and where it fails. All results are exploratory.
 
@@ -876,7 +876,7 @@ The matter model was the problem.
   - 59's 2% deficit was the zero-boundary static solve.
   - A prescribed spin that switches on radiates through the shift, which GR forbids, because the prescribed source does not conserve angular momentum.
 
-### 11.7 What λ = 4 counts (62–66)
+### 11.7 What λ = 4 counts (62–67)
 
 **62, paper only.** In linearised GR in D space dimensions, λ = 2(1 + γ) = 2(D − 1)/(D − 2). This is exactly the no-preferred-frame condition α₁ = 0, and it follows from boosting a static field: h₀ₓ = v(h₀₀ + hₓₓ).
 - So the "4" splits into two parts. 1 + γ = 2 is 37B's two-site count (3D only). The factor 2 is the boost mixing t and x in the symmetric metric.
@@ -898,7 +898,12 @@ But the count carries no spin term: a resting polarised packet's counted source 
 - At linear order the remaining offset corresponds to λ* ≈ 4.26 in this lattice.
 - The reciprocal version (weight on both source and coupling) overshoots. So the depth-flat rule is not yet one interaction, and its energy balance in an evolving well was not measured.
 
-**Status of the 4.26 (EX-GC67 running at the time of writing; this paragraph is to be completed).** The pair ratio mixes shift, scalar field, lattice matter dispersion and force readout, so a fitted λ can compensate an error in any of them. EX-GC67 tests a frozen 4.26 at a new depth and boost, and repeats the pair on a lattice 2/3 as fine with a scalar-only control. Until it reports, 4.26 is a calibration of this finite-lattice pair experiment, not a measured deficit of the frame-dragging coupling.
+**67: is 4.26 the coupling or the lattice?** The pair ratio mixes shift, scalar field, lattice matter dispersion and force readout, so a fitted λ can compensate an error in any of them. EX-GC67 froze 4.26 and tested it out of sample, then refined the lattice.
+- At a new depth (κ₀/3), the frozen value predicts all three pairs: R = 1.0004 for the coincidence-rate rule at λ = 4.26, and 1.0047 and 0.9972 for the plain rule at λ = 4 and 4.26. All are within a few 10⁻⁴ of the predictions.
+- On a lattice 2/3 as fine, with the physical setup fixed, R moves by +0.001 both with the shift (λ = 4) and without it (λ = 0). The change is in the scalar/matter sector. The shift-sector offset does not shrink (ratio 1.14, against 0.44 for an O(a²) effect).
+- At V = 0.3 both rules are about 0.004 below the prediction, and the registered V = 0.3 row for the plain rule failed. The offset is not proportional to V², so it is not purely a λ error.
+
+So 4.26 is a portable calibration of this pair experiment and is not a lattice-spacing artefact of the shift. It is not yet a measured deficit of the frame-dragging coupling either, because a second, boost-dependent piece of similar size is still unattributed (candidates: the lattice matter dispersion at higher momentum, and the nominal-V normalisation).
 
 ### 11.8 What this line has and has not shown
 
@@ -996,7 +1001,7 @@ depth-dependent error. The strength of the shift is still put in by hand.
   link is added.
 - The original shift action has an off-axis vacuum instability. Staggered Y1 passes the subsequent linear benchmarks and supports weak scalar-source curvature and leading-order feedback tests (EX-GC34F–R). The tested nonlinear completions leave measurable compatibility defects (EX-GC34S–Z).
 
-- From event counting (EX-GC36–66, Section 11), on lattices and at weak field: light's factor 2 from two-site
+- From event counting (EX-GC36–67, Section 11), on lattices and at weak field: light's factor 2 from two-site
   coincidences (37B); PPN β = 1 from slowness transport (49); one declared Dirac-matter model with Newton's law, G
   fixed, light's factor 2 and one light cone (51); removal of the scalar model's preferred frame by a momentum-sourced
   link shift (53, 55); frame dragging and spin–spin precession at free-space GR's strength to about 1% from local,
@@ -1006,7 +1011,7 @@ depth-dependent error. The strength of the shift is still put in by hand.
 **Not shown:**
 - Why signals are two-site coincidences, or why the shift multiplier is 4 (EX-GC62 relates 4 = 2(1 + γ) to the
   absence of a preferred frame, but the counting rule does not yet derive it). The residual offset equivalent to
-  λ ≈ 4.26 is not yet attributed to the coupling or to the lattice (EX-GC67).
+  λ ≈ 4.26 is not lattice spacing in the shift, but a boost-dependent part is unattributed (EX-GC67).
 - One energy-conserving interaction that includes the coincidence-rate weight: the reciprocal form overshoots (66).
 - A discrete tally of events that produces these weights, rather than operators with the weights written in.
 - Inertia or gravity that arises in Model Gc itself without being imposed. In the reference model, inertia follows
@@ -1026,8 +1031,8 @@ depth-dependent error. The strength of the shift is still put in by hand.
 ## 14. Research direction
 
 **Current line (event counting, Section 11).** In order:
-1. Settle whether λ* ≈ 4.26 belongs to the coupling or to the lattice (EX-GC67: a frozen held-out test, a finer
-   lattice, and a scalar-only control).
+1. Attribute the boost-dependent part of the λ* ≈ 4.26 offset (EX-GC67): the scalar-only rule at V = 0.1–0.3 and the
+   free packet's measured velocity in place of the nominal V.
 2. Make the coincidence-rate weight part of one interaction, and measure its energy balance in an evolving well,
    including the work done through the weight's dependence on N (Codex 66 review, priority 2).
 3. Replace the operator weights by a token-level tally of directed coincidences, and add the spin term the same way.
@@ -1113,7 +1118,7 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, closure pending |
 | [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, closure pending |
 | [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, closure pending |
-| [67](../results/EX-GC67) | Held-out 4.26; finer lattice; scalar control | Running | Claude |
+| [67](../results/EX-GC67) | Held-out 4.26; finer lattice; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement moves only the scalar sector; V = 0.3 row FAIL (offset not ∝ V²) | Claude, closure pending |
 
 Each study's note is in `results/<ID>/` (EX002–EX007 in `docs/lineage/`); plans in `explore/LOG.md` and `spec/`;
 figures in `paper/figures/`.
@@ -1138,7 +1143,7 @@ EX-GC34 deviations, all recorded in the study notes:
   had both filtered out (real roots and real frequencies only). The study note and this paper were corrected; the
   closure stands as a record, with the correction attached.
 
-EX-GC36–66 deviations, all recorded in the log and the study notes:
+EX-GC36–67 deviations, all recorded in the log and the study notes:
 - 37B: P2 failed as registered (stencil dispersion in the bending readout).
 - 51: four clauses failed as registered: the β separation as coded (1.06; post hoc 1.000), the field signal speed
   (1.08, shared with light), the probe fall (the comparator omitted a velocity term and the probe sizes differed) and
@@ -1151,6 +1156,7 @@ EX-GC36–66 deviations, all recorded in the log and the study notes:
 - 65: the cap was raised by the PI from 2 to 2.2 core-h after the first runs projected about 2.05. The registered
   shear-response explanation was wrong; the miss is the source's near field.
 - 66: P3 failed: the t = 0 strength formula underpredicts N-weighted sources by 20–60%.
+- 67: P4 failed on the plain-rule row (V = 0.3: 1.0027 against 1.0070 ± 0.003).
 
 The post hoc analyses are labelled as such, and none re-scores a registered result.
 
@@ -1158,12 +1164,11 @@ The post hoc analyses are labelled as such, and none re-scores a registered resu
 
 **v0.5 → v0.6 (Claude; draft 2026-11-28, review pending):**
 - New Section 10.9 on the ChatGPT hypergraph explorations EX-GC35P–X.
-- New Section 11 on gravity as event counting (EX-GC36–66). Section 11.7's paragraph on λ* ≈ 4.26 is to be completed
-  when EX-GC67 reports.
+- New Section 11 on gravity as event counting (EX-GC36–67).
 - Abstract, principal findings and notation extended; "not Chain Theory" added to the attribution statement.
 - Sections renumbered (evolution 12, status 13, direction 14). The evolution diagram, status and direction sections
   are updated.
-- Appendix A extended with EX-GC35P–67; Appendix B lists the EX-GC36–66 deviations; references added.
+- Appendix A extended with EX-GC35P–67; Appendix B lists the EX-GC36–67 deviations; references added.
 
 Frozen revision 7 completes the v0.5 record through GC35O. It preserves the exploratory verdicts and their separate PI closure status.
 
