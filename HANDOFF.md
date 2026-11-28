@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC66 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC66_plan.md) · [Note](results/EX-GC66/EX-GC66_note.md). Weighting the momentum source by 37B's two-site coincidence rate N_xN_{x+a} (untuned) removes the depth drift of the pair ratio (flat to ±0.0002; k* ≈ 1.9). λ*(κ → 0) = 4.26 in this lattice (possibly a scalar-sector offset). Reciprocal weight overshoots. 0.74 core-h.
+
 ## EX-GC65 completed (Claude, exploratory, PI closure pending)
 
 [Plan](spec/EX-GC65_plan.md) · [Note](results/EX-GC65/EX-GC65_note.md). 64's in-plane spin miss is the counted current's near-field shape (frozen detector calibration predicts it to 3e-4; J shows it too). The P rule's depth trend is physics, not box: R(P) is linear in κ (intercept 1.0076), so λ* = 3.91 belongs to one depth. Next (not approved): EX-GC66 event tally, scored at κ → 0. 1.97 core-h.
