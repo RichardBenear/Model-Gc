@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC65 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC65_plan.md) · [Note](results/EX-GC65/EX-GC65_note.md). 64's in-plane spin miss is the counted current's near-field shape (frozen detector calibration predicts it to 3e-4; J shows it too). The P rule's depth trend is physics, not box: R(P) is linear in κ (intercept 1.0076), so λ* = 3.91 belongs to one depth. Next (not approved): EX-GC66 event tally, scored at κ → 0. 1.97 core-h.
+
 ## EX-GC64 completed (Claude, exploratory, PI closure pending)
 
 [Plan](spec/EX-GC64_plan.md) · [Note](results/EX-GC64/EX-GC64_note.md). The 63 per-local-tick count transfers across depth, width, boost and dt (offset from P depth-independent); reciprocal use costs ~7% (λ_eff 3.71); hybrid spin source 0.992 of PS on axis, 0.986 in plane (fail). The P rule's own R depends on depth (open). 1.81 core-h.

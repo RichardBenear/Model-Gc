@@ -1,0 +1,27 @@
+{
+ "EX-GC64_E_base_0.json": "be97e7c652223fc8a85f06d042f472d303fe3221d401eca1cf440770099d859f",
+ "EX-GC64_E_base_2.json": "366b7effb2cabda0fb85756e84c41279b3cbb3113e261a0331f7bfff0beb55a2",
+ "EX-GC64_E_deep_2.json": "85b032a4a1efc78f203485b129129813adc29f488697976b1a01ff0ed62c0c19",
+ "EX-GC64_E_half_0.json": "5e2860e56a723a910e6e3334deab9da8adb4eaa1ea3619879fd87da5df7fa497",
+ "EX-GC64_E_half_2.json": "e012e3425964a5bf162e37e44439dc19d4a65cd30fd78f7e0421816291ac250d",
+ "EX-GC64_E_narr_2.json": "516264ade54c2457414ec84a770e2ca74467f61adff61e2f6e8b45a5c105ef0e",
+ "EX-GC64_E_rev_2.json": "70d636f5ee59d8acad87d57d45c6ccd379a19bb7e502d7d793547ae68d93e5f3",
+ "EX-GC64_E_shal_2.json": "362294093bf13acb5166ab706280af151f715bd66b0a191c648e8a60af2086d6",
+ "EX-GC64_E_slow_1.json": "3944698c9fc7287de2bddff419f27ff9ec3307bb3bd711bce121a629dee602ba",
+ "EX-GC64_P_base_0.json": "cf17e359426fe0f3c2d20094fe34fa51acb0276307355026d54711dacb3d909c",
+ "EX-GC64_P_base_2.json": "023ec9014b5036845909bd720990aab1ca936d24ea15698137c7a0abb3a04260",
+ "EX-GC64_P_deep_0.json": "2bb770cd2013123670e4b286613927298dcdd9bf7b5c135c0160b76d3915fec9",
+ "EX-GC64_P_deep_2.json": "311b121f0a8a4f091182f2988605b4c353f894830e26cbcf9bcae512d1ad1b83",
+ "EX-GC64_P_narr_0.json": "5344817d8c9abfaf913423b2556814535f7ce335216e389880f3ef902d259cee",
+ "EX-GC64_P_narr_2.json": "cca51a6799bc8ed2f8afc0787addfea325a775006e3a8c61ac6e52d427092e5a",
+ "EX-GC64_P_rev_2.json": "b421ebca21d38dae1f8c614b02f4887bd991d0fa39e5afeb955674b08b9952b9",
+ "EX-GC64_P_shal_0.json": "4b13bbf1b142836f5485c0ae32a59059ed4c882563b4d5ec9382208b1c0954cd",
+ "EX-GC64_P_shal_2.json": "c9f3c38a10e73f66ac537a3406a8d85c7c405fbbbc7e294164a7440cd9ba8e9b",
+ "EX-GC64_P_slow_1.json": "5b6ff56bc66302c43099d2ce3ca271b2de6da633b11202a70ea4ae91b9969a71",
+ "_meta": {
+  "wall_s": 0.005224466323852539,
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3"
+ }
+}
