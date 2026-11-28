@@ -2,7 +2,7 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.6, draft (2026-11-28). Research record through EX-GC67.**
+**Version 0.6, draft (2026-11-28). Research record through EX-GC68.**
 PI: Richard Benear. Drafted by Claude (Anthropic) from the records in this repository; a review by ChatGPT / Codex is
 planned before the PI decides whether to freeze it. v0.5 (through EX-GC35O) was frozen on 2026-11-24 at revision 7.
 This v0.6 adds a short account of the ChatGPT hypergraph explorations EX-GC35P–X (Section 10.9) and a new Section 11
@@ -795,7 +795,7 @@ order-independent.
 Causal invariance under contested inputs therefore remains open. Section 11 took the event picture in a different
 direction: fixed local events whose *rates* carry the geometry.
 
-## 11. Gravity as event counting (EX-GC36–67)
+## 11. Gravity as event counting (EX-GC36–68)
 
 From EX-GC36 the programme turned from building a geometry to looking for a *mechanism*: a rule on a discrete substrate from which the weak-field metric follows, rather than one that is assumed. The working hypothesis was one that 35I/35O had suggested. Clocks are events, the lapse N is an event rate, and propagation is carried by coincidences of events. Each step below asks what that hypothesis gives and where it fails. All results are exploratory.
 
@@ -876,7 +876,7 @@ The matter model was the problem.
   - 59's 2% deficit was the zero-boundary static solve.
   - A prescribed spin that switches on radiates through the shift, which GR forbids, because the prescribed source does not conserve angular momentum.
 
-### 11.7 What λ = 4 counts (62–67)
+### 11.7 What λ = 4 counts (62–68)
 
 **62, paper only.** In linearised GR in D space dimensions, λ = 2(1 + γ) = 2(D − 1)/(D − 2). This is exactly the no-preferred-frame condition α₁ = 0, and it follows from boosting a static field: h₀ₓ = v(h₀₀ + hₓₓ).
 - So the "4" splits into two parts. 1 + γ = 2 is 37B's two-site count (3D only). The factor 2 is the boost mixing t and x in the symmetric metric.
@@ -904,6 +904,8 @@ But the count carries no spin term: a resting polarised packet's counted source 
 - At V = 0.3 the plain rule gave 1.0027 against 1.0070 ± 0.003 (registered FAIL; a t ≥ 2 fit would pass) and the weighted rule 0.9969 against 1.000 ± 0.004. With the same fit window at both speeds, the plain rule departs from leading V² scaling by −0.0044 (full window) or −0.0041 (t ≥ 2). Codex's review notes that two speeds cannot identify the higher-order term or its origin.
 
 In Codex's wording: at a held-out well depth and speed 0.2, the endpoint-weighted momentum source with frozen multiplier 4.26 gave a normalized force ratio of 1.00044. A higher-speed test gave mixed results. Refining the lattice changed the unweighted and scalar-only ratios by similar amounts; the refined-grid value of the weighted-source calibration remains unmeasured. 4.26 is therefore a calibration of this finite-lattice pair experiment, not a measured property of the coupling.
+
+**68: the calibration on the finer lattice, and its speed dependence.** The weighted rule's λ*(κ₀/2, V = 0.2) is 4.28 on the base lattice and 4.32 on the fine one, with the same λ-slope to 0.1%. So it does not move toward 4 under one refinement. About half the offset depends on how speed is defined: the packets move 13% slower than nominal, and normalising by their measured energy ratio gives λ* = 4.14 (fine 4.19). With the rule fixed, the scalar-only force and the shift's λ-slope both grow faster than V² (2.49 and 2.53 times from 0.2 to 0.3, against 2.25). Their higher-order pieces nearly cancel at λ = 4 but not exactly, so λ* drifts with speed: 4.36, 4.28 and 4.22 at V = 0.1, 0.2 and 0.3 (4.21, 4.14 and 4.11 with the measured energy). No single multiplier makes the pair Lorentz-invariant at every speed in this rule set. *Interpretation:* in GR the higher-order cancellation also involves the spatial metric and the source's γ factors, which this model carries only through N. λ = 4 is GR's leading value here up to an offset of 0.1–0.4 that the pair experiment cannot attribute.
 
 ### 11.8 What this line has and has not shown
 
@@ -1032,8 +1034,8 @@ depth-dependent error. The strength of the shift is still put in by hand.
 ## 14. Research direction
 
 **Current line (event counting, Section 11).** In order:
-1. Complete the λ* ≈ 4.26 calibration (Codex 67 review): the weighted rule at λ = 4 and 4.26 on both grids, and a
-   fixed rule with λ = 0, 4 and 4.26 at V = 0.1, 0.2 and 0.3 with the free packet's measured velocity and dispersion.
+1. Read the shift's strength directly from a prescribed moving source (as 57 and 61 do) rather than from the pair,
+   whose calibration depends on the speed definition and the speed itself (EX-GC68).
 2. Make the coincidence-rate weight part of one interaction, and measure its energy balance in an evolving well,
    including the work done through the weight's dependence on N (Codex 66 review, priority 2).
 3. Replace the operator weights by a token-level tally of directed coincidences, and add the spin term the same way.
@@ -1119,6 +1121,7 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, closure pending |
 | [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, closure pending |
 | [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, closure pending |
+| [68](../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, closure pending |
 | [67](../results/EX-GC67) | Held-out 4.26; finer lattice; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, closure pending |
 
 Each study's note is in `results/<ID>/` (EX002–EX007 in `docs/lineage/`); plans in `explore/LOG.md` and `spec/`;
@@ -1158,6 +1161,7 @@ EX-GC36–67 deviations, all recorded in the log and the study notes:
   shear-response explanation was wrong; the miss is the source's near field.
 - 66: P3 failed: the t = 0 strength formula underpredicts N-weighted sources by 20–60%.
 - 67: P4 failed on the plain-rule row (V = 0.3: 1.0027 against 1.0070 ± 0.003).
+- 68: P4 and P5 failed at V = 0.3 (λ-slope and scalar-only growth 2.53 and 2.49 against 2.25).
 
 The post hoc analyses are labelled as such, and none re-scores a registered result.
 
@@ -1171,7 +1175,8 @@ The post hoc analyses are labelled as such, and none re-scores a registered resu
   are updated.
 - Section 11.7's EX-GC67 paragraph restated after Codex's 67 review (the change between grids is shared, not the
   whole offset; the weighted rule's fine-grid value is unmeasured; same-window V² departure −0.0044).
-- Appendix A extended with EX-GC35P–67; Appendix B lists the EX-GC36–67 deviations; references added.
+- Section 11.7 extended with EX-GC68.
+- Appendix A extended with EX-GC35P–68; Appendix B lists the EX-GC36–67 deviations; references added.
 
 Frozen revision 7 completes the v0.5 record through GC35O. It preserves the exploratory verdicts and their separate PI closure status.
 
