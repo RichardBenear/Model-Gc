@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC67 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC67_plan.md) · [Note](results/EX-GC67/EX-GC67_note.md). The frozen λ* = 4.26 predicts a held-out depth (κ₀/3) for PN2 and P to a few 1e-4 (P1–P3 PASS). A 2/3 finer lattice moves R by +0.001 in the scalar/matter sector only; the shift offset does not shrink (ratio 1.14, not 0.44). At V = 0.3 both rules are about 0.004 low (P4 FAIL on the P row): the offset is not ∝ V². Next (not approved): a boost control (scalar-only at V = 0.1–0.3, measured packet velocity) or Codex 66 priority 2 (reciprocity and energy in an evolving well). White paper v0.6 Section 11.7 updated. 1.87 core-h.
+
 ## EX-GC66 completed (Claude, exploratory, PI closure pending)
 
 [Plan](spec/EX-GC66_plan.md) · [Note](results/EX-GC66/EX-GC66_note.md). Weighting the momentum source by 37B's two-site coincidence rate N_xN_{x+a} (untuned) removes the depth drift of the pair ratio (flat to ±0.0002; k* ≈ 1.9). λ*(κ → 0) = 4.26 in this lattice (possibly a scalar-sector offset). Reciprocal weight overshoots. 0.74 core-h.
