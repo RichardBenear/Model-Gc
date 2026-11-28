@@ -56,3 +56,10 @@ Before 4.26 can be read as the coupling, the boost dependence needs its own cont
 
 - None in procedure. P4's P row failed as registered.
 - The fine-lattice t ≥ 2 recompute uses t ≥ 3, the same physical time. The plan said only "t ≥ 2".
+
+## Review correction (2026-11-28, after `review/EX-GC67_codex_review.md`)
+
+Two statements above go further than the data. The record above is kept as written.
+- "4.26 is not a lattice-spacing artefact of the shift coupling" is withdrawn. The grid comparison shows that the *change between the two grids* is common to λ = 4 and λ = 0. It does not locate the offset common to both grids. The 1.14 ratio uses the coarse grid's depth correction on both grids. PN2 at 4.26 was not run on the fine grid, so the weighted rule's fine-grid calibration is unmeasured.
+- The V² departure is better stated with the same fit window at both speeds: R(0.3) − [1 + 2.25 (R(0.2) − 1)] = −0.00437 (full window) and −0.00407 (t ≥ 2). Two speeds do not identify its origin. The arms also change both rule and multiplier.
+- The two plain-P runs at κ₀/3 interpolate to unity at λ ≈ 4.16 at that finite depth. That is a diagnostic, not the κ → 0 value.
