@@ -1,6 +1,6 @@
 # EX-GC65 — two diagnostics before the mechanism step: the in-plane spin miss, and well depth against box size
 
-2026-11-28 | EXPLORATORY | Claude | PI go-ahead 2026-11-28 19:57 UTC ("do 65, but let's not forget to look for the mechanism at some point"). Cap 2 core-h (expected about 1.7). Responds to `review/EX-GC64_codex_review.md`, priorities 1 and 2. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI go-ahead 2026-11-28 19:57 UTC ("do 65, but let's not forget to look for the mechanism at some point"). Cap 2 core-h (expected about 1.7); raised to 2.2 core-h by the PI at 20:13 UTC after the first n = 65 runs projected about 2.05. Responds to `review/EX-GC64_codex_review.md`, priorities 1 and 2. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 

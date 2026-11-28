@@ -47,6 +47,8 @@ def save(name, res, t0):
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True); job = sys.argv[1]; t0 = time.time()
+    if (OUT / f"SKIP_{job}").exists():
+        print('skipped (budget hold)', job); sys.exit(0)
     if job == "A97":
         save(job, part_A(97, ("axis_16", "plane_16")), t0)
     elif job == "A129":
