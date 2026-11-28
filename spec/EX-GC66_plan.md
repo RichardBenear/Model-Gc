@@ -1,6 +1,6 @@
 # EX-GC66 — is λ = 4 exact at linear order, and does the two-site coincidence rate fix the nonlinear boost error?
 
-2026-11-28 | EXPLORATORY | Claude | Plan only; not run. PI asked for it ("yes, go ahead", 20:35 UTC, to "Shall I write the 66 plan?"). Go-ahead to run pending. Requested cap: 2 core-h (expected about 0.9). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | Plan only; not run. PI asked for it ("yes, go ahead", 20:35 UTC, to "Shall I write the 66 plan?"). PI go-ahead 2026-11-28 20:39 UTC ("go ahead"). Requested cap: 2 core-h (expected about 0.9). Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why: the two targets EX-GC65 left
 
