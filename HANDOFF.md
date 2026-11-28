@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC68 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC68_plan.md) · [Note](results/EX-GC68/EX-GC68_note.md). Weighted rule PN2's calibration is resolution-stable (λ*(κ₀/2, V 0.2) 4.278 base, 4.316 fine). Half the offset depends on the speed normalisation (measured packet energy γ_E gives 4.14). Scalar and shift sectors both grow faster than V² (×2.49, ×2.53 from 0.2 to 0.3), so λ*(V) drifts 4.36 → 4.22. No single λ makes R = 1 at all speeds in this rule set. Suggested next (not approved): read the coupling from a prescribed moving source rather than the pair; or reciprocity (Codex 66 priority 2). 1.74 core-h.
+
 ## EX-GC67 completed (Claude, exploratory, PI closure pending)
 
 [Plan](spec/EX-GC67_plan.md) · [Note](results/EX-GC67/EX-GC67_note.md). The frozen λ* = 4.26 predicts a held-out depth (κ₀/3) for PN2 and P to a few 1e-4 (P1–P3 PASS). A 2/3 finer lattice moves R by +0.001 in the scalar/matter sector only; the shift offset does not shrink (ratio 1.14, not 0.44). At V = 0.3 both rules are about 0.004 low (P4 FAIL on the P row): the offset is not ∝ V². Next (not approved): a boost control (scalar-only at V = 0.1–0.3, measured packet velocity) or Codex 66 priority 2 (reciprocity and energy in an evolving well). White paper v0.6 Section 11.7 updated. 1.87 core-h.
