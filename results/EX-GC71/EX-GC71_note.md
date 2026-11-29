@@ -1,6 +1,6 @@
 # EX-GC71 — is the λ offset the packets' own stress? Result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 03:54 UTC ("run it"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC71_plan.md`; code `src/exgc71.py`; scoring `src/exgc71_summary.py`; recomputation `src/exgc71_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 (Richard: "you can close 69, 70, 71") | PI go-ahead 2026-11-29 03:54 UTC ("run it"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC71_plan.md`; code `src/exgc71.py`; scoring `src/exgc71_summary.py`; recomputation `src/exgc71_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

@@ -1,6 +1,6 @@
 # EX-GC69 — the pair calibration λ* tracks a static source mismatch: the shift's source and the lapse's source are not the same body's energy and momentum
 
-2026-11-29 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC69_plan.md) (pushed before any run; PI go-ahead 2026-11-29 02:39 UTC) | 0.55 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc69_summary.py` → `summary.json`; recomputation: `src/exgc69_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 (Richard: "you can close 69, 70, 71") | [Plan](../../spec/EX-GC69_plan.md) (pushed before any run; PI go-ahead 2026-11-29 02:39 UTC) | 0.55 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc69_summary.py` → `summary.json`; recomputation: `src/exgc69_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

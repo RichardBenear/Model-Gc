@@ -1,6 +1,6 @@
 # EX-GC70 — a reciprocal shift rule: result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 03:13 UTC ("run 70"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC70_plan.md`; code `src/exgc70.py`; scoring `src/exgc70_summary.py`; recomputation `src/exgc70_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 (Richard: "you can close 69, 70, 71") | PI go-ahead 2026-11-29 03:13 UTC ("run 70"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC70_plan.md`; code `src/exgc70.py`; scoring `src/exgc70_summary.py`; recomputation `src/exgc70_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
