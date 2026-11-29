@@ -1,6 +1,6 @@
 # EX-GC71 — is the λ offset the packets' own stress? A GR target for free wave packets
 
-2026-11-29 | EXPLORATORY | Claude | **Plan only; not run.** Written at the PI's request (2026-11-29 03:49 UTC, "ok, write the plan for that"), after EX-GC70. The run waits for the PI's go-ahead. Requested cap: 2 core-h (expected about 0.5). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | Written at the PI's request (2026-11-29 03:49 UTC, "ok, write the plan for that"), after EX-GC70. PI go-ahead 2026-11-29 03:54 UTC ("run it"). Requested cap: 2 core-h (expected about 0.5). Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why, and what changed while writing this plan
 
