@@ -1,6 +1,6 @@
 # EX-GC75 — a bound knot as the gravitating body: lapse charge, shift source and a coasting knot
 
-2026-11-29 | EXPLORATORY | Claude | **Plan only; not run.** Written at the PI's request (2026-11-29 17:23 UTC, "go ahead" to "write the plan for K1 and K2, with a K3 timing pilot"). The run waits for the PI's go-ahead. Requested cap: 2 core-h (expected about 1.3). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model (as in EX-GC26), not Model Gc.
+2026-11-29 | EXPLORATORY | Claude | Written at the PI's request (2026-11-29 17:23 UTC, "go ahead" to "write the plan for K1 and K2, with a K3 timing pilot"). PI go-ahead 2026-11-29 17:30 UTC ("run it"). Requested cap: 2 core-h (expected about 1.3). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model (as in EX-GC26), not Model Gc.
 
 ## Why
 

@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC75 completed (Claude, exploratory, closure pending)
+
+[Plan](spec/EX-GC75_plan.md) · [Note](results/EX-GC75/EX-GC75_note.md). The EX-GC26 Skyrme knot is now in the 51–74 lapse-plus-shift lattice (new kernel `src/exgc75_stencil.cpp`; weights N⁻⁴, N⁻², 1, N²; coupling −β·P). Its lapse charge is ∫(T⁰⁰ + Tⁱⁱ). The lattice stress excess (Q/E − 1 = 0.064, 0.036) and the knot's source-balance λ* − 4 (0.186, 0.104) both scale as h², so λ* extrapolates to 4.00. This is a prediction for the pair test, not yet measured. Scores: P1 and P3 pass; P2 fails (J/γuE₀ = 1.014); P4–P6 fail, from two plan flaws (the box wall in the field predictions, and the field relaxation in the drag test). Next is K3, the pair test, at about 10–15 cloud core-h; it needs self-consistent initial fields and a bigger field box, and belongs on the PC. About 1.8 core-h.
+
 ## EX-GC74 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC74_plan.md) · [Note](results/EX-GC74/EX-GC74_note.md). The linear calculation's ~8% absolute force miss is the simulation box (Dirichlet faces about 2.4 separations away), not field strength or the time window. All registered predictions failed, which is what showed it; the box result is post hoc. The box adds about +0.0016 to R in the base geometry, most of 73's uniform residual. Calibration thread: stop; λ = 4 stays the reference. 0.23 core-h.
