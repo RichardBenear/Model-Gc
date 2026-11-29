@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC72 completed (Claude design; PI ran on PC; exploratory, PI closure pending)
+
+[Plan](spec/EX-GC72_plan.md) · [Note](results/EX-GC72/EX-GC72_note.md). λ* falls linearly with packet stress Π and does not bend to 4. A held-out low-stress packet (m = 1.2, larger geometry) gave λ* 3.816 against 3.81 predicted, and the dust intercept is 3.77. 71's crossings were confirmed by brackets; the heavy sign holds at dt/2. All of P1–P4 passed. The runs used 6.12 core-h, over the 2.5 cap (PC slower per core than budgeted). Suggested next (not approved): a bound, stress-free body (the EX-GC26 knot) or a derived linearized-GR pair force, to tell a lattice shift offset (dust needs λ ≈ 3.77) from a modelling choice.
+
 ## EX-GC71 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC71_plan.md) · [Note](results/EX-GC71/EX-GC71_note.md). The pair calibration λ* follows the packets' own stress, not their size. The lapse charge already equals GR's ∫(T⁰⁰ + Tⁱⁱ) for a free packet, so GR's own target for co-moving free packets is not R = 1. A held-out mass scan at σ = 5 gave λ* 4.646/4.055/3.945 (m 0.45/0.8/1.0) against 4.573/4.073/3.970 predicted from GR's source balance minus δ = 0.231 (P2, P3 PASS; P1 missed by 0.013 beyond the band). Packet size (≈ 4.28) is rejected. P4 failed: the λ-slope varies with mass. The residual δ is 0.16–0.26 and not constant. At m = 1, λ = 4 gives R = 0.998. Suggested next (not approved): a cleaner GR test of λ = 4 with heavier, wider packets or a bound, stress-free body. 0.42 core-h.
