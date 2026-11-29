@@ -1,6 +1,6 @@
 # EX-GC61 — the shift as a travelling field: local events, arrival, settling and the detector without refitting
 
-2026-11-28 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC61_plan.md) (pushed before any run; amendment A1 before any run) | About 1.25 core-h scored, plus about 0.4 core-h of recompute and post-hoc runs, on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 workers). Scoring: `src/exgc61_summary.py` → `summary.json`; recomputation: `src/exgc61_recompute.py` → `recompute.json`; post-hoc: `src/exgc61_posthoc.py` → `posthoc.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 | [Plan](../../spec/EX-GC61_plan.md) (pushed before any run; amendment A1 before any run) | About 1.25 core-h scored, plus about 0.4 core-h of recompute and post-hoc runs, on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 workers). Scoring: `src/exgc61_summary.py` → `summary.json`; recomputation: `src/exgc61_recompute.py` → `recompute.json`; post-hoc: `src/exgc61_posthoc.py` → `posthoc.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

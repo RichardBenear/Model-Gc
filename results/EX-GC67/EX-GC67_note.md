@@ -1,6 +1,6 @@
 # EX-GC67 — λ* = 4.26 holds out of sample in depth and survives a finer lattice, but its boost dependence is not that of a pure λ error
 
-2026-11-28 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC67_plan.md) (pushed before any run; PI go-ahead 21:11 UTC) | 1.87 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes), under the 2 core-h cap. Scoring: `src/exgc67_summary.py` → `summary.json`; recomputation: `src/exgc67_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 | [Plan](../../spec/EX-GC67_plan.md) (pushed before any run; PI go-ahead 21:11 UTC) | 1.87 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes), under the 2 core-h cap. Scoring: `src/exgc67_summary.py` → `summary.json`; recomputation: `src/exgc67_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

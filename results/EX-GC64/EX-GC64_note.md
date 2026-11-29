@@ -1,6 +1,6 @@
 # EX-GC64 — the per-local-tick count transfers; reciprocity costs about 7% of strength; the hybrid spin source holds on axis
 
-2026-11-28 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC64_plan.md) (pushed before any run; PI go-ahead 18:28 UTC, cap 2.5 core-h) | 1.81 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc64_summary.py` → `summary.json`; recomputation: `src/exgc64_recompute.py` → `recompute.json`. Responds to `review/EX-GC63_codex_review.md`. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 | [Plan](../../spec/EX-GC64_plan.md) (pushed before any run; PI go-ahead 18:28 UTC, cap 2.5 core-h) | 1.81 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc64_summary.py` → `summary.json`; recomputation: `src/exgc64_recompute.py` → `recompute.json`. Responds to `review/EX-GC63_codex_review.md`. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
