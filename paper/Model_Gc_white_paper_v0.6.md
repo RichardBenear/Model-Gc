@@ -1116,13 +1116,13 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [54](../results/EX-GC54), [55](../results/EX-GC55), [56](../results/EX-GC56) | Source rules; one interaction; substrate drift | Doppler-squared count R = 1.019; P/P conserving, R = 0.9986; −β·P is a real directed transfer | Claude, PI closed |
 | [57](../results/EX-GC57), [58](../results/EX-GC58) | Frame dragging three ways; shift as events | Agree to 0.5%; plaquette events add the spin term; order-free to (β dt)² | Claude, PI closed |
 | [59](../results/EX-GC59), [60](../results/EX-GC60) | Spin source to spin probe; detector response | On-axis 0.977–0.987 of GR; in-plane misses are a readout effect | Claude, PI closed |
-| [61](../results/EX-GC61) | Shift as a travelling event field | Wave law to 8e-5; probe reads free-space GR (J 1.007); switch-on radiation | Claude, closure pending |
-| 62 ([note](../explore/LOG.md)) | What λ = 4 counts (paper only) | λ = 2(1 + γ) = 2(D − 1)/(D − 2) is the α₁ = 0 condition | Claude, closure pending |
-| [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, closure pending |
-| [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, closure pending |
-| [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, closure pending |
-| [68](../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, closure pending |
-| [67](../results/EX-GC67) | Held-out 4.26; finer lattice; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, closure pending |
+| [61](../results/EX-GC61) | Shift as a travelling event field | Wave law to 8e-5; probe reads free-space GR (J 1.007); switch-on radiation | Claude, PI closed |
+| 62 ([note](../explore/LOG.md)) | What λ = 4 counts (paper only) | λ = 2(1 + γ) = 2(D − 1)/(D − 2) is the α₁ = 0 condition | Claude, PI closed |
+| [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, PI closed |
+| [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, PI closed |
+| [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, PI closed |
+| [68](../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, PI closed |
+| [67](../results/EX-GC67) | Held-out 4.26; finer lattice; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, PI closed |
 
 Each study's note is in `results/<ID>/` (EX002–EX007 in `docs/lineage/`); plans in `explore/LOG.md` and `spec/`;
 figures in `paper/figures/`.

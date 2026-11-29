@@ -1,6 +1,6 @@
 # EX-GC66 — counting the momentum source at the two-site coincidence rate removes the depth drift; λ at linear order is about 4.26 here, not 4
 
-2026-11-28 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC66_plan.md) (pushed before any run; PI go-ahead 20:39 UTC) | 0.74 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc66_summary.py` → `summary.json`; recomputation: `src/exgc66_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 | [Plan](../../spec/EX-GC66_plan.md) (pushed before any run; PI go-ahead 20:39 UTC) | 0.74 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc66_summary.py` → `summary.json`; recomputation: `src/exgc66_recompute.py` → `recompute.json`. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

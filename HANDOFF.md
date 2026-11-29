@@ -1,30 +1,30 @@
 # Handoff — current state
 
-## EX-GC68 completed (Claude, exploratory, PI closure pending)
+## EX-GC68 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC68_plan.md) · [Note](results/EX-GC68/EX-GC68_note.md). Weighted rule PN2's calibration is resolution-stable (λ*(κ₀/2, V 0.2) 4.278 base, 4.316 fine). Half the offset depends on the speed normalisation (measured packet energy γ_E gives 4.14). Scalar and shift sectors both grow faster than V² (×2.49, ×2.53 from 0.2 to 0.3), so λ*(V) drifts 4.36 → 4.22. No single λ makes R = 1 at all speeds in this rule set. Suggested next (not approved): read the coupling from a prescribed moving source rather than the pair; or reciprocity (Codex 66 priority 2). 1.74 core-h.
 
-## EX-GC67 completed (Claude, exploratory, PI closure pending)
+## EX-GC67 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC67_plan.md) · [Note](results/EX-GC67/EX-GC67_note.md). The frozen λ* = 4.26 predicts a held-out depth (κ₀/3) for PN2 and P to a few 1e-4 (P1–P3 PASS). A 2/3 finer lattice moves R by +0.001 in the scalar/matter sector only; the shift offset does not shrink (ratio 1.14, not 0.44). At V = 0.3 both rules are about 0.004 low (P4 FAIL on the P row): the offset is not ∝ V². Next (not approved): a boost control (scalar-only at V = 0.1–0.3, measured packet velocity) or Codex 66 priority 2 (reciprocity and energy in an evolving well). White paper v0.6 Section 11.7 updated. 1.87 core-h.
 
-## EX-GC66 completed (Claude, exploratory, PI closure pending)
+## EX-GC66 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC66_plan.md) · [Note](results/EX-GC66/EX-GC66_note.md). Weighting the momentum source by 37B's two-site coincidence rate N_xN_{x+a} (untuned) removes the depth drift of the pair ratio (flat to ±0.0002; k* ≈ 1.9). λ*(κ → 0) = 4.26 in this lattice (possibly a scalar-sector offset). Reciprocal weight overshoots. 0.74 core-h.
 
-## EX-GC65 completed (Claude, exploratory, PI closure pending)
+## EX-GC65 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC65_plan.md) · [Note](results/EX-GC65/EX-GC65_note.md). 64's in-plane spin miss is the counted current's near-field shape (frozen detector calibration predicts it to 3e-4; J shows it too). The P rule's depth trend is physics, not box: R(P) is linear in κ (intercept 1.0076), so λ* = 3.91 belongs to one depth. Next (not approved): EX-GC66 event tally, scored at κ → 0. 1.97 core-h.
 
-## EX-GC64 completed (Claude, exploratory, PI closure pending)
+## EX-GC64 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC64_plan.md) · [Note](results/EX-GC64/EX-GC64_note.md). The 63 per-local-tick count transfers across depth, width, boost and dt (offset from P depth-independent); reciprocal use costs ~7% (λ_eff 3.71); hybrid spin source 0.992 of PS on axis, 0.986 in plane (fail). The P rule's own R depends on depth (open). 1.81 core-h.
 
-## EX-GC63 completed (Claude, exploratory, PI closure pending)
+## EX-GC63 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC63_plan.md) · [Note](results/EX-GC63/EX-GC63_note.md). 54's directed signal-count rule counted per local tick (flat weights) keeps the co-moving pair Lorentz-invariant with nothing tuned: R_dyn(0.2) = 1.0028 (54: 1.019). The count has no spin term: resting-spin moment 9.2% of PS (= canonical P's). EX-GC62 note (paper, docs/) corrected the same day on 54. 0.92 core-h.
 
-## EX-GC61 completed (Claude, exploratory, PI closure pending)
+## EX-GC61 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC61_plan.md) · [Note](results/EX-GC61/EX-GC61_note.md). The shift as a travelling field. About 1.25 core-h scored plus 0.4 post hoc. 6 of 10 predictions and all checks pass.
 - β carried by local order-free events (drift, two-link coincidence, source) whose limit is 53's wave law; settles to the free-space field (0.22%).

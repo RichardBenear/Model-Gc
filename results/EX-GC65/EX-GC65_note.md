@@ -1,6 +1,6 @@
 # EX-GC65 — the in-plane miss is the source's near field, not the detector; the depth trend is physics, not the box
 
-2026-11-28 | EXPLORATORY | Claude | PI closure pending | [Plan](../../spec/EX-GC65_plan.md) (pushed before any run; PI go-ahead 19:57 UTC; cap raised 2 → 2.2 core-h at 20:13 UTC) | 1.97 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc65_summary.py` → `summary.json`; recomputation: `src/exgc65_recompute.py` → `recompute.json`. Responds to `review/EX-GC64_codex_review.md`, priorities 1 and 2. This is our construction, not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 | [Plan](../../spec/EX-GC65_plan.md) (pushed before any run; PI go-ahead 19:57 UTC; cap raised 2 → 2.2 core-h at 20:13 UTC) | 1.97 core-h on the cloud container (Linux, Python 3.13.18, numpy 2.5.3; 4 processes). Scoring: `src/exgc65_summary.py` → `summary.json`; recomputation: `src/exgc65_recompute.py` → `recompute.json`. Responds to `review/EX-GC64_codex_review.md`, priorities 1 and 2. This is our construction, not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
