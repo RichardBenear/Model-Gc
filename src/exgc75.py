@@ -42,11 +42,17 @@ def save(tag, r):
 def load():
     global LIB
     RAW.mkdir(parents=True, exist_ok=True)
-    so = RAW / 'stencil75.so'; src = Path(__file__).with_name('exgc75_stencil.cpp')
-    if not so.exists() or so.stat().st_mtime < src.stat().st_mtime:
-        tmp = so.with_name(f'stencil75-{os.getpid()}.so')
-        subprocess.run(['c++', '-O3', '-march=native', '-shared', '-fPIC', '-std=c++17', str(src), '-o', str(tmp)], check=True)
-        tmp.replace(so)
+    src = Path(__file__).with_name('exgc75_stencil.cpp')
+    if os.name == 'nt':   # PI's PC: MSVC (run from an "x64 Native Tools Command Prompt"), as for 26D-26F
+        so = RAW / 'stencil75.dll'
+        if not so.exists() or so.stat().st_mtime < src.stat().st_mtime:
+            subprocess.run(['cl', '/nologo', '/O2', '/std:c++17', '/LD', '/EHsc', str(src), f'/Fe:{so}', f'/Fo:{RAW}\\'], check=True, cwd=RAW)
+    else:
+        so = RAW / 'stencil75.so'
+        if not so.exists() or so.stat().st_mtime < src.stat().st_mtime:
+            tmp = so.with_name(f'stencil75-{os.getpid()}.so')
+            subprocess.run(['c++', '-O3', '-march=native', '-shared', '-fPIC', '-std=c++17', str(src), '-o', str(tmp)], check=True)
+            tmp.replace(so)
     LIB = ctypes.CDLL(str(so))
     LIB.accel75.argtypes = [ctypes.c_int, ctypes.c_double] + [PTR] * 10
     LIB.dens75.argtypes = [ctypes.c_int, ctypes.c_double] + [PTR] * 7
