@@ -1,6 +1,6 @@
 # EX-GC74 — where does the linear calculation's ~8% absolute force miss live? Result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 16:53 UTC. 0.23 core-h of a 2 core-h cap (plus a post hoc box check of about 0.05). Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC74_plan.md`; code `src/exgc74.py`, `src/exgc74_box.py` (post hoc); scoring `src/exgc74_summary.py`; recomputation `src/exgc74_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | PI CLOSED 2026-11-29 (Richard: "close 72 to 74.") | Claude | PI go-ahead 2026-11-29 16:53 UTC. 0.23 core-h of a 2 core-h cap (plus a post hoc box check of about 0.05). Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC74_plan.md`; code `src/exgc74.py`, `src/exgc74_box.py` (post hoc); scoring `src/exgc74_summary.py`; recomputation `src/exgc74_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
