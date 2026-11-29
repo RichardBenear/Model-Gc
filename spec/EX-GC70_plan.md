@@ -1,6 +1,6 @@
 # EX-GC70 — a reciprocal shift rule: both sources from one energy
 
-2026-11-29 | EXPLORATORY | Claude | **Plan only; not run.** Written at the PI's request (2026-11-29 03:07 UTC, "go ahead with the writing the next plan"), after the PI chose "Both, 69 first" (2026-11-28 23:47 UTC). The run waits for the PI's go-ahead. Requested cap: 2 core-h (expected about 0.6). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | Written at the PI's request (2026-11-29 03:07 UTC, "go ahead with the writing the next plan"), after the PI chose "Both, 69 first" (2026-11-28 23:47 UTC). PI go-ahead 2026-11-29 03:13 UTC ("run 70"). Requested cap: 2 core-h (expected about 0.6). Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
