@@ -6,6 +6,11 @@
 #include <cmath>
 #include <vector>
 #include <algorithm>
+#ifdef _WIN32
+#define EXPORT extern "C" __declspec(dllexport)
+#else
+#define EXPORT extern "C"
+#endif
 static constexpr double w = 0.125;
 struct Site { double d[3][4], dv[3][4]; };
 
@@ -82,11 +87,11 @@ void core(int n, double h, const double* p, const double* v, const double* A2, c
     double mu = (-vv - pa) / pb; for (int k = 0; k < 4; ++k) out[4 * i + k] = a[k] + mu * b[k];
   }
 }
-extern "C" void accel75(int n, double h, const double* p, const double* v, const double* A2, const double* A4, const double* B4,
+EXPORT void accel75(int n, double h, const double* p, const double* v, const double* A2, const double* A4, const double* B4,
                         const double* A2d, const double* A4d, const double* be, const double* bed, double* out) {
   core<0>(n, h, p, v, A2, A4, B4, A2d, A4d, be, bed, out, nullptr);
 }
-extern "C" void dens75(int n, double h, const double* p, const double* v, const double* A2, const double* A4, const double* B4,
+EXPORT void dens75(int n, double h, const double* p, const double* v, const double* A2, const double* A4, const double* B4,
                        const double* be, double* dens) {
   core<1>(n, h, p, v, A2, A4, B4, nullptr, nullptr, be, nullptr, nullptr, dens);
 }
