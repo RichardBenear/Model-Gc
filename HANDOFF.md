@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC69 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC69_plan.md) · [Note](results/EX-GC69/EX-GC69_note.md). The pair calibration λ* tracks a static t = 0 ratio: shift charge over lapse charge (4/η_q = 4.34/4.28/4.21 vs pair 4.36/4.28/4.22 across speed). The lapse charge q = ∂H/∂N is 1.135 E at rest (coincidence weights count hopping twice), and P ≈ E v, so the two sources are mismatched; 4.26 compensates that. Boosted-preparation and width predictions all failed (pair R depends on packet width: λ* 4.48/4.28/4.10 at σ 4/5/6.5). Next (PI chose): reciprocity, deriving both sources from one weighted H. 0.55 core-h.
+
 ## EX-GC68 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC68_plan.md) · [Note](results/EX-GC68/EX-GC68_note.md). Weighted rule PN2's calibration is resolution-stable (λ*(κ₀/2, V 0.2) 4.278 base, 4.316 fine). Half the offset depends on the speed normalisation (measured packet energy γ_E gives 4.14). Scalar and shift sectors both grow faster than V² (×2.49, ×2.53 from 0.2 to 0.3), so λ*(V) drifts 4.36 → 4.22. No single λ makes R = 1 at all speeds in this rule set. Suggested next (not approved): read the coupling from a prescribed moving source rather than the pair; or reciprocity (Codex 66 priority 2). 1.74 core-h.

@@ -2,7 +2,7 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.6, draft (2026-11-28). Research record through EX-GC68.**
+**Version 0.6, draft (2026-11-28). Research record through EX-GC69.**
 PI: Richard Benear. Drafted by Claude (Anthropic) from the records in this repository; a review by ChatGPT / Codex is
 planned before the PI decides whether to freeze it. v0.5 (through EX-GC35O) was frozen on 2026-11-24 at revision 7.
 This v0.6 adds a short account of the ChatGPT hypergraph explorations EX-GC35P–X (Section 10.9) and a new Section 11
@@ -753,7 +753,7 @@ order-independent.
 Causal invariance under contested inputs therefore remains open. Section 11 took the event picture in a different
 direction: fixed local events whose *rates* carry the geometry.
 
-## 11. Gravity as event counting (EX-GC36–68)
+## 11. Gravity as event counting (EX-GC36–69)
 
 From EX-GC36 the programme turned from building a geometry to looking for a *mechanism*: a rule on a discrete substrate from which the weak-field metric follows, rather than one that is assumed. The working hypothesis was one that 35I/35O had suggested. Clocks are events, the lapse N is an event rate, and propagation is carried by coincidences of events. Each step below asks what that hypothesis gives and where it fails. All results are exploratory.
 
@@ -841,7 +841,7 @@ The matter model was the problem.
   - 59's 2% deficit was the zero-boundary static solve.
   - Switching on the prescribed spin produced a shift transient that later reflected from the boundary. It reflects a source that does not conserve angular momentum; it is not a measurement of gravitational radiation or its multipole content.
 
-### 11.7 What λ = 4 counts (62–68)
+### 11.7 What λ = 4 counts (62–69)
 
 **62, paper only.** In linearised GR in D > 2 space dimensions, λ = 2(1 + γ) = 2(D − 1)/(D − 2) (the clock-normalised formula; its denominator vanishes at D = 2). This is exactly the no-preferred-frame condition α₁ = 0, and it follows from boosting a static field: h₀ₓ = v(h₀₀ + hₓₓ). It is a continuum target conditional on Lorentz covariance; the link experiment has not derived that covariance, or the integer 4, from event counts.
 - So the "4" splits into two parts. 1 + γ = 2 is 37B's two-site count (3D only). The factor 2 is the boost mixing t and x in the symmetric metric.
@@ -871,6 +871,8 @@ But the count carries no spin term: a resting polarised packet's counted source 
 In Codex's wording: at a held-out well depth and speed 0.2, the endpoint-weighted momentum source with frozen multiplier 4.26 gave a normalized force ratio of 1.00044. A higher-speed test gave mixed results. Refining the lattice changed the unweighted and scalar-only ratios by similar amounts; the refined-grid value of the weighted-source calibration remains unmeasured. 4.26 is therefore a calibration of this finite-lattice pair experiment, not a measured property of the coupling.
 
 **68: the calibration on the finer lattice, and its speed dependence.** At half reference depth and nominal speed 0.2, the endpoint-weighted source with multiplier 4.26 gave normalized pair forces of 1.00050 and 1.00156 on two matched lattices, with the same λ-slope to 0.1%. The inferred multiplier depends on packet normalization (the packets move 13% slower than nominal; normalising by their energy ratio moves the root from 4.28 to 4.14) and on speed (4.36, 4.28 and 4.22 at V = 0.1, 0.2 and 0.3), and the two highest-speed scaling predictions failed. With the shift off, the high-speed departure from V² scaling is +0.029; turning it on at λ = 4 brings it to −0.002, a large cancellation. One frozen multiplier, 4.26, gives R = 1.00067, 1.00050 and 0.99691 at the three speeds, a largest error of 0.31%. The pair measurement therefore calibrates this setup without fixing a universal shift coupling.
+
+**69: where the compensating multiplier comes from.** A static number computed at t = 0, the shift charge over the lapse charge of the same packet (scaled by the continuum q = E(1 + v²)), predicts the pair's λ* across speed: 4.34, 4.28 and 4.21 against 4.36, 4.28 and 4.22. It is less exact on the finer lattice and for a boosted packet (within 0.06). The reason is that the lapse charge q = ∂H/∂N exceeds the energy even at rest (1.135 E), because the coincidence weights count hopping energy twice, while the momentum source is close to energy × velocity. GR's λ = 4 presupposes that the two sources are the same body's energy and momentum. So the compensating multiplier measures a mismatch between two separately chosen source rules, not a deficit of the frame-dragging coupling. The registered force-normalisation predictions all failed: an approximate boosted preparation gave R = 1.0107, and the pair ratio depends on packet width (λ* = 4.48, 4.28 and 4.10 at σ = 4, 5 and 6.5).
 
 ### 11.8 What this line has and has not shown
 
@@ -1019,8 +1021,8 @@ constrain how matter must couple to a lattice field. Deriving the coupling, its 
 dynamics from the underlying event or entanglement model remains open.
 
 **Current line (event counting, Section 11).** In order:
-1. Read the shift's strength directly from a prescribed moving source (as 57 and 61 do) rather than from the pair,
-   whose calibration depends on the speed definition and the speed itself (EX-GC68).
+1. Derive the lapse and shift sources from one coincidence-weighted Hamiltonian (reciprocity), since EX-GC69 traced the
+   compensating multiplier to a mismatch between the two separately chosen source rules.
 2. Make the coincidence-rate weight part of one interaction, and measure its energy balance in an evolving well,
    including the work done through the weight's dependence on N (Codex 66 review, priority 2).
 3. Replace the operator weights by a token-level tally of directed coincidences, and add the spin term the same way.
@@ -1106,6 +1108,7 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, PI closed |
 | [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, PI closed |
 | [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, PI closed |
+| [69](../results/EX-GC69) | Field generation; boosted preparation; width scan | Static shift/lapse charge ratio predicts pair λ*(V) to 0.02; boost and width predictions FAIL; λ* 4.48/4.28/4.10 vs width | Claude, closure pending |
 | [68](../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, PI closed |
 | [67](../results/EX-GC67) | Held-out 4.26; spacing reduced to two-thirds; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, PI closed |
 
@@ -1146,6 +1149,7 @@ EX-GC36–67 deviations, all recorded in the log and the study notes:
   shear-response explanation was wrong; the miss is the source's near field.
 - 66: P3 failed: the t = 0 strength formula underpredicts N-weighted sources by 20–60%.
 - 67: P4 failed on the plain-rule row (V = 0.3: 1.0027 against 1.0070 ± 0.003).
+- 69: P1–P4 failed (boosted preparation and width scan); C2 (approximate boost) and C3 (width scan changed the depth) failed.
 - 68: P4 and P5 failed at V = 0.3 (λ-slope and scalar-only growth 2.53 and 2.49 against 2.25).
 
 The post hoc analyses are labelled as such, and none re-scores a registered result.
@@ -1160,7 +1164,7 @@ The post hoc analyses are labelled as such, and none re-scores a registered resu
   are updated.
 - Section 11.7's EX-GC67 paragraph restated after Codex's 67 review (the change between grids is shared, not the
   whole offset; the weighted rule's fine-grid value is unmeasured; same-window V² departure −0.0044).
-- Section 11.7 extended with EX-GC68.
+- Section 11.7 extended with EX-GC68 and EX-GC69.
 - Revised after Codex's v0.6 review (`review/Model_Gc_white_paper_v0.6_codex_review.md`):
   - the abstract is rewritten to stand alone;
   - 37B now states the bending ratio together with the absolute 9.6% excess;
