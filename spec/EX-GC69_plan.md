@@ -1,6 +1,6 @@
 # EX-GC69 — field generation and force normalisation, before any further pair calibration
 
-2026-11-28 | EXPLORATORY | Claude | Plan only; not run. PI chose "Both, 69 first" on 2026-11-28 23:47 UTC: this study, then reciprocity, each with its own plan and go-ahead. Requested cap: 2 core-h (expected about 0.7). Responds to `review/EX-GC68_codex_review.md`, items 1 and 2. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-28 | EXPLORATORY | Claude | PI chose "Both, 69 first" on 2026-11-28 23:47 UTC; PI go-ahead 2026-11-29 02:39 UTC ("Go ahead with 69"). Requested cap: 2 core-h (expected about 0.7). Responds to `review/EX-GC68_codex_review.md`, items 1 and 2. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
