@@ -1,0 +1,21 @@
+{
+ "iterations": 300,
+ "evals": 314,
+ "success": false,
+ "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+ "E2": 0.5627064021603171,
+ "E4": 0.639695377824475,
+ "E": 1.2024017799847921,
+ "ratio": 0.8796474410586052,
+ "projected_gradient_max": 2.591119005127179e-06,
+ "cpu_s": 70.282083106,
+ "h": 0.2,
+ "L": 7.0,
+ "sha256": "e05d84adcb643d4f775b65faa9620c3e85a71d5d319995e6ecbeb56cb31e99b7",
+ "_meta": {
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}
