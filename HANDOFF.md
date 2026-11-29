@@ -1,6 +1,14 @@
 # Handoff — current state
 
-## EX-GC69 completed (Claude, exploratory, PI closure pending)
+## EX-GC71 completed (Claude, exploratory, PI CLOSED 2026-11-29)
+
+[Plan](spec/EX-GC71_plan.md) · [Note](results/EX-GC71/EX-GC71_note.md). The pair calibration λ* follows the packets' own stress, not their size. The lapse charge already equals GR's ∫(T⁰⁰ + Tⁱⁱ) for a free packet, so GR's own target for co-moving free packets is not R = 1. A held-out mass scan at σ = 5 gave λ* 4.646/4.055/3.945 (m 0.45/0.8/1.0) against 4.573/4.073/3.970 predicted from GR's source balance minus δ = 0.231 (P2, P3 PASS; P1 missed by 0.013 beyond the band). Packet size (≈ 4.28) is rejected. P4 failed: the λ-slope varies with mass. The residual δ is 0.16–0.26 and not constant. At m = 1, λ = 4 gives R = 0.998. Suggested next (not approved): a cleaner GR test of λ = 4 with heavier, wider packets or a bound, stress-free body. 0.42 core-h.
+
+## EX-GC70 completed (Claude, exploratory, PI CLOSED 2026-11-29)
+
+[Plan](spec/EX-GC70_plan.md) · [Note](results/EX-GC70/EX-GC70_note.md). A reciprocal shift rule (one energy term −Σ N̄ β·P) conserves energy (7.8e-5; PN2 is 21× worse) but leaves λ* at 4.32 and loses PN2's depth flatness. The offset is not a reciprocity failure. 0.42 core-h.
+
+## EX-GC69 completed (Claude, exploratory, PI CLOSED 2026-11-29)
 
 [Plan](spec/EX-GC69_plan.md) · [Note](results/EX-GC69/EX-GC69_note.md). The pair calibration λ* tracks a static t = 0 ratio: shift charge over lapse charge (4/η_q = 4.34/4.28/4.21 vs pair 4.36/4.28/4.22 across speed). The lapse charge q = ∂H/∂N is 1.135 E at rest (coincidence weights count hopping twice), and P ≈ E v, so the two sources are mismatched; 4.26 compensates that. Boosted-preparation and width predictions all failed (pair R depends on packet width: λ* 4.48/4.28/4.10 at σ 4/5/6.5). Next (PI chose): reciprocity, deriving both sources from one weighted H. 0.55 core-h.
 

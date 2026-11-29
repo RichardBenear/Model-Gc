@@ -1,6 +1,6 @@
 # EX-GC71 — is the λ offset the packets' own stress? Result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 03:54 UTC ("run it"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC71_plan.md`; code `src/exgc71.py`; scoring `src/exgc71_summary.py`; recomputation `src/exgc71_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 (Richard: "you can close 69, 70, 71") | PI go-ahead 2026-11-29 03:54 UTC ("run it"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC71_plan.md`; code `src/exgc71.py`; scoring `src/exgc71_summary.py`; recomputation `src/exgc71_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
@@ -26,7 +26,7 @@ Checks:
 Readings:
 - **δ = λ*_GR − λ*_lat** is 0.159, 0.249 and 0.255, a spread of 0.097. That fails the registered "constant" reading (< 0.08). It is near-constant for m ≥ 0.6 (0.23–0.26) and smaller for the lightest packet.
 - **R_lat(4) − R_GR(4)** is −0.0035, −0.0083 and −0.0093.
-- **With the σ = 5 slope** in place of each mass's own slope, λ* is 4.510, 4.065 and 3.929. P1 would then pass (miss −0.063, still just outside the band); this is reported, not re-scored.
+- **With the σ = 5 slope** in place of each mass's own slope, λ* is 4.510, 4.065 and 3.929. P1 would still fail (4.510 against a lower bound of 4.513); this is reported, not re-scored.
 - **H_size** is rejected at every mass.
 
 ## Recomputation
@@ -38,3 +38,11 @@ The design-matrix F₁ reproduces every R, slope and λ* to 1e-13. In the late w
 - **Most of λ*'s variation is GR physics.** Across 68, 69 and 71, λ* has ranged from 3.95 to 4.65. Most of that range is the GR stress effect for free wave packets. The lattice's lapse charge already carries GR's ρ + 3p, through the coincidence weight counting each hop a second time as stress. The shift source carries the momentum. "Calibrating λ" against R = 1 was calibrating against a dust target these packets do not obey.
 - **The residual is smaller than the old offset.** It is the lattice relative to GR for the same packets: λ ≈ 4 − δ, with δ about 0.25 for heavier packets and 0.16 for the lightest. It depends on mass, as does the λ-slope (the shift response per unit λ weakens as Π grows). Its source is open.
 - **Better targets for the next step.** A heavier, less stressed packet (m ≥ 1, wider σ), or a bound body with no net stress, gives a cleaner GR test of λ = 4. The other option is a GR prediction for the pair that goes beyond the source-balance relation used here, which is 69's empirical relation applied to the continuum, not a derived GR formula.
+
+## Review corrections (after `review/EX-GC71_codex_review.md`, 2026-11-29)
+
+- **Wording error fixed.** The σ = 5-slope line originally said "P1 would then pass". It does not: 4.510 is below the band's lower bound of 4.513. The line above now says so. The registered scores were already correct.
+- **The GR target is not derived.** λ*_GR = 4(Q/E)/(1 + v²) applies 69's empirical source-balance relation to continuum source integrals. It is not a solved GR pair force: it supplies neither the metric across an extended probe nor the momentum the probe gains over the fit window. So "most of λ*'s variation is GR physics" and "a dust target these packets do not obey" are hypotheses that the mass scan supports, not results. The residual R_lat(4) − R_GR(4) uses the lattice's own slope, so it is not an independent check.
+- **Withdrawn, as premature:** reading δ as a universal shift coupling near 3.77, calling it excess gravitational strength, and setting aside R = 1 as a target for consistently boosted preparations.
+- **Mass also changes kinematics.** The lattice v_E is 0.171, 0.185 and 0.187, while R uses the nominal speed 0.2. The review's sensitivity check (R × √(1 − 0.2²)/√(1 − v_E²)) moves λ* to 4.392, 3.961 and 3.875. The ordering survives, and the span shrinks from 0.70 to 0.52.
+- **Extrapolation.** The light-mass crossing lies 0.39 beyond the last simulated λ, more than the 0.26 interval used for its slope. Curvature in λ is untested.

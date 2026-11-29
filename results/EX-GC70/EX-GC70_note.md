@@ -1,6 +1,6 @@
 # EX-GC70 — a reciprocal shift rule: result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 03:13 UTC ("run 70"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC70_plan.md`; code `src/exgc70.py`; scoring `src/exgc70_summary.py`; recomputation `src/exgc70_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | Claude | PI CLOSED 2026-11-29 (Richard: "you can close 69, 70, 71") | PI go-ahead 2026-11-29 03:13 UTC ("run 70"). 0.42 core-h of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC70_plan.md`; code `src/exgc70.py`; scoring `src/exgc70_summary.py`; recomputation `src/exgc70_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
@@ -36,3 +36,10 @@ The design-matrix F₁ reproduces every R, slope and λ* to 1e-15 (full window).
 - The offset is not a failure of action and reaction. Every rule that is reciprocal conserves energy here, yet the pair calibration stays at 4.26–4.32.
 - 69's predictor worked for PN2 because only PN2's source is weighted. In RL the coupling is weighted too (N̄ < 1 in the well), which weakens the force the partner feels. A predictor for reciprocal rules would need the coupling side as well. This was not registered and is not tested here.
 - What is left is the size of the moving body's momentum source relative to its lapse source, which on this lattice is not E·v to the accuracy GR needs (69: q/E = 1.135 at rest). A rule change that only rearranges where the N weights sit does not change that ratio enough. The next step that bears on the mechanism is to derive the lapse and shift sources from one counting rule for the moving body, rather than another weighting of P.
+
+## Review corrections (after `review/EX-GC70_codex_review.md`, 2026-11-29)
+
+- **The energy residual's cause is open.** The three reciprocal rules share an absolute endpoint change of about −6.7e-8 (PN2: +1.4e-6). The Deviations section's "points to time-step error" is withdrawn as unestablished. The energy recorder sums the interaction over the interior while the Hamiltonian couples links on the full grid, so boundary links are a candidate. A half-time-step rerun with the full interaction expectation and field snapshots would settle it.
+- **What 70A establishes.** It covers one packet in a frozen well. Energy balance for the evolving pair, including the work done by the non-variational lapse law, is unverified. The force comparison does not establish momentum conservation or action–reaction.
+- **Rest controls.** The scorer uses 64's P rests at κ₀ and 2κ₀; the rule's own rest was checked at κ₀/2 only.
+- **Adopted white-paper claim:** "Using a common shift interaction reduced normalized energy drift about 21-fold in a frozen nonuniform well. With the lapse allowed to evolve, the same construction missed the predicted depth-flat force response and the source-based multiplier prediction. Energy conservation of the fully evolving system remains unverified."
