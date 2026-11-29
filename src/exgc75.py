@@ -12,6 +12,11 @@ import os
 for k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'NUMEXPR_NUM_THREADS'):
     os.environ[k] = '1'
 import ctypes, hashlib, json, platform, subprocess, sys, time
+try:
+    import resource  # noqa: F401  (Unix only)
+except ImportError:      # Windows: stub, as in exgc26e1, so the inherited exgc26b2 import works
+    import types
+    sys.modules['resource'] = types.ModuleType('resource')
 from pathlib import Path
 import numpy as np
 import scipy
