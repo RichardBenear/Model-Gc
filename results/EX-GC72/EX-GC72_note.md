@@ -1,6 +1,6 @@
 # EX-GC72 — does λ* head to 4 as packet stress shrinks? Result
 
-2026-11-29 | EXPLORATORY | Claude (design, scoring); runs by the PI on his PC | PI go-ahead by running it (PC runner, 2026-11-29). Records: Windows 11, Python and numpy as on the PI's PC (platform string in each JSON). Plan `spec/EX-GC72_plan.md`; code `src/exgc72.py`, `src/run_exgc72.py`; scoring `src/exgc72_summary.py`; recomputation `src/exgc72_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | PI CLOSED 2026-11-29 (Richard: "close 72 to 74.") | Claude (design, scoring); runs by the PI on his PC | PI go-ahead by running it (PC runner, 2026-11-29). Records: Windows 11, Python and numpy as on the PI's PC (platform string in each JSON). Plan `spec/EX-GC72_plan.md`; code `src/exgc72.py`, `src/run_exgc72.py`; scoring `src/exgc72_summary.py`; recomputation `src/exgc72_recompute.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 

@@ -1,6 +1,6 @@
 # EX-GC73 — is the low-stress shortfall physics or lattice? Result
 
-2026-11-29 | EXPLORATORY | Claude | PI go-ahead 2026-11-29 15:53 UTC. 0.51 core-h (+0.32 for checks C2 and C3) of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC73_plan.md`; code `src/exgc73.py`, `src/exgc73_checks.py`; scoring `src/exgc73_summary.py`. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-11-29 | EXPLORATORY | PI CLOSED 2026-11-29 (Richard: "close 72 to 74.") | Claude | PI go-ahead 2026-11-29 15:53 UTC. 0.51 core-h (+0.32 for checks C2 and C3) of a 2 core-h cap. Linux cloud container, Python 3.13.18, numpy 2.5.3. Plan `spec/EX-GC73_plan.md`; code `src/exgc73.py`, `src/exgc73_checks.py`; scoring `src/exgc73_summary.py`. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion
 
