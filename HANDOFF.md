@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC73 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC73_plan.md) · [Note](results/EX-GC73/EX-GC73_note.md). Independent linear weak-field prediction of the pair observable. Registered verdict: inconclusive (validation gate missed by 0.0003). Post hoc, the continuum prediction reproduces the low-stress shortfall (0.99327 vs measured 0.99225) and every packet's λ*. Lattice-vs-continuum differences are 0.0003–0.0017, and the remaining measured-minus-linear offset is a uniform 0.002. So R = 1 was not the weak-field target for these packets, and λ = 4 is consistent. Suggested next (not approved): κ₀/4 repeat to pin the uniform 0.002 offset; the bound knot for an exact R = 1 target; or back to mechanism questions. 0.83 core-h.
+
 ## EX-GC72 completed (Claude design; PI ran on PC; exploratory, PI closure pending)
 
 [Plan](spec/EX-GC72_plan.md) · [Note](results/EX-GC72/EX-GC72_note.md). λ* falls linearly with packet stress Π and does not bend to 4. A held-out low-stress packet (m = 1.2, larger geometry) gave λ* 3.816 against 3.81 predicted, and the dust intercept is 3.77. 71's crossings were confirmed by brackets; the heavy sign holds at dt/2. All of P1–P4 passed. The runs used 6.12 core-h, over the 2.5 cap (PC slower per core than budgeted). Suggested next (not approved): a bound, stress-free body (the EX-GC26 knot) or a derived linearized-GR pair force, to tell a lattice shift offset (dust needs λ ≈ 3.77) from a modelling choice.
