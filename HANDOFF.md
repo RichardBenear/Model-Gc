@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC74 completed (Claude, exploratory, PI closure pending)
+
+[Plan](spec/EX-GC74_plan.md) · [Note](results/EX-GC74/EX-GC74_note.md). The linear calculation's ~8% absolute force miss is the simulation box (Dirichlet faces about 2.4 separations away), not field strength or the time window. All registered predictions failed, which is what showed it; the box result is post hoc. The box adds about +0.0016 to R in the base geometry, most of 73's uniform residual. Calibration thread: stop; λ = 4 stays the reference. 0.23 core-h.
+
 ## EX-GC73 completed (Claude, exploratory, PI closure pending)
 
 [Plan](spec/EX-GC73_plan.md) · [Note](results/EX-GC73/EX-GC73_note.md). Independent linear weak-field prediction of the pair observable. Registered verdict: inconclusive (validation gate missed by 0.0003). Post hoc, the continuum prediction reproduces the low-stress shortfall (0.99327 vs measured 0.99225) and every packet's λ*. Lattice-vs-continuum differences are 0.0003–0.0017, and the remaining measured-minus-linear offset is a uniform 0.002. So R = 1 was not the weak-field target for these packets, and λ = 4 is consistent. Suggested next (not approved): κ₀/4 repeat to pin the uniform 0.002 offset; the bound knot for an exact R = 1 target; or back to mechanism questions. 0.83 core-h.
