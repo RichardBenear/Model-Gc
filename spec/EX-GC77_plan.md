@@ -1,6 +1,6 @@
 # EX-GC77 — relaxed knot pairs and the h² step: does a moving bound body need exactly λ = 4?
 
-2026-11-30 | EXPLORATORY | Claude | **Plan only; not run.** Written at the PI's request (2026-11-30 02:15 UTC, "ok, plan that"), after EX-GC76. The run waits for the PI's go-ahead. Requested cap: 60 core-h on the PI's PC (expected about 42). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-11-30 | EXPLORATORY | Claude | Written at the PI's request (2026-11-30 02:15 UTC, "ok, plan that"), after EX-GC76. PI go-ahead 2026-11-30 02:19 UTC ("yes, i can run it overnight"). Requested cap: 60 core-h on the PI's PC (expected about 42). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why
 
@@ -76,6 +76,12 @@ That is about 54 core-h at the upper end and about 42 expected.
 **Cap 60 core-h.**
 - **Workers.** 3 at h = 0.2. At h = 0.15 only 2 at a time, to stay under about 16 GB of RAM.
 - **Wall time.** About 5 h for h = 0.2 and about 20 h for h = 0.15. The runner can stop between spacings.
+
+## Deviations recorded before the run
+
+- **D1.** At h = 0.15 the PC uses 26E2's rest knot (SHA-checked against `results/EX-GC26E2/static_B1.json`). 75's cloud rebuild is not on the PC. The two differ by 6e-4 in E₂ and E₄ (75's C3); the relaxation reshapes the knot in its well anyway.
+- **D2.** At h = 0.15 the separation is 2 × round(4.6/0.15) × 0.15 = 9.3, not 9.2, because it must be a whole number of sites. The recorded d is used.
+- **D3.** The cloud test showed relaxation costs about 750 core-s per time unit at h = 0.2, so 77A at the upper end is about 5 jobs × 6 × 750 s ≈ 6 core-h at h = 0.2 and about 20 at h = 0.15. The upper total is then about 57 core-h, still inside the cap.
 
 ## Not done
 
