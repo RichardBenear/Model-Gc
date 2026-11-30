@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC76 completed (Claude, exploratory, PI's PC, closure pending)
+
+[Plan](spec/EX-GC76_plan.md) · [Note](results/EX-GC76/EX-GC76_note.md). The knot pair test (75's K3). Every registered prediction failed, because a late bump from the knots breathing in their wells dominates the full-window fit (R(4) = 0.957). On the clean early window (post hoc), R(4) = 1.005–1.008 and λ* = 4.13–4.18, close to 75's frozen 4.186, and the rest pull is 0.94 of Newton. Next: relax the knots in their pair well first, then register a window criterion that does not see R. 14.6 PC core-h.
+
 ## EX-GC75 completed (Claude, exploratory, closure pending)
 
 [Plan](spec/EX-GC75_plan.md) · [Note](results/EX-GC75/EX-GC75_note.md). The EX-GC26 Skyrme knot is now in the 51–74 lapse-plus-shift lattice (new kernel `src/exgc75_stencil.cpp`; weights N⁻⁴, N⁻², 1, N²; coupling −β·P). Its lapse charge is ∫(T⁰⁰ + Tⁱⁱ). The lattice stress excess (Q/E − 1 = 0.064, 0.036) and the knot's source-balance λ* − 4 (0.186, 0.104) both scale as h², so λ* extrapolates to 4.00. This is a prediction for the pair test, not yet measured. Scores: P1 and P3 pass; P2 fails (J/γuE₀ = 1.014); P4–P6 fail, from two plan flaws (the box wall in the field predictions, and the field relaxation in the drag test). Next is K3, the pair test, at about 10–15 cloud core-h; it needs self-consistent initial fields and a bigger field box, and belongs on the PC. About 1.8 core-h.
