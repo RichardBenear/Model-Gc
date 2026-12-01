@@ -1,6 +1,6 @@
 # EX-GC79 — controlled refinement of the t = 0 knot-pair force
 
-2026-12-01 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-01 13:22 UTC, "go ahead and plan GC79"), after EX-GC78 and the Codex review `review/EX-GC77-78_codex_review.md`. **Not run; needs a go-ahead.** Requested cap: 8 core-h (expected about 5). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-01 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-01 13:22 UTC, "go ahead and plan GC79"), after EX-GC78 and the Codex review `review/EX-GC77-78_codex_review.md`. PI go-ahead 2026-12-01 13:37 UTC ("go ahead"). **Cap 8 core-h** (expected about 5). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why
 

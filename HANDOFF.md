@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC79 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC79_plan.md) · [Note](results/EX-GC79/EX-GC79_note.md). Controlled refinement of 78's identical-matter t = 0 pair force (h = 0.2, 0.15, 0.12, 0.1; d = 9.6 fixed). R₀(4) falls steadily through 1 (1.0036, 0.9997, 0.9979, 0.9965); the h² fit gives R∞(4) = 0.9944 and λ*∞ = 3.87, so P2 and P3 fail. All the review's checks pass (mutual pull, inverse square, velocity preparation, momentum balance). Before reading this as a missing piece of the shift sector: the fine-grid rest knots are under-converged (300-iteration recipe; gradient 7e-5 at h = 0.1), and the h = 0.1 knot's stress excess departs from its h² trend. Next if approved: rebuild the knots to a fixed gradient tolerance and repeat (cheap). 4.73 cloud core-h.
+
 ## EX-GC78 completed (Claude, exploratory, cloud, closure pending)
 
 [Plan](spec/EX-GC78_plan.md) · [Note](results/EX-GC78/EX-GC78_note.md). The t = 0 pair force with an identical-matter control (fields on minus fields off on the same knots). The moving knot pair's co-moving ratio is R₀(4) = 1.0038 at h = 0.2 and 0.9999 at h = 0.15 (λ* = 4.098, 3.997): close to the GR shift coupling λ = 4 at both spacings, with R₀(4) − 1 changing sign; two spacings fix no convergence law (P3 fails); P1/P2 fail narrowly at h = 0.2; rest pull (0.94–0.96 Newton) and shift slope (−0.039/−0.040) pass. Next options: h = 0.1 to fix the convergence power (PC), or back to the open question of why the lattice counts by coincidences. 0.41 cloud core-h.

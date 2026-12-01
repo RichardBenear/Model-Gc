@@ -27,7 +27,7 @@ if __name__ == '__main__':
     for h in hs:
         M.rest_knot(h); print('rest knot', h, 'ready', flush=True)
     for h in hs:
-        with ThreadPoolExecutor(1 if h <= 0.1 else w) as ex:
+        with ThreadPoolExecutor(w if h >= 0.2 else 1) as ex:     # h < 0.2 one at a time (memory: 8.6 GB measured for 78's h = 0.15 job)
             rcs += list(ex.map(lambda n: job(h, n), A))
     if len(hs) == len(HS):
         with ThreadPoolExecutor(w) as ex:
