@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC77 completed (Claude, exploratory, PI's PC, closure pending)
+
+[Plan](spec/EX-GC77_plan.md) · [Note](results/EX-GC77/EX-GC77_note.md). Relaxed knot pairs and the h² step. All registered predictions fail and the run does not measure gravity: the coupled pairs and their κ = 0 controls were relaxed for different times, and the direct Skyrme push between the knots (about 2.5 Newton) changes with relaxation time, so coupled minus control is contaminated (t = 0 rest pull 2.0 Newton against 76's 0.94). Reading only: the λ = 4 minus λ = 3 force from identically relaxed runs gives slope −0.037 (h = 0.2) and −0.040 (h = 0.15). Next if approved: the t = 0 force with an identical-matter control (fields switched off on the same relaxed state). 52.5 PC core-h.
+
 ## EX-GC76 completed (Claude, exploratory, PI's PC, closure pending)
 
 [Plan](spec/EX-GC76_plan.md) · [Note](results/EX-GC76/EX-GC76_note.md). The knot pair test (75's K3). Every registered prediction failed, because a late bump from the knots breathing in their wells dominates the full-window fit (R(4) = 0.957). On the clean early window (post hoc), R(4) = 1.005–1.008 and λ* = 4.13–4.18, close to 75's frozen 4.186, and the rest pull is 0.94 of Newton. Next: relax the knots in their pair well first, then register a window criterion that does not see R. 14.6 PC core-h.
