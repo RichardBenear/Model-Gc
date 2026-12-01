@@ -1,0 +1,38 @@
+# Independent review of GC77 and GC78 — the moving knot-pair force
+
+**GC77 diagnoses a control failure. GC78 measures an attractive field contribution for the same matter state, and its instantaneous moving-to-rest ratio is close to unity at λ = 4.** I would retain 4 as the reference coupling. The two spacings do not establish the continuum limit, a convergence rate, or a derivation of 4 from the lattice. The matter model is a reference Skyrme knot coupled to the project's fields. The observation concerns the initial force on one half of a prepared pair of individually bound knots.
+
+## Reproduction and registered outcomes
+
+I independently selected GC77's windows from the archived charge histories and fitted the lower-half momentum differences. At both GC78 derivative steps I subtracted the raw field-off force from the field-on force and formed R₀ = γ F(moving)/F(rest), using u = 0.2. I also reconstructed the rest-force normalization from the archived charge and actual separation. These checks reuse the numerical evolutions and field solves.
+
+| Observable | h = 0.20 | h = 0.15 |
+|---|---:|---:|
+| GC77 evolved R(4), separate relaxations | 0.750188 | 0.992345 |
+| GC78 instantaneous R₀(4), identical matter | 1.003808 | 0.999877 |
+| GC78 instantaneous R₀(3) | 1.042753 | 1.040162 |
+| GC78 change in R₀ per unit λ, from 3 to 4 | −0.038945 | −0.040285 |
+| GC78 unity crossing λ*, straight line through those two values | 4.097775 | 3.996956 |
+| GC78 rest field contribution / Newtonian reference | 0.94427 | 0.96450 |
+
+**GC77.** P1–P5 each fail at least one required spacing. All six coupled relaxations hit the time cap of 6. The rest controls stop at 1.5 at both spacings, while moving controls stop at 6 and 2. The direct matter force is large enough that subtracting forces on differently relaxed configurations can dominate the desired signal. The reported control forces support that diagnosis. Which changes of shape or orientation caused the drift is unresolved. The fine-grid ratio near one consequently gives little independent evidence. P5 measures maximum charge excursion in a window set by charge drift, so its failure cannot distinguish oscillatory breathing from monotonic drift. GC77's λ = 3 versus 4 contrast is suggestive, but equal relaxation times alone do not guarantee identical matter after evolution in different fields. [GC77 plan](../spec/EX-GC77_plan.md) · [Results and diagnostics](../results/EX-GC77/EX-GC77_note.md)
+
+**GC78.** P4 (rest force) and P5 (shift slope) pass at both spacings. P1 and P2 miss their coarse-grid bands. P3 gives −0.0322 against 0.56 ± 0.15. None of the registered decision branches applies. The two moving jobs at each spacing have matching matter hashes, and the on/off calls receive copies of the same matter configuration and velocity. Changing the derivative step from 0.005 to 0.01 changes R₀(4) by less than 0.0000003. The shift response is resolved at both spacings. The coarse λ* is a short extrapolation above 4, and only the fine crossing is bracketed. At coarse spacing GC76 had already seen a similar ratio with these starts, as disclosed in the plan. [GC78 plan](../spec/EX-GC78_plan.md) · [Force records and result note](../results/EX-GC78/EX-GC78_note.md)
+
+## What GC78 establishes about gravity
+
+The same-state control answers a precise question: how much does switching on the solved fields change the initial rate of transverse momentum transfer? On the coarse rest grid the lower-half force goes from −0.0004300 to −0.0002536. The positive difference, +0.0001764, points toward the upper knot. The **total** initial force still points outward in all six records. The attractive field contribution therefore coexists with a stronger direct matter repulsion. The measurement integrates momentum over a fixed half-box and includes any field-induced change in stress transfer across its boundary. A trajectory or a clean mutual two-body force would require additional checks.
+
+Three qualifications matter for a precision or continuum claim.
+
+1. **Spacing, separation and measurement geometry changed together.** The separation changes from 9.2 to 9.3, which by itself changes a point-force reference proportional to 1/d² by about 2.1%. Much of that may cancel in the moving/rest ratio, but the residual has not been measured. The matter grids also change from 117 to 156 sites per side. In the shared routine `halves`, the odd grid omits the middle plane from both halves, while the even grid assigns every plane. This can affect both the integrated charge and the momentum derivative. Its magnitude and sign need a check, particularly for extended interacting tails. A small field-solver residual and derivative-step agreement do not bound this spatial uncertainty. [State construction and momentum estimator](../src/exgc77.py)
+2. **A sign change does not determine a convergence law.** The fine-grid departure from unity is −0.000123, following +0.003808 on the coarse grid. That rules out the registered positive h² ratio at these settings. It leaves room for competing errors or a crossing near this resolution. “Faster than h²” and “λ = 4 to one part in 10⁴” overstate the accuracy. The latter scale describes the observed force-ratio residual. The fine λ* itself differs from 4 by about 0.00304, or 0.076%.
+3. **The preparation is an instantaneous product of two knots.** GC78 used unrelaxed states and changed the estimator as well as the control relative to GC77. It therefore does not recover the gravitational component of GC77's relaxed pair. In `pair_state` the code multiplies the two knot fields but adds their velocity arrays and projects the sum onto the tangent space. For overlapping fields, the exact velocity of a quaternion product is the product-rule derivative. Measuring the discrepancy would test the assumed rigid boost. The same-state subtraction is valid for the preparation actually used. Closeness to unity at one speed, orientation and field strength cannot establish a universal moving-body law. [GC78 driver](../src/exgc78.py)
+
+## Recommended next experiments
+
+1. **Run a controlled refinement series before interpreting the fine-grid coincidence.** Repeat the inexpensive instantaneous measurement at h = 0.20, 0.15 and 0.10 with one exactly representable separation (for example d = 9.6) and consistent grid centering, box sizes and midplane weighting. Keep the existing orientation and u. Save the plane-resolved momentum derivative and charge near the midpoint. Record rest and moving forces individually, together with their ratio. Freeze the convergence comparison before inspecting the new finest point.
+2. **Test whether the field difference is mutual attraction.** At one spacing, repeat the on/off measurement for a single knot in the same location and box, then for pairs at several separations. Report the pair excess above the single-body baseline, both knots' momentum changes, and the approach to inverse-square behavior. This distinguishes companion-induced pull from contributions sensitive to self-fields or the half-box boundary.
+3. **Test preparation and dynamics.** Compare the present moving state with the product-rule velocity at the same u. Save one relaxed state and evaluate its on/off forces on identical copies, then compare with an early evolved window fixed in advance. If the ratio survives both checks, a second speed and orientation would test how far the moving-body result generalizes.
+
+Reviewed repository revision 7cd0f4b. [GC77 scoring](../src/exgc77_summary.py) · [GC78 scoring](../src/exgc78_summary.py) · [GC78 alternate derivative-step reconstruction](../src/exgc78_recompute.py)
