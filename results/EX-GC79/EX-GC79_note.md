@@ -42,7 +42,7 @@ Decision rule: P3 fails, the h² fit is good (residuals < 0.001) and the h⁴ te
 ## Checks
 
 - C1: final field residuals ≤ 1.7e-10: pass.
-- C2: pair F_grav at δt = 0.01 and 0.005 agree to 1.5e-6 relative: pass. (The summary's `C2` key also includes the single-knot jobs, whose F_grav is about 1e-8 and so carries larger relative differences, up to 0.9%; that is not the registered check.)
+- C2: pair F_grav at δt = 0.01 and 0.005 agree to 3.1e-6 relative: pass. ~~(The summary's `C2` key also includes the single-knot jobs … that is not the registered check.)~~ [Correction after the Codex review: the plan's C2 makes no single-body exemption, so under its literal wording C2 FAILS for some single-knot jobs, whose near-zero F_grav (about 1e-8) changes by up to 0.93% relative. The largest absolute change is 1.35e-6 of the matching pair force, so no conclusion depends on it.]
 - C3: matter SHA unchanged between the on and off evaluations (asserted; all 32 jobs completed).
 - C4: rest-knot SHAs and gradients recorded in `rest_h*.json`.
 - C5: the linear-field step matches 78's full step to 3e-8 (h = 0.2, 0.15): pass.
@@ -51,6 +51,10 @@ Decision rule: P3 fails, the h² fit is good (residuals < 0.001) and the h⁴ te
 ## Recompute
 
 `src/exgc79_recompute.py` uses δt = 0.01 forces, the antisymmetric pair force (lower − upper)/2 and a closed-form least-squares line. It gives R₀(4) = 1.00364, 0.99972, 0.99790, 0.99653, R∞(4) = 0.99439 and λ*∞ = 3.8674, matching the summary to 2e-6. Shared with the main path: the records, the kernel and the state construction.
+
+## Review (Codex, 2026-12-01, `review/EX-GC79_codex_review.md`)
+
+Reproduced every number; 7 of 9 predictions pass. Leave-one-out intercepts 0.99467 (no h = 0.1) and 0.99413 (no h = 0.2); single-body subtraction gives 0.99412. Its points: the h² intercept has no bound on errors shared across resolutions; knot-preparation bias should be measured by continuing the optimizer at fixed h and pairing old and new forces; the rest separation scan does not test the moving-to-rest benchmark at finite separation; the field box (16.2) was not varied. It recommends keeping λ = 4 as the reference and not fitting a new λ until a residual is attributed.
 
 ## Limits (what could make R∞ < 1 without the shift sector being wrong)
 
