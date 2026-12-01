@@ -1,0 +1,16 @@
+{
+ "iterations": 300,
+ "evals": 312,
+ "success": false,
+ "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+ "E2": 0.5871795923607809,
+ "E4": 0.6296990966751508,
+ "E": 1.2168786890359318,
+ "ratio": 0.9324764724312367,
+ "projected_gradient_max": 1.3436373018171976e-05,
+ "cpu_s": 220.67746796400002,
+ "h": 0.15,
+ "L": 7.2,
+ "n": 97,
+ "sha256": "669b5776a5e58fac24415c1ce7d687b4e038e73d8bdd3d510065e4c80e23ecdc"
+}
