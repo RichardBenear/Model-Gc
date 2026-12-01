@@ -2,7 +2,7 @@
 
 ## EX-GC78 completed (Claude, exploratory, cloud, closure pending)
 
-[Plan](spec/EX-GC78_plan.md) · [Note](results/EX-GC78/EX-GC78_note.md). The t = 0 pair force with an identical-matter control (fields on minus fields off on the same knots). The moving knot pair's co-moving ratio is R₀(4) = 1.0038 at h = 0.2 and 0.9999 at h = 0.15 (λ* = 4.098, 3.997): as the lattice is refined, the pair needs exactly the GR shift coupling λ = 4. The excess vanishes faster than the predicted h² (P3 fails that way); P1/P2 fail narrowly at h = 0.2; rest pull (0.94–0.96 Newton) and shift slope (−0.039/−0.040) pass. Next options: h = 0.1 to fix the convergence power (PC), or back to the open question of why the lattice counts by coincidences. 0.41 cloud core-h.
+[Plan](spec/EX-GC78_plan.md) · [Note](results/EX-GC78/EX-GC78_note.md). The t = 0 pair force with an identical-matter control (fields on minus fields off on the same knots). The moving knot pair's co-moving ratio is R₀(4) = 1.0038 at h = 0.2 and 0.9999 at h = 0.15 (λ* = 4.098, 3.997): close to the GR shift coupling λ = 4 at both spacings, with R₀(4) − 1 changing sign; two spacings fix no convergence law (P3 fails); P1/P2 fail narrowly at h = 0.2; rest pull (0.94–0.96 Newton) and shift slope (−0.039/−0.040) pass. Next options: h = 0.1 to fix the convergence power (PC), or back to the open question of why the lattice counts by coincidences. 0.41 cloud core-h.
 
 ## EX-GC77 completed (Claude, exploratory, PI's PC, closure pending)
 

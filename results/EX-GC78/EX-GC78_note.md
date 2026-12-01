@@ -7,8 +7,8 @@
 - **The clean control works, and the moving knot pair's gravity comes out GR-like as the lattice is refined.**
   - h = 0.2: R₀(4) = 1.0038, λ* = 4.098.
   - h = 0.15: R₀(4) = 0.9999, λ* = 3.997.
-  - At h = 0.15 the co-moving pair needs λ = 4 to one part in 10⁴, the value the continuum (GR) shift coupling has.
-- **The excess shrinks faster than predicted.** P3 predicted the excess would fall as h² (ratio 0.56 ± 0.15, so R₀(4) ≈ 1.002 at h = 0.15). It fell to zero (ratio −0.03). P3 therefore fails, but in the direction of the continuum answer, not away from it. With two spacings we cannot tell the true power law.
+  - ~~At h = 0.15 the co-moving pair needs λ = 4 to one part in 10⁴~~ [Correction 2026-12-01, after the Codex review: 1e-4 is the size of the R₀(4) − 1 residual, not of λ. At h = 0.15, λ* differs from 4 by 0.003 (0.08%).] λ = 4 is the value the continuum (GR) shift coupling has.
+- **~~The excess shrinks faster than predicted.~~** [Correction: R₀(4) − 1 changed sign, from +0.0038 to −0.0001. Two spacings with a sign change do not fix a convergence law; competing errors or a crossing near this resolution are equally possible.] P3 predicted the excess would fall as h² (ratio 0.56 ± 0.15, so R₀(4) ≈ 1.002 at h = 0.15). It fell to zero (ratio −0.03). P3 therefore fails, but in the direction of the continuum answer, not away from it. With two spacings we cannot tell the true power law.
 - **The rest pull and the shift slope match their predictions at both spacings:** rest pull 0.944 and 0.964 of Newton (P4, 0.93 ± 0.05), slope −0.039 and −0.040 (P5, −0.038 ± 0.006).
 - **P1 and P2 fail narrowly at h = 0.2:** λ* = 4.098 against 4.186 ± 0.06, and R₀(4) = 1.0038 against 1.006–1.018. The h = 0.2 value lies just inside H_GR's band (1.000 ± 0.004). The point model built from 75's lattice charges overstated the pair's excess even at h = 0.2.
 - **What it means for the mechanism.** 75 showed the lattice's coincidence-weighted counting makes stress gravitate and that, for a bound knot, the stress excess vanishes as h → 0. This run shows the same for a *moving* bound pair: the gravitomagnetic (shift) part with the counting rule's λ = 4 gives the GR co-moving ratio R = 1 as the lattice is refined. So, for bound bodies, λ = 4 is what the lattice needs, not a fit. It does not say *why* the lattice counts by coincidences; that remains the open mechanism question.
@@ -19,11 +19,11 @@
 |---|---|---|---|---|---|
 | P1 | λ* (h = 0.2) | 4.186 ± 0.06 | 4.098 | (3.997) | FAIL |
 | P2 | R₀(4) (h = 0.2) | 1.006–1.018 (H_GR 1.000 ± 0.004) | 1.0038 | (0.9999) | FAIL (inside H_GR) |
-| P3 | h² ratio | 0.56 ± 0.15 | −0.032 | | FAIL (excess vanishes faster) |
+| P3 | h² ratio | 0.56 ± 0.15 | −0.032 | | FAIL (excess changes sign) |
 | P4 | rest F_grav ÷ Newton | 0.93 ± 0.05 | 0.944 | 0.964 | pass, pass |
 | P5 | R₀(4) − R₀(3) | −0.038 ± 0.006 | −0.039 | −0.040 | pass, pass |
 
-Decision rule: none of its three cases applies exactly. R₀(4) − 1 is 0.0038 at h = 0.2 (not within 0.002 of 1) and 0.0001 at h = 0.15; the ratio is far below 0.85, so the excess does go away with h, faster than h².
+Decision rule: none of its three cases applies exactly. R₀(4) − 1 is 0.0038 at h = 0.2 (not within 0.002 of 1) and 0.0001 at h = 0.15; the ratio is far below 0.85, so the excess does go away with h ~~, faster than h²~~ [correction: at these two spacings; no rate can be inferred].
 
 ## Forces (lower knot, δt = 0.005, `summary.json`)
 
@@ -50,6 +50,14 @@ The direct Skyrme push is 2.3–2.8 times the gravitational pull, which is why 7
 ## Recompute
 
 `src/exgc78_recompute.py` (δt = 0.01 forces, least-squares line in λ) gives R₀(4) = 1.00381 / 0.99988, λ* = 4.0978 / 3.9970 and h² ratio −0.032, matching the summary to 1e-6. Shared with the main path: the records, the kernel and the state construction.
+
+## Review (Codex, 2026-12-01, `review/EX-GC77-78_codex_review.md`)
+
+The review reproduced every number above and accepted the same-state control. Its qualifications, all accepted:
+- Spacing, separation (9.2 → 9.3) and grid parity changed together. `halves` drops the middle plane on the odd h = 0.2 grid but not on the even h = 0.15 grid. Neither effect has been measured.
+- The total initial force on each knot is still outward (Skyrme repulsion); F_grav is the field-induced change of the half-box momentum flux, not yet shown to be a clean mutual two-body force (no single-knot baseline).
+- `pair_state` adds the two knots' velocity arrays instead of using the product-rule velocity of the quaternion product.
+- One speed, orientation and field strength.
 
 ## Limits
 
