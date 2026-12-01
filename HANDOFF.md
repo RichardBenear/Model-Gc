@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC78 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC78_plan.md) · [Note](results/EX-GC78/EX-GC78_note.md). The t = 0 pair force with an identical-matter control (fields on minus fields off on the same knots). The moving knot pair's co-moving ratio is R₀(4) = 1.0038 at h = 0.2 and 0.9999 at h = 0.15 (λ* = 4.098, 3.997): as the lattice is refined, the pair needs exactly the GR shift coupling λ = 4. The excess vanishes faster than the predicted h² (P3 fails that way); P1/P2 fail narrowly at h = 0.2; rest pull (0.94–0.96 Newton) and shift slope (−0.039/−0.040) pass. Next options: h = 0.1 to fix the convergence power (PC), or back to the open question of why the lattice counts by coincidences. 0.41 cloud core-h.
+
 ## EX-GC77 completed (Claude, exploratory, PI's PC, closure pending)
 
 [Plan](spec/EX-GC77_plan.md) · [Note](results/EX-GC77/EX-GC77_note.md). Relaxed knot pairs and the h² step. All registered predictions fail and the run does not measure gravity: the coupled pairs and their κ = 0 controls were relaxed for different times, and the direct Skyrme push between the knots (about 2.5 Newton) changes with relaxation time, so coupled minus control is contaminated (t = 0 rest pull 2.0 Newton against 76's 0.94). Reading only: the λ = 4 minus λ = 3 force from identically relaxed runs gives slope −0.037 (h = 0.2) and −0.040 (h = 0.15). Next if approved: the t = 0 force with an identical-matter control (fields switched off on the same relaxed state). 52.5 PC core-h.
