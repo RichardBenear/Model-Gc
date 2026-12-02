@@ -1,6 +1,6 @@
 # EX-GC80 — where does 79's shortfall come from? (results)
 
-2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC80_plan.md` (PI go-ahead 2026-12-01 20:47 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 5.38 core-h (4.58 for ~~33~~ 39 force jobs [corrected after the Codex review: 12 + 12 + 9 + 3 + 3], 0.80 for knot tightening) against a 12 core-h cap; peak memory 13.8 GB. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC80_plan.md` (PI go-ahead 2026-12-01 20:47 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 5.38 core-h (4.58 for ~~33~~ 39 force jobs [corrected after the Codex review: 12 + 12 + 9 + 3 + 3], 0.80 for knot tightening) against a 12 core-h cap; peak memory 13.8 GB. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 

@@ -1,6 +1,6 @@
 # EX-GC75 — a bound knot as the gravitating body (results)
 
-2026-11-29 | EXPLORATORY | Claude | Plan `spec/EX-GC75_plan.md` (PI go-ahead 17:30 UTC). Cloud container, Linux, Python 3.13, numpy 2.x. About 1.8 core-h against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-11-29 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC75_plan.md` (PI go-ahead 17:30 UTC). Cloud container, Linux, Python 3.13, numpy 2.x. About 1.8 core-h against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 
