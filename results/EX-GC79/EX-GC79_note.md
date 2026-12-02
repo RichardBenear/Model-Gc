@@ -1,6 +1,6 @@
 # EX-GC79 — controlled refinement of the t = 0 knot-pair force (results)
 
-2026-12-01 | EXPLORATORY | Claude | Plan `spec/EX-GC79_plan.md` (PI go-ahead 2026-12-01 13:37 UTC). Ran in the cloud (Linux, 4 cores, 15 GB; Python and NumPy versions in each record). 4.73 core-h (4.14 for the 32 force jobs, 0.59 for the four rest knots) against an 8 core-h cap. Peak memory 13.8 GB (h = 0.1). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-01 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC79_plan.md` (PI go-ahead 2026-12-01 13:37 UTC). Ran in the cloud (Linux, 4 cores, 15 GB; Python and NumPy versions in each record). 4.73 core-h (4.14 for the 32 force jobs, 0.59 for the four rest knots) against an 8 core-h cap. Peak memory 13.8 GB (h = 0.1). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 

@@ -1,30 +1,30 @@
 # Handoff — current state
 
-## EX-GC81 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC81 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC81_plan.md) · [Note](results/EX-GC81/EX-GC81_note.md). Crossed the h → 0 and G → 0 limits (G = 0.01, 0.005, 0.0025 × h = 0.2–0.1). A forecast frozen from 80 held (R₀(4) 1.004740 vs 1.004659). R₀ is linear in G with the same slope (−0.668) at every spacing, and the G effect is dominated by the λ-independent part (Codex: −4B offsets about +0.20; lapse attribution unmeasured). Joint fit: R₀₀(4) = 1.0017, λ*₀₀ = 4.04; all of P1–P6 pass. So in the weak-field continuum limit the moving bound pair has GR's co-moving force ratio at λ = 4 (one speed, transverse, t = 0), and 79's 0.995 was finite-G. Codex review accepts it and recommends closing the λ calibration and moving to a microscopic source prediction (stress weight not supplied by hand). Open: the cause of the −0.67/G slope (Nordtvedt-type candidate), other speeds/orientations, relaxed states. 2.59 cloud core-h.
 
-## EX-GC80 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC80 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC80_plan.md) · [Note](results/EX-GC80/EX-GC80_note.md). Tested 79's shortfall (R∞(4) = 0.994). Knot tightening (gradient to 2.5e-8) moves it only to 0.995 (λ*∞ 3.88); separation and field box are small. Halving G raises R₀(4) by 0.0033 (P5 fails). Post hoc: the gap between measured R₀(4) and the in-well point model is ∝ G; at G → 0 the pair follows its lattice charges (1.0063 vs 1.0058), whose excess vanishes as h². So 79's shortfall reads as a finite-G self-gravity effect, not a fault in λ = 4. Next if approved: a G → 0 series at two or three spacings. 5.38 cloud core-h.
 
-## EX-GC79 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC79 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC79_plan.md) · [Note](results/EX-GC79/EX-GC79_note.md). Controlled refinement of 78's identical-matter t = 0 pair force (h = 0.2, 0.15, 0.12, 0.1; d = 9.6 fixed). R₀(4) falls steadily through 1 (1.0036, 0.9997, 0.9979, 0.9965); the h² fit gives R∞(4) = 0.9944 and λ*∞ = 3.87, so P2 and P3 fail. All the review's checks pass (mutual pull, inverse square, velocity preparation, momentum balance). Before reading this as a missing piece of the shift sector: the fine-grid rest knots are under-converged (300-iteration recipe; gradient 7e-5 at h = 0.1), and the h = 0.1 knot's stress excess departs from its h² trend. Next if approved: rebuild the knots to a fixed gradient tolerance and repeat (cheap). 4.73 cloud core-h.
 
-## EX-GC78 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC78 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC78_plan.md) · [Note](results/EX-GC78/EX-GC78_note.md). The t = 0 pair force with an identical-matter control (fields on minus fields off on the same knots). The moving knot pair's co-moving ratio is R₀(4) = 1.0038 at h = 0.2 and 0.9999 at h = 0.15 (λ* = 4.098, 3.997): close to the GR shift coupling λ = 4 at both spacings, with R₀(4) − 1 changing sign; two spacings fix no convergence law (P3 fails); P1/P2 fail narrowly at h = 0.2; rest pull (0.94–0.96 Newton) and shift slope (−0.039/−0.040) pass. Next options: h = 0.1 to fix the convergence power (PC), or back to the open question of why the lattice counts by coincidences. 0.41 cloud core-h.
 
-## EX-GC77 completed (Claude, exploratory, PI's PC, closure pending)
+## EX-GC77 completed (Claude, exploratory, PI's PC, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC77_plan.md) · [Note](results/EX-GC77/EX-GC77_note.md). Relaxed knot pairs and the h² step. All registered predictions fail and the run does not measure gravity: the coupled pairs and their κ = 0 controls were relaxed for different times, and the direct Skyrme push between the knots (about 2.5 Newton) changes with relaxation time, so coupled minus control is contaminated (t = 0 rest pull 2.0 Newton against 76's 0.94). Reading only: the λ = 4 minus λ = 3 force from identically relaxed runs gives slope −0.037 (h = 0.2) and −0.040 (h = 0.15). Next if approved: the t = 0 force with an identical-matter control (fields switched off on the same relaxed state). 52.5 PC core-h.
 
-## EX-GC76 completed (Claude, exploratory, PI's PC, closure pending)
+## EX-GC76 completed (Claude, exploratory, PI's PC, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC76_plan.md) · [Note](results/EX-GC76/EX-GC76_note.md). The knot pair test (75's K3). Every registered prediction failed, because a late bump from the knots breathing in their wells dominates the full-window fit (R(4) = 0.957). On the clean early window (post hoc), R(4) = 1.005–1.008 and λ* = 4.13–4.18, close to 75's frozen 4.186, and the rest pull is 0.94 of Newton. Next: relax the knots in their pair well first, then register a window criterion that does not see R. 14.6 PC core-h.
 
-## EX-GC75 completed (Claude, exploratory, closure pending)
+## EX-GC75 completed (Claude, exploratory, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC75_plan.md) · [Note](results/EX-GC75/EX-GC75_note.md). The EX-GC26 Skyrme knot is now in the 51–74 lapse-plus-shift lattice (new kernel `src/exgc75_stencil.cpp`; weights N⁻⁴, N⁻², 1, N²; coupling −β·P). Its lapse charge is ∫(T⁰⁰ + Tⁱⁱ). The lattice stress excess (Q/E − 1 = 0.064, 0.036) and the knot's source-balance λ* − 4 (0.186, 0.104) both scale as h², so λ* extrapolates to 4.00. This is a prediction for the pair test, not yet measured. Scores: P1 and P3 pass; P2 fails (J/γuE₀ = 1.014); P4–P6 fail, from two plan flaws (the box wall in the field predictions, and the field relaxation in the drag test). Next is K3, the pair test, at about 10–15 cloud core-h; it needs self-consistent initial fields and a bigger field box, and belongs on the PC. About 1.8 core-h.
 

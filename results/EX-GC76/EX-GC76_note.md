@@ -1,6 +1,6 @@
 # EX-GC76 — the knot pair test (results)
 
-2026-11-30 | EXPLORATORY | Claude | Plan `spec/EX-GC76_plan.md` (PI go-ahead 2026-11-29 19:12 UTC). Ran on the PI's PC (Windows 11, Python 3.13.2, NumPy 2.2.4, SciPy 1.16.1, MSVC kernel), 3 workers, 14.6 core-h against a 60 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-11-30 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC76_plan.md` (PI go-ahead 2026-11-29 19:12 UTC). Ran on the PI's PC (Windows 11, Python 3.13.2, NumPy 2.2.4, SciPy 1.16.1, MSVC kernel), 3 workers, 14.6 core-h against a 60 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 

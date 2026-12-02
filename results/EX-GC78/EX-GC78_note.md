@@ -1,6 +1,6 @@
 # EX-GC78 — the t = 0 pair force with an identical-matter control (results)
 
-2026-12-01 | EXPLORATORY | Claude | Plan `spec/EX-GC78_plan.md` (PI go-ahead 2026-12-01 05:48 UTC). Ran in the cloud (Linux, 4 cores, Python and NumPy versions in each record), 0.41 core-h against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-01 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC78_plan.md` (PI go-ahead 2026-12-01 05:48 UTC). Ran in the cloud (Linux, 4 cores, Python and NumPy versions in each record), 0.41 core-h against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 

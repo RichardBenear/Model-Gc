@@ -1,6 +1,6 @@
 # EX-GC81 — the weak-field continuum limit of the moving-pair force (results)
 
-2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC81_plan.md` (PI go-ahead 2026-12-02 03:58 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 2.59 core-h for 29 force jobs (summed wall time from `runner.log`) against a 6 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | PI CLOSED 2026-12-02 (Richard: "close 75-81.") | Claude | Plan `spec/EX-GC81_plan.md` (PI go-ahead 2026-12-02 03:58 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 2.59 core-h for 29 force jobs (summed wall time from `runner.log`) against a 6 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 
