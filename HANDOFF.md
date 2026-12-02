@@ -2,7 +2,7 @@
 
 ## EX-GC81 completed (Claude, exploratory, cloud, closure pending)
 
-[Plan](spec/EX-GC81_plan.md) · [Note](results/EX-GC81/EX-GC81_note.md). Crossed the h → 0 and G → 0 limits (G = 0.01, 0.005, 0.0025 × h = 0.2–0.1). A forecast frozen from 80 held (R₀(4) 1.004740 vs 1.004659). R₀ is linear in G with the same slope (−0.668) at every spacing, and the G effect sits in the λ-independent part, not the shift. Joint fit: R₀₀(4) = 1.0017, λ*₀₀ = 4.04; all of P1–P6 pass. So in the weak-field continuum limit the moving bound pair has GR's co-moving gravity at λ = 4, and 79's 0.995 was finite-G. Open: the cause of the −0.67/G slope (Nordtvedt-type candidate), other speeds/orientations, relaxed states. 2.59 cloud core-h.
+[Plan](spec/EX-GC81_plan.md) · [Note](results/EX-GC81/EX-GC81_note.md). Crossed the h → 0 and G → 0 limits (G = 0.01, 0.005, 0.0025 × h = 0.2–0.1). A forecast frozen from 80 held (R₀(4) 1.004740 vs 1.004659). R₀ is linear in G with the same slope (−0.668) at every spacing, and the G effect is dominated by the λ-independent part (Codex: −4B offsets about +0.20; lapse attribution unmeasured). Joint fit: R₀₀(4) = 1.0017, λ*₀₀ = 4.04; all of P1–P6 pass. So in the weak-field continuum limit the moving bound pair has GR's co-moving force ratio at λ = 4 (one speed, transverse, t = 0), and 79's 0.995 was finite-G. Codex review accepts it and recommends closing the λ calibration and moving to a microscopic source prediction (stress weight not supplied by hand). Open: the cause of the −0.67/G slope (Nordtvedt-type candidate), other speeds/orientations, relaxed states. 2.59 cloud core-h.
 
 ## EX-GC80 completed (Claude, exploratory, cloud, closure pending)
 
