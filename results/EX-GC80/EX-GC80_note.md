@@ -1,6 +1,6 @@
 # EX-GC80 — where does 79's shortfall come from? (results)
 
-2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC80_plan.md` (PI go-ahead 2026-12-01 20:47 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 5.38 core-h (4.58 for 33 force jobs, 0.80 for knot tightening) against a 12 core-h cap; peak memory 13.8 GB. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC80_plan.md` (PI go-ahead 2026-12-01 20:47 UTC). Ran in the cloud (Linux, 4 cores, 15 GB). 5.38 core-h (4.58 for ~~33~~ 39 force jobs [corrected after the Codex review: 12 + 12 + 9 + 3 + 3], 0.80 for knot tightening) against a 12 core-h cap; peak memory 13.8 GB. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 
@@ -42,12 +42,22 @@ With the tightened knots the stress excess no longer drops off at h = 0.1, but i
 
 - C1: field residuals ≤ 1.8e-10: pass.
 - C2: pair F_grav at δt = 0.01 and 0.005 agree to 1.8e-6: pass.
-- C3: matter SHA unchanged between on and off (asserted; all 33 jobs completed).
+- C3: matter SHA unchanged between on and off (asserted; all ~~33~~ 39 jobs completed).
 - C4: each knot's from_sha matches the previous stage; E non-increasing across stages at every h: pass. At h = 0.2 and 0.15 stage 2 stopped at once on the optimizer's own gradient tolerance (identical knots), and its forces repeat stage 1's.
 
 ## Recompute
 
 `src/exgc80_recompute.py` (δt = 0.01, antisymmetric pair force, closed-form h² line) gives R∞(4) = 0.99498, λ*∞ = 3.8805 and a separation difference of −0.00121, matching the summary to 1e-6. `src/exgc80_pointmodel.py` (post hoc) builds the point-model reading from the records' own charges (`pointmodel_reading.json`). Shared with the main path: the records, kernel and state construction.
+
+## Review (Codex, 2026-12-02, `review/EX-GC80_codex_review.md`)
+
+Reproduced all scores (five of six pass). Its points, all accepted:
+- The G effect is not specific to the shift: halving G raises R₀(3) by 0.0036 as well as R₀(4) by 0.0033, so the slope per unit λ barely moves (−0.0404 → −0.0406). The scaled rest force (F/G) rises 2.3% and the moving one 2.7%; the rest normalization and the lapse sector must be examined before attributing the shift in R to gravitomagnetism.
+- 0.9950 (h → 0 at fixed G) and 1.0063 (G → 0 at fixed h = 0.15) are different single limits; neither is the joint weak-field continuum value. Two G values fix a line and test no curvature; the point model shares its charges with the force data.
+- A Nordtvedt-type reading would need compactness varied in a common external field; varying G changes self-fields and mutual attraction together.
+- The job count was wrong (39, not 33); corrected above.
+
+Its recommended next step: freeze the straight-line forecast R₀(4) = 1.004659 at G = 0.0025 (h = 0.15, d = 9.6) before running it, then cross the G and h limits at h = 0.10 and an intermediate spacing.
 
 ## Next (not approved)
 
