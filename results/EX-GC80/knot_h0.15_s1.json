@@ -1,0 +1,19 @@
+{
+ "iterations": 264,
+ "evals": 280,
+ "success": true,
+ "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+ "E2": 0.5870051056171778,
+ "E4": 0.6298719767811713,
+ "E": 1.2168770823983492,
+ "ratio": 0.9319435175016744,
+ "projected_gradient_max": 2.92020009276181e-08,
+ "cpu_s": 223.916229105,
+ "h": 0.15,
+ "L": 7.2,
+ "stage": 1,
+ "from_sha": "669b5776a5e58fac24415c1ce7d687b4e038e73d8bdd3d510065e4c80e23ecdc",
+ "cumulative_iterations": 600,
+ "sha256": "73a6231ed5c2192b7026d2b69ef47e6fd276bbe4fcedc3f40131be04f0a0bc9e",
+ "Q_over_E_flat": 1.0352269524868583
+}

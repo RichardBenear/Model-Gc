@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC80 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC80_plan.md) · [Note](results/EX-GC80/EX-GC80_note.md). Tested 79's shortfall (R∞(4) = 0.994). Knot tightening (gradient to 2.5e-8) moves it only to 0.995 (λ*∞ 3.88); separation and field box are small. Halving G raises R₀(4) by 0.0033 (P5 fails). Post hoc: the gap between measured R₀(4) and the in-well point model is ∝ G; at G → 0 the pair follows its lattice charges (1.0063 vs 1.0058), whose excess vanishes as h². So 79's shortfall reads as a finite-G self-gravity effect, not a fault in λ = 4. Next if approved: a G → 0 series at two or three spacings. 5.38 cloud core-h.
+
 ## EX-GC79 completed (Claude, exploratory, cloud, closure pending)
 
 [Plan](spec/EX-GC79_plan.md) · [Note](results/EX-GC79/EX-GC79_note.md). Controlled refinement of 78's identical-matter t = 0 pair force (h = 0.2, 0.15, 0.12, 0.1; d = 9.6 fixed). R₀(4) falls steadily through 1 (1.0036, 0.9997, 0.9979, 0.9965); the h² fit gives R∞(4) = 0.9944 and λ*∞ = 3.87, so P2 and P3 fail. All the review's checks pass (mutual pull, inverse square, velocity preparation, momentum balance). Before reading this as a missing piece of the shift sector: the fine-grid rest knots are under-converged (300-iteration recipe; gradient 7e-5 at h = 0.1), and the h = 0.1 knot's stress excess departs from its h² trend. Next if approved: rebuild the knots to a fixed gradient tolerance and repeat (cheap). 4.73 cloud core-h.
