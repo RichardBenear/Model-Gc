@@ -1,6 +1,6 @@
 # EX-GC82 — does internal stress gravitate, and does binding cancel it? (plan)
 
-2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 13:47 UTC: "plan the next test (two state, same total energy, different internal stress)"), following the Codex EX-GC81 review's item 2. **Not run; needs the PI's go-ahead.** Requested cap: 3 core-h (cloud). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 13:47 UTC: "plan the next test (two state, same total energy, different internal stress)"), following the Codex EX-GC81 review's item 2. PI go-ahead 2026-12-02 13:53 UTC ("go ahead with the test"). Requested cap: 3 core-h (cloud). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why
 
@@ -79,3 +79,14 @@ Flat evolution, 3 states × 2 spacings (h = 0.15 grid 187³; h = 0.2 grid 141³)
 ## Limits
 
 One topological sector (B = 1), one kind of matter (Skyrme, reference model), spherical stress only (scaling), weak-field limit for the source (the field strength enters only in the P2 check). The study tests the counting mechanism for active mass. It does not derive S1 or S2, and it does not address the shift sector.
+
+## Pre-run implementation notes (written after the go-ahead, before any run)
+
+- **Matter box 14.4, not 14.0.** 2L/h must be an even integer at both spacings so that a site sits at the origin and the 7.2 knot (97 or 73 sites) embeds by whole cells. 14.4 gives 193³ (h = 0.15) and 145³ (h = 0.2); the field box 16.2 then aligns too. The larger box only delays the wall reflection.
+- **Time step** dt = 0.05 h (75's), RK4 with 75's matter kernel at N = 1, β = 0.
+- **Plan error found before running: C4 contradicts the plan's own text.** C4 asks dD/dt to match ΣTⁱⁱ to 1e-4 E, but the plan also says (correctly) that their difference ρ is the lattice excess, 0.035E for the relaxed knot at h = 0.15. C4 is therefore not a check; its quantity is P4's ρ. It is reported as ρ(0) per state and is not scored.
+- **Scaling** by tricubic interpolation (scipy map_coordinates, order 3, vacuum outside), then unit-length projection and the fixed vacuum face. s_d by bisection on the lattice E (H at v = 0).
+- **Readouts** every 0.05: totals of H, q, k2, k4, e2, e4, inside and outside r = 4; D = Σ x·P; ΣP. dD/dt by centred differences of D.
+- **Scoring at two spacings.** The plan does not say which spacing is scored. Rule fixed now: each of P1–P7 is scored at h = 0.15 and h = 0.2 separately and passes only if it passes at both; both values are reported.
+- **P7's reference** is the relaxed knot's total Q/E at t = 0 at the same h.
+- **Pilot stop (2026-12-02).** The pilot of 0.2 time units at h = 0.15 did not finish in 15 minutes. Per-call timing: one acceleration takes 8.2 s at h = 0.15 on the 14.4 box (3.8 s at h = 0.2; 0.9 s at h = 0.2 on a 9.6 box). Projected: about 15 core-h per h = 0.15 run, and about 60 for the plan, against the 3 core-h cap. The plan's budget estimate was about 10 times too low. By the plan's stop rule nothing was evolved; the PI is asked how to proceed. Used so far: about 0.35 core-h (state building and timing).
