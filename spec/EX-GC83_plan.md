@@ -1,6 +1,6 @@
 # EX-GC83 — does the lattice close the dilation balance? (plan)
 
-2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 17:42 UTC: "plan that test for GC83 but don't run it yet"), following item 1 of the Codex EX-GC82 review. **Not run; needs the PI's go-ahead.** Requested cap: 3 core-h (cloud).
+2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 17:42 UTC: "plan that test for GC83 but don't run it yet"), following item 1 of the Codex EX-GC82 review. PI go-ahead 2026-12-02 17:57 UTC ("go ahead", after Revision 1). Cap: 3 core-h (cloud).
 
 > **Revised before any run (2026-12-02, after `review/EX-GC83_plan_codex_review.md`; PI: "I agree with its suggestions/findings").** The sections "Decomposition", "Predictions", "Checks" and the decision rule below the line marked *Original (superseded)* are kept for the record. **Revision 1** at the end of this file replaces them. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
@@ -138,3 +138,9 @@ R5 is a consistency check of differentiation, faces and quadrature, as the revie
 ### Budget
 
 Unchanged: about 2.6 core-h for the runs, a few minutes for the snapshot stage, cap 3 core-h, timing pilot stop rule.
+
+### Pre-run notes (after the snapshot stage at h = 0.2, before any evolution)
+
+- Sign test (C2) on the asymmetric test tensor T_jc = a_c x_j² + b_jc x_c: divergence exact to 1e-13, summation by parts to 4e-16 relative, all three apertures. (A first, reflection-symmetric test tensor gave zeros on every side and was replaced before use.)
+- Timing: acceleration 0.90 s (h 0.2), 2.09 s (h 0.15); stress pass 3.1 s (h 0.2). Projection about 2.9 core-h with the decomposition every 0.1, so the extra 0.05-spaced readouts of the original plan are dropped (the snapshots carry Q, E and D). The h = 0.15 snapshot stage is folded into the t = 0 snapshot of the runs.
+- Seen at t = 0, h = 0.2 (before any evolution): F_box = −0.0960 (compressed), −0.0495 (stretched), −0.0702 (relaxed), equal to 82's ρ(0)·E (0.096, 0.049, 0.070) with B_box below 1e-5; the relaxed knot's Ḋ_box is 0.006 at t = 0 (its tail relaxes after padding from 7.2 to 9.6), so R1 as written (F = −S to 0.002E) is expected to miss by about 0.005E. R1 is not changed.
