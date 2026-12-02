@@ -1,0 +1,37 @@
+# Independent review of GC82 — equal energy, opposite stress
+
+**The static comparison succeeds. The dynamical mechanism test remains open.** A compressed and a stretched reference Skyrme knot can have effectively identical total energy while sourcing substantially different lapse fields. After release their time-averaged core charges come much closer together. GC82 therefore supplies a concrete example of how stress enters the model’s active gravitational charge and a promising observation of dynamical averaging. It has not demonstrated long-time cancellation, the proposed dilation identity on the lattice, or a factor of two for radiation.
+
+## Independent checks of the record
+
+I checked the plan, the source and field readouts, the scoring, the point-source calibration, the static records and the three archived flat-space time series. I reconstructed the following quantities from the saved measurements without rerunning the matter evolution. The authorized trimmed design has two spacings for initial states and only h = 0.2 for dynamics.
+
+| Registered test | Finding | Verdict |
+|---|---|---|
+| P1, P3: initial charge at equal energy | At h = 0.2 the energies differ by 9.2 × 10⁻⁹. The compressed and stretched states give Q/E = 1.16286 and 0.95259. Their difference in charge is 0.25401, or 21.03% of the shared energy. The fine static comparison also gives about 22%. | Both pass; they share the same source identity. |
+| P2: exterior charge | The free-space estimator recovers about 0.566 of the source in the finite box. A point charge evaluated with the same walls and estimator reproduces that factor. | Fails as registered. The post hoc calibration explains the discrepancy. |
+| P4: dilation identity | Maximum drift of the residual relative to its initial value is 0.0284E compressed, 0.0334E stretched and 0.0089E relaxed. Tolerance is 0.01E. | Fails for both stressed states. |
+| P5: radiation weight | Reconstructed outer-region Q/E averages are 0.566 and 0.589. The aperture includes the static tails. | Fails; the radiated component is unresolved. |
+| P6, P7: core averaging | The signed mean core-charge difference is −0.081 times the initial whole-knot difference. Ratios of mean core charge to mean core energy are 1.05985 and 1.07121; the evolved relaxed control gives 1.06354 in the same region and window. | Both pass numerically. P4 prevents a confirmatory interpretation under the plan. |
+
+Energy conservation is excellent (maximum relative drift 2.2 × 10⁻¹⁰). C3 should be recorded explicitly as a failure: the largest Euclidean norm of total momentum is 2.56 × 10⁻⁸ against the stated 10⁻⁸ bound. Even the reported maximum-component convention exceeds that bound. This is a small symmetry residual; it does not account for a 21% charge contrast.
+
+## What the mechanism evidence supports
+
+**The gravitational source responds to stress under two declared assumptions.** The microscopic counting prescription fixes how the matter energy depends on the local lapse N; the model then takes its source from the Hamiltonian derivative with respect to N at fixed canonical momentum. In flat space at rest this gives Q = 2E₄. Matching the two total energies independently of that charge is a strength. Once the states have been selected, the charge contrast follows algebraically from their quartic energies. P1 and P3 check this construction. P2 checks the static field produced from that same source at two snapshots; it does not measure signal propagation in time or test a separate probe.
+
+**The matter dynamics provide independent evidence of averaging.** There is no gravitational feedback in the flat release evolution to force the two core averages to agree. They approach the same relaxed reference despite starting with opposite stress. But P6 averages a *signed* difference. In a post hoc check using trapezoidal time integration, its ratio to the initial difference is −0.260 over t = 4–8 and +0.102 over t = 8–12, yielding −0.079 over the combined interval. The small mean is compatible with a continuing oscillation. Moreover, P7 establishes proximity to the finite-lattice relaxed reference (Q/E ≈ 1.063), not equality to unity.
+
+**The finite-volume dilation balance is the highest-priority issue.** With continuum momentum conservation the full relation in a volume V is dD/dt = ∫ᵥ Tⁱⁱ dV − ∮ xᵢ Tʲⁱ nⱼ dA. Consequently an open core can exchange stress and momentum through its surface. Even for the full box a fixed wall can exert stress before a reflected wave returns to the core. P4 uses a whole-box moment while P6 and P7 use r < 4. The archived observables do not separate surface flux, finite-grid errors, and the time variation of core stress. As a derivative-free diagnostic I compared the mean of Q−E over t = 4–12 with [D(12)−D(4)]/8. The remaining whole-box differences are 0.067E, 0.062E and 0.061E for the compressed, stretched and relaxed states. These absolute residuals are distinct from P4’s drift criterion. A failed continuum-form identity at one spacing does not identify a failure of microscopic momentum conservation.
+
+**The radiation result is inconclusive.** A shell containing a static gradient tail measures stored field energy as well as any outgoing disturbance. Subtraction of a relaxed tail works differently for the two initial shapes. The one post hoc estimate near 1.8 cannot establish the predicted weight. Any eventual radiation result here would concern massless disturbances of the reference matter field; electromagnetic light would require its own source construction.
+
+## Recommended next experiment
+
+1. **Close the dilation balance first.** Derive the discrete momentum flux consistent with the implemented matter stencil and momentum observable. Record the boundary term and the time-integrated stress balance for the whole box and for at least two interior radii. Use a short interval and a second spacing before paying for many breathing cycles. Freeze a tolerance on the integrated balance and compare with the relaxed control.
+2. **Then test binding over multiple cycles.** Use a stationary reference prepared on the run box, match the comparison aperture, and preregister several successive cycle averages. Record both the signed mean and the oscillation amplitude, together with energy and momentum flux through the aperture. Use a larger box or verify boundary independence over the full observation interval.
+3. **Give radiation its own clean test.** Launch a weak outgoing matter pulse with negligible static background, verify outward energy flux, and compare its integrated excess charge with its energy before reflection. For exterior-charge measurements, freeze the finite-box Green-function calibration in advance and validate it with a held-out extended source.
+
+The useful next decision is whether the field’s measured momentum flux accounts for the apparent stress imbalance. That would connect the source equation to what the freely evolving matter actually does, and clarify why a bound core and escaping radiation should behave differently.
+
+Reviewed experiment revision 92806c4. [Registered plan and approved trim](https://github.com/RichardBenear/Model-Gc/blob/92806c4/spec/EX-GC82_plan.md) · [Results and time series](https://github.com/RichardBenear/Model-Gc/tree/92806c4/results/EX-GC82) · [Evolution and readouts](https://github.com/RichardBenear/Model-Gc/blob/92806c4/src/exgc82.py) · [Scoring](https://github.com/RichardBenear/Model-Gc/blob/92806c4/src/exgc82_summary.py)
