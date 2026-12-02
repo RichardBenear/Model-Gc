@@ -6,8 +6,21 @@ ROOT = Path(__file__).resolve().parents[1]; OUT = ROOT / 'results/EX-GC82'
 T = 12.0
 
 
-def load(h, s):
-    return json.loads((OUT / f'run_h{h:g}_{s}_T{T:g}.json').read_text())
+def load(h, s, L=9.6):
+    return json.loads((OUT / f'run_h{h:g}_L{L:g}_{s}_T{T:g}.json').read_text())
+
+
+def statics(h, L=14.4):
+    """P1-P3 at t = 0 from the static file (h = 0.15)."""
+    d = json.loads((OUT / f'static_h{h:g}_L{L:g}.json').read_text()); o = {}
+    for s in 'cdr':
+        r = d[s]['row']; o[s] = dict(E0=r['H'], Q0=r['q'], twoE4_0=2 * r['e4'] + 4 * r['k2'] + 2 * r['k4'],
+                                    ext=d[s]['exterior']['Q_ext_mean'] / r['q'], s=d[s]['s'])
+    dQ0 = o['c']['Q0'] - o['d']['Q0']; pred = o['c']['twoE4_0'] - o['d']['twoE4_0']
+    P = dict(P1=max(abs(x['Q0'] - x['twoE4_0']) for x in o.values()), P2=[x['ext'] for x in o.values()],
+             P3=dict(dQ0=dQ0, pred=pred, dQ0_over_E=dQ0 / o['r']['E0'], dE=o['c']['E0'] - o['d']['E0']))
+    ok = dict(P1=P['P1'] <= 1e-6, P2=all(abs(v - 1) <= 0.01 for v in P['P2']), P3=abs(dQ0 / pred - 1) <= 1e-3 and abs(dQ0) > 0)
+    return dict(states=o, P=P, ok=ok)
 
 
 def series(r):
@@ -39,7 +52,7 @@ def per_h(h):
     P = dict(
         P1=max(abs(o['Q0'] - o['twoE4_0']) for o in out.values()),
         P2=[v for o in out.values() for v in o['exterior'].values()],
-        P3=dict(dQ0=dQ0, pred=2 * (c['twoE4_0'] / 2 - d['twoE4_0'] / 2), dQ0_over_E=dQ0 / r['E0'], dE=c['E0'] - d['E0']),
+        P3=dict(dQ0=dQ0, pred=c['twoE4_0'] - d['twoE4_0'], dQ0_over_E=dQ0 / r['E0'], dE=c['E0'] - d['E0']),
         P4=max(o['rho_drift_max'] for o in out.values()),
         P5=[out[s]['rad_weight'] for s in 'cd'],
         P6=dict(mean_dQin=dQin, ratio=dQin / dQ0),
@@ -52,8 +65,8 @@ def per_h(h):
 
 
 if __name__ == '__main__':
-    hs = [float(a) for a in sys.argv[1:]] or [0.15, 0.2]
-    res = {f'{h:g}': per_h(h) for h in hs}
-    res['P_all'] = {k: all(res[f'{h:g}']['ok'][k] for h in hs) for k in res[f'{hs[0]:g}']['ok']}
+    res = {'0.2': per_h(0.2), '0.15_static': statics(0.15)}
+    a, b = res['0.2']['ok'], res['0.15_static']['ok']
+    res['P_all'] = {k: (a[k] and b[k]) if k in b else a[k] for k in a}
     (OUT / 'summary.json').write_text(json.dumps(res, indent=1, default=float) + '\n')
     print(json.dumps(res, indent=1, default=float))

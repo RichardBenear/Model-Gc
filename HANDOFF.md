@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC82 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC82_plan.md) · [Note](results/EX-GC82/EX-GC82_note.md). Two equal-energy knots with opposite stress. Stress enters the lapse charge (21% of E at t = 0, by construction); released, they breathe in antiphase and the gap averages to −0.08 of its start over one cycle (t = 4–12), each like the relaxed knot (P6, P7 pass). P2 (wall-ignoring comparator), P4 (lattice dilation identity drifts 0.03E) and P5 (radiation readout dominated by knot tails) fail, so by the registered rule the cancellation is observed, not established. Trimmed after a pilot stop (full plan ~60 core-h); 4.4 cloud core-h. Next if approved: longer window, tail-free radiation readout (subtract a relaxed run or use a flux sphere), point-charge-calibrated exterior check; a 1D hedgehog evolution would make all three cheap.
+
 ## EX-GC81 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-02)
 
 [Plan](spec/EX-GC81_plan.md) · [Note](results/EX-GC81/EX-GC81_note.md). Crossed the h → 0 and G → 0 limits (G = 0.01, 0.005, 0.0025 × h = 0.2–0.1). A forecast frozen from 80 held (R₀(4) 1.004740 vs 1.004659). R₀ is linear in G with the same slope (−0.668) at every spacing, and the G effect is dominated by the λ-independent part (Codex: −4B offsets about +0.20; lapse attribution unmeasured). Joint fit: R₀₀(4) = 1.0017, λ*₀₀ = 4.04; all of P1–P6 pass. So in the weak-field continuum limit the moving bound pair has GR's co-moving force ratio at λ = 4 (one speed, transverse, t = 0), and 79's 0.995 was finite-G. Codex review accepts it and recommends closing the λ calibration and moving to a microscopic source prediction (stress weight not supplied by hand). Open: the cause of the −0.67/G slope (Nordtvedt-type candidate), other speeds/orientations, relaxed states. 2.59 cloud core-h.

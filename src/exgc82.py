@@ -22,7 +22,8 @@ import exgc75 as X
 ROOT = Path(__file__).resolve().parents[1]
 OUT = Path(os.environ.get('EXGC82_OUT', ROOT / 'results/EX-GC82'))
 KNOTS = ROOT / 'local_raw/EX-GC80'
-L_R, L_M, L_F = 7.2, 14.4, 16.2
+L_R, L_F = 7.2, 16.2
+L_M = float(os.environ.get('EXGC82_LM', 14.4))   # trimmed run (PI 2026-12-02): 9.6 for h = 0.2 dynamics
 S_C = 0.90; R_IN = 4.0; EVERY = 0.05
 G_FIELD = 0.0025; KAPPA = 4 * np.pi * G_FIELD
 
@@ -55,7 +56,7 @@ def energy(G, p):
 
 
 def states(h):
-    X.load(); G, p0, meta = base(h); cache = OUT / f'states_h{h:g}.json'
+    X.load(); G, p0, meta = base(h); cache = OUT / f'states_h{h:g}_L{L_M:g}.json'
     if cache.exists():
         return G, p0, json.loads(cache.read_text())
     E0 = energy(G, p0)
@@ -75,7 +76,7 @@ def states(h):
     sd = m
     info = dict(h=h, E_base_7p2=meta['E'], E_base_padded=E0, s_c=S_C, s_d=sd, E_c=Ec, E_d=energy(G, scaled(G, p0, sd)),
                 sha_knot=meta['sha256'])
-    save(f'states_h{h:g}', info); return G, p0, info
+    info['L_M'] = L_M; save(f'states_h{h:g}_L{L_M:g}', info); return G, p0, info
 
 
 def readout(G, p, v, t):
@@ -115,11 +116,16 @@ def run(h, which, T):
                       f'wall {time.time()-tw:.0f}s', flush=True)
     res = dict(h=h, state=which, s=s, T=T, dt=dt, L_M=L_M, R_in=R_IN, info=info, rows=rows, exterior=ext,
                cpu_s=time.process_time() - t0, wall_s=time.time() - tw)
-    save(f'run_h{h:g}_{which}_T{T:g}', res); return res
+    save(f'run_h{h:g}_L{L_M:g}_{which}_T{T:g}', res); return res
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'states':
         print(json.dumps(states(float(sys.argv[2]))[2], indent=1))
+    elif sys.argv[1] == 'static':      # t = 0 readout and exterior field only (P1-P3), all three states
+        h = float(sys.argv[2]); X.load(); G, p0, info = states(h); out = dict(h=h, L_M=L_M, info=info)
+        for w, s in (('c', info['s_c']), ('d', info['s_d']), ('r', 1.0)):
+            p = scaled(G, p0, s); row, d = readout(G, p, np.zeros_like(p), 0.); out[w] = dict(s=s, row=row, exterior=exterior(G, d))
+        save(f'static_h{h:g}_L{L_M:g}', out)
     elif sys.argv[1] == 'run':
         run(float(sys.argv[2]), sys.argv[3], float(sys.argv[4]))
