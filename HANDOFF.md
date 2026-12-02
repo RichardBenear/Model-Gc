@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC81 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC81_plan.md) · [Note](results/EX-GC81/EX-GC81_note.md). Crossed the h → 0 and G → 0 limits (G = 0.01, 0.005, 0.0025 × h = 0.2–0.1). A forecast frozen from 80 held (R₀(4) 1.004740 vs 1.004659). R₀ is linear in G with the same slope (−0.668) at every spacing, and the G effect sits in the λ-independent part, not the shift. Joint fit: R₀₀(4) = 1.0017, λ*₀₀ = 4.04; all of P1–P6 pass. So in the weak-field continuum limit the moving bound pair has GR's co-moving gravity at λ = 4, and 79's 0.995 was finite-G. Open: the cause of the −0.67/G slope (Nordtvedt-type candidate), other speeds/orientations, relaxed states. 2.59 cloud core-h.
+
 ## EX-GC80 completed (Claude, exploratory, cloud, closure pending)
 
 [Plan](spec/EX-GC80_plan.md) · [Note](results/EX-GC80/EX-GC80_note.md). Tested 79's shortfall (R∞(4) = 0.994). Knot tightening (gradient to 2.5e-8) moves it only to 0.995 (λ*∞ 3.88); separation and field box are small. Halving G raises R₀(4) by 0.0033 (P5 fails). Post hoc: the gap between measured R₀(4) and the in-well point model is ∝ G; at G → 0 the pair follows its lattice charges (1.0063 vs 1.0058), whose excess vanishes as h². So 79's shortfall reads as a finite-G self-gravity effect, not a fault in λ = 4. Next if approved: a G → 0 series at two or three spacings. 5.38 cloud core-h.
