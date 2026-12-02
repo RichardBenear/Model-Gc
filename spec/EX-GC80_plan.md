@@ -1,6 +1,6 @@
 # EX-GC80 — where does 79's shortfall come from? Knot preparation, finite size, box or field strength
 
-2026-12-01 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-01 20:21 UTC, "yes, go ahead and plan gc80"), after EX-GC79 and its Codex review (`review/EX-GC79_codex_review.md`). **Not run; needs a go-ahead.** Requested cap: 12 core-h (expected about 7.5; up to about 11.5 if the stage rule asks for stage 3 at every spacing). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-01 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-01 20:21 UTC, "yes, go ahead and plan gc80"), after EX-GC79 and its Codex review (`review/EX-GC79_codex_review.md`). PI go-ahead 2026-12-01 20:47 UTC ("go ahead with the gc80 run"). **Cap 12 core-h** (expected about 7.5; up to about 11.5 if the stage rule asks for stage 3 at every spacing). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why
 
