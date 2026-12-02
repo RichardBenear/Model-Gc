@@ -1,6 +1,6 @@
 # EX-GC84 — does a bound knot's stress average out over several breathing cycles? (plan)
 
-2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 19:35 UTC, "yes" to planning the multi-cycle binding test), following the Codex EX-GC83 review's next step. **Not run; needs the PI's go-ahead.**
+2026-12-02 | EXPLORATORY | Claude | Written at the PI's request (2026-12-02 19:35 UTC, "yes" to planning the multi-cycle binding test), following the Codex EX-GC83 review's next step. PI go-ahead for Stage A 2026-12-02 19:46 UTC ("Go ahead with stage A"; up to 8 cores and under 13 GB on the PI's PC).
 
 > **Revised before any run (2026-12-02, after `review/EX-GC84_plan_codex_review.md`).** The sections from "Design" to "Budget" below the line marked *Original (superseded)* are kept for the record; **Revision 1** at the end replaces them. The original budget was wrong by about a factor of two (see Revision 1). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
@@ -148,3 +148,12 @@ dt = 0.01 (0.05h), four accelerations per step at about 1.7 s each on 121³:
 - knot optimisation: about 0.3.
 
 **Total about 10.7 core-h. Requested cap: 12 core-h**, on the PI's PC (each stressed run is about 3 h of wall time, over the cloud's 2-hour background limit). With 4 workers, the wall time is about 3.5 h. The benchmark in A0 replaces these projections; if it projects more than 12, the study stops and asks.
+
+### Pre-run implementation notes (Stage A, before any run)
+
+- **Order of jobs.** A1 (pulse), A2 (control) and A3 (stressed) run at the same time, to save about 3 hours of wall time on the PI's PC. The gate is unchanged: A3 is interpreted only if A1 and A2 pass. If they fail, the A3 compute (about 6 core-h) is recorded as spent and not scored.
+- **Damping work (C2).** The site kinetic density k₂ + k₄ is quadratic in that site's velocity, so the damping −γv removes energy at the rate 2Σγ(k₂ + k₄). It is integrated each step by the trapezoid rule.
+- **Pulse.** θ = 0.01·exp(−(r − 3)²/0.5) with θ_t = −θ_r − θ/r (outgoing for rθ). Its energy is about 3.7e-4 (above the 1e-6 floor).
+- **Knot optimisation** on the 12.0 box: L-BFGS from the padded 80 knot, up to 3000 iterations, gtol 3e-8. Its cost is part of the setup and counted in the cap.
+- **Cores.** Four jobs at one core each. The C++ force kernel is single-threaded, so more cores would not help without a threaded kernel. Not changed here: threading would need re-validating the kernel.
+- Code smoke-tested in the cloud on a small box (8.4, 3 iterations, T = 0.2); no physics read.
