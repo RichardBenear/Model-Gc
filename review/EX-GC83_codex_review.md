@@ -1,0 +1,33 @@
+# Independent review of GC83 — momentum transport across the knot boundary
+
+**GC83 answers the short-time diagnostic posed after GC82.** The revised experiment measures momentum transfer across lattice faces and identifies a finite-spacing mismatch between the chosen momentum derivative and stress divergence. Together those terms account for GC82’s early dilation drift in both stressed knots. For the stretched knot the archived boundary contribution explains almost all of the difference that the result note leaves open. The stationary-reference gate failed, and two time units of evolution cannot establish long-time stress cancellation.
+
+I reviewed Revision 1, the measurement and scoring code, the six runs and the earlier GC82 histories. I integrated the saved snapshots using their actual timestamps and compared the coarse-grid histories across experiments. This is an independent analysis of the archived measurements; I did not rerun the field evolution or reconstruct the face tractions from raw site arrays.
+
+## What resolves the stretched-knot discrepancy
+
+Let S = Q − E be the integrated stress trace in the chosen region, D the spatial moment of momentum, B the outward face term, K the correction from using lattice faces versus site centers, and F the spatial moment of the residual density Ṗ + div T. Revision 1 implements **Ḋ = S + K − B + F**. With GC82’s definition ρ = Q − E − Ḋ, the appropriate matched-aperture comparison is therefore **Δρ = −ΔF + Δ(B − K)**. The published post hoc comparison uses only −ΔF. Here Δ is the change from t = 0 to 2; entries are normalized by the initial total energy.
+
+| Coarse-grid state | GC82 measured Δρ/E | GC83 −ΔF/E | GC83 Δ(B−K)/E | Measured minus the two contributions |
+|---|---:|---:|---:|---:|
+| Compressed | −0.023531 | −0.023509 | <0.000001 | −0.000022 |
+| Stretched | +0.026291 | +0.020697 | +0.005722 | −0.000128 |
+| Relaxed | +0.000055 | +0.000021 | +0.000025 | +0.000009 |
+
+The effective boundary term accounts for about 22% of the stretched knot’s early drift. The smaller remainder is also traceable. GC82 sums Q−E over the entire grid, whereas GC83 measures its box balance on movable sites. For the stretched state this difference changes by −0.000098E. The change in the difference between GC83’s instantaneous momentum derivative and GC82’s sampled derivative contributes roughly −0.000029E. Together they account for the remaining −0.000128E within rounding. The initial scale and underlying knot hash agree. No additional physical force is needed to explain this discrepancy. This accounts for the first two time units of GC82; its registered window extended to 12.
+
+## What passed, and what was learned
+
+- **R1 failed at both spacings.** The nominally relaxed reference gives (F + S)/E ≈ 0.0050 and 0.0056 against ±0.002. Its small initial motion after transfer to the larger box is consistent with that failure. The registered success branch was not reached.
+- **R2’s integrated equality passed; the second clause was unscored.** That clause compared a time integral with an instantaneous drift. For the coarse compressed box, stress and surface transport alone leave an integrated discrepancy of −0.13885 in initial-energy units with model time understood. Including the measured residual leaves +0.000040. Because F includes Ṗ, this last agreement mainly validates differentiation, signs and quadrature. It does not independently establish a new force law.
+- **R3 and R4 show a decrease under refinement.** The changes of F for the compressed and stretched states fall to 0.555 and 0.608 of their coarse-grid values on the registered energy-normalized comparison. Those ratios are compatible with the 0.5625 expected for h² scaling, but two spacings do not determine an exponent or prove that F vanishes. The relaxed reference’s initial unnormalized F ratio is 0.513.
+- **R5 answers the core-boundary question.** The r < 4 core initially contains about 98.4–99.4% of the energy, yet its effective boundary term B−K is about 1.0–2.3% of the energy. It is smaller at r < 6. I recover integrated closure errors below 0.000061 in initial-energy units for all twelve core comparisons. Both radii provide internally consistent accounts once surface transport and the chosen residual are included.
+- **R6 passes narrowly in its stated direction but has little diagnostic power.** The relaxed-state residual norm ratio changes from 0.9990 to 0.9973. For a nearly static knot, Ṗ is small, leaving essentially the same stress divergence in numerator and denominator. That result does not show that the local residual is small. The equality of source stress and the chosen tensor trace is a successful implementation check, as anticipated in the plan review.
+
+## Implication for the gravity mechanism
+
+The measured F describes a mismatch for one canonical momentum and one face-averaged stress tensor on the lattice. Its size and refinement trend are informative. Calling F a physical substrate force would require independent evidence that these are the appropriate discrete momentum and traction. In the revised convention the source relation for any aperture is **Q − E = Ḋ + B − K − F**. The simpler comparison Q versus E − F is justified only when the average derivative and effective boundary term are both negligible at the target precision. GC83 supplies a concrete case where neglecting the latter changes the interpretation.
+
+**Next step.** First prepare the relaxed control on the actual evolution box and verify stationarity using Ḋ and the surface term. Then proceed to the multi-cycle test with both core radii and a verified reflection-free observation window. Freeze successive cycle averages and report the raw mean of Q−E, the endpoint change in D divided by the window length, mean B−K, and mean F separately. The independent physical question is whether the uncorrected stress excess and breathing amplitude diminish or average out as predicted, and how the remaining excess changes with spacing. Reconstructing the balance after adding a residual defined from the same fields is a numerical control. A third spacing would be worthwhile if a convergence law becomes part of the claim.
+
+Reviewed results revision c5dd6b2. [Revised plan](https://github.com/RichardBenear/Model-Gc/blob/c5dd6b2/spec/EX-GC83_plan.md) · [Result note and records](https://github.com/RichardBenear/Model-Gc/tree/c5dd6b2/results/EX-GC83) · [Apertures, tractions and derivative](https://github.com/RichardBenear/Model-Gc/blob/c5dd6b2/src/exgc83.py) · [Scoring and GC82 comparison](https://github.com/RichardBenear/Model-Gc/blob/c5dd6b2/src/exgc83_summary.py)
