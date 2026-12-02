@@ -36,7 +36,7 @@ R₀(4) by stage (d = 9.6, matter 12.0, field 16.2, G = 0.01):
 | 0.12 | 0.99790 | 0.99807 | 0.99808 | 6.2e-5 → 2.4e-8 | 0.0227 → 0.0241 |
 | 0.1 | 0.99653 | 0.99722 | 0.99721 | 7.1e-5 → 2.6e-8 | 0.0114 → 0.0183 |
 
-With the tightened knots the stress excess follows h² cleanly (1.58, 1.56, 1.67, 1.83 × h²), and the h² fit of R₀(4) has a largest residual of 1.1e-4 (79: 1.9e-4).
+With the tightened knots the stress excess no longer drops off at h = 0.1, but it is not a clean h² either (1.59, 1.57, 1.67, 1.83 × h²); and the h² fit of R₀(4) has a largest residual of 1.1e-4 (79: 1.9e-4).
 
 ## Checks
 
