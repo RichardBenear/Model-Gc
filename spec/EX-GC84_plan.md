@@ -110,7 +110,7 @@ Two cycles only, one matter model (Skyrme B = 1), spherical stress only, flat ev
 | **P2** | **contrast C_W2 = [⟨(Q − E)_r6⟩_W2(state) − ⟨(Q − E)_r6⟩(control)] / \|same contrast at t = 0\|**, each stressed state | **\|C_W2\| ≤ 0.20** | **physical gate: the excess mean core stress approaches the relaxed knot's** |
 | P2b | same at r < 4 | \|·\| ≤ 0.20 | robustness to aperture |
 | P4 | numerical control: ⟨Q − E⟩ − [ΔD/τ + ⟨B − K⟩ − ⟨F⟩] per window and aperture | ≤ 2e-4E | a failure invalidates the run |
-| P5 | returning energy in each stressed run (sum of positive increments of E_{r<7.5} after its first minimum) | ≤ 0.1 × \|t = 0 contrast\| × ... see note | contamination small enough for P2 |
+| P5 | returning energy in each stressed run (sum of positive increments of E_{r<7.5} after its first minimum) | ≤ 0.02 \|C_0\| E (see note) | contamination small enough for P2 |
 
 P5 note: the returning energy must be below 0.02 \|C_0\|E, where C_0 is the t = 0 contrast in units of E. That keeps any returned energy, even at the radiation weight 2, under a fifth of P2's band.
 
