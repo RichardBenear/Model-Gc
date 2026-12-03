@@ -1,13 +1,13 @@
 # Handoff — current state
 
-## EX-GC91 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC91 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC91_plan.md). Codex 90's next experiment, in a planar geometry (the block method stays exact):
-- **Setup:** static mass-defect sheets as source and probe in the DK sea.
-- **Prediction:** charges measured from each defect's own energy (Hellmann–Feynman), combined with 90's archived kernel, with no fit.
-- **Measurement:** exact minimisation over N with both defects present, minus the direct fixed-N interaction.
-- **Pass criteria:** agreement within 2% at d = 4–16, an attractive sign, and the force within 3%. The arithmetic rule is a discriminator.
-- **Cap:** 2 core-h.
+[Plan](spec/EX-GC91_plan.md) · [Note](results/EX-GC91/EX-GC91_note.md). 0.63 core-h (cap 2).
+- **Registered test mostly failed.** S1–S2 pass; S3, S4, S5, S7 and S8 fail their tolerances; S6 fails only on its E_N < 0 clause, which was a design error (in a periodic, mean-fixed box E_N changes sign).
+- **The force is attractive at every separation** (d = 4–15) under both cell-rate rules.
+- **Cause of the misses:** source charges are strongly nonlinear in δm, so the registered linear extrapolation was never reached (S4 30%).
+- **Post hoc (not a re-score):** with each strength's actual charges, the 90 kernel predicts the N-mediated interaction within 1% at δm = 0.05 for both rules, and the residual shrinks ∝ δm. The arithmetic rule gives about 2x the interaction, as its kernel says.
+- **Possible next step:** a registered rerun that predicts from the measured charges at each strength, with a criterion on the δm → 0 limit; or point sources in 3D for the 1/r shape.
 
 ## EX-GC90 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 

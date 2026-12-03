@@ -1,6 +1,6 @@
 # EX-GC91 plan — does the Dirac–Kähler vacuum make two static sources attract as predicted?
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 14:10 UTC at the PI's request ("close 90 and write that plan"). **Not run; needs the PI's go-ahead.** Follows the Codex 90 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 14:00 UTC at the PI's request ("close 90 and write that plan"). **PI go-ahead 2026-12-03 14:03 UTC ("go ahead and run it").** Follows the Codex 90 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 
