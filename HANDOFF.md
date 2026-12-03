@@ -8,6 +8,7 @@
 - So the sign is robust, and the cell-rate rule sets G to within a factor of about 2.
 - All checks pass.
 - Frozen next step: a weak source–probe force with G fixed in advance (geometric rule), keeping the arithmetic G as the alternative prediction.
+- Codex review accepted the result. It gave an exact formula for the geometric–arithmetic difference (a leading-gradient effect that a bigger box cannot remove). Its next step: a parameter-free source–probe test (charges from local rate variations, independent probe calibration, energy change under a one-site probe shift). The arithmetic rule predicts about 1.93× the geometric force.
 
 ## EX-GC89 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
