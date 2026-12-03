@@ -8,6 +8,7 @@
 - **Predictions:** written down before any pair energy, with no fit.
 - **Scoring:** energy and force tolerances with an absolute floor set by measured round-off, plus attraction at d = 4–15, exchange symmetry and the A/G contrast.
 - **Cap:** 2 core-h.
+- **Revision 1** (Codex plan review): force primary (single-defect terms cancel), independent precision control, calibration record frozen before pair runs, three-label sign test, control gating.
 
 ## EX-GC91 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
