@@ -1,6 +1,15 @@
 # Handoff — current state
 
-## EX-GC90 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC91 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC91_plan.md) · [Note](results/EX-GC91/EX-GC91_note.md). 0.63 core-h (cap 2).
+- **Registered test mostly failed.** S1–S2 pass; S3, S4, S5, S7 and S8 fail their tolerances; S6 fails only on its E_N < 0 clause, which was a design error (in a periodic, mean-fixed box E_N changes sign).
+- **The force is attractive at every separation** (d = 4–15) under both cell-rate rules.
+- **Cause of the misses:** source charges are strongly nonlinear in δm, so the registered linear extrapolation was never reached (S4 30%).
+- **Post hoc (not a re-score):** with each strength's actual charges, the 90 kernel predicts the N-mediated interaction within 1% at δm = 0.05 for both rules, and the residual shrinks ∝ δm. The arithmetic rule gives about 2x the interaction, as its kernel says.
+- **Possible next step:** a registered rerun that predicts from the measured charges at each strength, with a criterion on the δm → 0 limit; or point sources in 3D for the 1/r shape.
+
+## EX-GC90 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC90_plan.md) (Rev 1) · [Note](results/EX-GC90/EX-GC90_note.md). 0.10 core-h.
 - The counted lattice Dirac–Kähler field (no separate regulator) gives K_DK = +4.86, and K_full = 3K_s + K_DK ≈ 4.94 is positive and resolved at m = 0.2 and 0.5. Every total axial mode is positive, and G_full = 0.0161.
@@ -8,6 +17,7 @@
 - So the sign is robust, and the cell-rate rule sets G to within a factor of about 2.
 - All checks pass.
 - Frozen next step: a weak source–probe force with G fixed in advance (geometric rule), keeping the arithmetic G as the alternative prediction.
+- Codex review accepted the result. It gave an exact formula for the geometric–arithmetic difference (a leading-gradient effect that a bigger box cannot remove). Its next step: a parameter-free source–probe test (charges from local rate variations, independent probe calibration, energy change under a one-site probe shift). The arithmetic rule predicts about 1.93× the geometric force.
 
 ## EX-GC89 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
