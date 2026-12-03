@@ -1,6 +1,6 @@
 # EX-GC93 note — compact 3D sources in the Dirac–Kähler sea
 
-2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC93_plan.md) (PI go-ahead 15:47 UTC; cap raised by the PI to 3.5 core-h at 16:16 UTC) | Run: `python src/exgc93.py` (calibration, then pairs; resumed once) · recomputation `python src/exgc93_recompute.py` | 3.05 core-h. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC93_plan.md) (PI go-ahead 15:47 UTC; cap raised by the PI to 3.5 core-h at 16:16 UTC) | Run: `python src/exgc93.py` (calibration, then pairs; resumed once) · recomputation `python src/exgc93_recompute.py` | 3.05 core-h. **PI CLOSED 2026-12-03 17:48 UTC**, with the Codex review corrections applied. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 

@@ -1,6 +1,6 @@
 # EX-GC94 plan — can a smoother mass source act as a single gravitational charge? (screen first)
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("go ahead with the next plan"). **Not run; awaiting PI go-ahead.** Follows the Codex 93 review's next test and the roadmap the PI relayed from Codex (2026-12-03 17:34 UTC). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("go ahead with the next plan"). **PI go-ahead for Stage A only, 2026-12-03 17:48 UTC ("proceed with the stage A"). Stage B needs its own go-ahead.** Follows the Codex 93 review's next test and the roadmap the PI relayed from Codex (2026-12-03 17:34 UTC). Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 

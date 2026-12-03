@@ -1,13 +1,13 @@
 # Handoff — current state
 
-## EX-GC94 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC94 Stage A running (Claude, exploratory; PI go-ahead for Stage A only)
 
 [Plan](spec/EX-GC94_plan.md). This is Codex 93's next test and the first step of the roadmap the PI relayed on 2026-12-03 (smoother source → distance law → two knots → equivalence principle → field dynamics).
 - **Stage A:** a momentum-space linear-response screen, benchmarked against 93's exact results. It covers Gaussian-smoothed sources at L = 8–32 and looks for a window where the source acts as a single attractive charge in every direction.
 - **Stage B:** exact pair runs, only if that window fits a box we can diagonalise (L ≤ 10).
 - **Cap:** 2 core-h.
 
-## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC93 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
 - **The 3D forecast works:** empty-sea 3D response plus calibrated point charges, with no fit, predicts energy and force within about 1.7% (halved at half the strength), in both boxes and along three directions.
