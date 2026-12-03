@@ -103,3 +103,15 @@ Fits use the four spacings with least squares in log δ vs log h, where δ has o
 - Weak static fields; 75's coupling weights.
 - Lattice momentum as defined by `dens75`.
 - The third-law pair at one separation and two spacings.
+
+## Implementation notes (before production, 2026-12-03)
+
+- Code: `src/exgc96.py` (stages `single`, `forecast`, `pair`), reusing 75's kernel, 82's state construction (82's code with the 9.6 box; equal-energy states cached in `results/EX-GC96/states/`) and GC95's Green function, field solve and calibration.
+- **Q_a FD check:** at 8 sites (the 4 largest |q| and 4 random inner sites with |q| ≥ 1e-3 max|q|, seed 96), by central differences in that site's N with step 1e-3, summing H over a 5³ window around the site. At rest H is quadratic in a site's N, so the step only matters for round-off. A development run with step 1e-4, a whole-box sum and sites down to 1e-6 max|q| gave 1.5e-6, which is round-off; the revised check gives 1.2e-11 on the relaxed h = 0.2 knot. Disclosed as a change of check method, not of the bound.
+- **Development run (relaxed h = 0.2, discarded and re-run in production):** Q_p/Q_a = 0.957582 (GC95: 0.957523), g-linearity 2.5e-12, δt change 1.1e-7, M_i/Laue 0.9943. 52 cpu-s.
+- **Q_p** uses g = ±1e-4 at δt = 0.005 and 0.0025, and g = ±5e-5 at δt = 0.005; whole-box weights.
+- **M_i:** 75's boost (26B's cubic-spline Lorentz boost of the t = 0 configuration), P_x at N = 1; M_i = (4 M(0.05) − M(0.1))/3. This boosts the instantaneous configuration (ṗ = 0) as if static, so it measures the snapshot's momentum, which is what Laue's E + ∫T_xx describes.
+- **Free fall:** relaxed h = 0.2, g = ±1e-3, RK4 δt = 0.005 to t = 1, readouts every 0.05 (energy centroid with N = 1 density, and P_y).
+- **Pair:** squeezed knot at y = −j h, stretched at +j h, each in its 9.6 box, product ansatz; pair box half-width j h + 9.6. j = 25 at h = 0.2 (d = 10.0) and j = 33 at h = 0.15 (d = 9.9, the nearest grid separation). Lower and upper half-box weights (midplane ½); F_l = +rate of P_y in the lower half, F_u = −rate in the upper half, fields on minus off, δt = 0.005 (0.01 for the δt check), solve tolerances 1e-12/1e-10 as in GC95. κ₀ and ε from GC95's frozen calibration.
+- **Forecast note:** with the actual-strength (self-field) factor taken as a common factor on each knot's active and passive charge, the frozen ratio formula is unchanged, because the factors cancel. The isolated actual-strength charges and the active–active force are recorded as readings.
+- In-run stop 1.8 core-h (summed over records), 2 workers.
