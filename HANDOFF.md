@@ -5,11 +5,11 @@
 [Plan](spec/EX-GC89_plan.md) (Rev 1) · [Note](results/EX-GC89/EX-GC89_note.md). 0.10 core-h.
 - The minimally coupled componentwise Wilson rule (θ = 3/2) reverses the sign as forecast: K_f = −1.85 (m = 0.2), so K_tot < 0 and uniform N is unstable.
 - Bochner (with spin transport) is also negative.
-- Lichnerowicz (Bochner + R/4, the square of the Dirac operator) is positive: K_f = +2.66, G = 0.029, every mode positive.
+- Lichnerowicz (Bochner + R/4, the continuum square of the Dirac operator) is positive: K_f = +2.66, G = 0.029, with all scanned axial modes positive (3D stability and force untested).
 - So the sign of the induced stiffness is set by the regulator's curvature coupling, which counting plus covariance leave open.
 - The θ family is exactly quadratic, with its zero crossing at θ₀ = 1.124.
 - All checks pass, including the repaired massless comparator.
-- Possible next step: a physical argument that the regulator is the square of the counted Dirac operator, which would select Lichnerowicz.
+- ~~Possible next step: a physical argument that the regulator is the square of the counted Dirac operator, which would select Lichnerowicz.~~ [Correction, Codex 89 review: on the lattice the squared hop (Σsin²p) is not the Wilson term (2Σ(1−cos p)); they differ at the doublers.] Codex next: specify which discrete operator is squared (inner product, links, spin frames), check that it lifts the doublers, derive its curved-space terms without consulting K, and compare with C_S/C_L. Codex accepted H7/H8.
 
 ## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
 
