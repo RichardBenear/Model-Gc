@@ -2,7 +2,7 @@
 
 ## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
 
-[Plan](spec/EX-GC88_plan.md) · [Note](results/EX-GC88/EX-GC88_note.md). Codex 87 priority. Wilson on-site weight on the site (A, 87) vs on the links (B): same uniform physics, K_f 5.2–6.2× larger under B; K_tot = 3K_s + K_f positive for every mass under both, no negative mode. So the attraction is robust to this choice but G is regulator-dependent. The stiffness comes from doubler (cutoff-scale) modes; the physical fermion's share is −10 to −18% (A) or +7% (B). G3 fails at m = 0 (check-route zero-mode fault). 0.23 core-h.
+[Plan](spec/EX-GC88_plan.md) · [Note](results/EX-GC88/EX-GC88_note.md). Codex 87 priority. Wilson on-site weight on the site (A, 87) vs on the links (B): same uniform physics, K_f 5.2–6.2× larger under B; K_tot = 3K_s + K_f positive for every mass under both, no negative mode. So the attraction is robust to this choice but G is regulator-dependent. ~~The stiffness comes from doubler (cutoff-scale) modes; the physical fermion's share is −10 to −18% (A) or +7% (B). G3 fails at m = 0 (check-route zero-mode fault).~~ [Correction, Codex 88 review: the bins don't isolate doublers; G3 at m = 0 remains a failure.] Codex accepted the massive results (independent recomputation to 4e-8). Implied G: 0.169 (A) vs 0.035 (B) at m = 0.2. H_B − H_A = (r/2)βN ΔN, which is invisible at uniform N. Codex next: a physical criterion for the placement (B's Wilson term annihilates a constant spinor, A's annihilates one ∝ 1/N), then a force test keeping both predictions, plus repairing massless G3. 0.23 core-h.
 
 ## EX-GC87 completed (Claude, exploratory, cloud, closure pending)
 
