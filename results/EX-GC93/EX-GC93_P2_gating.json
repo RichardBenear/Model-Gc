@@ -1,0 +1,67 @@
+{
+ "10:0.1": {
+  "P2_pass": false,
+  "eps_F": 5.566107574850321e-10,
+  "eligible": {
+   "ax2>ax3": true,
+   "ax3>ax4": true,
+   "ax4>ax5": false,
+   "fa1>fa2": true,
+   "fa2>fa3": true,
+   "bo1>bo2": true
+  },
+  "n_eligible": 5,
+  "n_total": 6,
+  "P5_pass_eligible": true,
+  "sign_margin_in_epsF": {
+   "ax2>ax3": -436.12418300653593,
+   "ax3>ax4": -31.77777777777778,
+   "ax4>ax5": -3.2287581699346406,
+   "fa1>fa2": 4884.098039215686,
+   "fa2>fa3": 105.54575163398692,
+   "bo1>bo2": -1641.7091503267975
+  }
+ },
+ "8:0.1": {
+  "P2_pass": false,
+  "eps_F": 4.2018655221909285e-10,
+  "eligible": {
+   "ax2>ax3": true,
+   "ax3>ax4": true,
+   "fa1>fa2": true,
+   "fa2>fa3": true,
+   "bo1>bo2": true
+  },
+  "n_eligible": 5,
+  "n_total": 5,
+  "P5_pass_eligible": true,
+  "sign_margin_in_epsF": {
+   "ax2>ax3": -579.7705627705627,
+   "ax3>ax4": -37.35281385281385,
+   "fa1>fa2": 6514.839826839827,
+   "fa2>fa3": 139.46320346320346,
+   "bo1>bo2": -2220.9978354978357
+  }
+ },
+ "8:0.05": {
+  "P2_pass": false,
+  "eps_F": 4.2018655221909285e-10,
+  "eligible": {
+   "ax2>ax3": true,
+   "ax3>ax4": false,
+   "fa1>fa2": true,
+   "fa2>fa3": true,
+   "bo1>bo2": true
+  },
+  "n_eligible": 4,
+  "n_total": 5,
+  "P5_pass_eligible": true,
+  "sign_margin_in_epsF": {
+   "ax2>ax3": -151.15800865800867,
+   "ax3>ax4": -9.82034632034632,
+   "fa1>fa2": 1643.939393939394,
+   "fa2>fa3": 35.71861471861472,
+   "bo1>bo2": -594.6363636363636
+  }
+ }
+}

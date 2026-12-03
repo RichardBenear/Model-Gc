@@ -1,5 +1,12 @@
 # Handoff — current state
 
+## EX-GC94 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC94_plan.md). This is Codex 93's next test and the first step of the roadmap the PI relayed on 2026-12-03 (smoother source → distance law → two knots → equivalence principle → field dynamics).
+- **Stage A:** a momentum-space linear-response screen, benchmarked against 93's exact results. It covers Gaussian-smoothed sources at L = 8–32 and looks for a window where the source acts as a single attractive charge in every direction.
+- **Stage B:** exact pair runs, only if that window fits a box we can diagonalise (L ≤ 10).
+- **Cap:** 2 core-h.
+
 ## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
@@ -7,7 +14,8 @@
 - **P6 failed as forecast:** like point sources **repel** along the axis and body diagonal and **attract** along the face diagonal.
 - **Why:** the point charge is a compact, sign-alternating cell pattern with a small net Q, and r ≤ 1/m = 5 in boxes of 8–10. So there is no monopole/1/r regime yet.
 - **P2 failed:** the 3D rounding floor is 5e-10.
-- **Possible next step:** a monopole-regime test. Raise m so that 1/m ≪ L/2, or use a sparse exact solver for L ≈ 20–24.
+- **Codex review applied.** The reversals come from the sign-changing charge profile: net Q is about 2% of Σ|q|, and a same-Q monopole would attract in every direction. They are not an image effect. No image-corrected 1/r reading was done.
+- **Codex next:** a smoother, extended source. Use four forecasts (profile or monopole, each with the full kernel or Poisson). Screen box sizes and separations for a monopole-dominated window before any exact pair run.
 
 ## EX-GC92 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
