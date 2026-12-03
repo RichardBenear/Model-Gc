@@ -1,6 +1,6 @@
 # EX-GC89 — which Wilson weighting does the counting geometry pick? (results)
 
-2026-12-03 | EXPLORATORY | Claude | Plan `spec/EX-GC89_plan.md` with Revision 1 (Codex plan review). PI go-ahead 2026-12-03 03:15 UTC ("yes, run it"). Cloud container (Linux, Python 3.13, numpy 2.5.3, scipy 1.18.1; 4 workers). **0.10 core-h** (374 CPU-s, 129 s wall), against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 87-89", 13:17 UTC) | Claude | Plan `spec/EX-GC89_plan.md` with Revision 1 (Codex plan review). PI go-ahead 2026-12-03 03:15 UTC ("yes, run it"). Cloud container (Linux, Python 3.13, numpy 2.5.3, scipy 1.18.1; 4 workers). **0.10 core-h** (374 CPU-s, 129 s wall), against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 

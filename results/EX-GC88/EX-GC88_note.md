@@ -1,6 +1,6 @@
 # EX-GC88 — does the fermion's stiffness depend on where the Wilson weight sits? (results)
 
-2026-12-03 | EXPLORATORY | Claude | Plan `spec/EX-GC88_plan.md` (PI go-ahead 2026-12-03 02:23 UTC; frozen before the run). Codex 87 review priority. Cloud container (Linux, Python 3.13). 0.23 core-h (825 CPU-s) plus a short rerun of the binning reading, against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 87-89", 13:17 UTC) | Claude | Plan `spec/EX-GC88_plan.md` (PI go-ahead 2026-12-03 02:23 UTC; frozen before the run). Codex 87 review priority. Cloud container (Linux, Python 3.13). 0.23 core-h (825 CPU-s) plus a short rerun of the binning reading, against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 
