@@ -224,7 +224,7 @@ The Bessel table (about 10⁵–10⁶ offset classes) and the L = 512 checks add
 
 ### Implementation notes (written after Stage 1 ran and before any measurement-stage job)
 
-- **Field-solve residual.** It is the fixed-point update size, max|n_new − n|/max|n|. Tolerances are 1e-12 (scored) and 1e-10 (for the u(d) term). This is equivalent to, and simpler than, the (εA + diag q₀)n + q₀ norm in R3. The independent dense 21³ solve agrees with the fixed-point FFT solve to 4.9e-15.
+- **Field-solve residual.** It is the fixed-point update size, max|n_new − n|/max|n|. Tolerances are 1e-12 (scored) and 1e-10 (for the u(d) term). ~~This is equivalent to, and simpler than, the (εA + diag q₀)n + q₀ norm in R3.~~ [Correction, Codex results review: it is a Green-preconditioned update and does not bound the R3 charge-normalised residual by the same number; the direct control is the force change under tightening.] The independent dense 21³ solve agrees with the fixed-point FFT solve to 4.9e-15.
 - **Unit check.** It uses the five-point stencil (error 4(s/d)⁴). The R1 bound of 1e-6 is unattainable at d = 6 with a grid step s = h for any short stencil, so the check bound is 1e-5. Achieved: 5.0e-6. The forecast uses the same five-point stencil.
 - **Bessel table.** All offsets 0–180 per axis (181³ entries, filled by symmetry from matrix products), not "1.1e5 classes". Checks: G(0) is within 9e-14 of the Watson value; G(1,0,0) is within 2e-15 of G(0) − 1/6.
 - **Periodic validation of the Poisson part.** L = 384, 512, 640, with the |x|²/(6L³) term removed and L⁻⁵, L⁻⁷ eliminated. The largest disagreement over all scored stencils is 2.8e-6 (requirement 1e-4).

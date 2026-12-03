@@ -32,6 +32,9 @@ P2 = dict(solve=all(r['solve_res'] <= 1e-10 for r in rows.values()), dt=all(r['d
           sha=all(rec[t]['sha_same'] for t in rows), self_force=all(v['ok'] for k, v in base.items() if 'ok' in v))
 S = [r for r in rows.values() if r['scored']]
 P3 = all(r['P3'] for r in S); P4 = all(r['attractive'] for r in S)
+# gates (Codex review): every scored row present, in the S1d window, with P1 and P2 passing
+assert cal['checks']['all'] and all(t in rows for t in scored) and all(fc[t]['window'] for t in scored)
+assert all(P2.values()), P2
 # P5 (kappa_0 window)
 ax = sorted([r for r in S if r['kf'] == 1.0 and r['ray'] == 'axis'], key=lambda r: r['d'])
 fa = sorted([r for r in S if r['kf'] == 1.0 and r['ray'] == 'face'], key=lambda r: r['d'])

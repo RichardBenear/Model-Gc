@@ -1,10 +1,11 @@
 # Handoff — current state
 
-## EX-GC95 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC95 completed (Claude, exploratory, cloud) — Codex review applied; closure pending
 
 [Plan](spec/EX-GC95_plan.md) · [Note](results/EX-GC95/EX-GC95_note.md). About 0.9 core-h of the 3 core-h cap.
 - **Attraction, 1/d² and direction independence hold:** 12/12 scored pairs are attractive; the exponent is −2.007 over d = 6–20; axis and face diagonal agree to ≤ 3.4e-4.
 - **Strength misses by a constant 4.4%** (P3, P5a, P6 fail). The forecast used the active charge Q = ∂E/∂N (ρ + 3p); the knot's passive response is 0.9575 Q at h = 0.2 (0.9775 at 0.15, gap about h²). Dividing that out gives 0.996–0.999 post hoc.
+- **Codex review (accepted):** the recompute confirms every number; the passive explanation is consistent but post hoc, and continuum convergence is open; Codex recommends a prospective test of the passive response.
 - **Next options:** a prospective passive-aware forecast; a variational lattice integrator so active = passive by construction; the equivalence-principle step.
 
 ## EX-GC94 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03; Stage B not triggered

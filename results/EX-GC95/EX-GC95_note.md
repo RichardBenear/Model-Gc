@@ -16,7 +16,7 @@
   - The active charge is the one that sources N: Q = Σ ∂E/∂N = ρ + 3p, which is 1.064 E at h = 0.2.
   - The passive response is the force the knot feels. One knot in a uniform imposed gradient feels a force set by Q_pass = 1.2250 = **0.9575 Q** = 1.019 E.
   - That factor reproduces the pair miss: measured/forecast ÷ 0.9575 = 0.996–0.999 at every d ≥ 8 and both strengths.
-  - At h = 0.15 the gap shrinks from 4.25% to 2.25% (ratio 1.89, against 1.78 for h²; the pair reading at h = 0.15 is 0.975). So active and passive charges should coincide in the continuum, as 75's stress excess does.
+  - At h = 0.15 the gap shrinks from 4.25% to 2.25% (ratio 1.89, against 1.78 for h²; the pair reading at h = 0.15 is 0.975). ~~So active and passive charges should coincide in the continuum, as 75's stress excess does.~~ [Correction, Codex review: two spacings and one finer-grid pair at a different distance support a lattice-mismatch explanation; continuum convergence is still open. The gradient diagnostic is retrospective and shares the force estimator with the pair runs.]
 - **What it means.** A single bound knot's separately measured properties forecast the pull on another knot with no pair fit: the sign, the 1/d² law, the direction independence, and the strength to about 4%. The 4% is a known kind of lattice artefact, shrinking roughly as h². The registered amplitude test still fails, because I forecast with the active charge only and never checked the passive side before running.
 
 ## Scores (registered, not re-scored)
@@ -24,9 +24,9 @@
 | | Quantity | Prediction | Result | |
 |---|---|---|---|---|
 | P1 | S1a–S1b calibration checks | as listed | all pass (FD charge 8.5e-8; dense solve 4.9e-15; Bessel vs periodic ≤ 2.8e-6; unit check 5.0e-6; K_tr vs 90 2.0e-4) | PASS |
-| P2 | solve ≤ 1e-10, δt ≤ 1e-3, SHA, self-force ≤ 0.5% of the weakest pull | holds | all hold (self-force ≤ 0.15%, δt ≤ 1e-6 relative) | PASS |
+| P2 | solve ≤ 1e-10, δt ≤ 1e-3, SHA, self-force ≤ 0.5% of the weakest pull | holds | all hold (self-force ≤ 0.155%, δt ~~≤ 1e-6~~ ≤ 2.53e-6 relative [Correction, Codex review]) | PASS |
 | **P3** | **F_grav vs F_pred within 2% + u, every scored pair** | holds | **0/12** (all ≈ −4.4%; −3.1% at d = 6) | **FAIL** |
-| **P4** | **resolved attraction at every pair** | holds | **12/12** (u ≤ 0.15% of the pull) | **PASS** |
+| **P4** | **resolved attraction at every pair** | holds | **12/12** (u ~~≤ 0.15%~~ ≤ 0.162% of the pull [Correction, Codex review]; every pull ≥ 618 u) | **PASS** |
 | **P5a** | **mean F/F_mono over the window within ±2% of 1** | holds | 0.9569 | **FAIL** |
 | **P5b** | **axis exponent −2.00 ± 0.04; face vs axis at matched d within 2%** | holds | −2.0072; −3.4e-4, +1.5e-4, +7e-5 | **PASS** |
 | P6 | ρ(κ₀/2)/ρ(κ₀) in 0.3–0.7 | mutual-field residual | 0.93, 0.97, 0.98 (conclusive) | FAIL (the residual is not strength-dependent) |
@@ -52,7 +52,7 @@ Frozen interpretation: the branch "**P4 passes, P3 or P5 fails**: the knots attr
 | reading: h = 0.15, κ₀ | 9.9 | 1.5350e-4 | 1.5740e-4 | 0.9752 | 0.9976 (÷ 0.9775) | 1e-6 |
 
 - The Skyrme push (F_off) cancels exactly in F_grav (same matter arrays, SHA-checked).
-- Uncertainties u(d) are 1.5e-5 to 1.5e-3 of the pull. The rounding floor is negligible (ε_F = 2.6e-18).
+- Uncertainties u(d) are 1.5e-5 to ~~1.5e-3~~ 1.62e-3 [Correction, Codex review] of the pull. The rounding floor is negligible (ε_F = 2.6e-18).
 - At d = 6 (and d = 8.49 on the face diagonal) the product-ansatz charge map differs from the sum of the isolated maps by up to 1% of the peak. This is the overlap flagged in R3. It accounts for the 1.3% excess there.
 
 ## Diagnostic: active vs passive charge (post hoc, not scored)
@@ -110,3 +110,23 @@ This is the accel75/dens75 consistency check the frozen interpretation named.
 - `results/EX-GC95/` (calibration, results, recompute, gradient check, records, logs).
 
 `local_raw/EX-GC95/qkappa.npz` (actual-strength charge maps) stays out of git; `calibrate` regenerates it.
+
+## Codex review (2026-12-03, `review/EX-GC95_codex_review.md`)
+
+**Verdict.** Codex recomputed everything from the raw records with a standalone JavaScript path, which did not import any of our code. The results:
+- The archived measurements verify an attractive lapse-induced force at all 12 scored pairs. Each pull is at least 618× its pointwise uncertainty.
+- The axis exponent is −2.00717, or −1.99674 if d = 6 is omitted.
+- The two rays agree within 0.034%.
+- The active-charge forecast fails the amplitude test at every pair: 4.31–4.67% low for d ≥ 8, against effective tolerances of 2.001–2.155%.
+- P5a and P6 fail; P1, P2, P4 and P5b pass.
+- The post hoc passive-charge diagnostic "accounts for most of the deficit" and warrants a prospective test of the passive response.
+
+**Corrections and caveats (accepted; applied above or recorded here):**
+- **Passive explanation.** It is quantitatively consistent but post hoc. The gradient experiment shares the force estimator with the pair runs, and continuum convergence is open (struck text above). After the passive adjustment, the two d = 6 rows remain 1.22% and 1.44% high, where the charge overlap is 0.98% of peak. Overlap is a plausible contributor, not shown.
+- **Bounds were slightly tight in the note.** The δt change is ≤ 2.53e-6 and u/pull is ≤ 0.162% (corrected above). The classification is unaffected.
+- **Field-solve residual.** The recorded residual is a Green-preconditioned fixed-point update. It does not bound the original equation's charge-normalised residual by the same number, and the plan's implementation note was wrong to call it "equivalent" (corrected there). The direct control is the measured force change under tightening, ≤ 5.3e-16.
+- **Floor.** The unscored floor used the knot displaced to the lower pair position with the half-box cut, not the centred knot that R3 describes. This deviation was not recorded before. The scored results also survive the plan's 1e-13 fallback floor.
+- **Scorer gates.** The scorer computes the P5 window flag but does not apply it, or the P1/P2 gates, to the verdicts. The outcome is unchanged here, because every pair is present, in the window, resolved and passes the controls. A partial rerun would need explicit gating; the scorer now asserts the gates.
+- **Poisson-only substitution.** The largest effect, including recalibration of the charge, is 0.0851%. That exceeds the anticipated 0.01%, but it is small next to the deficit and the tolerance. The test cannot distinguish the DK field law from Poisson. The force scale uses the declared coupling.
+
+**Codex's bottom line.** The archive supports an initial, approximately inverse-square lapse-induced pull for the tested static product states and rays. The registered isolated active-charge amplitude forecast fails. The passive-charge explanation is consistent with the measurements at the tested spacings and remains a post hoc diagnosis.
