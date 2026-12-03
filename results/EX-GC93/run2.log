@@ -1,0 +1,59 @@
+re-read frozen calibration
+resuming with 4 completed runs
+5/37 cpu 4924s wall 71s
+6/37 cpu 4996s wall 73s
+7/37 cpu 5063s wall 137s
+8/37 cpu 5131s wall 142s
+9/37 cpu 5195s wall 202s
+10/37 cpu 5259s wall 206s
+11/37 cpu 5322s wall 266s
+12/37 cpu 5386s wall 271s
+13/37 cpu 5456s wall 336s
+14/37 cpu 5524s wall 340s
+15/37 cpu 5593s wall 407s
+16/37 cpu 5663s wall 410s
+17/37 cpu 5731s wall 475s
+18/37 cpu 5801s wall 481s
+19/37 cpu 5870s wall 544s
+20/37 cpu 5937s wall 549s
+21/37 cpu 6006s wall 613s
+22/37 cpu 6074s wall 618s
+23/37 cpu 6146s wall 686s
+24/37 cpu 6217s wall 690s
+25/37 cpu 6288s wall 757s
+26/37 cpu 6357s wall 759s
+27/37 cpu 6426s wall 828s
+28/37 cpu 6498s wall 831s
+29/37 cpu 6567s wall 898s
+30/37 cpu 7147s wall 1416s
+31/37 cpu 7716s wall 1472s
+32/37 cpu 8268s wall 1973s
+33/37 cpu 8813s wall 2021s
+34/37 cpu 9363s wall 2528s
+35/37 cpu 9905s wall 2568s
+36/37 cpu 10448s wall 3075s
+37/37 cpu 10995s wall 3119s
+{
+ "10:0.1": {
+  "P3": true,
+  "P4": true,
+  "P5": true,
+  "P6": false,
+  "P7": true
+ },
+ "8:0.1": {
+  "P3": true,
+  "P4": true,
+  "P5": true,
+  "P6": false,
+  "P7": true
+ },
+ "8:0.05": {
+  "P3": true,
+  "P4": true,
+  "P5": true,
+  "P6": false,
+  "P7": true
+ }
+}
+P8 inconclusive P9 True restart True cpu 10995.094485587002

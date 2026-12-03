@@ -1,0 +1,39 @@
+{
+ "10:0.1": {
+  "pred_agreement": 6.346038028404166e-09,
+  "maxrelE": 0.01656934009643829,
+  "maxrelF": 0.016914169216241892,
+  "signs": {
+   "ax2>ax3": "repel",
+   "ax3>ax4": "repel",
+   "ax4>ax5": "repel",
+   "fa1>fa2": "attract",
+   "fa2>fa3": "attract",
+   "bo1>bo2": "repel"
+  }
+ },
+ "8:0.1": {
+  "pred_agreement": 4.903331740635508e-09,
+  "maxrelE": 0.016523743894553022,
+  "maxrelF": 0.01702169742606452,
+  "signs": {
+   "ax2>ax3": "repel",
+   "ax3>ax4": "repel",
+   "fa1>fa2": "attract",
+   "fa2>fa3": "attract",
+   "bo1>bo2": "repel"
+  }
+ },
+ "8:0.05": {
+  "pred_agreement": 4.4488852601887174e-09,
+  "maxrelE": 0.00818773730802258,
+  "maxrelF": 0.008416889148287754,
+  "signs": {
+   "ax2>ax3": "repel",
+   "ax3>ax4": "repel",
+   "fa1>fa2": "attract",
+   "fa2>fa3": "attract",
+   "bo1>bo2": "repel"
+  }
+ }
+}

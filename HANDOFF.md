@@ -1,6 +1,15 @@
 # Handoff — current state
 
-## EX-GC92 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
+- **The 3D forecast works:** empty-sea 3D response plus calibrated point charges, with no fit, predicts energy and force within about 1.7% (halved at half the strength), in both boxes and along three directions.
+- **P6 failed as forecast:** like point sources **repel** along the axis and body diagonal and **attract** along the face diagonal.
+- **Why:** the point charge is a compact, sign-alternating cell pattern with a small net Q, and r ≤ 1/m = 5 in boxes of 8–10. So there is no monopole/1/r regime yet.
+- **P2 failed:** the 3D rounding floor is 5e-10.
+- **Possible next step:** a monopole-regime test. Raise m so that 1/m ≪ L/2, or use a sparse exact solver for L ≈ 20–24.
+
+## EX-GC92 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC92_plan.md) (Rev 1) · [Note](results/EX-GC92/EX-GC92_note.md). 0.42 core-h (cap 2).
 - Prospective, held-out planar test: **all primary predictions pass**, both cell-rate rules, δ = 0.03/0.02/0.01.
