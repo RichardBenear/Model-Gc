@@ -1,13 +1,23 @@
 # Handoff — current state
 
-## EX-GC91 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC92 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC92_plan.md). Codex 91's next experiment: the planar source–probe force test repeated prospectively.
+- **Strengths:** equal source and probe strengths δ = 0.03, 0.02 and 0.01, all held out from 91.
+- **Calibration first:** the charges are calibrated at those strengths, and the weak-limit charge is computed directly (it must give −5.55906).
+- **Predictions:** written down before any pair energy, with no fit.
+- **Scoring:** energy and force tolerances with an absolute floor set by measured round-off, plus attraction at d = 4–15, exchange symmetry and the A/G contrast.
+- **Cap:** 2 core-h.
+
+## EX-GC91 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC91_plan.md) · [Note](results/EX-GC91/EX-GC91_note.md). 0.63 core-h (cap 2).
 - **Registered test mostly failed.** S1–S2 pass; S3, S4, S5, S7 and S8 fail their tolerances; S6 fails only on its E_N < 0 clause, which was a design error (in a periodic, mean-fixed box E_N changes sign).
 - **The force is attractive at every separation** (d = 4–15) under both cell-rate rules.
 - **Cause of the misses:** source charges are strongly nonlinear in δm, so the registered linear extrapolation was never reached (S4 30%).
 - **Post hoc (not a re-score):** with each strength's actual charges, the 90 kernel predicts the N-mediated interaction within 1% at δm = 0.05 for both rules, and the residual shrinks ∝ δm. The arithmetic rule gives about 2x the interaction, as its kernel says.
-- **Possible next step:** a registered rerun that predicts from the measured charges at each strength, with a criterion on the δm → 0 limit; or point sources in 3D for the 1/r shape.
+- **Codex review applied:** failure confirmed; exact weak-limit charge −5.55906 per δm (the registered fit's −2.484 was ~55% too small); post hoc agreement reproduced independently from the saved data.
+- **Codex next:** a prospective, held-out planar force test (charges calibrated at the actual strengths before pair energies; weak-limit mixed derivative must recover −5.55906), before moving to 3D sources.
 
 ## EX-GC90 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
