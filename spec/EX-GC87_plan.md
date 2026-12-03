@@ -1,6 +1,6 @@
 # EX-GC87 plan — does the firing-rate attraction survive the counted fermion?
 
-2026-12-03 | EXPLORATORY | Claude | PLAN ONLY, not run (PI 2026-12-03 02:00 UTC: "do the plan for #2"). **Revision 1 at the end** (after the Codex plan review) supersedes the checks, F2 and the decision rule. Codex 86 review, next step 2. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 02:00 UTC; **PI go-ahead 2026-12-03 02:07 UTC ("go ahead")** after Revision 1. **Revision 1 at the end** (after the Codex plan review) supersedes the checks, F2 and the decision rule. Codex 86 review, next step 2. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
