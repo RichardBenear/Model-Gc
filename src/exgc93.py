@@ -12,7 +12,7 @@ import numpy as np, scipy
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import exgc93_sea as S
 
-M0 = 0.2; GTOL = 1e-10; CPU_STOP = 1.8 * 3600; K90 = 4.85851
+M0 = 0.2; GTOL = 1e-10; CPU_STOP = float(os.environ.get('EXGC93_CPU_STOP_H', 1.8)) * 3600; K90 = 4.85851
 SETS = [(10, 0.1), (8, 0.1), (8, 0.05)]
 OUT = Path(__file__).resolve().parents[1] / 'results/EX-GC93'; OUT.mkdir(parents=True, exist_ok=True)
 CAL = OUT / 'EX-GC93_calibration.json'; RES = OUT / 'EX-GC93_results.json'
@@ -168,9 +168,14 @@ def main():
     jobs.append((8, 0.1, 'restart_ax2', (2, 0, 0), cal['boxes']['8']['ahat'], (1 + 0.002 * np.cos(2 * np.pi * x / 8)).tolist()))
     res = dict(meta=cal['meta']); save = lambda: RES.write_text(json.dumps(res, default=float) + '\n')
     out = {}; stopped = False
+    if RES.exists():                                   # resume: keep completed runs, count their CPU
+        prev = json.loads(RES.read_text()).get('runs', {}); out.update(prev); child += sum(v['cpu'] for v in prev.values())
+        res['resumed_from'] = sorted(prev); print('resuming with', len(prev), 'completed runs', flush=True)
+    jobs = [j for j in jobs if f'{j[0]}:{j[1]}:{j[2]}' not in out]
+    jobs.sort(key=lambda j: j[0])                      # L = 8 first
     for r in pool.imap_unordered(pair_task, jobs):
         out[f"{r['L']}:{r['delta']}:{r['tag']}"] = r; child += r['cpu']
-        print(f'{len(out)}/{len(jobs)} cpu {child + time.process_time() - c0:.0f}s wall {time.time() - T0:.0f}s', flush=True); res['runs'] = out; save()
+        print(f'{len(out)}/37 cpu {child + time.process_time() - c0:.0f}s wall {time.time() - T0:.0f}s', flush=True); res['runs'] = out; save()
         if child + time.process_time() - c0 > CPU_STOP: stopped = True; pool.terminate(); break
     pool.close(); res['runs'] = out; res['stopped_at_cap'] = stopped; save()
     if stopped: print('STOPPED at CPU cap'); return
