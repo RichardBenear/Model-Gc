@@ -1,6 +1,6 @@
 # EX-GC89 plan — which Wilson weighting does the counting rule's own geometry pick?
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 03:15 UTC at the PI's request ("yes, write the plan"). **Not run; needs the PI's go-ahead.** Follows the Codex 88 review's first priority. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 03:15 UTC at the PI's request ("yes, write the plan"). **PI go-ahead 2026-12-03 03:15 UTC ("yes, run it"), after Revision 1.** Follows the Codex 88 review's first priority. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 
@@ -84,3 +84,44 @@ The ± 0.15 in H7 covers the unknown split of R(θ) between X₁ and X₂ (weigh
 ## Limits
 
 Free fields, one loop, static N, r = 1. The θ family and the two spinor Laplacians do not exhaust the possible regulator couplings. The derivation assumes the 37B metric (V = N, W = 1/N) and the half-density identification in 1a. LNO is assumed. No force is measured.
+
+---
+
+## Revision 1 (2026-12-03, after `review/EX-GC89_plan_codex_review.md`; before any run)
+
+Codex recommended revising the spin connection and the independent check before running. The θ family, the masses, LNO, K_s, the estimators and the H7 forecast values are unchanged. This revision supersedes the parts of the original that it changes.
+
+**R1. What C is (wording).** C is the *componentwise Laplace–Beltrami candidate in the chosen frame*. It is not the unique minimally coupled spinor regulator. 1a constrains the first-order hop only. The Wilson term is an extra second-order regulator, and the continuum Dirac Hamiltonian does not fix its placement. H3 is an algebraic check of the spin-blind construction: it holds for every θ and cannot select one. C_S (with spin transport) and C_L are the candidates that test spin.
+
+**R2. Spin connection (corrects 1e).** The printed Γ_i = ½α_iα_j∂_j f wrongly included j = i. Corrected and frozen:
+
+  Γ_i = ¼ Σ_j [α_i, α_j] ∂_j f,  f = −ln N.
+
+This is anti-Hermitian, has Σ_i α_iΓ_i = α·∇f, and vanishes for the longitudinal direction of an axial profile. **Link convention:** the Wilson link term is −(r/2)β N_xN_y ψ_x† U_{x,x+î} ψ_{x+î} + h.c., with U_{x,x+î} = exp(Γ_i at the link midpoint) carrying the spinor at x+î into the frame at x, and U_{x+î,x} = U_{x,x+î}†. For an axial profile the transverse midpoints are at the site, and ∂_x f is a central difference. The on-site part is that of C (θ = 3/2). C_L adds (r/8)β R_x, with R = −N²(4∇²f + 2|∇f|²).
+
+New operator checks (all before any spin-variant result is interpreted):
+- **H4′:** Σ_i α_iΓ_i = α·∇f and Γ_i† = −Γ_i, to 1e-14.
+- **H4a:** reverse transport is the adjoint of forward transport, and the Wilson matrix is Hermitian, to 1e-14.
+- **H4b:** under a random local spin-frame change G_x ∈ SU(2) (the spin representation), with ψ_x → G_xψ_x and U_xy → G_xU_xyG_y†, the full 3D L = 6 Wilson operator is a unitary conjugate of the original. The eigenvalues agree to 1e-12, and the transformed operator equals G H G† entrywise to 1e-12.
+- **H4c (curvature sign and R/4):** on a smooth manufactured axial profile, apply second-order finite differences of the spatial Dirac operator squared (with Γ) and of −D·D + R/4 to a smooth test spinor. Their difference must fall as h² over h = 1/8, 1/16, 1/32 (fitted order 2 ± 0.2). A wrong sign or factor would leave an O(1) residual.
+
+**R3. Independent comparator (replaces H5).**
+- **θ family:** route 2 uses *exact* vertices, not 88's finite-amplitude shortcut (C is not quadratic in ε). For each on-site bond g = N_x^a N_y^b with a = 1 + θ and b = 1 − θ:
+  - g′ = a c_x + b c_y;
+  - g″ = a(a−1)c_x² + 2ab c_x c_y + b(b−1)c_y².
+  Links and mass are as in 88. **H5:** route 1 vs route 2, θ = 1.5, m = 0.2 and 0.5, j = 1–4, L = 16, 1e-7 absolute.
+- **C_S and C_L:** each gets an independent small-box check of its *subtracted nonuniform* response. **H5s:** the block route (axial shortcut) vs a full 3D real-space build at L = 8, j = 1. The 3D build constructs U on every link from the general 3D ∂f, and adds R from 3D differences. It must agree to 1e-7 for m = 0.2 and 0.5. H2 alone cannot see terms that vanish at uniform N.
+
+**R4. Forecast and θ dependence.**
+- **H7** stays a frozen forecast with a ±0.15 exploratory tolerance. The endpoints fix only X₁ + X₂, so the tolerance is not a bound they imply.
+- **θ quadratic:** at fixed massive mode, Π(θ) is exactly quadratic in θ. Fit a quadratic per estimator through the predeclared θ = 0, 1, 2. Report the held-out residuals at θ = 0.5 and 1.5, and the root θ₀ of K_tot(θ) bracketed by the estimator spread. This replaces linear interpolation. It applies to the spin-blind family only; C_S and C_L are separate operators. No crossing is interpolated between them.
+
+**R5. Outcome wording (replaces the frozen interpretation's first bullet).**
+- **Instability:** an interval entirely below zero means the uniform reference can lower its energy through a long-wave static variation under that prescription. It does not predict a repulsive force or the new equilibrium.
+- **Unresolved:** an interval that spans zero leaves the sign undecided.
+- **A sign reversal** under C, or under a validated C_S or C_L, is recorded as follows. Models with identical uniform fermion physics give opposite static stiffness under different geometric extensions of the regulator. That is a result even if none is selected. Saying the counting substrate selects one would need a separate physical statement about how it transports spin and why its regulator has that curvature coupling. GC89 does not supply that.
+- **H6 fails:** check a larger box (L = 40) and the fits before reading it as non-locality.
+
+**R6. Massless repair (H9, kept separate).** The zero subspace at p = 0 is handled by a second-order effective Hamiltonian. That includes the direct ε² terms and mixing through the linear vertex with all nonzero bands (occupied and empty), and its negative eigenvalues are filled. Normalisation is verified against the finite-amplitude sea at +ε and −ε (ε = 0.01) before the comparison. Massive classifications are reported independently of H9.
+
+**Budget:** unchanged. The extra checks are small (L ≤ 16 or full 3D at L ≤ 8). Cap 2 core-h, in-run stop at 1.8.
