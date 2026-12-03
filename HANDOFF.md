@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC87 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC87_plan.md) (Revision 1 after Codex plan review) · [Note](results/EX-GC87/EX-GC87_note.md). The counted Wilson–Dirac fermion (links N_xN_y, Wilson on-site N_x², mass N_x; filled sea; LNO from 86) also gives N a positive stiffness, K_f ≈ 0.39 (m = 0.2), 0.34 (m = 0.5), about 13× a scalar; 3K_s + K_f is positive for both masses with a tight interval, no negative axial mode, massless bound holds. So the programme's matter (bosons and fermions) supplies N's static attractive field equation, G = 1/(4πK_tot), given LNO. Open: LNO itself, doubler share, N's time dependence, a two-body force test, interacting matter. 0.11 core-h.
+
 ## EX-GC86 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-03)
 
 [Plan](spec/EX-GC86_plan.md) · [Note](results/EX-GC86/EX-GC86_note.md). Codex 85 next steps 1–2. One stated vacuum rule, local normal ordering (a site's zero-point energy counted against the uniform vacuum at its own firing rate), makes the counted scalar vacuum a Newtonian firing-rate field: no long-wavelength remnant (P1), positive energy, excitations still source N with q = E(1 + v²) = T⁰⁰ + Tⁱⁱ, and a Gaussian source gives 1 − N = Q/(4πK r) within 1–2% at r = 6–10 (unsubtracted field 10⁴ smaller). LNO is chosen, not derived. Open: time-dependent N, fermions, interacting matter. 5 CPU-s.
