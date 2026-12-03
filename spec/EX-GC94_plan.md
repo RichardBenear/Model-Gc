@@ -1,6 +1,6 @@
 # EX-GC94 plan — can a smoother mass source act as a single gravitational charge? (screen first)
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("go ahead with the next plan"). **Not run; awaiting PI go-ahead.** Follows the Codex 93 review's next test and the roadmap the PI relayed from Codex (2026-12-03 17:34 UTC). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("go ahead with the next plan"). **PI go-ahead for Stage A only, 2026-12-03 17:48 UTC ("proceed with the stage A"). Stage B needs its own go-ahead.** Follows the Codex 93 review's next test and the roadmap the PI relayed from Codex (2026-12-03 17:34 UTC). Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 
@@ -114,3 +114,18 @@ A **window** is at least 3 consecutive qualifying steps along each of the three 
 ## Limits
 
 Static N; DK sea only; rule G; m = 0.2; Gaussian-smoothed mass defects are imposed sources, not particles or knots. Stage A is linear response, validated against exact results at L ≤ 10 (92: ≤ 0.75%; 93: ≤ 1.7%), not exact at larger L. The force is an energy difference, not an acceleration. G is in lattice units.
+
+## Implementation notes (written 2026-12-03 before any screen result; benchmarks B1, B2, B4 had been run once as development checks)
+
+Development checks of `src/exgc94_lr.py` before this note: B1 max relative difference 2.3e-9 (L = 8) and 2.9e-9 (L = 10); B2 5.8e-10; B4 7.2e-8 (same ±h runs as the registered benchmark; the driver repeats them in-run). The cubic-symmetry fill of P̂_τ (signed permutations with the reflected-cell anchor shift) reproduces the full-grid P̂_τ at L = 8 to 4e-16, so every source, including the bare defect (which is not cubic-symmetric about a vertex), is evaluated from class representatives.
+
+Things the plan left open, fixed now:
+- **Units.** All energies and forces are per δ² (linear order). E(r) = −(1/L³) Σ_{k≠0} |q̂(k)|² cos(k·r)/â(k) (probe = translated copy of the source); monopole: |q̂|² → Q² with Q = q̂(0); Poisson: â → K_box λ(k), K_box = â(2π/L,0,0)/λ(2π/L,0,0) as in 93.
+- **Steps.** On ray u ∈ {(1,0,0), (1,1,0), (1,1,1)}, steps s → s + 1 for s = 1 … L/2 − 1, at mid-distance r = (s + ½)|u|. F = [E((s+1)u) − E(su)]/|u|; F > 0 is attraction.
+- **W2.** For a step on one ray at mid-distance r, the other two rays' F_PK are linearly interpolated in r between their own step mid-points. The step qualifies only if r lies inside both other rays' mid-point ranges and |F_other/F_this − 1| ≤ 2% for both.
+- **W3.** Periodic F_MP vs the same step in an L = 256 periodic Poisson box (same K; the ratio is independent of K and Q).
+- **W4.** F_PK > 0 on the step's own ray (W2 then carries the sign to the other two).
+- **W5** (L ≤ 10 only). The undivided step energy difference at δ = 0.1, 0.01·|ΔE_PK|, is ≥ 30 ε_F.
+- **Window.** On each of the three rays, a run of ≥ 3 consecutive steps each meeting W1–W4 (plus W5 at L ≤ 10).
+
+**Consequence noticed before running (stated so it is not discovered after):** with W2 as frozen, the rays overlap in r only between the body diagonal's first mid-point (1.5√3 = 2.60) and the axis's last (L/2 − ½). At L = 8 that admits one axis step and at L = 10 two, so a window (3 consecutive axis steps) is **impossible at L ≤ 10 by construction**. Stage B therefore cannot trigger from this screen, and forecast S3's "no window at L ≤ 10" is not informative. W1, W3 and W4 at L ≤ 10 are still reported, as readings.

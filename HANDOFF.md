@@ -1,13 +1,15 @@
 # Handoff — current state
 
-## EX-GC94 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC94 Stage A completed (Claude, exploratory, cloud) — closure pending; Stage B not triggered
 
-[Plan](spec/EX-GC94_plan.md). This is Codex 93's next test and the first step of the roadmap the PI relayed on 2026-12-03 (smoother source → distance law → two knots → equivalence principle → field dynamics).
-- **Stage A:** a momentum-space linear-response screen, benchmarked against 93's exact results. It covers Gaussian-smoothed sources at L = 8–32 and looks for a window where the source acts as a single attractive charge in every direction.
-- **Stage B:** exact pair runs, only if that window fits a box we can diagonalise (L ≤ 10).
-- **Cap:** 2 core-h.
+[Plan](spec/EX-GC94_plan.md) · [Note](results/EX-GC94/EX-GC94_note.md). About 0.5 core-h of the 2 core-h cap.
+- **Engine validated:** the momentum-space linear response matches 93's exact kernel and charges to 1e-12 to 6e-8 (B1–B4 pass).
+- **No window** in any (σ, L ≤ 32), so Stage B does not run. S1, S2 right; S3's window at L = 24–32 wrong.
+- **Smoothing fixes the sign:** for σ ≥ 0.75 the forecast is attractive at every step, all three rays, every box. Net charge Q is unchanged by σ; the staggered part vanishes.
+- **Why no window:** the profile force matches the monopole within 2% only beyond r ≈ 7.5–10.5, while images stay within 5% only to r ≈ 6.5–7 at L = 32. A window needs L ≈ 48–64. The frozen reading ("source needs rethinking") conflicts with this diagnosis; flagged for the PI.
+- **Options:** infinite-kernel version of the screen (cheap), a large-box exact solver, or move to the knot step.
 
-## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC93 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
 - **The 3D forecast works:** empty-sea 3D response plus calibrated point charges, with no fit, predicts energy and force within about 1.7% (halved at half the strength), in both boxes and along three directions.

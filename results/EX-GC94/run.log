@@ -1,0 +1,63 @@
+kernel 32 1190.2
+kernel 24 218.0
+kernel 16 29.0
+kernel 10 6.6
+kernel 8 5.7
+{
+ "values": {
+  "B1_L8": 2.2693745934412475e-09,
+  "B1_L10": 2.899264134616832e-09,
+  "B2": 6.555819728150987e-10,
+  "B2_richardson_spread": 4.397900490183811e-11,
+  "B4": 5.7172784651427995e-08,
+  "B4_richardson_spread": 4.051513880008666e-09,
+  "B3_L8": {
+   "engine": -0.011887428914745979,
+   "weak": -0.011887428914725485,
+   "rel": 1.723954312637943e-12
+  },
+  "B3_L10": {
+   "engine": -0.008371535350108816,
+   "weak": -0.008371535350103102,
+   "rel": 6.825651155395462e-13
+  }
+ },
+ "passed": {
+  "B1": true,
+  "B2": true,
+  "B4": true,
+  "B3": true
+ },
+ "all_pass": true
+}
+32 0.0 Q -0.0054288 frac 0.0099 runs {'axis': 0, 'face': 0, 'body': 0} window False
+32 0.5 Q -0.0054169 frac 0.0466 runs {'axis': 0, 'face': 0, 'body': 0} window False
+32 0.75 Q -0.0054288 frac 0.2401 runs {'axis': 0, 'face': 0, 'body': 0} window False
+32 1.0 Q -0.0054288 frac 0.3569 runs {'axis': 0, 'face': 0, 'body': 0} window False
+32 1.5 Q -0.0054288 frac 0.5724 runs {'axis': 0, 'face': 0, 'body': 0} window False
+32 2.0 Q -0.0054288 frac 0.7581 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 0.0 Q -0.0054773 frac 0.01 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 0.5 Q -0.0054654 frac 0.047 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 0.75 Q -0.0054773 frac 0.2425 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 1.0 Q -0.0054773 frac 0.3606 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 1.5 Q -0.0054773 frac 0.5789 runs {'axis': 0, 'face': 0, 'body': 0} window False
+24 2.0 Q -0.0054773 frac 0.7673 runs {'axis': 1, 'face': 0, 'body': 0} window False
+16 0.0 Q -0.0058695 frac 0.0107 runs {'axis': 0, 'face': 0, 'body': 0} window False
+16 0.5 Q -0.0058575 frac 0.0503 runs {'axis': 0, 'face': 0, 'body': 0} window False
+16 0.75 Q -0.0058695 frac 0.2609 runs {'axis': 0, 'face': 0, 'body': 0} window False
+16 1.0 Q -0.0058695 frac 0.389 runs {'axis': 0, 'face': 0, 'body': 0} window False
+16 1.5 Q -0.0058695 frac 0.6298 runs {'axis': 0, 'face': 0, 'body': 0} window False
+16 2.0 Q -0.0058695 frac 0.8436 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 0.0 Q -0.0083715 frac 0.0152 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 0.5 Q -0.0083596 frac 0.0713 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 0.75 Q -0.0083715 frac 0.373 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 1.0 Q -0.0083715 frac 0.5733 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 1.5 Q -0.0083715 frac 0.9728 runs {'axis': 0, 'face': 0, 'body': 0} window False
+10 2.0 Q -0.0083715 frac 0.9785 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 0.0 Q -0.0118874 frac 0.0215 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 0.5 Q -0.0118755 frac 0.0993 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 0.75 Q -0.0118874 frac 0.5347 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 1.0 Q -0.0118874 frac 0.8465 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 1.5 Q -0.0118874 frac 1.0 runs {'axis': 0, 'face': 0, 'body': 0} window False
+8 2.0 Q -0.0118876 frac 1.0 runs {'axis': 0, 'face': 0, 'body': 0} window False
+done; children cpu-s 1608.627593131
