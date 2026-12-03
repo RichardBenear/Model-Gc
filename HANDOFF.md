@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC89 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC89_plan.md). Codex 88 priority: which Wilson weighting does the counting geometry pick? The counted hop and mass are exactly the curved-space Dirac Hamiltonian for the half-density spinor in the 37B metric. The minimally coupled Wilson term with counting-fixed links annihilates χ ∝ N^{-3/2} (θ = 3/2), which is neither A (θ = 1) nor B (θ = 0). The expansion predicts K_f(3/2) ≈ −1.87 / −1.96 (m = 0.2 / 0.5), so K_tot < 0 and the attraction is lost under the minimal regulator. The run also scans θ, tests the Bochner and Lichnerowicz spin variants, and repairs the massless G3. Cap 2 core-h.
+
 ## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
 
 [Plan](spec/EX-GC88_plan.md) · [Note](results/EX-GC88/EX-GC88_note.md). Codex 87 priority. Wilson on-site weight on the site (A, 87) vs on the links (B): same uniform physics, K_f 5.2–6.2× larger under B; K_tot = 3K_s + K_f positive for every mass under both, no negative mode. So the attraction is robust to this choice but G is regulator-dependent. ~~The stiffness comes from doubler (cutoff-scale) modes; the physical fermion's share is −10 to −18% (A) or +7% (B). G3 fails at m = 0 (check-route zero-mode fault).~~ [Correction, Codex 88 review: the bins don't isolate doublers; G3 at m = 0 remains a failure.] Codex accepted the massive results (independent recomputation to 4e-8). Implied G: 0.169 (A) vs 0.035 (B) at m = 0.2. H_B − H_A = (r/2)βN ΔN, which is invisible at uniform N. Codex next: a physical criterion for the placement (B's Wilson term annihilates a constant spinor, A's annihilates one ∝ 1/N), then a force test keeping both predictions, plus repairing massless G3. 0.23 core-h.
