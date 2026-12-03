@@ -7,7 +7,8 @@
 - **P6 failed as forecast:** like point sources **repel** along the axis and body diagonal and **attract** along the face diagonal.
 - **Why:** the point charge is a compact, sign-alternating cell pattern with a small net Q, and r ≤ 1/m = 5 in boxes of 8–10. So there is no monopole/1/r regime yet.
 - **P2 failed:** the 3D rounding floor is 5e-10.
-- **Possible next step:** a monopole-regime test. Raise m so that 1/m ≪ L/2, or use a sparse exact solver for L ≈ 20–24.
+- **Codex review applied.** The reversals come from the sign-changing charge profile: net Q is about 2% of Σ|q|, and a same-Q monopole would attract in every direction. They are not an image effect. No image-corrected 1/r reading was done.
+- **Codex next:** a smoother, extended source. Use four forecasts (profile or monopole, each with the full kernel or Poisson). Screen box sizes and separations for a monopole-dominated window before any exact pair run.
 
 ## EX-GC92 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
