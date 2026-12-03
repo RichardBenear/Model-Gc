@@ -1,0 +1,46 @@
+{
+ "knot": {
+  "iterations": 521,
+  "evals": 535,
+  "success": true,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "E2": 0.5650534403414884,
+  "E4": 0.6355832295920275,
+  "E": 1.200636669933516,
+  "ratio": 0.8890313872884732,
+  "projected_gradient_max": 2.7379441755459588e-08,
+  "cpu_s": 645.1875,
+  "h": 0.2,
+  "L": 12.0,
+  "from_sha": "c507073c703e82fc3fcef0045f73442cc42d0f4183bd9e0851119910248e9b06",
+  "sha256": "dd0f23dd6d50043e0c2c49a7a2ab0b6364d4edebc243f35d0a85b01c63b5499a",
+  "maxiter": 3000
+ },
+ "states": {
+  "h": 0.2,
+  "E_base_7p2": 1.200636669933516,
+  "E_base_padded": 1.2006366699513835,
+  "s_c": 0.9,
+  "s_d": 1.1006407745719118,
+  "E_c": 1.206022273159544,
+  "E_d": 1.2060222693002445,
+  "sha_knot": "dd0f23dd6d50043e0c2c49a7a2ab0b6364d4edebc243f35d0a85b01c63b5499a",
+  "L_M": 12.0,
+  "_meta": {
+   "platform": "Windows-11-10.0.26200-SP0",
+   "python": "3.13.2",
+   "numpy": "2.2.4",
+   "scipy": "1.16.1"
+  }
+ },
+ "t_accel": 1.515625,
+ "t_snapshot": 18.546875,
+ "projected_core_h": 10.611631944444444,
+ "setup_cpu_s": 719.15625,
+ "_meta": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1"
+ }
+}
