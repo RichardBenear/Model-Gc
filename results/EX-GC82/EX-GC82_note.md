@@ -1,6 +1,6 @@
 # EX-GC82 — does internal stress gravitate, and does binding cancel it? (results)
 
-2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC82_plan.md` (PI go-ahead 2026-12-02 13:53 UTC; trimmed after the pilot stop by the PI's choice at 15:07 UTC, cap 5 core-h). Ran in the cloud (Linux, 4 cores). About 4.4 core-h (3.98 for the three h = 0.2 runs; 0.35 for state building, the stopped pilot and timing; under 0.05 for the statics and calibration). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 82-84") | Claude | Plan `spec/EX-GC82_plan.md` (PI go-ahead 2026-12-02 13:53 UTC; trimmed after the pilot stop by the PI's choice at 15:07 UTC, cap 5 core-h). Ran in the cloud (Linux, 4 cores). About 4.4 core-h (3.98 for the three h = 0.2 runs; 0.35 for state building, the stopped pilot and timing; under 0.05 for the statics and calibration). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 

@@ -1,6 +1,6 @@
 # EX-GC83 — does the lattice close the dilation balance? (results)
 
-2026-12-02 | EXPLORATORY | Claude | Plan `spec/EX-GC83_plan.md`, Revision 1 (after the Codex plan review; PI go-ahead 17:57 UTC; cap raised to 3.6 core-h at 18:31 UTC when the h = 0.15 runs proved slower than projected). Ran in the cloud (Linux, 4 cores). About 3.54 core-h (3.48 for six runs, the rest for states and the snapshot stage). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-02 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 82-84") | Claude | Plan `spec/EX-GC83_plan.md`, Revision 1 (after the Codex plan review; PI go-ahead 17:57 UTC; cap raised to 3.6 core-h at 18:31 UTC when the h = 0.15 runs proved slower than projected). Ran in the cloud (Linux, 4 cores). About 3.54 core-h (3.48 for six runs, the rest for states and the snapshot stage). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 
