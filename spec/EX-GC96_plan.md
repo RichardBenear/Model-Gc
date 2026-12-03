@@ -1,6 +1,6 @@
 # EX-GC96 plan — equivalence principle for bound knots: are active charge, passive charge and inertia the same?
 
-2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("yes", 22:13 UTC, to writing the equivalence-principle plan suggested after GC95). **Not run; needs the PI's go-ahead (2 core-h default cap requested).** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("yes", 22:13 UTC, to writing the equivalence-principle plan suggested after GC95). **PI go-ahead 2026-12-03 22:19 UTC ("run 96"), default 2 core-h cap (in-run stop 1.8).** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why this study (link to the goal)
 

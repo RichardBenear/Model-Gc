@@ -1,6 +1,6 @@
 # EX-GC95 — two bound Skyrme knots attracting through the Dirac–Kähler vacuum (results)
 
-2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC95_plan.md) (Revision 1 and pre-measurement implementation notes; PI go-ahead 21:00 UTC, cap 3 core-h). About 0.9 core-h used (calibration 0.19, measurements 0.63, post hoc diagnostic about 0.05, development checks about 0.05). Cloud, Linux, Python 3.13, numpy 2.x (versions in each record). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC95_plan.md) (Revision 1 and pre-measurement implementation notes; PI go-ahead 21:00 UTC, cap 3 core-h). **PI CLOSED 2026-12-03 22:19 UTC** (Richard: "close gc95 and run 96"), with the Codex review corrections applied. About 0.9 core-h used (calibration 0.19, measurements 0.63, post hoc diagnostic about 0.05, development checks about 0.05). Cloud, Linux, Python 3.13, numpy 2.x (versions in each record). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Conclusion first
 
