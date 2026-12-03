@@ -221,3 +221,21 @@ Everything below overrides the text above where they differ. No pair, forecast o
 ### R6. Budget
 
 The Bessel table (about 10⁵–10⁶ offset classes) and the L = 512 checks add about 0.1–0.2 core-h. There are 4 more single-knot baselines and the floor configuration. The estimate becomes about 1.6–2.3 core-h under parallel load. **Cap 3 core-h requested** (unchanged), with an in-run stop at 2.7. No Gaussian pair run is a prerequisite (Codex).
+
+### Implementation notes (written after Stage 1 ran and before any measurement-stage job)
+
+- **Field-solve residual.** It is the fixed-point update size, max|n_new − n|/max|n|. Tolerances are 1e-12 (scored) and 1e-10 (for the u(d) term). This is equivalent to, and simpler than, the (εA + diag q₀)n + q₀ norm in R3. The independent dense 21³ solve agrees with the fixed-point FFT solve to 4.9e-15.
+- **Unit check.** It uses the five-point stencil (error 4(s/d)⁴). The R1 bound of 1e-6 is unattainable at d = 6 with a grid step s = h for any short stencil, so the check bound is 1e-5. Achieved: 5.0e-6. The forecast uses the same five-point stencil.
+- **Bessel table.** All offsets 0–180 per axis (181³ entries, filled by symmetry from matrix products), not "1.1e5 classes". Checks: G(0) is within 9e-14 of the Watson value; G(1,0,0) is within 2e-15 of G(0) − 1/6.
+- **Periodic validation of the Poisson part.** L = 384, 512, 640, with the |x|²/(6L³) term removed and L⁻⁵, L⁻⁷ eliminated. The largest disagreement over all scored stencils is 2.8e-6 (requirement 1e-4).
+- **δG.** The k = 0 Fourier value is set to 0. This adds only a constant to G, which does not enter any force.
+- **h = 0.15 reading.** It runs at j = 33, d = 9.9, because d = 10 is not on that grid.
+- **Calibration record.** The run stored the six check flags as 1.0/0.0 floats and crashed on its final print. The flags were cast to booleans in the record afterwards, with the values unchanged. The code now casts them itself.
+- **Stage 1 outcome** (all forecasts are in `results/EX-GC95/EX-GC95_calibration.json`, frozen with this commit):
+  - every check passes;
+  - K_tr = 4.857555 (90: 4.85851; 2.0e-4 relative);
+  - ε = 0.327644 (h = 0.2);
+  - Q₀/E = 1.0640, Q_κ = 1.25888 (κ₀) and 1.26905 (κ₀/2);
+  - every scored point is in the S1d window (|F_pred/F_mono − 1| ≤ 3e-5);
+  - sensitivities: L = 24 column ≤ 6e-6, truncation ≤ 5e-7, M = 384 ≤ 4e-7;
+  - Poisson-only differs from the full DK kernel by up to 8.5e-4 on the axis at d = 6 and ≤ 6e-5 on the face diagonal. That is larger than the ≤ 1e-4 expected in R5, but still far below the 2% P3 tolerance.
