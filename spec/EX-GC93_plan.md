@@ -1,6 +1,6 @@
 # EX-GC93 plan — compact 3D sources in the Dirac–Kähler sea: does the vacuum response forecast a 3D force?
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("close 92 and write that plan"). **Not run; awaiting PI go-ahead.** Follows the Codex 92 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("close 92 and write that plan"). **PI go-ahead 2026-12-03 15:47 UTC ("go ahead an run 93").** Follows the Codex 92 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 
