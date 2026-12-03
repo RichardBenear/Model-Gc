@@ -1,6 +1,6 @@
 # EX-GC86 — a stated vacuum rule for the firing rate, and the field it gives around a source (results)
 
-2026-12-03 | EXPLORATORY | Claude | Plan `spec/EX-GC86_plan.md` (PI go-ahead 2026-12-03 01:46 UTC; frozen before the run). Cloud container (Linux, Python 3.13). 5 CPU-seconds against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 85, 86") | Claude | Plan `spec/EX-GC86_plan.md` (PI go-ahead 2026-12-03 01:46 UTC; frozen before the run). Cloud container (Linux, Python 3.13). 5 CPU-seconds against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 
