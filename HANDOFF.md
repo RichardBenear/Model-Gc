@@ -1,14 +1,13 @@
 # Handoff — current state
 
-## EX-GC93 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC93_plan.md). Codex 92's next experiment: compact (point) sources in a full 3D DK sea (rule G, m = 0.2).
-- **Boxes and sources:** L = 8 and 10, with equal point defects (δ = 0.1 and 0.05 at L = 8; 0.1 at L = 10).
-- **Calibration first:** the 3D response column of the empty sea gives the full 3D kernel, and each isolated source's 3D charge is measured. The forecast uses the periodic Green function, with no fit.
-- **Measurement:** exact minimisation over all L³ vertex values of N.
-- **Coverage:** axis, face and body diagonals, plus exchange, rotation and box-size checks.
-- **Not claimed:** inverse-square. Images are large in these boxes, so the 1/r comparison is a reading only.
-- **Cap:** 2 core-h.
+[Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
+- **The 3D forecast works:** empty-sea 3D response plus calibrated point charges, with no fit, predicts energy and force within about 1.7% (halved at half the strength), in both boxes and along three directions.
+- **P6 failed as forecast:** like point sources **repel** along the axis and body diagonal and **attract** along the face diagonal.
+- **Why:** the point charge is a compact, sign-alternating cell pattern with a small net Q, and r ≤ 1/m = 5 in boxes of 8–10. So there is no monopole/1/r regime yet.
+- **P2 failed:** the 3D rounding floor is 5e-10.
+- **Possible next step:** a monopole-regime test. Raise m so that 1/m ≪ L/2, or use a sparse exact solver for L ≈ 20–24.
 
 ## EX-GC92 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
