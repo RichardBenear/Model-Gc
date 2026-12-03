@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC85 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC85_plan.md) · [Note](results/EX-GC85/EX-GC85_note.md). Paper step: 37B counting plus the equivalence principle gives the knot's N weights and q = ∂H/∂N = T⁰⁰ + Tⁱⁱ (Euler), so only N's own field equation was hand-supplied. Run: the zero-point energy of a counted lattice scalar in N = 1 + ε cos kx gives a positive (attractive) gradient stiffness K = 0.0286 (massless), stable with box size, so G_ind = 1/(4πK) ≈ 2.8 per species in lattice units (Sakharov). But it also gives a tadpole and a mass term (both 2e, the vacuum's E ∝ N²), which screen N within 0.11 spacings unless a local V(N) is tuned: the vacuum-energy problem in the lapse sector. Open: N's wave speed (time-dependent N), fermions (opposite sign), the counterterm. 11 CPU-s.
+
 ## EX-GC84 Stage A completed (Claude, exploratory, PI's PC, PI CLOSED 2026-12-03)
 
 [Plan](spec/EX-GC84_plan.md) (Revision 1 after Codex plan review) · [Note](results/EX-GC84/EX-GC84_note.md). Squeezed and stretched knots at equal energy, h = 0.2, 12.0 box with an absorbing layer, T = 16. P2 passes for both: in W2 (t = 8–16) the mean core stress excess minus the relaxed control's is +0.038 and −0.031 of its start at r < 6 (+0.031, −0.030 at r < 4; band ±0.20). Validity holds (A1 absorber, P1 stationary control, P4, P5 narrowly for the squeezed knot). Codex review accepts it: both a smaller swing (~6×) and averaging matter; the absorber's 83% energy export is a t = 16 figure and does not attribute the stress reduction; pulse misses C2 in relative units. The remnant is the relaxed knot's own lattice term (Q − E = 0.0616E at r < 6, ≈ −F). C3 omitted. **15.70 PC core-h, over the 12 cap by 3.7** (parallel jobs ~1.7× the solo benchmark; future drivers need a parallel benchmark and an in-run CPU stop). Stage B (h = 0.15) would cost about 35 core-h at the measured rate; needs its own go-ahead.
