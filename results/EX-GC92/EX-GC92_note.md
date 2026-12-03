@@ -24,7 +24,7 @@
 | P2 | force floor ε_F | ≤ 2e-9 | 5.1e-11 (Δ spread 8.5e-12 → ε_Δ = 2.6e-11) | **pass** |
 | P3 | gradient ≤ 1e-10, mean 1 to 1e-13; restart within ε_Δ | holds | max gradient 9.7e-11; mean ≤ 2.2e-16; ≤ 5 iterations; restart differs by 2.17e-11 vs ε_Δ 2.56e-11 | **pass** (restart margin thin) |
 | **P4** | **E_N vs E_pred, d = 4–16** | **within tol (1% + 0.2% abs + ε)** | worst \|rel\|: G 0.70 / 0.50 / 0.26%; A 0.57 / 0.42 / 0.24% (δ = 0.03 / 0.02 / 0.01) | **pass, all 6 sets** |
-| **P5** | **F vs F_pred, d = 4–15** | **within tol (1.5% + 0.3% abs + ε)** | worst \|rel\|: G 0.75 / 0.52 / 0.27%; A 0.64 / 0.45 / 0.24%. No point excluded. Local allowances 1.5–8.8% (largest at d = 15) | **pass, all 6 sets** |
+| **P5** | **F vs F_pred, d = 4–15** | **within tol (1.5% + 0.3% abs + ε)** | worst \|rel\|: G 0.75 / 0.52 / 0.27%; A 0.64 / 0.45 / 0.24%. No point excluded. Local allowances ~~1.5–8.8%~~ 1.80–8.79% [Correction, Codex 92 review: 1.5% is only the relative term of the tolerance; the smallest effective allowance is 1.80%] (largest at d = 15) | **pass, all 6 sets** |
 | **P6** | **sign, three labels** | **resolved attractive everywhere** | all 72 points resolved attractive. Smallest F = 1.06e-8 (G, δ = 0.01, d = 15), which is about 200 ε_F | **pass** |
 | P7 | E_N(12) = E_N(20), E_N(10) = E_N(22) | within ε_E = 7.7e-11 | largest difference 2.5e-11 | **pass** |
 | P8 | ρ(0.01)/ρ(0.03) at d = 16 | 0.2–0.5 if resolved | A: 0.312 (resolved), **pass**. G: residual at δ = 0.01 is −2.5e-10, below 10ε_E | A pass; **G inconclusive** |
@@ -45,7 +45,7 @@ All controls (P1, P2, P3, P7) passed in every (rule, δ) set, so no result is ga
 - **Residuals scale with strength.**
   - The signed residual at d = 16 is ρ = −8.1e-4, −5.2e-4 and −2.6e-4 (G), and −1.58e-3, −1.02e-3 and −0.49e-3 (A).
   - That is about ∝ δ, as expected for a higher-order (source² × probe) correction. Post hoc, G's ratio is 0.32, but it is registered as inconclusive.
-- **The long-wave (K only) prediction** and the direct fixed-N term are archived in the calibration and results files.
+- **The long-wave (K only) prediction** and the direct fixed-N term are archived in the calibration and results files. [Codex 92 review: substituting the long-wave prediction for the full kernel still gives worst force errors of 0.747%, 0.517% and 0.264% (G), so this benchmark has little power to distinguish the finite-wavevector kernel from its leading gradient term.]
 
 ## Separate recomputation
 
@@ -63,9 +63,29 @@ Shared dependencies: the saved Δ values, charges and kernels (not a second simu
 
 ## What this adds to 91
 
-91's registered test failed on a biased linear extrapolation of the charges. Post hoc, the actual-strength charges matched within 1%. 92 froze that reading in advance on new, weaker strengths and passed it, with tighter agreement at weaker sources. The induced stiffness from the counted DK vacuum (90) therefore predicts the static, N-mediated attraction between independently calibrated planar sources, with no fitted coefficient, under both cell-rate rules. The rule sets the size: A's interaction is 1.965× G's at d = 16, against the kernel's 1.966.
+91's registered test failed on a biased linear extrapolation of the charges. Post hoc, the actual-strength charges matched within 1%. 92 froze that reading in advance on new, weaker strengths and passed it, with tighter agreement at weaker sources. The induced stiffness from the counted DK vacuum (90, DK sea only, without the scalar part of 90's mixture) therefore predicts the static, N-mediated attraction between independently calibrated planar sources, with no fitted coefficient, under both cell-rate rules. The rule sets the size: A's interaction is 1.965× G's at d = 16, against the kernel's 1.966.
 
 **Next (Codex 91):** finite (localized) sources in 3D, to test the spatial law. Bound particles or knots as sources come after that.
+
+## Codex review
+
+[Review](../../review/EX-GC92_codex_review.md) (Codex, 2026-12-03). Verdict: accept the revised P4–P6 result and close the equal-defect planar benchmark.
+
+- **Independent reconstruction.** Codex built the 32-plane stiffness matrix from the stored mode curvatures and solved for the isolated-defect field. It reproduced the worst errors exactly (G 0.695/0.499/0.260% energy, 0.745/0.518/0.267% force; A 0.569/0.422/0.235%, 0.644/0.452/0.241%). It also confirmed that the calibration file was committed before the pair results and is unchanged since. This shares archived inputs; it is not a second simulation.
+- **Correction:** the effective force allowances run from 1.80% to 8.79%, not from 1.5% (marked above).
+- **Accounting check:** the failure stands as a precision caveat. Rescoring the forces through the extensive-total route uses at most 42% of any point's allowance, so the primary verdict is unchanged. The floor is specific to this implementation and geometry.
+- **Scope:**
+  - The largest rate change in any relaxed run was 3.6e-4, so this tests the weak-field response to externally imposed defects.
+  - The "force" is an energy difference for externally positioned defects, net of the fixed-N interaction. There is no acceleration measurement.
+  - Planar sources excite only axial modes, so neither a 3D potential nor an inverse-square law can be inferred. The full kernel and its long-wave term are barely distinguished here (see Readings).
+
+**Codex next experiment:** compact 3D sources, with the periodic geometry built into the forecast.
+- One mass and one frozen cell rule.
+- Calibrate each isolated source's 3D charge profile with the mean rate constrained, and predict the pair interaction by convolving the charges with the periodic Green function before any pair energy is evaluated. The planar axial kernel alone does not fix the 3D response. The periodic Poisson prediction with 90's stiffness is a separately declared long-distance comparator.
+- Freeze several separations and more than one direction, plus a second box size or an explicit image correction. Choose source width smaller than separation, with images quantifiably small, before claiming inverse-square.
+- Report the direct fixed-rate exchange and validate precision for the smaller 3D signals.
+
+Mobile excitations or bound knots, with independent charges and inertial response, come after that.
 
 ## Limits
 
