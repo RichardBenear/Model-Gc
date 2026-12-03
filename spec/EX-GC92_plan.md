@@ -1,6 +1,6 @@
 # EX-GC92 plan — a prospective, held-out test of the planar source–probe force in the Dirac–Kähler sea
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("write the plan and close 91"). **Not run; awaiting PI go-ahead.** **Revision 1 (2026-12-03, after the Codex plan review) is at the end and overrides the text above where they differ.** Follows the Codex 91 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 at the PI's request ("write the plan and close 91"). **PI go-ahead 2026-12-03 14:51 UTC ("go ahead", on Revision 1).** **Revision 1 (2026-12-03, after the Codex plan review) is at the end and overrides the text above where they differ.** Follows the Codex 91 review's next experiment. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 
