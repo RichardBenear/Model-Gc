@@ -78,3 +78,58 @@ Entry by entry, the coupling from a k-cell c to a (k+1)-cell c′ is **N_{c′}^
 ## Limits
 
 Free field, one loop, static N, LNO assumed. One cell-rate rule plus one reading. The DK flavour index couples to curvature, unlike ordinary Dirac flavours. No force is measured. G is in lattice units.
+
+---
+
+## Revision 1 (2026-12-03, after `review/EX-GC90_plan_codex_review.md`; before any run)
+
+Codex recommended proceeding after revising the physical endpoint and freezing the curved conventions. The operator, the cell rates and the masses are unchanged. This revision supersedes the parts of the original that it changes.
+
+**R1. What is assumed (narrows "derived").**
+- **Lapse ordering.** The symmetric sandwich √V D √V is an **assumption**, not forced by Hermiticity. (VD + DV)/2 is also Hermitian with the same uniform spectrum. Its multiplier on an incidence differs by ½(√V_c − √V_{c′})², which is quadratic in the rate variation, so it can change K. It is run as a reading (R5).
+- **Finite-cell Hodge rate.** Evaluating both volumes in the Hodge weight at one vertex-averaged rate is a finite-cell prescription.
+- **What the reading tests.** Geometric vs arithmetic tests these two averages only.
+- **Couplings.** The vertex-to-edge coupling N_vertex² follows from the weights and the lapse rule. It is not derived from 87's two-site hop.
+
+**R2. Which identity E2 tests.** Write D = d̃ + d̃ᵀ for the spatial Hodge operator and T = √V D √V for the massless Hamiltonian.
+- **Flat:** (d + dᵀ)² = Σ_i|e^{ip_i} − 1|² × identity (exact).
+- **Curved:** D² = d̃d̃ᵀ + d̃ᵀd̃ (the weighted Hodge Laplacian) preserves degree, and d̃² = 0.
+- **No claim** is made for T², which carries extra lapse dependence.
+
+**R3. Primary endpoint (replaces E9 and the frozen interpretation's first two bullets).**
+- **Primary mixture:** K_full = 3K_s + K_DK, the actual eight-component field. **Secondary, labelled "87 comparison":** K_half = 3K_s + K_DK/2. Halving uses the flat degeneracy and does not define a curved one-flavour theory (Banks–Dothan–Horn).
+- **Reported at each mass:** the sign of K_DK itself, both mixture intervals, and both total axial response curves 3Π_s(j) + Π_DK(j) and 3Π_s(j) + Π_DK(j)/2 for j = 1..16 at L = 32.
+- **G:** quoted only for a positive, resolved K_full, with its matter content named. If K_half is positive but K_full is not (possible when −6K_s < K_DK < −3K_s), that is **not** attraction for the tested field.
+- **Outcomes:**
+  - K_full interval > 0 at both masses: conditional attraction for this cell field. The next step is a weak source–probe force with this G fixed in advance.
+  - K_full < 0: the uniform reference is unstable in this static functional (no new state or force implied).
+  - Spans zero: unresolved.
+  - **Mixed masses** (one mass positive, the other not): mass-dependent, both are reported, no G.
+  - Full and half disagree, or the sign changes with the cell average or the lapse ordering: **that discrepancy is the result**. It names what must be fixed before a force can be predicted.
+
+**R4. Vacuum subtraction (made explicit).** One uniform sea-energy density per **vertex**, at the vertex rate: E_ren = E_sea − Σ_x ε_DK(N_x), with ε_DK the full eight-component uniform energy per unit cell. This is a **choice**: the vertex anchors the unit cell, and it matches 85–89. The same subtraction is used for the primary rule and for every reading. E7 measures the fitted intercept; a small intercept does not make this choice unique.
+
+**R5. Readings (same subtraction):**
+- **(a) Cell average:** arithmetic-mean cell rates.
+- **(b) Lapse ordering:** (VD + DV)/2 with geometric means.
+
+Each gets K_DK, K_full and K_half at m = 0.2 and 0.5 (L = 24, 32, j = 1–4).
+
+**R6. Continuum check E4 (specified).**
+- **Domain and profile:** periodic, physical length 8 in x. Fixed profile N = 1 + 0.2 cos(2πx/8). Transverse dependence e^{iqy} with q = 0.7 physical. Spacing h = 1/8, 1/16, 1/32.
+- **Test forms:** a smooth test form with nonzero components in **every** degree (0–3).
+- **De Rham map:** the cochain value on each oriented cell is the **exact integral** of the continuum form over that cell. Integration is analytic in y (the e^{iqy} factor) and by 8-point Gauss–Legendre in x. So d needs no powers of h (Stokes).
+- **Hodge weights:** these carry the h dependence, w_c = (h/N_c)^{3−2k}.
+- **Error measure:** lattice T(cochain of χ) vs the cochain of the continuum T applied to χ. Each cell's difference is divided by the cell's coordinate measure h^k, and the error is the max norm.
+- **Raising and lowering** (the d̃ and d̃ᵀ parts) are tested separately.
+- **Prediction:** order 2 ± 0.3 for each part. A first-order result would mean a centring or weighting error, not an accepted outcome.
+
+**R7. Massless control (diagnostic, separate from the massive decision).** On the L = 6 box with a nonuniform 3D profile, T at m = 0 must have nullity exactly **8** (Betti numbers 1, 3, 3, 1 of the 3-torus). Zero is counted as |λ| < 1e-10 · max|λ|, and the gap to the first nonzero |λ| is reported. In sea energies, eigenvalues within this threshold contribute zero. m = 0 stiffness stays a reading.
+
+**R8. Comparators and the interval rule.**
+- **E6 (exact route 2):** shared-vertex exponents are combined before forming the monomial derivatives. It is applied to the geometric rule (primary) and the geometric lapse-ordering reading only; the arithmetic reading is checked by E5.
+- **E5:** as before (block vs full 3D, axial j = 1, L = 6), **plus E5b**, a face-diagonal mode N = 1 + ε cos(2π(x + y)/6). That mode is checked by full 3D finite amplitude vs full 3D exact perturbation in the plane-wave basis, to 1e-7. Its Π_ren is reported against the axial Π at the nearest k̂² as an angular reading.
+- **Intervals:** both mixtures are widened by the same-mass maximum of the E5 and E6 errors, divided by k̂² of the lowest mode.
+- **If E8 exceeds 2%, or E7 exceeds 1e-4:** run L = 40, j = 1–4, and a fit-window check (j = 1–3 vs 2–4) before calling it an implementation failure. Report both.
+
+**Budget:** unchanged estimate plus the readings (about +0.2 core-h). Cap 2 core-h, in-run stop at 1.8.
