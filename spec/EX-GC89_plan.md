@@ -1,6 +1,6 @@
 # EX-GC89 plan — which Wilson weighting does the counting rule's own geometry pick?
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 03:15 UTC at the PI's request ("yes, write the plan"). **Not run; needs the PI's go-ahead.** Follows the Codex 88 review's first priority. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 03:15 UTC at the PI's request ("yes, write the plan"). **PI go-ahead 2026-12-03 03:15 UTC ("yes, run it"), after Revision 1.** Follows the Codex 88 review's first priority. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Question
 

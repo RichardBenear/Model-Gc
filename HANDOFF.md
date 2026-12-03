@@ -1,8 +1,15 @@
 # Handoff — current state
 
-## EX-GC89 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC89 completed (Claude, exploratory, cloud, closure pending)
 
-[Plan](spec/EX-GC89_plan.md). Codex 88 priority: which Wilson weighting does the counting geometry pick? The counted hop and mass are exactly the curved-space Dirac Hamiltonian for the half-density spinor in the 37B metric. The minimally coupled Wilson term with counting-fixed links annihilates χ ∝ N^{-3/2} (θ = 3/2), which is neither A (θ = 1) nor B (θ = 0). The expansion predicts K_f(3/2) ≈ −1.87 / −1.96 (m = 0.2 / 0.5), so K_tot < 0 and the attraction is lost under the minimal regulator. The run also scans θ, tests the Bochner and Lichnerowicz spin variants, and repairs the massless G3. Cap 2 core-h.
+[Plan](spec/EX-GC89_plan.md) (Rev 1) · [Note](results/EX-GC89/EX-GC89_note.md). 0.10 core-h.
+- The minimally coupled componentwise Wilson rule (θ = 3/2) reverses the sign as forecast: K_f = −1.85 (m = 0.2), so K_tot < 0 and uniform N is unstable.
+- Bochner (with spin transport) is also negative.
+- Lichnerowicz (Bochner + R/4, the square of the Dirac operator) is positive: K_f = +2.66, G = 0.029, every mode positive.
+- So the sign of the induced stiffness is set by the regulator's curvature coupling, which counting plus covariance leave open.
+- The θ family is exactly quadratic, with its zero crossing at θ₀ = 1.124.
+- All checks pass, including the repaired massless comparator.
+- Possible next step: a physical argument that the regulator is the square of the counted Dirac operator, which would select Lichnerowicz.
 
 ## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
 
