@@ -1,6 +1,16 @@
 # Handoff — current state
 
-## EX-GC92 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC93 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC93_plan.md). Codex 92's next experiment: compact (point) sources in a full 3D DK sea (rule G, m = 0.2).
+- **Boxes and sources:** L = 8 and 10, with equal point defects (δ = 0.1 and 0.05 at L = 8; 0.1 at L = 10).
+- **Calibration first:** the 3D response column of the empty sea gives the full 3D kernel, and each isolated source's 3D charge is measured. The forecast uses the periodic Green function, with no fit.
+- **Measurement:** exact minimisation over all L³ vertex values of N.
+- **Coverage:** axis, face and body diagonals, plus exchange, rotation and box-size checks.
+- **Not claimed:** inverse-square. Images are large in these boxes, so the 1/r comparison is a reading only.
+- **Cap:** 2 core-h.
+
+## EX-GC92 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC92_plan.md) (Rev 1) · [Note](results/EX-GC92/EX-GC92_note.md). 0.42 core-h (cap 2).
 - Prospective, held-out planar test: **all primary predictions pass**, both cell-rate rules, δ = 0.03/0.02/0.01.

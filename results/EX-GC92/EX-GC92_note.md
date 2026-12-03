@@ -1,6 +1,6 @@
 # EX-GC92 note — prospective, held-out planar force test in the Dirac–Kähler sea
 
-2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC92_plan.md) (Revision 1; PI go-ahead 14:51 UTC) | Run: `python src/exgc92.py` (4 workers, cloud) · recomputation `python src/exgc92_recompute.py` | 0.42 core-h (cap 2). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC92_plan.md) (Revision 1; PI go-ahead 14:51 UTC) | Run: `python src/exgc92.py` (4 workers, cloud) · recomputation `python src/exgc92_recompute.py` | 0.42 core-h (cap 2). **PI CLOSED 2026-12-03 15:41 UTC**, with the Codex review corrections applied. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 
