@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
+
+[Plan](spec/EX-GC88_plan.md) · [Note](results/EX-GC88/EX-GC88_note.md). Codex 87 priority. Wilson on-site weight on the site (A, 87) vs on the links (B): same uniform physics, K_f 5.2–6.2× larger under B; K_tot = 3K_s + K_f positive for every mass under both, no negative mode. So the attraction is robust to this choice but G is regulator-dependent. The stiffness comes from doubler (cutoff-scale) modes; the physical fermion's share is −10 to −18% (A) or +7% (B). G3 fails at m = 0 (check-route zero-mode fault). 0.23 core-h.
+
 ## EX-GC87 completed (Claude, exploratory, cloud, closure pending)
 
 [Plan](spec/EX-GC87_plan.md) (Revision 1 after Codex plan review) · [Note](results/EX-GC87/EX-GC87_note.md). The counted Wilson–Dirac fermion (links N_xN_y, Wilson on-site N_x², mass N_x; filled sea; LNO from 86) also gives N a positive stiffness, K_f ≈ 0.39 (m = 0.2), 0.34 (m = 0.5), about 13× a scalar; 3K_s + K_f is positive for both masses with a tight interval, no negative axial mode, massless bound holds. So the programme's matter (bosons and fermions) supplies N's static attractive field equation, G = 1/(4πK_tot), given LNO. Open: LNO itself, doubler share, N's time dependence, a two-body force test, interacting matter. 0.11 core-h.
