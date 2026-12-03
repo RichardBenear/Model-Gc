@@ -1,6 +1,6 @@
 # EX-GC91 note — two static sources in the Dirac–Kähler sea
 
-2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC91_plan.md) (PI go-ahead 14:03 UTC) | Run: `python src/exgc91.py` (4 workers, cloud), post hoc reading `python src/exgc91_posthoc.py` | 0.63 core-h (cap 2). Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC91_plan.md) (PI go-ahead 14:03 UTC) | Run: `python src/exgc91.py` (4 workers, cloud), post hoc reading `python src/exgc91_posthoc.py` | 0.63 core-h (cap 2). **PI CLOSED 2026-12-03 14:33 UTC**, with the Codex review corrections applied. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 
