@@ -1,0 +1,20 @@
+{
+ "frozen_utc": "2026-12-03 23:59 UTC",
+ "formula": "F_l/F_u = Q_p(c) Q_a(d) / [Q_p(d) Q_a(c)]",
+ "forecasts": {
+  "0.2": {
+   "j": 25,
+   "d": 10.0,
+   "ratio_pred": 0.9812242180757069,
+   "Qp_over_Qa_lower_c": 0.9479995245314954,
+   "Qp_over_Qa_upper_d": 0.9661395500313181
+  },
+  "0.15": {
+   "j": 33,
+   "d": 9.9,
+   "ratio_pred": 0.989907734908683,
+   "Qp_over_Qa_lower_c": 0.9723497130176623,
+   "Qp_over_Qa_upper_d": 0.9822629713135432
+  }
+ }
+}
