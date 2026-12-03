@@ -1,6 +1,6 @@
 # EX-GC90 plan — a fermion whose square is the lattice Laplacian: the counted Dirac–Kähler field
 
-2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 13:30 UTC at the PI's request ("close 87-89 and write the plan"). **Not run; needs the PI's go-ahead.** Follows the Codex 89 review's recommended next step. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | Planned 2026-12-03 13:30 UTC at the PI's request ("close 87-89 and write the plan"). **PI go-ahead 2026-12-03 13:38 UTC ("run it"), after Revision 1.** Follows the Codex 89 review's recommended next step. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
