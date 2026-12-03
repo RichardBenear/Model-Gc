@@ -1,14 +1,11 @@
 # Handoff — current state
 
-## EX-GC95 planned, Revision 1 after Codex pre-run review (Claude, exploratory) — awaiting PI go-ahead and cap decision
+## EX-GC95 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC95_plan.md). This is the roadmap's two-knot step, which Codex recommended after GC94.
-- **Setup:** two rest B = 1 Skyrme knots (75's, h = 0.2). The DK vacuum sits on the knot lattice (a = h) as a linear-response free-space Green function, with no images.
-- **Free parameter:** one declared unit conversion fixes κ = 4π·0.01. G in knot units cannot be predicted without it.
-- **Calibration:** the isolated knot's charge q = ∂E/∂N = 2Ne₄ (actual strength, own field), which is checked by finite differences.
-- **Measurement:** the t = 0 force with 78's fields-on/off identical-matter control. Axis d = 6–20 plus the face diagonal, at κ and κ/2.
-- **Scored:** forecast within 2%, attraction, 1/d² law at Q_κ² strength.
-- **Budget:** about 1.4–2 core-h expected; cap 3 requested.
+[Plan](spec/EX-GC95_plan.md) · [Note](results/EX-GC95/EX-GC95_note.md). About 0.9 core-h of the 3 core-h cap.
+- **Attraction, 1/d² and direction independence hold:** 12/12 scored pairs are attractive; the exponent is −2.007 over d = 6–20; axis and face diagonal agree to ≤ 3.4e-4.
+- **Strength misses by a constant 4.4%** (P3, P5a, P6 fail). The forecast used the active charge Q = ∂E/∂N (ρ + 3p); the knot's passive response is 0.9575 Q at h = 0.2 (0.9775 at 0.15, gap about h²). Dividing that out gives 0.996–0.999 post hoc.
+- **Next options:** a prospective passive-aware forecast; a variational lattice integrator so active = passive by construction; the equivalence-principle step.
 
 ## EX-GC94 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03; Stage B not triggered
 
