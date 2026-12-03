@@ -1,5 +1,13 @@
 # Handoff — current state
 
+## EX-GC96 planned (Claude, exploratory) — awaiting PI go-ahead
+
+[Plan](spec/EX-GC96_plan.md). This is the roadmap's equivalence-principle step, prompted by GC95's active/passive gap.
+- **Bodies:** relaxed, squeezed and stretched B = 1 knots (equal energy for the last two) at h = 0.2, 0.15, 0.12 and 0.1.
+- **Measured at t = 0:** active charge, passive charge (imposed gradient) and inertial mass (boost).
+- **Scored:** the gap vanishes as h²; stress is felt as it is sourced; Laue inertia; a prospective third-law forecast for a squeezed + stretched pair in the DK field.
+- **Budget:** about 1 core-h, cap 2.
+
 ## EX-GC95 completed (Claude, exploratory, cloud) — Codex review applied; closure pending
 
 [Plan](spec/EX-GC95_plan.md) · [Note](results/EX-GC95/EX-GC95_note.md). About 0.9 core-h of the 3 core-h cap.
