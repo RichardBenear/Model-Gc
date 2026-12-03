@@ -1,10 +1,10 @@
 # Handoff — current state
 
-## EX-GC86 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC86 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-03)
 
 [Plan](spec/EX-GC86_plan.md) · [Note](results/EX-GC86/EX-GC86_note.md). Codex 85 next steps 1–2. One stated vacuum rule, local normal ordering (a site's zero-point energy counted against the uniform vacuum at its own firing rate), makes the counted scalar vacuum a Newtonian firing-rate field: no long-wavelength remnant (P1), positive energy, excitations still source N with q = E(1 + v²) = T⁰⁰ + Tⁱⁱ, and a Gaussian source gives 1 − N = Q/(4πK r) within 1–2% at r = 6–10 (unsubtracted field 10⁴ smaller). LNO is chosen, not derived. Open: time-dependent N, fermions, interacting matter. 5 CPU-s.
 
-## EX-GC85 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC85 completed (Claude, exploratory, cloud, PI CLOSED 2026-12-03)
 
 [Plan](spec/EX-GC85_plan.md) · [Note](results/EX-GC85/EX-GC85_note.md). Paper step: 37B counting plus the equivalence principle gives the knot's N weights and q = ∂H/∂N = T⁰⁰ + Tⁱⁱ (Euler), so only N's own field equation was hand-supplied. Run: the zero-point energy of a counted lattice scalar in N = 1 + ε cos kx gives a positive (attractive) gradient stiffness K = 0.0286 (massless), stable with box size, so G_ind = 1/(4πK) ≈ 2.8 per species in lattice units (Sakharov). But it also gives a tadpole and a mass term (both 2e, the vacuum's E ∝ N²), which screen N within 0.11 spacings unless a local V(N) is tuned: the vacuum-energy problem in the lapse sector. Open: N's wave speed (time-dependent N), fermions (opposite sign), the counterterm. 11 CPU-s.
 
