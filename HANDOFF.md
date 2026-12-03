@@ -1,6 +1,14 @@
 # Handoff — current state
 
-## EX-GC89 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC90 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC90_plan.md). Codex 89 next step: a fermion whose first-order operator squares exactly to a doubler-free lattice Laplacian, the lattice Dirac–Kähler field on all cells.
+- **Curved form:** fixed by counting (Hodge weights N_c^{2k−3}, half-density, symmetric lapse), plus one rule: cell rate = geometric mean of the vertex N (37B's N_xN_y for links). The arithmetic mean is run as a reading.
+- **What it measures:** K_DK and the sign of 3K_s + K_DK/2. No sign is forecast.
+- **Caveat:** in curved space the DK flavour index feels curvature.
+- **Cap:** 2 core-h.
+
+## EX-GC89 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC89_plan.md) (Rev 1) · [Note](results/EX-GC89/EX-GC89_note.md). 0.10 core-h.
 - The minimally coupled componentwise Wilson rule (θ = 3/2) reverses the sign as forecast: K_f = −1.85 (m = 0.2), so K_tot < 0 and uniform N is unstable.
@@ -11,11 +19,11 @@
 - All checks pass, including the repaired massless comparator.
 - ~~Possible next step: a physical argument that the regulator is the square of the counted Dirac operator, which would select Lichnerowicz.~~ [Correction, Codex 89 review: on the lattice the squared hop (Σsin²p) is not the Wilson term (2Σ(1−cos p)); they differ at the doublers.] Codex next: specify which discrete operator is squared (inner product, links, spin frames), check that it lifts the doublers, derive its curved-space terms without consulting K, and compare with C_S/C_L. Codex accepted H7/H8.
 
-## EX-GC88 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC88 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC88_plan.md) · [Note](results/EX-GC88/EX-GC88_note.md). Codex 87 priority. Wilson on-site weight on the site (A, 87) vs on the links (B): same uniform physics, K_f 5.2–6.2× larger under B; K_tot = 3K_s + K_f positive for every mass under both, no negative mode. So the attraction is robust to this choice but G is regulator-dependent. ~~The stiffness comes from doubler (cutoff-scale) modes; the physical fermion's share is −10 to −18% (A) or +7% (B). G3 fails at m = 0 (check-route zero-mode fault).~~ [Correction, Codex 88 review: the bins don't isolate doublers; G3 at m = 0 remains a failure.] Codex accepted the massive results (independent recomputation to 4e-8). Implied G: 0.169 (A) vs 0.035 (B) at m = 0.2. H_B − H_A = (r/2)βN ΔN, which is invisible at uniform N. Codex next: a physical criterion for the placement (B's Wilson term annihilates a constant spinor, A's annihilates one ∝ 1/N), then a force test keeping both predictions, plus repairing massless G3. 0.23 core-h.
 
-## EX-GC87 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC87 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC87_plan.md) (Revision 1 after Codex plan review) · [Note](results/EX-GC87/EX-GC87_note.md). The counted Wilson–Dirac fermion (links N_xN_y, Wilson on-site N_x², mass N_x; filled sea; LNO from 86) also gives N a positive stiffness, K_f ≈ 0.39 (m = 0.2), 0.34 (m = 0.5), about 13× a scalar; 3K_s + K_f is positive for both masses with a tight interval, no negative axial mode, massless bound holds. So the programme's matter (bosons and fermions) supplies N's static attractive field equation, G = 1/(4πK_tot), given LNO. Open: LNO itself, doubler share, N's time dependence, a two-body force test, interacting matter. 0.11 core-h.
 
