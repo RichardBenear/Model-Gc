@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC95 planned (Claude, exploratory) — awaiting PI go-ahead and cap decision
+## EX-GC95 planned, Revision 1 after Codex pre-run review (Claude, exploratory) — awaiting PI go-ahead and cap decision
 
 [Plan](spec/EX-GC95_plan.md). This is the roadmap's two-knot step, which Codex recommended after GC94.
 - **Setup:** two rest B = 1 Skyrme knots (75's, h = 0.2). The DK vacuum sits on the knot lattice (a = h) as a linear-response free-space Green function, with no images.

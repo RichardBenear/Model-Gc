@@ -1,6 +1,6 @@
 # EX-GC95 plan — two bound Skyrme knots attracting through the Dirac–Kähler vacuum
 
-2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("write the Skyrme knot plan for the next study", 20:42 UTC), following Codex's GC94 review ("move directly to knots"). **Not run; needs the PI's go-ahead and a cap decision (3 core-h requested).** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("write the Skyrme knot plan for the next study", 20:42 UTC), following Codex's GC94 review ("move directly to knots"). **Not run; needs the PI's go-ahead and a cap decision (3 core-h requested).** **Revision 1 (2026-12-03, after the Codex plan review) is at the end and overrides the text above where they differ.** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Question
 
@@ -156,3 +156,68 @@ That is about 1–4 min per configuration solo. There are 16 pair configurations
 - Unrelaxed product-ansatz pairs at t = 0, as in 78.
 - The force is the t = 0 change of half-box momentum.
 - G is set by the declared ε, not predicted.
+
+## Revision 1 (2026-12-03, after the [Codex plan review](../review/EX-GC95_plan_codex_review.md); before any run)
+
+Everything below overrides the text above where they differ. No pair, forecast or floor value had been computed when this was written.
+
+### R1. Sign convention (fixes an error in S1c)
+
+- **Lower-knot convention.** u is the unit vector from the lower knot to the upper knot, and d = (x_upper − x_lower)·u. Every force in this study is the force on the **lower** knot projected on u. **Positive = toward the companion = attraction.**
+- **Forecast.** Then F_lower·u = +dE/dd. S1c becomes F_pred(d) = **+**[E_pred(d + s) − E_pred(d − s)]/(2s): the upper knot is moved by ±s along u (s = h on the axis, s = √2 h on the face diagonal). The monopole comparator uses the identical stencil on E_mono(d) = −(Q_κ²/ε) G(d·u), which is two point charges at the knot centres with the same G. It does not use the analytic 1/d².
+- **Unit check (in S1).** For a synthetic E = −C/d on both rays with the physical step lengths, the stencil must return +C/d² to ≤ 1e-6 relative at every scored d.
+- **Records.** The records keep signed F_on, F_off and F_grav = F_on − F_off. The total initial force may still point outward (Skyrme push). Only F_grav is scored.
+
+### R2. Free-space Green function, specified and validated on every scored stencil
+
+- **Vacuum model (exact definition).** The DK kernel is the real-space response column a(x) of GC94's L = 32 sea, from `ifft(â_32)`, truncated to |x_i| ≤ 15, with a(0) adjusted so that Σ_x a(x) = 0 exactly (so â_tr(0) = 0, as for the untruncated kernel, where the sum is 1e-9). Its Fourier transform â_tr(k) is analytic for any k. Its small-k slope K_tr = −(1/6) Σ_x |x|² a(x) is computed exactly from the column, and that same K_tr is used everywhere (Poisson part, remainder, ε). So no mismatched-stiffness 1/λ term can arise.
+- **Split.** G = G_P/K_tr + δG.
+  - G_P is the infinite-lattice Poisson Green function, (−Δ_lat)⁻¹.
+  - δG = FT⁻¹[1/â_tr − 1/(K_tr λ)]. This remainder is bounded at k = 0, with its k = 0 value defined by continuity. It is evaluated on an L = 512 periodic grid, so its wrap error is reported, not assumed.
+- **G_P, primary.** The exact lattice Green function from the Bessel integral G_P(x) = ∫₀^∞ e^{−6t} I_{x₁}(2t) I_{x₂}(2t) I_{x₃}(2t) dt, for every offset class the convolutions need (up to the largest pair box, |x_i| ≤ n − 1 = 170, about 1.1 × 10⁵ cubic classes). Computed with exponentially scaled Bessel functions and adaptive quadrature to 1e-12 absolute.
+- **G_P, independent check.** Periodic mean-zero Poisson grids at L = 256, 384 and 512 with the leading image correction (G_L = G_∞ − c/L + |x|²/(6L³)) extrapolated in L.
+- **Validation on what is scored.** For every scored stencil (each d ± s, both rays, both strengths), the forecast **energy differences** from (Bessel G_P + δG) and from the extrapolated periodic sequence must agree to ≤ 1e-4 relative in F_pred.
+- **Sensitivity (reported, frozen before pairs).** For each forecast force, the change when:
+  - (i) the L = 24 column replaces the L = 32 column (its own K_tr, consistently);
+  - (ii) the truncation radius goes from 15 to 11;
+  - (iii) δG is set to 0 (Poisson-only).
+
+  These are readings, not bounds. Each is also given as a fraction of the P3 tolerance at that point.
+- **Frozen numbers.** K_tr, ε = h/(K_tr κ₀), the 90 comparison value 4.85851, and every S1 tolerance written as a relative number. All are in the calibration record before any pair job.
+
+### R3. Prospective order, floor and error budget
+
+- **Order.** Stage 1 (all forecasts, windows, pointwise tolerances, scoring code) is committed and pushed first. Then the measurement-stage controls run, and only then the scored pairs.
+- **Floor (unscored, manufactured).** One knot at the centre of a d = 10 axis box, with an imposed smooth field δN = 0.003 cos(2π y/L_box) + 0.002 sin(2π(x + 2z)/L_box). It goes through the full on/off machinery three times (normal order, reversed summation, the box translated by one site with the field shifted along). Then ε_F = 3 × the largest spread (1e-13 if 0). This configuration is never scored.
+- **Per-point uncertainty.** u(d) = 3ε_F + |F_grav(δt = 0.01) − F_grav(δt = 0.005)| + |F_grav(res 1e-10) − F_grav(res 1e-12)| + |B(cut)|. Here B(cut) is the single-knot baseline at that orientation's closest cut (below).
+  - A point is **unresolved** if |F_grav| ≤ u.
+  - A baseline failure (|B| > 0.5% of the weakest pair signal on that ray) limits **sign** claims at points where |F_grav| ≤ 10|B|, not only amplitude claims.
+- **Half-box estimator.** The cut plane is y = 0 (axis) or x + y = 0 (face diagonal). Sites on the plane get weight ½ on both rays and in every control. Momentum is projected on u.
+- **Single-knot baselines** (fields on minus off, one knot alone at the lower position, its companion absent), at the **closest cut of each orientation**: axis d = 6 and face d = 8.49. The old axis d = 10 control is kept as well. Each is reported relative to the weakest pair signal on that ray.
+- **Overlap record.** For every pair, the flat-lapse charge map of the product state minus the sum of the two translated isolated maps: its integral and its maximum, reported with the pair. This flags any short-range amplitude miss caused by the unrelaxed product ansatz.
+- **Field solve.** At fixed rest matter, q(N) = q₀N site by site. With n = N − 1, the quadratic-vacuum equation is **linear**: (εA + diag q₀) n = −q₀.
+  - It is solved by fixed-point/CG to a residual (max-norm, in units of max q₀) ≤ 1e-12. The 1e-10 solution is kept for the u(d) term.
+  - Independent check: a direct dense solve of the same linear system on a small 21³ grid with the same operator, agreeing to ≤ 1e-10.
+  - This describes the declared quadratic DK vacuum. It is not a new nonlinear sea minimisation.
+
+### R4. Scoring, revised
+
+- **P3 tolerance** is now pointwise: |F_grav − F_pred| ≤ 2%·|F_pred| + u(d). The common absolute term (a = 0.3% of the maximum) is dropped, because it allowed up to about 3% extra relative error at d = 20. The pointwise effective tolerances are published in the calibration record before pairs.
+- **P5, distance law, split in two, with a minimum window.**
+  - **Window requirement.** At κ₀ at least 3 axis distances in the S1d window spanning ≥ a factor of 2 in d, plus at least 2 face-diagonal distances bracketed by axis distances. If this is not met (for example because points are unresolved or excluded), P5 is **unresolved**.
+  - **P5a normalization:** the mean over the window of R(d) = F_grav/F_mono (same stencil) is within ±2% of 1.
+  - **P5b shape:** a least-squares fit of log F_grav vs log d over the axis window gives an exponent of −2.00 ± 0.04. Axis and face diagonal at matched d (linear interpolation of d²F_grav in d) agree within 2%.
+  - So a flat R at 0.90 would pass P5b and fail P5a.
+- **Half strength (κ₀/2)** tests the strength trend (P6) only; there is no angular comparison at κ₀/2.
+- Control gating otherwise as before.
+
+### R5. What a pass would and would not mean (replaces the matching paragraph above)
+
+- **The field law is not tested.** Full-DK and Poisson-only forecasts are expected to differ by ≤ 1e-4 (R2 iii) while the test allows percent-level errors, so a pass **cannot distinguish the DK field law from plain Poisson** at these separations.
+- **What a pass does establish** is something the imposed-source runs could not: the independently measured charge of **one bound knot** predicts the **initial field-induced pull** on another extended knot, including its sign and amplitude at the declared coupling, with nothing fitted to pair data.
+- **What it leaves open.** The gravitational charge here is a supplied derivative of the Skyrme energy (q = ∂E_s/∂N); its relation to the knot's **inertia** remains open (the roadmap's equivalence-principle step).
+- **Before reading a sign failure as physics,** check the sign convention (R1 unit check), the cut baselines and the pair charge map. Then report the outcome for the tested orientation and state only.
+
+### R6. Budget
+
+The Bessel table (about 10⁵–10⁶ offset classes) and the L = 512 checks add about 0.1–0.2 core-h. There are 4 more single-knot baselines and the floor configuration. The estimate becomes about 1.6–2.3 core-h under parallel load. **Cap 3 core-h requested** (unchanged), with an in-run stop at 2.7. No Gaussian pair run is a prerequisite (Codex).
