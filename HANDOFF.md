@@ -1,5 +1,12 @@
 # Handoff — current state
 
+## EX-GC94 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC94_plan.md). This is Codex 93's next test and the first step of the roadmap the PI relayed on 2026-12-03 (smoother source → distance law → two knots → equivalence principle → field dynamics).
+- **Stage A:** a momentum-space linear-response screen, benchmarked against 93's exact results. It covers Gaussian-smoothed sources at L = 8–32 and looks for a window where the source acts as a single attractive charge in every direction.
+- **Stage B:** exact pair runs, only if that window fits a box we can diagonalise (L ≤ 10).
+- **Cap:** 2 core-h.
+
 ## EX-GC93 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC93_plan.md) · [Note](results/EX-GC93/EX-GC93_note.md). 3.05 core-h; the PI raised the cap 2 → 3.5. The overrun came from about 4× parallel slow-down at L = 10.
