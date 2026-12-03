@@ -1,5 +1,15 @@
 # Handoff — current state
 
+## EX-GC95 planned (Claude, exploratory) — awaiting PI go-ahead and cap decision
+
+[Plan](spec/EX-GC95_plan.md). This is the roadmap's two-knot step, which Codex recommended after GC94.
+- **Setup:** two rest B = 1 Skyrme knots (75's, h = 0.2). The DK vacuum sits on the knot lattice (a = h) as a linear-response free-space Green function, with no images.
+- **Free parameter:** one declared unit conversion fixes κ = 4π·0.01. G in knot units cannot be predicted without it.
+- **Calibration:** the isolated knot's charge q = ∂E/∂N = 2Ne₄ (actual strength, own field), which is checked by finite differences.
+- **Measurement:** the t = 0 force with 78's fields-on/off identical-matter control. Axis d = 6–20 plus the face diagonal, at κ and κ/2.
+- **Scored:** forecast within 2%, attraction, 1/d² law at Q_κ² strength.
+- **Budget:** about 1.4–2 core-h expected; cap 3 requested.
+
 ## EX-GC94 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03; Stage B not triggered
 
 [Plan](spec/EX-GC94_plan.md) · [Note](results/EX-GC94/EX-GC94_note.md). About 0.5 core-h of the 2 core-h cap.
