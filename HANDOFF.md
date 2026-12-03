@@ -7,7 +7,8 @@
 - **The force is attractive at every separation** (d = 4–15) under both cell-rate rules.
 - **Cause of the misses:** source charges are strongly nonlinear in δm, so the registered linear extrapolation was never reached (S4 30%).
 - **Post hoc (not a re-score):** with each strength's actual charges, the 90 kernel predicts the N-mediated interaction within 1% at δm = 0.05 for both rules, and the residual shrinks ∝ δm. The arithmetic rule gives about 2x the interaction, as its kernel says.
-- **Possible next step:** a registered rerun that predicts from the measured charges at each strength, with a criterion on the δm → 0 limit; or point sources in 3D for the 1/r shape.
+- **Codex review applied:** failure confirmed; exact weak-limit charge −5.55906 per δm (the registered fit's −2.484 was ~55% too small); post hoc agreement reproduced independently from the saved data.
+- **Codex next:** a prospective, held-out planar force test (charges calibrated at the actual strengths before pair energies; weak-limit mixed derivative must recover −5.55906), before moving to 3D sources.
 
 ## EX-GC90 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
