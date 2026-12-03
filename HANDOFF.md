@@ -1,6 +1,15 @@
 # Handoff — current state
 
-## EX-GC90 completed (Claude, exploratory, cloud, closure pending)
+## EX-GC91 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+
+[Plan](spec/EX-GC91_plan.md). Codex 90's next experiment, in a planar geometry (the block method stays exact):
+- **Setup:** static mass-defect sheets as source and probe in the DK sea.
+- **Prediction:** charges measured from each defect's own energy (Hellmann–Feynman), combined with 90's archived kernel, with no fit.
+- **Measurement:** exact minimisation over N with both defects present, minus the direct fixed-N interaction.
+- **Pass criteria:** agreement within 2% at d = 4–16, an attractive sign, and the force within 3%. The arithmetic rule is a discriminator.
+- **Cap:** 2 core-h.
+
+## EX-GC90 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
 [Plan](spec/EX-GC90_plan.md) (Rev 1) · [Note](results/EX-GC90/EX-GC90_note.md). 0.10 core-h.
 - The counted lattice Dirac–Kähler field (no separate regulator) gives K_DK = +4.86, and K_full = 3K_s + K_DK ≈ 4.94 is positive and resolved at m = 0.2 and 0.5. Every total axial mode is positive, and G_full = 0.0161.

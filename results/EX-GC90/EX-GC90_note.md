@@ -1,6 +1,6 @@
 # EX-GC90 — the counted Dirac–Kähler field: a fermion whose square is the lattice Laplacian (results)
 
-2026-12-03 | EXPLORATORY | Claude | Plan `spec/EX-GC90_plan.md` with Revision 1 (Codex plan review). PI go-ahead 2026-12-03 13:38 UTC ("run it"). Cloud container (Linux, Python 3.13, numpy 2.5.3, scipy 1.18.1; 4 workers). **0.10 core-h** (355 CPU-s, 111 s wall), against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | PI CLOSED 2026-12-03 (Richard: "close 90", 13:56 UTC) | Claude | Plan `spec/EX-GC90_plan.md` with Revision 1 (Codex plan review). PI go-ahead 2026-12-03 13:38 UTC ("run it"). Cloud container (Linux, Python 3.13, numpy 2.5.3, scipy 1.18.1; 4 workers). **0.10 core-h** (355 CPU-s, 111 s wall), against a 2 core-h cap. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Conclusion first
 
