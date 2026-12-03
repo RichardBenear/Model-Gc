@@ -1,6 +1,6 @@
 # EX-GC94 Stage A — smoothed mass sources: linear-response monopole screen
 
-2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC94_plan.md) (with pre-screen implementation notes, commit 218b3cf). PI go-ahead for Stage A only. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-03 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC94_plan.md) (with pre-screen implementation notes, commit 218b3cf). PI go-ahead for Stage A only. **PI CLOSED 2026-12-03 20:40 UTC** (Richard: "close GC94"), with the Codex review corrections applied; Stage B not run. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Result in brief
 

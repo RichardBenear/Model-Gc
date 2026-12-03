@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC94 Stage A completed (Claude, exploratory, cloud) — closure pending; Stage B not triggered
+## EX-GC94 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03; Stage B not triggered
 
 [Plan](spec/EX-GC94_plan.md) · [Note](results/EX-GC94/EX-GC94_note.md). About 0.5 core-h of the 2 core-h cap.
 - **Engine validated:** the momentum-space linear response matches 93's exact kernel and charges to 1e-12 to 6e-8 (B1–B4 pass).
