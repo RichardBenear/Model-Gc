@@ -1,6 +1,6 @@
 # EX-GC95 plan — two bound Skyrme knots attracting through the Dirac–Kähler vacuum
 
-2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("write the Skyrme knot plan for the next study", 20:42 UTC), following Codex's GC94 review ("move directly to knots"). **Not run; needs the PI's go-ahead and a cap decision (3 core-h requested).** **Revision 1 (2026-12-03, after the Codex plan review) is at the end and overrides the text above where they differ.** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-03 | EXPLORATORY | Claude | Planned at the PI's request ("write the Skyrme knot plan for the next study", 20:42 UTC), following Codex's GC94 review ("move directly to knots"). **PI go-ahead 2026-12-03 21:00 UTC ("go ahead", on Revision 1, with the requested 3 core-h cap).** **Revision 1 (2026-12-03, after the Codex plan review) is at the end and overrides the text above where they differ.** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Question
 
