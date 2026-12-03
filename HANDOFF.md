@@ -7,7 +7,8 @@
 - **No window** in any (σ, L ≤ 32), so Stage B does not run. S1, S2 right; S3's window at L = 24–32 wrong.
 - **Smoothing fixes the sign:** for σ ≥ 0.75 the forecast is attractive at every step, all three rays, every box. Net charge Q is unchanged by σ; the staggered part vanishes.
 - **Why no window:** the profile force matches the monopole within 2% only beyond r ≈ 7.5–10.5, while images stay within 5% only to r ≈ 6.5–7 at L = 32. A window needs L ≈ 48–64. The frozen reading ("source needs rethinking") conflicts with this diagnosis; flagged for the PI.
-- **Options:** infinite-kernel version of the screen (cheap), a large-box exact solver, or move to the knot step.
+- **Codex review applied (accepted).** An ideal Poisson point charge fails the same window scoring at L = 32/48 and passes at L = 64/80, so the miss is not images or source alone; a knot's charge must be measured, not assumed.
+- **Codex next (after PI discussion): go directly to two bound Skyrme knots.** Calibrate one relaxed knot's lapse-charge profile, combine with the DK response to forecast the pair, choose box/separations (L ≈ 64 class) where profile ≈ monopole and images are small, freeze, then test with the GC78 field-on/off subtraction, no fitting.
 
 ## EX-GC93 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
