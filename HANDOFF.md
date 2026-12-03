@@ -1,12 +1,13 @@
 # Handoff — current state
 
-## EX-GC90 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC90 completed (Claude, exploratory, cloud, closure pending)
 
-[Plan](spec/EX-GC90_plan.md). Codex 89 next step: a fermion whose first-order operator squares exactly to a doubler-free lattice Laplacian, the lattice Dirac–Kähler field on all cells.
-- **Curved form:** fixed by counting (Hodge weights N_c^{2k−3}, half-density, symmetric lapse), plus one rule: cell rate = geometric mean of the vertex N (37B's N_xN_y for links). The arithmetic mean is run as a reading.
-- **What it measures:** K_DK and the sign of 3K_s + K_DK/2. No sign is forecast.
-- **Caveat:** in curved space the DK flavour index feels curvature.
-- **Cap:** 2 core-h.
+[Plan](spec/EX-GC90_plan.md) (Rev 1) · [Note](results/EX-GC90/EX-GC90_note.md). 0.10 core-h.
+- The counted lattice Dirac–Kähler field (no separate regulator) gives K_DK = +4.86, and K_full = 3K_s + K_DK ≈ 4.94 is positive and resolved at m = 0.2 and 0.5. Every total axial mode is positive, and G_full = 0.0161.
+- Readings: the arithmetic cell rate halves K (2.47) and the other lapse ordering lowers it 4%. Both stay positive.
+- So the sign is robust, and the cell-rate rule sets G to within a factor of about 2.
+- All checks pass.
+- Frozen next step: a weak source–probe force with G fixed in advance (geometric rule), keeping the arithmetic G as the alternative prediction.
 
 ## EX-GC89 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
