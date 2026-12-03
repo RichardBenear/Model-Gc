@@ -4,8 +4,8 @@
 
 ## Conclusion first
 
-- **The forecast held: the minimally coupled componentwise regulator C reverses the sign.** K_f(C) = −1.854 (m = 0.2) and −1.934 (m = 0.5), against the frozen −1.870 and −1.962 ± 0.15. K_tot = 3K_s + K_f is negative over its whole interval (H8 pass). The uniform firing rate is then **unstable** to long-wave static variations; this is not a repulsive force. Short-wave modes are strongly negative too (smallest axial Π_ren −7.7).
-- **The two covariant spinor versions disagree in sign.** Bochner (C_S, spin transport added): K_f = −1.818 (m = 0.2), negative, unstable. Lichnerowicz (C_L, the square of the spatial Dirac operator, which is the Bochner form plus R/4): K_f = **+2.661**. It is positive, with every axial mode positive (smallest 0.10), giving a conditional **G = 0.0290** in lattice units (m = 0.2).
+- **The forecast held: the minimally coupled componentwise regulator C reverses the sign.** K_f(C) = −1.854 (m = 0.2) and −1.934 (m = 0.5), against the frozen −1.870 and −1.962 ± 0.15. K_tot = 3K_s + K_f is negative over its whole interval (H8 pass). The uniform firing rate is then **unstable** to long-wave static variations; this is not a repulsive force. ~~Short-wave modes are strongly negative too (smallest axial Π_ren −7.7).~~ [Correction, Codex 89 review: −7.7 is the fermion-only minimum over the scanned axial modes, not a total response. What negative K_tot establishes is that a weak, long enough static variation lowers the energy of uniform N; the resulting state, its time evolution and any force are unknown.]
+- **The two covariant spinor versions disagree in sign.** Bochner (C_S, spin transport added): K_f = −1.818 (m = 0.2), negative, unstable. Lichnerowicz (C_L, the square of the spatial Dirac operator, which is the Bochner form plus R/4): K_f = **+2.661**. It is positive, with every axial mode positive (smallest 0.10), giving a conditional **G = 0.0290** in lattice units (m = 0.2). [Correction, Codex 89 review: only the axial modes at L = 32 were scanned, and 0.10 is the fermion-only minimum. Full 3D stability and a two-body force are untested.]
 - **By the frozen interpretation (second case):** the sign of the induced stiffness depends on how the Wilson regulator couples to curvature. Models with identical uniform fermion physics give opposite static stiffness under different geometric extensions of the regulator. Counting plus covariance does not select one. This answers Codex's 88 question: neither 88 placement is the "locally constant spinor" rule, and the minimal one is unstable.
 - **The family is exactly quadratic in θ.** Fitting through θ = 0, 1, 2 predicts the held-out θ = 0.5 and 1.5 to ≤ 1e-8. K_tot crosses zero at **θ₀ = 1.1238 (m = 0.2), 1.1120 (m = 0.5), 1.1334 (m = 0)**; the bracket over estimators and boxes is ±0.0002. 87's rule A (θ = 1) sits 0.11 inside the stable side.
 - **For the mechanism.** 85–88's "attraction is robust" holds only for regulators with a particular curvature coupling. The induced-gravity route now needs a rule fixing how the substrate's regulator couples to curvature. That is the lattice version of Sakharov's ξR problem, and here it decides the sign, not just the size, of G.
@@ -32,7 +32,7 @@ Also checked: grouping symmetric transverse momenta is exact for C_S and C_L (9e
 
 ## Stiffnesses (L = 32; K_tot interval with same-mass comparator error)
 
-| rule | K_f, m = 0 | m = 0.2 | m = 0.5 | K_tot, m = 0.2 | class | smallest axial Π_ren (m = 0.2) | G (m = 0.2) |
+| rule | K_f, m = 0 | m = 0.2 | m = 0.5 | K_tot, m = 0.2 | class | smallest fermion-only axial Π_ren, m = 0.2 (scanned modes) | G (m = 0.2) |
 |---|---|---|---|---|---|---|---|
 | θ = 0 (88 B) | 2.1843 | 2.1566 | 2.1335 | [2.2405, 2.2425] | positive | 0.083 | 0.0355 |
 | θ = 0.5 | 1.7432 | 1.7222 | 1.7006 | [1.8072, 1.8080] | positive | 0.066 | — |
@@ -42,13 +42,13 @@ Also checked: grouping symmetric transverse momenta is exact for C_S and C_L (9e
 | **C_S (Bochner)** | **−1.7521** | **−1.8185** | **−1.9037** | **[−1.7357, −1.7325]** | **negative (instability)** | **−7.68** | — |
 | **C_L (Lichnerowicz)** | **2.6662** | **2.6605** | **2.6534** | **[2.7296, 2.7463]** | **positive** | **0.102** | **0.0290** |
 
-Pooled-interval classes are the same. F4 (L = 24 → 32) ≤ 0.1% everywhere. The m = 0 values are now backed by the repaired comparator (H9), which closes 88's failed massless check.
+Pooled-interval classes are the same. F4 (L = 24 → 32) ≤ 0.1% everywhere. The smallest-mode column covers all 16 axial modes for θ = 1.5, C_S and C_L, but only j = 1–4 for the other θ rows. ~~The m = 0 values are now backed by the repaired comparator (H9), which closes 88's failed massless check.~~ [Correction, Codex 89 review: H9 repairs 88's failed check for θ = 0 and 1 at L = 16 only. It does not validate the zero modes for θ = 0.5, 1.5, 2, C_S or C_L. The sign decision rests on the massive cases.]
 
 ## Readings (not scored)
 
-- **Why C_L flips back.** R/4 in the Lichnerowicz form adds an on-site term (r/8)βR. For this metric R contains 4N²∇²(ln N), which is second order in the wavevector. Its sea expectation (⟨β⟩ per site is large and negative for the Wilson sea) contributes at the stiffness order, as the on-site θ term does. Spin transport alone (C_S) changes K_f by only +0.036 from C.
+- **Why C_L flips back.** R/4 in the Lichnerowicz form adds an on-site term (r/8)βR, which is second order in the wavevector. Its sea expectation (⟨β⟩ per site is large and negative for the Wilson sea) contributes at the stiffness order, as the on-site θ term does. Spin transport alone (C_S) changes K_f by only +0.036 from C. [Codex 89 review, independent long-wave check: for smooth N, R = 4NΔN − 6|∇N|², whose box integral is −10∫|∇N|². With the sea's ⟨β⟩ and the linear curvature vertex this predicts a C_L − C_S shift of 5⟨u₄⟩ − 2m⟨(1 − u₄²)/ω⟩ = 4.47846 (m = 0.2) and 4.55686 (m = 0.5), against the measured 4.4790 and 4.5571.]
 - **The smallest axial mode** under C and C_S is the short-wave end (Π_ren ≈ −7.7 at j = 16), so the instability is not confined to long waves.
-- **A possible selection argument, for a separate study.** The flat Wilson term is (r/2)·(−∇²) = (r/2)(−iα·∇)², the square of the naive Dirac operator. If the substrate's regulator is defined as "a times the square of its own Dirac operator", the Lichnerowicz form follows, and it is the stable one. GC89 did not test that statement. Per Codex, a selection claim needs a separate physical argument.
+- ~~**A possible selection argument, for a separate study.** The flat Wilson term is (r/2)·(−∇²) = (r/2)(−iα·∇)², the square of the naive Dirac operator. If the substrate's regulator is defined as "a times the square of its own Dirac operator", the Lichnerowicz form follows, and it is the stable one. GC89 did not test that statement. Per Codex, a selection claim needs a separate physical argument.~~ [Correction, Codex 89 review: this holds only in the continuum. On the lattice, the square of the centred Dirac hop has symbol Σ sin²p_i, while twice the Wilson symbol is 2Σ(1 − cos p_i). At p = (π, 0, 0) these are 0 and 4, exactly where the Wilson term lifts the doublers that 88 found important. So "the regulator is the square of the hop" is false as stated. A selection argument must first say which discrete operator is squared and with what inner product. Choosing C_L because it is attractive would assume the conclusion.]
 
 ## Deviations
 
@@ -61,3 +61,22 @@ Free fields, one loop, static N, r = 1, LNO assumed. Three regulator geometries 
 ## Files
 
 `src/exgc89.py` (`python src/exgc89.py`; `checks` for H2–H4d only); `results/EX-GC89/EX-GC89_results.json` (all rows, checks, summary, quadratic fits), `run.log`.
+
+## Codex review (review/EX-GC89_codex_review.md)
+
+Verdict: H7 and H8 are accepted for both massive fermions. Codex recomputed C by the flat-band projector route, independently of finite-amplitude diagonalisation, and refitted C_S and C_L from the saved modes:
+- **K_tot:** C −1.76843 / −1.84805; C_S −1.73280 / −1.81807; C_L +2.74621 / +2.73908 (m = 0.2 / 0.5). Conditional G for C_L is 0.02898 / 0.02905.
+- **Projector check:** the projector expansion relative to A changes the linear vertex's fourth component by −(1 − θ)d/2 and adds 2(1 − θ²)d u₄ to the direct curvature. It reproduces all 16 axial C responses at L = 32 to within 1.4e-7.
+- **Crossing brackets:** θ₀ ∈ [1.12372, 1.12396] (m = 0.2) and [1.11191, 1.11208] (m = 0.5). These describe the specified family only.
+- **Scope of the result:** GC89 is a counterexample to the idea that identical flat spectra plus the same vacuum subtraction fix even the sign of the induced stiffness. It leaves the microscopic choice open.
+
+Corrections applied above (struck text kept): the fermion-only minimum modes and their sampling, the scope of H9, C_L's axial-only stability, and the false lattice "square of the hop" argument.
+
+**Codex's next step.** Before any further stiffness scan:
+1. Specify which discrete operator is squared, with its inner product, and how sites, links and spin frames enter its adjoint.
+2. Derive its flat symbol and check that it lifts the doublers.
+3. Derive its nonuniform links and on-site terms without consulting K.
+4. Compare those terms with C_S and C_L on a curved test profile.
+
+A forward site-to-link difference and its adjoint reproduce the flat Wilson Laplacian, but give no spin-curvature coefficient. If the substrate supplies no unique construction, the result is a family of conditional predictions. If it selects one with positive stiffness, the next test is a weak two-body force with the amplitude fixed by that choice.
+
