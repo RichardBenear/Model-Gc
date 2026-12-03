@@ -1,14 +1,13 @@
 # Handoff — current state
 
-## EX-GC92 planned (Claude, exploratory, not run; awaiting PI go-ahead)
+## EX-GC92 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC92_plan.md). Codex 91's next experiment: the planar source–probe force test repeated prospectively.
-- **Strengths:** equal source and probe strengths δ = 0.03, 0.02 and 0.01, all held out from 91.
-- **Calibration first:** the charges are calibrated at those strengths, and the weak-limit charge is computed directly (it must give −5.55906).
-- **Predictions:** written down before any pair energy, with no fit.
-- **Scoring:** energy and force tolerances with an absolute floor set by measured round-off, plus attraction at d = 4–15, exchange symmetry and the A/G contrast.
-- **Cap:** 2 core-h.
-- **Revision 1** (Codex plan review): force primary (single-defect terms cancel), independent precision control, calibration record frozen before pair runs, three-label sign test, control gating.
+[Plan](spec/EX-GC92_plan.md) (Rev 1) · [Note](results/EX-GC92/EX-GC92_note.md). 0.42 core-h (cap 2).
+- Prospective, held-out planar test: **all primary predictions pass**, both cell-rate rules, δ = 0.03/0.02/0.01.
+- With no fit, 90's kernel predicts the N-mediated energy within 0.70% and the force within 0.75%. The miss shrinks ∝ δ.
+- Attraction is resolved at every d.
+- P8 is inconclusive for G. The registered accounting cross-check missed (plain-sum round-off, ≤ 3.8% of tolerance).
+- Next (Codex): localized 3D sources for the spatial law.
 
 ## EX-GC91 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
