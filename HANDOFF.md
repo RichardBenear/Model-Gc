@@ -7,7 +7,8 @@
 - With no fit, 90's kernel predicts the N-mediated energy within 0.70% and the force within 0.75%. The miss shrinks ∝ δ.
 - Attraction is resolved at every d.
 - P8 is inconclusive for G. The registered accounting cross-check missed (plain-sum round-off, ≤ 3.8% of tolerance).
-- Next (Codex): localized 3D sources for the spatial law.
+- **Codex review applied:** accepted. Allowances corrected to 1.80–8.79%. The long-wave K alone does as well as the full kernel here.
+- Next (Codex): compact 3D sources. Calibrate the 3D charges, then forecast through the periodic Green function, at several separations and directions, in two boxes.
 
 ## EX-GC91 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03
 
