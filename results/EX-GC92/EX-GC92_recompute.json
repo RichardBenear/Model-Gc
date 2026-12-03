@@ -1,0 +1,38 @@
+{
+ "G0.03": {
+  "maxrelE": 0.006950722691283939,
+  "maxrelF": 0.007454449118609485,
+  "pred_agreement": 2.4504983475445674e-13,
+  "attractive": true
+ },
+ "G0.02": {
+  "maxrelE": 0.004987901505688841,
+  "maxrelF": 0.0051757413482305115,
+  "pred_agreement": 2.448071578613275e-13,
+  "attractive": true
+ },
+ "G0.01": {
+  "maxrelE": 0.0026009298341911347,
+  "maxrelF": 0.002671191695180708,
+  "pred_agreement": 2.5015542029537907e-13,
+  "attractive": true
+ },
+ "A0.03": {
+  "maxrelE": 0.005686114831618516,
+  "maxrelF": 0.006437897953832206,
+  "pred_agreement": 2.5556798920977156e-13,
+  "attractive": true
+ },
+ "A0.02": {
+  "maxrelE": 0.004216562492256326,
+  "maxrelF": 0.004524526557971864,
+  "pred_agreement": 2.561356037687734e-13,
+  "attractive": true
+ },
+ "A0.01": {
+  "maxrelE": 0.0023501786267967617,
+  "maxrelF": 0.002405491311590957,
+  "pred_agreement": 2.618482345070884e-13,
+  "attractive": true
+ }
+}

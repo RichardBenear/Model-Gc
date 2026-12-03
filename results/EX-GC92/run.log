@@ -1,0 +1,61 @@
+C1 {'G': (-5.559057854649535, 2.87528755134027e-09), 'A': (-5.559057854649535, 2.87528755134027e-09)} exact -5.559057722140443
+C3 8.526512829121202e-12 1.4495071809506044e-11 1.1641532182693481e-10 epsF 5.1159076974727213e-11
+calibration frozen /home/user/model-gc/results/EX-GC92/EX-GC92_calibration.json cpu 172.24243035900002
+10/97 cpu 308s wall 89s
+20/97 cpu 442s wall 119s
+30/97 cpu 574s wall 155s
+40/97 cpu 711s wall 190s
+50/97 cpu 854s wall 227s
+60/97 cpu 999s wall 263s
+70/97 cpu 1139s wall 299s
+80/97 cpu 1272s wall 332s
+90/97 cpu 1413s wall 369s
+{
+ "G": {
+  "0.03": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  },
+  "0.02": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  },
+  "0.01": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  }
+ },
+ "A": {
+  "0.03": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  },
+  "0.02": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  },
+  "0.01": {
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true
+  }
+ }
+}
+restart True P8 {'G': 'inconclusive', 'A': 'pass'} P9 {'0.03': True, '0.02': True, '0.01': True} P1 {'G': {'sum_rel': 2.3836610241190215e-08, 'sum_rel_vs_frozen': 3.859196454625291e-07, 'conv': 2.87528755134027e-09, 'pass_': True}, 'A': {'sum_rel': 2.3836610241190215e-08, 'sum_rel_vs_frozen': 3.859196454625291e-07, 'conv': 2.87528755134027e-09, 'pass_': True}} P2 True cpu 1506.6840912779996
