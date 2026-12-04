@@ -81,3 +81,21 @@ For d = 2 and 3, give each rule's E² and B² weights. Then give the implied lig
 - 2D TE Maxwell only. 3D follows from Stage A (R2 = C exactly), but is not simulated.
 - Weak static lapse and the eikonal comparison. The packets are a wave-optics check of the speed law, not a test of polarisation effects.
 - This settles how light's own energy is counted. It does not yet give a single rule for matter and light, and it does not test a gauge-bound body.
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc98_stageA.py` (sympy: covariant weights derived from L = −¼√−g F², R1 and R2 weights, speed exponents) and `src/exgc98.py` (Stage B).
+- **Yee lattice:** box [−32, 32]², nodes carry N, E_x and E_y on links, B on plaquettes; leapfrog with dt = 0.4h. Sponge: the outer 4 units, damping rate 3·s² (s = depth fraction), applied as a multiplicative factor to E and B.
+- **Rule weights:**
+  - C: E² weight = link-mean N; B² weight = (plaquette-mean N)³, which is d = 2's N^(d−1) and N^(5−d).
+  - R1: N_aN_b; N_aN_bN_cN_d.
+  - R2: N_aN_b; √(N_aN_bN_cN_d).
+- **Packets:** E = curl(ψẑ), so the initial field is divergence-free; carrier k₀ = 2; Gaussian envelope σ = 6 in both directions (the plan's "envelope 6"); B is set half a step back.
+- **Speed test:** the whole box has uniform N = 1 ± 0.01, instead of an adiabatic step into a uniform region. This is simpler and measures the same group speed. The packet uses its rule's impedance (E_y = √(w_B/w_E) B), and the centroid speed is fitted over t ∈ [4, 22]. k = ln(v₊/v₋)/ln(1.01/0.99).
+- **Bending:**
+  - The packet starts at x = −20, y = b, and runs to t = 38. The angle is v_y/v_x of the energy centroid, fitted while 8 ≤ x_c ≤ 18, minus the same quantity from a flat (A = 0) run.
+  - θ_Newton is the k = 1 eikonal deflection −∫∂_y ln N dx, averaged over the packet's initial transverse energy profile exp(−(y − b)²/σ²). The packet (σ = 6) is wider than the well (4), so averaging is needed. At first order in A, the ratio to the exact profile-averaged eikonal is still k.
+- **B1 checks:**
+  - Gauss law is checked on interior nodes outside the sponge, because the sponge's scalar damping does not preserve ∇·E.
+  - Flat energy is checked as the leapfrog-conserved E^n·E^n + B^{n−½}·B^{n+½}, with the sponge off, over t = 12.
+- **Development runs (h = 0.25; discarded and re-run in production):** flat energy 3.8e-16; C speed exponent 2.018; bending ratio at b = 6 of 2.058 (C) and 3.113 (R1); interior ∇·E ≤ 6.5e-15.

@@ -1,0 +1,51 @@
+{
+ "covariant": {
+  "w_E": "N**(d - 1)",
+  "w_B": "N**(5 - d)",
+  "speed2": "N**4"
+ },
+ "d=2": {
+  "C": {
+   "w_E": "N",
+   "w_B": "N**3",
+   "speed_exponent": "2",
+   "bending_factor": "2"
+  },
+  "R1": {
+   "w_E": "N**2",
+   "w_B": "N**4",
+   "speed_exponent": "3",
+   "bending_factor": "3"
+  },
+  "R2": {
+   "w_E": "N**2",
+   "w_B": "N**2",
+   "speed_exponent": "2",
+   "bending_factor": "2"
+  }
+ },
+ "d=3": {
+  "C": {
+   "w_E": "N**2",
+   "w_B": "N**2",
+   "speed_exponent": "2",
+   "bending_factor": "2"
+  },
+  "R1": {
+   "w_E": "N**2",
+   "w_B": "N**4",
+   "speed_exponent": "3",
+   "bending_factor": "3"
+  },
+  "R2": {
+   "w_E": "N**2",
+   "w_B": "N**2",
+   "speed_exponent": "2",
+   "bending_factor": "2"
+  }
+ },
+ "d2_rescaling_R2_to_C": {
+  "a": "1/2",
+  "w_B": "N**3"
+ }
+}
