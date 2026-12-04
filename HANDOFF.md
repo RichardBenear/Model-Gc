@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC101 planned (Claude, exploratory) — awaiting PI go-ahead, cap 1 core-h requested
+
+[Plan](spec/EX-GC101_plan.md). What does the gauge field count? U-geometric (counts on cells, weight from lapse and proper sizes) derives the covariant gauge weights in every d; 1D quantum Schwinger meson (exact diagonalisation) tests flux weight N^0 (geometric) vs N^2 (GC99 literal).
+
 ## EX-GC100 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 03:18 UTC
 
 [Plan](spec/EX-GC100_plan.md) · [Note](results/EX-GC100/EX-GC100_note.md). 0.038 core-h production. All pass: in 2D only the triangle-spread contact (s = 3, a 2-simplex) and covariant weights fall universally; s = 1, 2, 4 fall as −(3 − s)E_int/E (0.04%); zero crossing s = 2.9997. Rule U now consistent with hops, masses, gauge, light, contacts. Next: gauge-bound body (1D Schwinger-type meson) with U weights.
