@@ -1,0 +1,37 @@
+cpu-h so far 0.222
+b_ax15_half done 63 cpu-s 3.094122747888208e-08
+b_ax15 done 66 cpu-s 6.127081594983253e-08
+cpu-h so far 0.241
+cpu-h so far 0.258
+b_ax25_half done 91 cpu-s 1.4211548376506406e-09
+b_ax25 done 94 cpu-s 2.7666181400930604e-09
+cpu-h so far 0.284
+cpu-h so far 0.31
+b_fa15 done 57 cpu-s 2.7239876795583052e-09
+cpu-h so far 0.326
+ax40 done 222 cpu-s 5.9192584195572165e-05
+ax50 done 293 cpu-s 3.789548121495935e-05
+cpu-h so far 0.407
+cpu-h so far 0.469
+ax40_half done 224 cpu-s 3.009863520487738e-05
+cpu-h so far 0.531
+ax33_h015 done 241 cpu-s 0.00015350296511189055
+cpu-h so far 0.598
+ax30 done 141 cpu-s 0.00010517808105254083
+cpu-h so far 0.637
+fa28 done 131 cpu-s 6.03950675413421e-05
+cpu-h so far 0.673
+ax25 done 109 cpu-s 0.0001514001208761196
+cpu-h so far 0.703
+ax25_half done 106 cpu-s 7.702116326689911e-05
+cpu-h so far 0.733
+ax20 done 76 cpu-s 0.00023604853079129594
+cpu-h so far 0.754
+fa20 done 75 cpu-s 0.00011829240002424276
+cpu-h so far 0.775
+ax15 done 61 cpu-s 0.0004266489483476349
+cpu-h so far 0.791
+fa15 done 56 cpu-s 0.00021000349764203273
+cpu-h so far 0.807
+ax15_half done 56 cpu-s 0.00021725542593687775
+cpu-h so far 0.823

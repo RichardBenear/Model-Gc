@@ -1,0 +1,38 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/user/model-gc/src/exgc96.py", line 163, in pair_job
+    q0 = Z.charge(G, p); n12, hist12 = Z.solve_field(Gr, q0, eps, Z.TOL_STRICT); n10, hist10 = Z.solve_field(Gr, q0, eps, Z.TOL_LOOSE)
+                                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/model-gc/src/exgc95.py", line 110, in solve_field
+    n = -Gr.conv(q0) / eps; hist = []
+         ~~~~~~~^^^^
+  File "/home/user/model-gc/src/exgc95.py", line 105, in conv
+    n = s.shape[0]; out = irfftn(rfftn(s, s=(2 * n,) * 3) * self.fft_for(n), s=(2 * n,) * 3); return out[:n, :n, :n]
+                                                            ~~~~~~~~~~~~^^^
+  File "/home/user/model-gc/src/exgc95.py", line 99, in fft_for
+    g = self.at(*np.meshgrid(o, o, o, indexing='ij')); g[n, :, :] = g[:, n, :] = g[:, :, n] = 0
+  File "/home/user/model-gc/src/exgc95.py", line 91, in at
+    g = self.T[a, b, c] / self.K
+        ~~~~~~^^^^^^^^^
+IndexError: index 181 is out of bounds for axis 0 with size 181
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/model-gc/src/exgc96.py", line 194, in <module>
+    {'single': single, 'forecast': forecast, 'pair': pair}[sys.argv[1]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/user/model-gc/src/exgc96.py", line 190, in pair
+    run_pool(pair_job, [0.15, 0.2], used)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/model-gc/src/exgc96.py", line 117, in run_pool
+    for r in pool.imap_unordered(fn, jobs):
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+IndexError: index 181 is out of bounds for axis 0 with size 181
