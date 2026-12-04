@@ -1,0 +1,41 @@
+m 0.1 L 32 j 1 Pi_ren 0.186783 kt 3.867019e-03 fit 3.867018e-03 cpu 7
+m 0.1 L 32 j 0 Pi_ren -0.000000 kt 1.812890e-03 fit 1.812889e-03 cpu 7
+m 0.1 L 32 j 2 Pi_ren 0.740760 kt 7.998733e-03 fit 7.998734e-03 cpu 6
+m 0.1 L 32 j 3 Pi_ren 1.642520 kt 1.330816e-02 fit 1.330816e-02 cpu 6
+m 0.1 L 32 j 4 Pi_ren 2.859857 kt 1.904681e-02 fit 1.904681e-02 cpu 7
+m 0.1 L 32 j 8 Pi_ren 9.851731 kt 3.785860e-02 fit 3.785860e-02 cpu 9
+m 0.2 L 32 j 0 Pi_ren 0.000000 kt 6.058834e-03 fit 6.058834e-03 cpu 10
+m 0.2 L 32 j 1 Pi_ren 0.186741 kt 7.631549e-03 fit 7.631549e-03 cpu 9
+m 0.2 L 32 j 2 Pi_ren 0.740537 kt 1.150202e-02 fit 1.150202e-02 cpu 6
+m 0.2 L 32 j 3 Pi_ren 1.641993 kt 1.654558e-02 fit 1.654558e-02 cpu 6
+m 0.2 L 32 j 4 Pi_ren 2.858936 kt 2.200408e-02 fit 2.200408e-02 cpu 6
+m 0.2 L 32 j 8 Pi_ren 9.848806 kt 3.978509e-02 fit 3.978509e-02 cpu 5
+m 0.5 L 32 j 0 Pi_ren -0.000000 kt 2.504883e-02 fit 2.504883e-02 cpu 6
+m 0.5 L 32 j 1 Pi_ren 0.186482 kt 2.599484e-02 fit 2.599484e-02 cpu 6
+m 0.5 L 32 j 2 Pi_ren 0.739392 kt 2.860522e-02 fit 2.860522e-02 cpu 6
+m 0.5 L 32 j 3 Pi_ren 1.639209 kt 3.232747e-02 fit 3.232747e-02 cpu 6
+m 0.5 L 32 j 4 Pi_ren 2.853761 kt 3.653468e-02 fit 3.653468e-02 cpu 6
+m 0.5 L 32 j 8 Pi_ren 9.829309 kt 4.983038e-02 fit 4.983038e-02 cpu 6
+m 0.1 L 24 j 0 Pi_ren 0.000000 kt 1.743645e-03 fit 1.743645e-03 cpu 2
+m 0.1 L 24 j 1 Pi_ren 0.331287 kt 5.438041e-03 fit 5.438040e-03 cpu 2
+m 0.1 L 24 j 2 Pi_ren 1.304964 kt 1.163014e-02 fit 1.163014e-02 cpu 3
+m 0.1 L 24 j 3 Pi_ren 2.859796 kt 1.914104e-02 fit 1.914104e-02 cpu 2
+m 0.1 L 24 j 8 Pi_ren 14.858978 kt 4.338502e-02 fit 4.338502e-02 cpu 2
+m 0.1 L 24 j 4 Pi_ren 4.895830 kt 2.652691e-02 fit 2.652691e-02 cpu 2
+m 0.2 L 24 j 0 Pi_ren 0.000000 kt 6.007984e-03 fit 6.007984e-03 cpu 2
+m 0.2 L 24 j 1 Pi_ren 0.331232 kt 8.779098e-03 fit 8.779098e-03 cpu 2
+m 0.2 L 24 j 2 Pi_ren 1.304588 kt 1.481998e-02 fit 1.481998e-02 cpu 2
+m 0.2 L 24 j 3 Pi_ren 2.858914 kt 2.202483e-02 fit 2.202483e-02 cpu 2
+m 0.2 L 24 j 4 Pi_ren 4.894325 kt 2.906764e-02 fit 2.906764e-02 cpu 2
+m 0.2 L 24 j 8 Pi_ren 14.854815 kt 4.481457e-02 fit 4.481457e-02 cpu 2
+m 0.5 L 24 j 0 Pi_ren 0.000000 kt 2.504827e-02 fit 2.504827e-02 cpu 2
+m 0.5 L 24 j 1 Pi_ren 0.330769 kt 2.670295e-02 fit 2.670295e-02 cpu 2
+m 0.5 L 24 j 2 Pi_ren 1.302456 kt 3.100279e-02 fit 3.100279e-02 cpu 1
+m 0.5 L 24 j 3 Pi_ren 2.853761 kt 3.653473e-02 fit 3.653472e-02 cpu 2
+m 0.5 L 24 j 4 Pi_ren 4.885014 kt 4.200299e-02 fit 4.200299e-02 cpu 2
+m 0.5 L 24 j 8 Pi_ren 14.825381 kt 5.252857e-02 fit 5.252857e-02 cpu 2
+cpu-h 0.04203824828916667
+
+real	1m17.528s
+user	2m24.350s
+sys	0m7.242s

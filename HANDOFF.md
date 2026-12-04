@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC102 running (Claude, exploratory) — PI go-ahead 2026-12-04 13:24 UTC, cap 0.5 core-h
+## EX-GC102 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC102_plan.md). Time stiffness of N from the counted DK vacuum (GC90 machinery + frequency). GR (EH on the counted family) gives the N-mode an opposite-sign time term (constraint); the counted lattice vacuum must give κ_t ≥ 0. Forecast: c_N > 1 and growing as m falls (κ_t(0) ∝ m²). Corrects the earlier chat sketch that forecast c_N = 1.
+[Plan](spec/EX-GC102_plan.md) · [Note](results/EX-GC102/EX-GC102_note.md). 0.042 core-h. All pass: the counted vacuum gives N normal-sign inertia (not GR's opposite sign), only through the mass term (κ_t(0) ∝ m²); formal c_N 14–52 but every would-be N-wave lies far above the pair threshold, so N follows sources instantly on matter time scales, like GR's constrained scalar sector. Next: the radiative (shift / tensor) part of gravity.
 
 ## EX-GC101 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 13:24 UTC
 
