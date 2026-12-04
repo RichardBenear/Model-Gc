@@ -1,0 +1,27 @@
+flat 0.25 {'h': 0.25, 'energy_rel': 3.834656717642762e-16, 'cpu_s': 0.23647477699999997, 'meta': {'platform': 'Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39', 'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1'}}
+speed 0.25 C k 2.0178 1 s
+bend 0.25 C 6.0 angle -0.02961 thetaN -0.01439 ratio 2.0581 div 7.0e-15 1 s
+bend 0.25 C 8.0 angle -0.02664 thetaN -0.01270 ratio 2.0979 div 7.2e-15 1 s
+bend 0.25 C 10.0 angle -0.02008 thetaN -0.00934 ratio 2.1490 div 6.8e-15 1 s
+speed 0.25 R1 k 3.0262 1 s
+bend 0.25 R1 6.0 angle -0.04479 thetaN -0.01439 ratio 3.1132 div 6.5e-15 1 s
+bend 0.25 R1 8.0 angle -0.04033 thetaN -0.01270 ratio 3.1760 div 7.3e-15 1 s
+bend 0.25 R1 10.0 angle -0.03041 thetaN -0.00934 ratio 3.2554 div 6.8e-15 1 s
+speed 0.25 R2 k 2.0178 1 s
+bend 0.25 R2 6.0 angle -0.02956 thetaN -0.01439 ratio 2.0545 div 6.8e-15 1 s
+bend 0.25 R2 8.0 angle -0.02662 thetaN -0.01270 ratio 2.0957 div 5.9e-15 1 s
+bend 0.25 R2 10.0 angle -0.02007 thetaN -0.00934 ratio 2.1486 div 6.8e-15 1 s
+flat 0.125 {'h': 0.125, 'energy_rel': 3.775968766251567e-16, 'cpu_s': 1.6362919649999998, 'meta': {'platform': 'Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39', 'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1'}}
+speed 0.125 C k 2.0054 5 s
+bend 0.125 C 6.0 angle -0.02848 thetaN -0.01439 ratio 1.9791 div 1.8e-14 7 s
+bend 0.125 C 8.0 angle -0.02560 thetaN -0.01270 ratio 2.0155 div 1.8e-14 8 s
+bend 0.125 C 10.0 angle -0.01926 thetaN -0.00934 ratio 2.0618 div 2.1e-14 7 s
+speed 0.125 R1 k 3.0079 4 s
+bend 0.125 R1 6.0 angle -0.04308 thetaN -0.01439 ratio 2.9937 div 1.9e-14 7 s
+bend 0.125 R1 8.0 angle -0.03875 thetaN -0.01270 ratio 3.0514 div 2.1e-14 7 s
+bend 0.125 R1 10.0 angle -0.02918 thetaN -0.00934 ratio 3.1237 div 1.9e-14 7 s
+speed 0.125 R2 k 2.0054 5 s
+bend 0.125 R2 6.0 angle -0.02843 thetaN -0.01439 ratio 1.9757 div 2.0e-14 7 s
+bend 0.125 R2 8.0 angle -0.02557 thetaN -0.01270 ratio 2.0134 div 1.9e-14 7 s
+bend 0.125 R2 10.0 angle -0.01926 thetaN -0.00934 ratio 2.0614 div 2.3e-14 8 s
+cpu-h 0.025460858635

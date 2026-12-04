@@ -1,8 +1,12 @@
 # Handoff — current state
 
-## EX-GC98 (Claude, exploratory) — PI go-ahead 2026-12-04 02:32 UTC, cap 0.5 core-h; running
+## EX-GC98 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC98_plan.md). Asks whether light (the Maxwell field) can be counted by GC97's rule R1. Forecast: R1 gives light speed N³ and bending ×3, so it fails. A two-cell-coincidence rule R2 gives N² and ×2. The test uses 2D lattice light packets: speed exponent and bending for the covariant rule, R1 and R2. This is needed before a gauge-bound equivalence-principle body. Cap 0.5 core-h requested.
+[Plan](spec/EX-GC98_plan.md) · [Note](results/EX-GC98/EX-GC98_note.md). Used 0.025 core-h. All predictions pass.
+- **Site rule R1 on light:** counting light by the sites each term touches makes it travel as N³ and bend ×3.
+- **Two-cell rule R2 on light:** gives GR's N² and ×2. R2 equals the covariant weights in 3D.
+- **Consequence:** matter's terms are counted per site (GC97) and light's per two-cell coincidence, so there is no single rule yet.
+- **Next candidates:** find one counting rule that gives mass N, hop N², link and plaquette energy N², and a 3D contact N⁴. Or build a 3D gauge-bound body with R1 matter and R2 light, which is covariant by construction.
 
 ## EX-GC97 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:27 UTC
 
