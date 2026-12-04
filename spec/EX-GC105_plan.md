@@ -72,3 +72,31 @@ We hold no prior on S3. A positive inner product on the matter cochains does not
 - Stage 2 is axial only ([100]); off-axis W needs a Bloch perturbation with a non-identity M₀ and is left for a follow-up if S3 passes.
 - Lapse and shift are not included; the gauge identity is not tested.
 - W is the lowest-order cubical Whitney family; other consistent choices exist.
+
+## Implementation notes (before production, 2026-12-04)
+
+- **Code:** `src/exgc105.py`.
+  - Stage 1 reuses GC104's Bloch pieces (`first`, `second`, `gf`). It sums the contact part Σ_occ⟨A₂⟩ and the pair part −2Σg/Δ separately, at off-grid q along the unit direction.
+  - Stage 2 is a new block route: real space along x, Bloch momenta in y and z, the exact M(ε) per rule from a per-cube entry table, and exact square roots by eigen decomposition.
+  - The W entry weights are the plan's 1/3, 1/6, 1/2, 1 products times G^ab.
+- **Instrument choices (development, before production):**
+  - **Stage 2 step:** A₁ and A₂ use 5-point differences at h = 1e-3, not ±1e-4. With ±1e-4 the round-off in A₂ made contact + pair differ from the 5-point total-energy difference by 3e-6 relative, above S1(b)'s 1e-6. With h = 1e-3 the difference is ≤ 8e-7.
+  - **Stage 1 grids:** L_p = 48 and 64 rather than 64 and 96, so the cost fits the 1 core-h cap (about 20 s and 47 s per q). The summand is smooth and periodic, and the sea is gapped (m ≥ 0.2), so the p-sum converges exponentially. S1(d) is read as the L_p = 48 → 64 change. Bounds are unchanged.
+- **Development (discarded):**
+  - **S1(c):** W is positive definite. Its flat minimum eigenvalue is 1/27 at p = (π, π, π), M_W(0) = 1 to 2e-16, and a curved W block has minimum eigenvalue 0.24.
+  - **Flat massless band / |p|** at |p| = 0.05, 0.1, 0.2:
+    - F: 0.9999, 0.9996, 0.9983 along [100], and 0.99997–0.9994 along [111];
+    - W: 1.0001, 1.0004, 1.0017 and 1.00003–1.0006.
+  - **S1(a):** the Stage 2 F block route gives Π(j = 1, ×, m = 0.5) = −0.0764566, against GC104's Bloch value −0.0764567.
+  - **Stage 2 at m = 0.5** (K from the GC104 fit, split into contact + pair; κ(0)):
+
+    | rule, tensor | K | contact | pair | κ(0) |
+    |---|---|---|---|---|
+    | F, + | 0.2028 | 0.1456 | 0.0572 | 0.0255 |
+    | F, × | −0.0163 | −0.0108 | −0.0055 | 0.0042 |
+    | W, + | 0.3932 | 0.3091 | 0.0841 | 0.0167 |
+    | W, × | **+0.1152** | 0.1140 | 0.0012 | 0.0058 |
+
+  - **Disclosed before production: S3 is likely to pass at m = 0.5.** The growing-root check and m = 0.2 are still to run. Under W, the speeds would be about 4.9 (+) and 4.4 (×), even more superluminal than F's.
+  - **Stage 1 at q = 0.04 along [100], × at m = 0.5:** Π_ren ≈ −2.7e-5, consistent with K ≈ −0.017.
+- **Cost:** Stage 2 about 8 cpu-s per job (32 jobs); Stage 1 about 0.6 core-h. In-run stop at 0.9 core-h.
