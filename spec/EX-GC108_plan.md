@@ -1,6 +1,6 @@
 # EX-GC108 plan — a boson–fermion counted vacuum: does gravity become isotropic when the lattice-scale counting cancels?
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("go ahead and write the plan", 22:31 UTC), following the idea discussed after the GC107 Codex review. **Not run; awaiting PI go-ahead and a cap (2 core-h requested).** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("go ahead and write the plan", 22:31 UTC), following the idea discussed after the GC107 Codex review. **PI go-ahead 22:54 UTC ("go ahead"), cap 2 core-h (default).** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
