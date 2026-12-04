@@ -1,8 +1,14 @@
 # Handoff — current state
 
+## EX-GC105 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC105_plan.md) · [Note](results/EX-GC105/EX-GC105_note.md). About 0.3 core-h. All pass. GC104's × instability is real in the long-wave limit but is an artefact of the frozen Hodge quadrature (2/3 contact term). The Whitney/Galerkin mass matrix gives both polarisations positive stiffness and inertia, no growing mode, and keeps the flat light cone; but tensor speeds rise to 4.3–4.8 c in the space-only sea. Next candidate: W in the Euclidean 4D sea (isotropy at [111], one G), then lapse/shift gauge identity with Y1 control.
+
 ## EX-GC104 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC104_plan.md) · [Note](results/EX-GC104/EX-GC104_note.md). About 1.5 core-h. C1 passes; C2–C5 fail (disclosed before production). The frozen cube-local Hodge quadrature makes the × shear a ghost-like mode along axes (negative stiffness; in 4D also negative inertia), confirmed by exact recomputes. Space-only sea superluminal and 5× anisotropic; Euclidean 4D sea gives c = 1 on axes by symmetry but 0.86–1.70 off axis; G not shared (0.11 vs 0.25). Next candidate: Whitney (Galerkin) mass matrix, check × stiffness first.
+
+Codex review (review/EX-GC104_codex_review.md) applied as note addendum: Part A × has exponentially growing roots γ = 0.37/0.39 (imaginary-axis search); Part B axial × ratio 1 is K = κ < 0, not a wave; [111] anisotropy robust, [123] split window-sensitive (unresolved). Codex next: Galerkin vs frozen Hodge in a small axial shear test with the contact/vertex/flat-dispersion breakdown; direct small-q BZ Hessian ([100], [111]) with photon on the same discretisation; positivity and gauge identity with lapse and shift; Y1 as positive control.
 
 ## EX-GC103 completed (Claude, exploratory, cloud) — closure pending
 
