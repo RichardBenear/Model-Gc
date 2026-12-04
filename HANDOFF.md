@@ -1,6 +1,10 @@
 # Handoff — current state
 
-## EX-GC99 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC100 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC100_plan.md) · [Note](results/EX-GC100/EX-GC100_note.md). 0.038 core-h production. All pass: in 2D only the triangle-spread contact (s = 3, a 2-simplex) and covariant weights fall universally; s = 1, 2, 4 fall as −(3 − s)E_int/E (0.04%); zero crossing s = 2.9997. Rule U now consistent with hops, masses, gauge, light, contacts. Next: gauge-bound body (1D Schwinger-type meson) with U weights.
+
+## EX-GC99 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 03:00 UTC
 
 [Plan](spec/EX-GC99_plan.md) · [Note](results/EX-GC99/EX-GC99_note.md). Used 0.017 core-h. All predictions pass. One counting rule U (weight N^(1 + ℓ + d(p−1)): tick, links crossed, extra densities per cell) covers matter and light; it forbids second-order scalars (a U-counted scalar bends by 1.5, measured 1.47–1.54). Reading: contacts must span a d-simplex. Next: test the simplex contact in a 2D/3D solitary wave, then the gauge-bound body with U's weights.
 

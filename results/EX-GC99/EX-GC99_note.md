@@ -1,6 +1,6 @@
 # EX-GC99 — one counting rule for matter and light? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC99_plan.md) (with pre-production implementation notes). PI go-ahead 02:47 UTC ("close 98 and go ahead with the single rule"), cap 0.2 core-h requested. Used 0.017 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC99_plan.md) (with pre-production implementation notes). PI go-ahead 02:47 UTC ("close 98 and go ahead with the single rule"), cap 0.2 core-h requested. Used 0.017 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 03:00 UTC (Richard: "close 99 and plan the next test").**
 
 ## Result in one paragraph
 
