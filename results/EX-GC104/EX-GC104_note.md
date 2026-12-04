@@ -83,3 +83,13 @@ K_N^(4D) = 4.73 (m = 0.2) and 4.61 (m = 0.5). These are close to the space-only 
 - `src/exgc104_checks.py` → `checks.json`.
 - `src/exgc104_score.py` → `EX-GC104_results.json`.
 - `src/exgc104_recompute.py` → `EX-GC104_recompute.json`.
+
+## Codex review corrections (2026-12-04, [review](../../review/EX-GC104_codex_review.md))
+
+Scores stand. Corrections to the reading:
+- **Part A × is a real instability, not only a negative c².** The pole search above looked only at real frequencies. On the imaginary axis (ω = iγ), the full subtracted response along [100] at j = 1 has roots γ = 0.3675 (m = 0.2) and 0.3912 (m = 0.5), L = 32. These are exponentially growing solutions of the restricted continuous-time model, and Claude reproduced both from the archived transition weights. The + poles stand as reported. This concerns the tested tensor ansatz only; the full constraint system (lapse, shift) is not solved.
+- **Part B's axial "c = 1" for × is not a propagating mode.** For × along [100], K = κ = −0.0124. Their ratio is +1 only because t ↔ x makes the two coefficients equal. Whether this is a physical ghost needs the constraint-reduced Lorentzian propagator.
+- **Momentum-window sensitivity in Part B.**
+  - [111]'s 0.876–0.884 is robust to the fit window, so the claim "hypercubic symmetry does not make the O(k²) tensor response isotropic" is supported by [111].
+  - [123]'s split (0.865 and 1.704 in the three-point fit) is not settled. The window changes it to 0.895 and 1.046 (one point) or 0.711 and 0.943 (two points), and its j = 3 point lies past the Brillouin-zone boundary. The q → 0 size of the [123] split is unresolved; the C4 verdict is unchanged.
+- **Scope of the diagnosis.** GC104 shows that one Hodge prescription fails. It does not show which part fails: the flat matter operator, the second-variation contact term, or the first-variation vertices.

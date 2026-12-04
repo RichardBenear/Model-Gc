@@ -4,6 +4,8 @@
 
 [Plan](spec/EX-GC104_plan.md) · [Note](results/EX-GC104/EX-GC104_note.md). About 1.5 core-h. C1 passes; C2–C5 fail (disclosed before production). The frozen cube-local Hodge quadrature makes the × shear a ghost-like mode along axes (negative stiffness; in 4D also negative inertia), confirmed by exact recomputes. Space-only sea superluminal and 5× anisotropic; Euclidean 4D sea gives c = 1 on axes by symmetry but 0.86–1.70 off axis; G not shared (0.11 vs 0.25). Next candidate: Whitney (Galerkin) mass matrix, check × stiffness first.
 
+Codex review (review/EX-GC104_codex_review.md) applied as note addendum: Part A × has exponentially growing roots γ = 0.37/0.39 (imaginary-axis search); Part B axial × ratio 1 is K = κ < 0, not a wave; [111] anisotropy robust, [123] split window-sensitive (unresolved). Codex next: Galerkin vs frozen Hodge in a small axial shear test with the contact/vertex/flat-dispersion breakdown; direct small-q BZ Hessian ([100], [111]) with photon on the same discretisation; positivity and gauge identity with lapse and shift; Y1 as positive control.
+
 ## EX-GC103 completed (Claude, exploratory, cloud) — closure pending
 
 Codex review (review/EX-GC95-103_codex_review.md) applied as note addenda to GC102 and GC103: real subthreshold superluminal tensor pole at j = 1 for both masses (coupled gap, not 2m); GC102's no-N-wave reading holds only at sampled k (small-k branch open); GC37A corrected numbers 0.78–0.85, 2.1×. Codex next: full 2×2 TT response in [100],[110],[111],[123] plus photon dispersion; Y1 linear benchmark; spacetime-regulated DK sea with both shear vertices from one Hodge operator.
