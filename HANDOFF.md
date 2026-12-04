@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC104 planned (Claude, exploratory) — not run, awaiting PI go-ahead, cap 2 core-h requested
+## EX-GC104 running (Claude, exploratory) — PI go-ahead 2026-12-04 15:27 UTC, cap 2 core-h
 
 [Plan](spec/EX-GC104_plan.md). Both tensor polarisations, all metric couplings from one Hodge operator. Part A diagnoses the space-only sea in 4 directions; Part B tests a Euclidean 4D (time-counted) DK sea for light-speed, isotropic tensor waves with one G.
 

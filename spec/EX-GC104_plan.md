@@ -1,6 +1,6 @@
 # EX-GC104 plan — both tensor polarisations from one Hodge operator, in space-only and spacetime counted seas
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request (decision card 15:09 UTC: "GC104: both polarisations + Hodge sea", after Codex's review `review/EX-GC95-103_codex_review.md`). **Not run; needs the PI's go-ahead. Cap requested: 2 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request (decision card 15:09 UTC: "GC104: both polarisations + Hodge sea", after Codex's review `review/EX-GC95-103_codex_review.md`). **PI go-ahead 2026-12-04 15:27 UTC ("go ahead"), cap 2 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
