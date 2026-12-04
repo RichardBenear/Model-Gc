@@ -80,3 +80,12 @@ So the counted vacuum gives N a time stiffness of the normal sign, never GR's op
 - Linear response, low frequency; the N-mode above the pair threshold is not followed.
 - Only the N (lapse) sector. Shift and tensor modes, which carry GR's waves, are not part of this model.
 - κ_t comes from the sea alone. Matter's own N-dependence in time and any LNO subtleties at finite frequency are assumed absent (no Ṅ terms in count variables).
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc102_stageA.py` (sympy) and `src/exgc102.py` (imports GC90's `incidence_block`, `block_parts`, `block_derivs`, `assemble`, `eps2` and GC87's `transverse`; one eigen decomposition per transverse momentum gives Π, κ_t and the dynamic E''(ω) together). Axial modes j = 0, 1, 2, 3, 4, 8 (j = 3 added so the static stiffness can be fitted exactly as GC90's `ests` did: quadratic in k̂² = 4 sin²(πj/L) over j = 1–3, coefficient of k̂²). Workers: 2.
+- **Stage A ran before this note** (seconds): −6 ḟ² − 2(∇f)² after integrating 24 f f̈ by parts; S1 holds.
+- **Speed definition:** c_N² = K/κ_t(0) with K the fitted static stiffness (per k̂²); also the per-mode ω_N²(k) = Π_ren(k)/κ_t(k).
+- **Separate path:** κ_t from a quadratic fit of E''(ω)/sd in ω² at ω = (0.01, 0.02, 0.04) × 2m.
+- **Development run (L = 16, m = 0.2; discarded):** Π_ren(j = 0) = 0 (LNO); Π_ren/k̂² at j = 1 is 4.87 (GC90's K ≈ 4.86); κ_t = 0.0058 (j = 0), 0.0121 (j = 1), 0.0223 (j = 2); the fit path agrees to all printed digits. ω_N² = 61 at j = 1, so ω_N ≈ 7.8, against a smallest pair gap of 0.40.
+- **Disclosed before production: the low-frequency expansion is outside its range.** The formal N-mode frequency is about 20 times the pair threshold, so the ω² expansion that defines c_N does not describe a real wave. The scored S5 compares the formal c_N as frozen. The reading will be that N has no propagating mode below the pair threshold: on matter's time scales it responds adiabatically, that is, effectively instantaneously. What happens above the threshold, where pairs are created and the response is absorptive, is outside this plan.
