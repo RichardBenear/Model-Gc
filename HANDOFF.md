@@ -1,6 +1,10 @@
 # Handoff — current state
 
-## EX-GC102 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC103 running (Claude, exploratory) — PI go-ahead 2026-12-04 14:05 UTC, cap 0.5 core-h
+
+[Plan](spec/EX-GC103_plan.md). Radiative candidate: direction-dependent link length (TT stretch, + polarisation). Forecast from the counted DK vacuum: light speed (±5%) and K_T/K_N = 1/4 (one G).
+
+## EX-GC102 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 14:05 UTC
 
 [Plan](spec/EX-GC102_plan.md) · [Note](results/EX-GC102/EX-GC102_note.md). 0.042 core-h. All pass: the counted vacuum gives N normal-sign inertia (not GR's opposite sign), only through the mass term (κ_t(0) ∝ m²); formal c_N 14–52 but every would-be N-wave lies far above the pair threshold, so N follows sources instantly on matter time scales, like GR's constrained scalar sector. Next: the radiative (shift / tensor) part of gravity.
 
