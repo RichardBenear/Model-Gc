@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC100 planned (Claude, exploratory) — awaiting PI go-ahead, cap 1 core-h requested
+## EX-GC100 running (Claude, exploratory) — PI go-ahead 2026-12-04 03:03 UTC, cap 1 core-h
 
 [Plan](spec/EX-GC100_plan.md). 2D test of GC99's contact rule: a contact must span d + 1 sites (a triangle in 2D). Bodies: 2D staggered Dirac solitary waves; contact weighted over s = 1–4 sites or covariantly; forecast η = −(3 − s)Δ(E_int/E). Stage B0 go/no-go on the 2D solver.
 
