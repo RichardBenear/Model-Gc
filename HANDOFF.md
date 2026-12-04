@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC105 planned (Claude, exploratory) — not run, awaiting PI go-ahead, cap 1 core-h requested
+
+[Plan](spec/EX-GC105_plan.md). Diagnose GC104's shear instability: frozen rule in the small-q limit with contact/pair decomposition; frozen vs Whitney (Galerkin) Hodge along [100] (stiffness, inertia, growing roots, flat dispersion).
+
 ## EX-GC104 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC104_plan.md) · [Note](results/EX-GC104/EX-GC104_note.md). About 1.5 core-h. C1 passes; C2–C5 fail (disclosed before production). The frozen cube-local Hodge quadrature makes the × shear a ghost-like mode along axes (negative stiffness; in 4D also negative inertia), confirmed by exact recomputes. Space-only sea superluminal and 5× anisotropic; Euclidean 4D sea gives c = 1 on axes by symmetry but 0.86–1.70 off axis; G not shared (0.11 vs 0.25). Next candidate: Whitney (Galerkin) mass matrix, check × stiffness first.
