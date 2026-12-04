@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC104 planned (Claude, exploratory) — not run, awaiting PI go-ahead, cap 2 core-h requested
+
+[Plan](spec/EX-GC104_plan.md). Both tensor polarisations, all metric couplings from one Hodge operator. Part A diagnoses the space-only sea in 4 directions; Part B tests a Euclidean 4D (time-counted) DK sea for light-speed, isotropic tensor waves with one G.
+
 ## EX-GC103 completed (Claude, exploratory, cloud) — closure pending
 
 Codex review (review/EX-GC95-103_codex_review.md) applied as note addenda to GC102 and GC103: real subthreshold superluminal tensor pole at j = 1 for both masses (coupled gap, not 2m); GC102's no-N-wave reading holds only at sampled k (small-k branch open); GC37A corrected numbers 0.78–0.85, 2.1×. Codex next: full 2×2 TT response in [100],[110],[111],[123] plus photon dispersion; Y1 linear benchmark; spacetime-regulated DK sea with both shear vertices from one Hodge operator.
