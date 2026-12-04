@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC100 running (Claude, exploratory) — PI go-ahead 2026-12-04 03:03 UTC, cap 1 core-h
+## EX-GC100 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC100_plan.md). 2D test of GC99's contact rule: a contact must span d + 1 sites (a triangle in 2D). Bodies: 2D staggered Dirac solitary waves; contact weighted over s = 1–4 sites or covariantly; forecast η = −(3 − s)Δ(E_int/E). Stage B0 go/no-go on the 2D solver.
+[Plan](spec/EX-GC100_plan.md) · [Note](results/EX-GC100/EX-GC100_note.md). 0.038 core-h production. All pass: in 2D only the triangle-spread contact (s = 3, a 2-simplex) and covariant weights fall universally; s = 1, 2, 4 fall as −(3 − s)E_int/E (0.04%); zero crossing s = 2.9997. Rule U now consistent with hops, masses, gauge, light, contacts. Next: gauge-bound body (1D Schwinger-type meson) with U weights.
 
 ## EX-GC99 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 03:00 UTC
 
