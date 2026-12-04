@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC97 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC97 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:27 UTC
 
 [Plan](spec/EX-GC97_plan.md) · [Note](results/EX-GC97/EX-GC97_note.md). About 0.01 core-h.
 - **Counting gives GR's weights** for hops, masses and gauge couplings on hops in any dimension, so these are derived rather than chosen.
@@ -10,7 +10,7 @@
 - **Skyrme weights** stay an assumption about the knot's microscopic origin.
 - **Suggested next:** a body bound by a counted link-gauge field (1+1D Schwinger meson).
 
-## EX-GC96 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC96 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:27 UTC
 
 [Plan](spec/EX-GC96_plan.md) · [Note](results/EX-GC96/EX-GC96_note.md). About 1.5 core-h of the 2 core-h cap.
 - **All six predictions pass.** Active, passive and inertial (Laue) mass agree for relaxed, squeezed and stretched knots as h → 0, each gap ∝ h^2.1–2.2.

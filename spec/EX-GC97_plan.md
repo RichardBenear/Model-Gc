@@ -1,6 +1,6 @@
 # EX-GC97 plan — do the matter coupling weights follow from event counting?
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("yes, go ahead", 01:37 UTC), after discussing whether 75's coupling weights are chosen or derived. **PI go-ahead 2026-12-04 01:47 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("yes, go ahead", 01:37 UTC), after discussing whether 75's coupling weights are chosen or derived. **PI go-ahead 2026-12-04 01:47 UTC ("go ahead"), cap 1 core-h.** **PI CLOSED 2026-12-04 02:27 UTC (Richard: "close 96 and 97").** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why this study (link to the goal)
 
