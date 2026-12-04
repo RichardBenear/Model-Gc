@@ -40,6 +40,16 @@ Two other findings matter more:
 - **Vacuum-energy cancellation is the more promising lever.** With the cubic-lattice vacuum energy cancelled, centre-sampled speeds come within 4–12% of 1 in every tested direction, and the polarisations nearly equalise. That fits GC37A's hint that a Pauli–Villars-regulated induced action gives c = 1. The remaining spread depends on the regulator masses (R1 against R2), and the cancelled stiffness is about 300 times smaller, so the induced G is about 300 times larger.
 - **For the mechanism goal.** These Pauli–Villars weights are negative (ghost regulators), so this is a diagnostic, not yet a substrate. The open question is whether a physical counted vacuum can cancel its own lattice-scale vacuum energy, for example through a balance of matter species (bosons against fermions, or several DK seas). If it can, the tensor sector may come out close to isotropic.
 
+## Codex review corrections (2026-12-04, [review](../../review/EX-GC107_codex_review.md))
+
+Scores stand. Codex rebuilt the weights and combinations from the records and agrees with them. Corrections to the reading:
+- **What was cancelled is not vacuum energy.** Along the family g = exp(εh) with tr h = 0, the cell volume is constant, so a covariant cosmological term Λ√g has zero curvature there. The cancelled uniform TT response is the lattice vacuum's *uniform shear sensitivity*: a non-covariant, lattice-induced graviton-mass-like term. Every mention of "vacuum energy" above should be read in that sense. The lapse and trace responses were not cancelled.
+- **The G statement is withdrawn.** "The induced G is about 300 times larger" does not follow: N's stiffness was not computed in the combinations.
+- **The grid sensitivity sits in the coefficients, not only in the ratio.** With the 12⁴ weights held fixed at 16⁴, the R1 [111] centre ratio is 1.070 (refitted: 1.069). The temporal and spatial coefficients themselves move by 7% and 10% between grids, so they must converge before any speed ratio is read.
+- **Smooth-placement sign.** The negative [110] × spatial secant is established at |q| = 0.02. Its limiting sign and any growing pole need a small-q and Lorentzian test.
+
+Codex's follow-up: Y1-style metric placement with the DK vacuum still generating the action, gated first on the single-flavour [110] × channel at several small q. Keep R1 as a diagnostic, and converge each coefficient on denser grids.
+
 ## Possible next steps (not planned)
 
 - **Regulator dependence and the continuum.** Use more flavours (cancel the uniform and the q²-anisotropic invariants together), heavier and more widely separated regulator masses, and larger grids, to see whether the cancelled speeds converge to 1.
