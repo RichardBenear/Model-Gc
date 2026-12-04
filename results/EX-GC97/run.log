@@ -1,0 +1,9 @@
+h 0.2 w 0.9 done 0 cpu-s E 0.931977 M/E 0.995135 | C Qa/E 1.000220 Qp/Qa 0.994127 | R1site Qa/E 1.068708 Qp/Qa 0.993846 | R1nn Qa/E 1.000220 Qp/Qa 0.994127 cpu-h 0.0
+h 0.2 w 0.7 done 0 cpu-s E 1.783329 M/E 0.988181 | C Qa/E 1.001475 Qp/Qa 0.980530 | R1site Qa/E 1.223015 Qp/Qa 0.980105 | R1nn Qa/E 1.001475 Qp/Qa 0.980530 cpu-h 0.0
+h 0.2 w 0.5 done 0 cpu-s E 2.621209 M/E 0.985132 | C Qa/E 1.003029 Qp/Qa 0.967537 | R1site Qa/E 1.425114 Qp/Qa 0.969872 | R1nn Qa/E 1.003029 Qp/Qa 0.967537 cpu-h 0.0
+h 0.1 w 0.9 done 2 cpu-s E 0.933716 M/E 0.998788 | C Qa/E 1.000054 Qp/Qa 0.998536 | R1site Qa/E 1.068491 Qp/Qa 0.998466 | R1nn Qa/E 1.000054 Qp/Qa 0.998536 cpu-h 0.001
+h 0.1 w 0.7 done 1 cpu-s E 1.789243 M/E 0.997066 | C Qa/E 1.000359 Qp/Qa 0.995145 | R1site Qa/E 1.221575 Qp/Qa 0.995037 | R1nn Qa/E 1.000359 Qp/Qa 0.995145 cpu-h 0.001
+h 0.1 w 0.5 done 1 cpu-s E 2.630833 M/E 0.996332 | C Qa/E 1.000724 Qp/Qa 0.991857 | R1site Qa/E 1.422140 Qp/Qa 0.992506 | R1nn Qa/E 1.000724 Qp/Qa 0.991857 cpu-h 0.001
+h 0.05 w 0.9 done 6 cpu-s E 0.934147 M/E 0.999697 | C Qa/E 1.000014 Qp/Qa 0.999634 | R1site Qa/E 1.068438 Qp/Qa 0.999617 | R1nn Qa/E 1.000014 Qp/Qa 0.999634 cpu-h 0.003
+h 0.05 w 0.7 done 3 cpu-s E 1.790695 M/E 0.999268 | C Qa/E 1.000089 Qp/Qa 0.998787 | R1site Qa/E 1.221227 Qp/Qa 0.998761 | R1nn Qa/E 1.000089 Qp/Qa 0.998787 cpu-h 0.004
+h 0.05 w 0.5 done 9 cpu-s E 2.633150 M/E 0.999086 | C Qa/E 1.000179 Qp/Qa 0.997963 | R1site Qa/E 1.421434 Qp/Qa 0.998129 | R1nn Qa/E 1.000179 Qp/Qa 0.997963 cpu-h 0.006
