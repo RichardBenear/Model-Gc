@@ -65,3 +65,12 @@ Like GC102 (0.042 core-h): 2 m × 2 L × 6 j for the stretch, plus the N compari
 - Waves along a lattice axis only.
 - One vacuum (counted DK sea); linear response; static lapse 1.
 - The local normal ordering for the metric is assumed by analogy with GC86's N version.
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc103_stageA.py` (sympy, ran before the plan was frozen) and `src/exgc103.py` (imports GC90's `incidence_block`, `block_parts`, `assemble`, `eps2`, `TAUS` and GC87's `transverse`). The stretch enters only through the entry weights: an entry along y carries e^{−εc/2}, along z e^{+εc/2}, along x and the mass carry nothing. For an entry on a cell that extends along x, c is the mean of its two x-ends (rule G on the exponent). First and second ε-derivatives of the weights at ε = 0 give A1 and A2; Π, κ_t and the dynamic E''(ω) come from one eigen decomposition per transverse momentum, as GC102.
+- **K_N for T5** is GC102's fitted static N stiffness at the same (m, L), read from `results/EX-GC102/EX-GC102_results.json` (same code path, same fit: quadratic in k̂² over j = 1–3). It is not recomputed.
+- **Estimators:** Π_ren(j) = Π(j) − Π(j = 0); K_T = coefficient of k̂² in a quadratic fit of Π_ren over j = 1–3; c_T = √(K_T/κ_t(j = 0)); ω_T(j = 1) = √(Π_ren/κ_t) at j = 1; T1's fit path as GC102 (quadratic in ω² at ω = (0.01, 0.02, 0.04) × 2m). T1's sanity check uses L = 8, m = 0, weights divided by 1.3.
+- **Development run (L = 16, m = 0.2; discarded):** sanity 7.1e-15. Π(j = 0, 1, 2) = −2.8398, −2.7800, −2.6106: the lattice "graviton mass" Π(0) is large and negative before local normal ordering. Π_ren = +0.060 (j = 1), +0.229 (j = 2), so Π_ren/k̂² ≈ 0.39 at both. κ_t = 0.0539, 0.0521, 0.0475; the fit path agrees to all printed digits. Unlike N (GC102), κ_t(0) does not need the mass: a uniform stretch is not proportional to H, so the massless sea already makes pairs.
+- **Disclosed before production: T3, T4 and T5 are expected to fail.** The development numbers give c_T ≈ √(0.39/0.054) ≈ 2.7 (not 1), K_T/K_N ≈ 0.39/4.86 ≈ 0.08 (not 0.25), and ω_T(j = 1, L = 16) ≈ 1.07 against a pair threshold 2m = 0.4. If production confirms this, the frozen reading is "T3 fails": the counted DK vacuum does not by itself give light-speed tensor waves, as GC37A found on Y1. The bounds and the reading are not changed.
+- Cost: about 0.3 cpu-s per job at L = 16; production (24 jobs, L = 24 and 32) is estimated at a few cpu-minutes.
