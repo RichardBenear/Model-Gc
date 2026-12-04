@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC101 planned (Claude, exploratory) — awaiting PI go-ahead, cap 1 core-h requested
+## EX-GC101 running (Claude, exploratory) — PI go-ahead 2026-12-04 03:23 UTC, cap 1 core-h
 
 [Plan](spec/EX-GC101_plan.md). What does the gauge field count? U-geometric (counts on cells, weight from lapse and proper sizes) derives the covariant gauge weights in every d; 1D quantum Schwinger meson (exact diagonalisation) tests flux weight N^0 (geometric) vs N^2 (GC99 literal).
 
