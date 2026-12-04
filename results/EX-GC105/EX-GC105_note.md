@@ -1,6 +1,6 @@
 # EX-GC105 — where does the shear instability come from? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC105_plan.md) (with pre-production implementation notes). PI go-ahead 16:45 UTC ("go ahead and run it"), cap 1 core-h. Used about 0.3 core-h: 0.22 production, plus development, checks and recompute. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC105_plan.md) (with pre-production implementation notes). PI go-ahead 16:45 UTC ("go ahead and run it"), cap 1 core-h. Used about 0.3 core-h: 0.22 production, plus development, checks and recompute. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 17:13 UTC.**
 
 ## Result in one paragraph
 
@@ -54,6 +54,16 @@ The [111] stiffness is 5 times smaller than [100]'s + in the long-wave limit too
 
 - **The shear instability is a quadrature artefact.** Lumping same-orientation cells while averaging cross-orientation pairs gives the × shear a negative contact term. A consistent Galerkin Hodge operator flips that term to a positive one, of the same size as the + contact term's share. So a counted DK vacuum on a cubic complex can give both tensor polarisations normal stiffness and inertia.
 - **The remaining failure is the time–space mismatch.** With W, the stiffness rises more than the inertia, and the long-wave tensor speed grows to about 4.5 c. In the space-only sea nothing ties the metric's time stiffness (from pair creation) to its space stiffness (mostly the contact term). GC104's Part B showed that counting time like space fixes the axis by symmetry. The next test is W in the Euclidean 4D sea, where the [111] and [123] isotropy and the one-G ratio are the open questions.
+
+## Codex review corrections (2026-12-04, [review](../../review/EX-GC105_codex_review.md))
+
+Scores stand; Codex reproduced the F small-q stiffnesses, F's growth rates, the W fits and the W pole residues from the archived records. Corrections to the reading:
+- **"Tensor speed 4.3–4.8 c" is a fitted slope, not a measured wave.** The numbers √(K/κ(0)) describe the low-frequency kernel. The actual subthreshold poles at L = 16, j = 1 sit just below the coupled pair gap (0.6420–0.6427 against 0.6430 at m = 0.2; 1.1354–1.1369 against 1.1373 at m = 0.5), and most carry little tensor weight (residue Z = 0.0062 and 0.078 at m = 0.2; 0.028 and 0.52 at m = 0.5; Claude's archived scorer gives the same values). At m = 0.2 a speed of about 4.5 reaches the pair threshold already at q ≈ 0.08–0.09, so the lowest box mode (q ≈ 0.39) cannot show a clean wave branch. A direct speed needs W at |q| ≲ 0.04, with the internal momentum grid refined independently, tracking residue and distance from threshold. The summary line "W makes the tensor waves even faster" should be read as "W's fitted infrared slopes are larger".
+- **No growing root follows directly.** For all four W cases Π_ren(j = 1) > 0 and every transition weight is ≥ 0, so the kernel is positive on the whole imaginary axis. This covers the tested axial modes in the locally subtracted model only, not the constraint system (lapse, shift) or off-axis modes.
+- **The contact term carries the repair, but the cause is not isolated.** The contact change gives about 95% of the rise in K×× (−0.0111 → +0.1153 at m = 0.2; pair −0.0048 → +0.0018). Switching F → W changes both the metric vertices and the flat band, so the statement above that the instability "is a quadrature artefact" locates the change in the response; it does not show which of the two changes causes it.
+- **Flat W dispersion in closed form.** With f(p) = (2 + cos p)/3, E_W² = Σ 4 sin²(p_i/2)/f(p_i) = |p|² + (1/12)Σp_i⁴ + O(p⁶). This matches the archived bands to 9e-17 and gives unit limiting speed in every direction; the quartic correction has the opposite sign from F's (Claude checked the expansion).
+
+Codex's follow-ups: (1) W directly at small q along [100] and [111] at m = 0.2, as above; (2) in the 4D Galerkin sea, gate on positive temporal and spatial tensor matrices on the axis before scoring speeds, then compare polarisations and the photon along [111]; include lapse and shift before reading the spectrum as gravity.
 
 ## Possible next steps (not planned)
 
