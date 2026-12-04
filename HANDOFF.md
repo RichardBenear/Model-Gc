@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC106 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC106_plan.md) · [Note](results/EX-GC106/EX-GC106_note.md). About 0.5 core-h. S1, A1–A3, B1 pass; B2, B3 fail. Whitney Hodge rule: stable tensor sector in all tested directions in both seas. Space-only: real tensor waves (pole, Z·κ = 1) at 2.2–4.9 c, strongly anisotropic; GC105 slopes right to 2%. Euclidean 4D: signs healthy, but off-axis speeds 0.55/0.89 ([110]) and 0.75 ([111]), worse than F; 2K₊₊/K_N = 0.111 (same as F). Anisotropy belongs to the cubic counted vacuum, not the quadrature. Next idea: gauge (Ward) identity in the 4D W sea; or a more symmetric complex.
+
 ## EX-GC105 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 17:13 UTC
 
 [Plan](spec/EX-GC105_plan.md) · [Note](results/EX-GC105/EX-GC105_note.md). About 0.3 core-h. All pass. GC104's × instability is real in the long-wave limit but is an artefact of the frozen Hodge quadrature (2/3 contact term). The Whitney/Galerkin mass matrix gives both polarisations positive stiffness and inertia, no growing mode, and keeps the flat light cone; but its fitted infrared tensor slopes are 4.3–4.8 (space-only sea). Codex review applied: these are kernel slopes, not measured waves (L = 16 poles sit at the pair threshold with small residue); the cause of the contact sign flip is not isolated. Next candidates: W at small q (|q| ≲ 0.04, m = 0.2, [100]/[111]) for a direct speed, and/or W in the Euclidean 4D sea (isotropy at [111], one G), then lapse/shift gauge identity with Y1 control.
