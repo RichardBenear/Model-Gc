@@ -1,0 +1,8 @@
+{
+ "L2": "Derivative(f(t, x), t)**2/2 - Derivative(f(t, x), x)**2/2",
+ "ft2": "1/2",
+ "fx2": "-1/2",
+ "rest": "0",
+ "KT_over_KN_EH": "1/4",
+ "speed2": "1"
+}
