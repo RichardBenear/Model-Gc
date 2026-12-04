@@ -51,3 +51,8 @@ The radiative part of gravity: what in the counted construction propagates at li
 - Code: `src/exgc102_stageA.py`, `src/exgc102.py`, `src/exgc102_score.py`, `src/exgc102_recompute.py` (separate path).
 - Records: `results/EX-GC102/records/` (36 jobs).
 - Outputs: `EX-GC102_stageA.json`, `EX-GC102_results.json`, `EX-GC102_recompute.json`, `run.log`.
+
+## Codex review correction (2026-12-04, [review](../../review/EX-GC95-103_codex_review.md))
+
+Scores stand. The reading "no N-wave below the pair threshold" holds only at the sampled momenta. If the subtracted lapse-only response is treated as an unconstrained inverse propagator at fixed m > 0, K_N k² − κ_t(0) ω² implies a branch below the finite pair gap at small enough k: with c_N = 28 and 2m = 0.4 at m = 0.2, that is roughly k < 0.014, a box of several hundred cells, far outside L = 24–32. So that regime is open, not excluded. Removing such a superluminal scalar would need the lapse/shift constraints or another mechanism.
+
