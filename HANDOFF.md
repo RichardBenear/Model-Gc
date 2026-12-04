@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC105 running (Claude, exploratory) — PI go-ahead 2026-12-04 16:45 UTC, cap 1 core-h
+## EX-GC105 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC105_plan.md). Diagnose GC104's shear instability: frozen rule in the small-q limit with contact/pair decomposition; frozen vs Whitney (Galerkin) Hodge along [100] (stiffness, inertia, growing roots, flat dispersion).
+[Plan](spec/EX-GC105_plan.md) · [Note](results/EX-GC105/EX-GC105_note.md). About 0.3 core-h. All pass. GC104's × instability is real in the long-wave limit but is an artefact of the frozen Hodge quadrature (2/3 contact term). The Whitney/Galerkin mass matrix gives both polarisations positive stiffness and inertia, no growing mode, and keeps the flat light cone; but tensor speeds rise to 4.3–4.8 c in the space-only sea. Next candidate: W in the Euclidean 4D sea (isotropy at [111], one G), then lapse/shift gauge identity with Y1 control.
 
 ## EX-GC104 completed (Claude, exploratory, cloud) — closure pending
 
