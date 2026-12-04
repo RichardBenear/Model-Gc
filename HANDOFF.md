@@ -1,11 +1,14 @@
 # Handoff — current state
 
-## EX-GC97 planned (Claude, exploratory) — awaiting PI go-ahead
+## EX-GC97 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC97_plan.md). Tests whether event counting (each term weighted by its sites' tick rates) gives matter's coupling weights, or whether 75's weights only encode the equivalence principle.
-- **Stage A (derivation):** the counting weight against the covariant weight for each kind of term.
-- **Stage B (1+1D numerics):** solitary waves of a counted Dirac field with an on-site versus a nearest-neighbour contact. Counting forecasts an Eötvös violation of −E_int/E for the on-site version and none otherwise.
-- **Budget:** cap 1 core-h requested.
+[Plan](spec/EX-GC97_plan.md) · [Note](results/EX-GC97/EX-GC97_note.md). About 0.01 core-h.
+- **Counting gives GR's weights** for hops, masses and gauge couplings on hops in any dimension, so these are derived rather than chosen.
+- **One-site contact interactions get the wrong weight.** In 1+1D they make bodies fall non-universally by exactly −E_os/E, as forecast; covariant or correctly spread contacts fall universally to 3e-6.
+- **Scores:** A1, B1 and B3–B5 pass. B2 fails because of a too-tight bound on an h² lattice-momentum error.
+- **Selection rule:** in a counted world, universal free fall restricts interactions to hop and gauge types, or to contacts spread over (1 − d) + dn/2 sites.
+- **Skyrme weights** stay an assumption about the knot's microscopic origin.
+- **Suggested next:** a body bound by a counted link-gauge field (1+1D Schwinger meson).
 
 ## EX-GC96 completed (Claude, exploratory, cloud) — closure pending
 

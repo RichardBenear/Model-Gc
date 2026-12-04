@@ -1,0 +1,85 @@
+{
+ "d=1": [
+  {
+   "term": "Dirac hop",
+   "covariant_power": 2,
+   "R1_power": 2,
+   "m": 0
+  },
+  {
+   "term": "Dirac mass",
+   "covariant_power": 1,
+   "R1_power": 1,
+   "m": 0
+  },
+  {
+   "term": "U(1) link phase on a hop",
+   "covariant_power": 2,
+   "R1_power": 2,
+   "m": 0
+  },
+  {
+   "term": "on-site four-fermion contact",
+   "covariant_power": 2,
+   "R1_power": 1,
+   "m": -1
+  },
+  {
+   "term": "two-site four-fermion contact (cell / nearest neighbour)",
+   "covariant_power": 2,
+   "R1_power": 2,
+   "m": 0
+  },
+  {
+   "term": "on-site six-fermion contact",
+   "covariant_power": 3,
+   "R1_power": 1,
+   "m": -2
+  }
+ ],
+ "d=3": [
+  {
+   "term": "Dirac hop",
+   "covariant_power": 2,
+   "R1_power": 2,
+   "m": 0
+  },
+  {
+   "term": "Dirac mass",
+   "covariant_power": 1,
+   "R1_power": 1,
+   "m": 0
+  },
+  {
+   "term": "U(1) link phase on a hop",
+   "covariant_power": 2,
+   "R1_power": 2,
+   "m": 0
+  },
+  {
+   "term": "on-site four-fermion contact",
+   "covariant_power": 4,
+   "R1_power": 1,
+   "m": -3
+  },
+  {
+   "term": "two-site four-fermion contact (cell / nearest neighbour)",
+   "covariant_power": 4,
+   "R1_power": 2,
+   "m": -2
+  },
+  {
+   "term": "on-site six-fermion contact",
+   "covariant_power": 7,
+   "R1_power": 1,
+   "m": -6
+  }
+ ],
+ "onsite_contact_m": "d*(2 - n)/2",
+ "skyrme_covariant": {
+  "quadratic kinetic (pi^2 form, H)": "N^4 (needs pi measured per local volume: N^3 per pi)",
+  "quadratic gradient": "N^0",
+  "quartic gradient": "N^2",
+  "quartic kinetic": "N^2 x (pi-dependent)"
+ }
+}

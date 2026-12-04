@@ -1,6 +1,6 @@
 # EX-GC97 plan — do the matter coupling weights follow from event counting?
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("yes, go ahead", 01:37 UTC), after discussing whether 75's coupling weights are chosen or derived. **Not run; needs the PI's go-ahead (cap 1 core-h requested).** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("yes, go ahead", 01:37 UTC), after discussing whether 75's coupling weights are chosen or derived. **PI go-ahead 2026-12-04 01:47 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why this study (link to the goal)
 
@@ -107,3 +107,31 @@ The Eötvös parameter between two bodies is η = Δ(Q_p/M_i). The forecast is �
 - Classical fields; t = 0 measurements; static N.
 - One counting rule (R1). The Skyrme weights are not settled by a forecast, only discussed.
 - This tests what counting implies for the *response* weights. Why matter *sources* N (the Gc-type consumption question) is separate.
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc97.py` (Stage B), `src/exgc97_stageA.py` (Stage A table, sympy).
+- **Model.**
+  - 1D staggered (Kogut–Susskind) field. Cell k is sites 2k (u) and 2k+1 (d), a = 2h, continuum α = σ_x, β = σ_z.
+  - m = 1, contact strength G = 1, box half-width 40, an odd number of cells with the centre cell's u site at x = 0.
+  - Solitary waves: χ_2k = A_k e^{−iωt}, χ_2k+1 = iB_k e^{−iωt}, with A and B real. They are found with scipy `root` (hybr) from the continuum Soler profile. The residual is ≤ 1e-9 in development, and the success flag is ignored in favour of the residual.
+- **The contact as built.**
+  - The Lorentz-scalar contact on a staggered lattice is the cell term V_k = −(G/2a)(|χ_2k|² − |χ_2k+1|²)². It spans the two sites of a cell.
+  - Expanded, it is two on-site monomials (|χ|⁴ at each site) plus a cross monomial between the cell's two sites.
+  - The plan's three couplings are therefore realised as:
+    - **C:** ((N_2k + N_2k+1)/2)² on the whole V_k;
+    - **R1-site:** R1 applied per monomial, so each on-site |χ|⁴ is a one-site event (weight N_x) and the cross term is a two-site event (N_2kN_2k+1);
+    - **R1-nn:** the whole cell term as one two-site event (N_2kN_2k+1).
+  - **Consequence for the forecast (stated before production):** only the on-site monomials mismatch. B4's forecast becomes Q_a/M_i − 1 = −E_os/E, where E_os is the energy of the on-site monomials, not of the whole contact. B4's size condition becomes |E_os/E| ≥ 0.05 at ω = 0.5.
+  - Development values of E_os/E: −0.068, −0.221 and −0.421 at ω = 0.9, 0.7 and 0.5, nearly h-independent.
+  - C and R1-nn have the same first derivative in N, so they give identical Q_a and Q_p, which is expected.
+- **Lattice momentum:** P = Σ Re[χ* (−i)(χ_{x+2} − χ_{x−2})/(2a)], the same-sublattice central difference.
+- **Inertia:** boost ψ'(x′) = S e^{iωγux′} φ(γx′) with S = exp(θσ_x/2), using cubic-spline interpolation of A and B on their own sublattices. M_i is the u² Richardson value of P/(γu) at u = 0.05 and 0.1. It is flat-space, so it is the same for all couplings.
+- **FD check:** each site's N is moved by ±0.1 and H is differenced piece by piece. The weights are quadratic in N, so this is exact up to round-off.
+- **Development run** (h = 0.2, ω = 0.7; discarded and re-run in production):
+  - C and R1-nn: Q_a/E = 1.00148 and Q_p/Q_a = 0.98053.
+  - R1-site: Q_a/E = 1.22302 and Q_p/Q_a = 0.98011.
+  - M_i/E = 0.98818; boosted H/(γE) = 0.99999.
+  - FD ≤ 9e-16, g-linearity ≤ 6e-13, δt ≤ 3.4e-8.
+  - Disclosed risk: Q_p/Q_a − 1 is −0.0195 at h = 0.2, the lattice momentum's O(h²) error. If it scales as h², B2's 1e-3 bound at h = 0.05 is marginal (about 1.2e-3). The momentum definition is kept as written above.
+- In-run stop 0.9 core-h; one process.
