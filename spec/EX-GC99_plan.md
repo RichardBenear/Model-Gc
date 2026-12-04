@@ -89,3 +89,12 @@ Stage A: seconds. Stage B: 2 rules × (2 speed + 3 × 2 bending) × 2 spacings +
 - Stage B checks the scalar sector in 2D only, weak static lapse, eikonal comparison.
 - A3 is stated, not tested.
 - This does not yet test a bound body or dynamics.
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc99_stageA.py` (sympy: covariant Maxwell from L = −¼√−g F², covariant KG with free rescale b, fermion powers from (1−d) + derivatives + Σ d/2, against U) and `src/exgc99.py` (Stage B; imports GC98's `well`, `theta_newton` and constants so the lapse and eikonal reference are identical).
+- **Stage A ran before this note** (it is a derivation, seconds): A1 and A2 hold in d = 1, 2, 3. A caveat for reading A1: the fermion "covariant" powers come from the same scaling count (lapse, proper link length, half-density) that motivates U, so A1 is a consistency check, not an independent test. The gauge and scalar entries are derived from the action. In d = 1 the B² entry is formal (no plaquettes).
+- **Stage B scheme:** φ and π on nodes, leapfrog (φ first, then π), dt = 0.4h, sponge as GC98 applied multiplicatively to φ and π. Packet π set at t = −dt/2 from the analytic time derivative of a translating Gaussian packet at speed c = N₀^k (k = 2 for C, 3/2 for U; c = 1 in the bending runs). This is not lattice-exact, so a small backward wave may be launched; it is the same for both rules.
+- **Energy density** for the centroid: ½w_π π² on nodes plus link gradient energies split half to each end.
+- **Flat check:** leapfrog invariant ½(π^(n−½)·π^(n+½) + |∇φ^n|²) with the sponge off, over t = 12.
+- **Development run (h = 0.25, records not kept):** flat energy 2.5e-16; speed exponent C 2.070, U 1.553; bending ratio at b = 6 C 2.060, U 1.533. The h = 0.25 speed offset (+0.05–0.07) is larger than GC98's; B2 is scored at h = 0.125 as frozen.
