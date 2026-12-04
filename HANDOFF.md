@@ -1,6 +1,10 @@
 # Handoff — current state
 
-## EX-GC99 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC100 planned (Claude, exploratory) — awaiting PI go-ahead, cap 1 core-h requested
+
+[Plan](spec/EX-GC100_plan.md). 2D test of GC99's contact rule: a contact must span d + 1 sites (a triangle in 2D). Bodies: 2D staggered Dirac solitary waves; contact weighted over s = 1–4 sites or covariantly; forecast η = −(3 − s)Δ(E_int/E). Stage B0 go/no-go on the 2D solver.
+
+## EX-GC99 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 03:00 UTC
 
 [Plan](spec/EX-GC99_plan.md) · [Note](results/EX-GC99/EX-GC99_note.md). Used 0.017 core-h. All predictions pass. One counting rule U (weight N^(1 + ℓ + d(p−1)): tick, links crossed, extra densities per cell) covers matter and light; it forbids second-order scalars (a U-counted scalar bends by 1.5, measured 1.47–1.54). Reading: contacts must span a d-simplex. Next: test the simplex contact in a 2D/3D solitary wave, then the gauge-bound body with U's weights.
 

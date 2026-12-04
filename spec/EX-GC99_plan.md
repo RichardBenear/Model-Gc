@@ -1,6 +1,6 @@
 # EX-GC99 plan — one counting rule for matter and light?
 
-2026-12-04 | EXPLORATORY | Claude | PI go-ahead 2026-12-04 02:47 UTC (Richard: "close 98 and go ahead with the single rule"). Cap requested 0.2 core-h. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | PI go-ahead 2026-12-04 02:47 UTC (Richard: "close 98 and go ahead with the single rule"). Cap requested 0.2 core-h. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 03:00 UTC (Richard: "close 99 and plan the next test").**
 
 ## Why
 
