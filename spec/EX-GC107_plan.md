@@ -1,6 +1,6 @@
 # EX-GC107 plan — is the varying-metric improvement a vacuum-energy leak?
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request: "go ahead" at 21:29 UTC, on Claude's proposal to test Codex's varying-metric pilot (`results/EX-GC106/varying_metric_pilot_note.md`, `review/EX-GC106_codex_review.md`). **Not run; awaiting PI go-ahead to run. Cap requested 0.5 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request: "go ahead" at 21:29 UTC, on Claude's proposal to test Codex's varying-metric pilot (`results/EX-GC106/varying_metric_pilot_note.md`, `review/EX-GC106_codex_review.md`). **PI go-ahead 21:37 UTC ("run it"), cap 0.5 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
