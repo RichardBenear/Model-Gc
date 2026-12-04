@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC99 planned (Claude, exploratory, cloud) — PI go-ahead 2026-12-04 02:47 UTC
+## EX-GC99 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC99_plan.md). Candidate single counting rule U: weight N^(1 + ℓ + d(p−1)). Forecast: covers matter and light; forbids second-order scalars (bending 3/2). Cap 0.2 core-h.
+[Plan](spec/EX-GC99_plan.md) · [Note](results/EX-GC99/EX-GC99_note.md). Used 0.017 core-h. All predictions pass. One counting rule U (weight N^(1 + ℓ + d(p−1)): tick, links crossed, extra densities per cell) covers matter and light; it forbids second-order scalars (a U-counted scalar bends by 1.5, measured 1.47–1.54). Reading: contacts must span a d-simplex. Next: test the simplex contact in a 2D/3D solitary wave, then the gauge-bound body with U's weights.
 
 ## EX-GC98 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:47 UTC
 

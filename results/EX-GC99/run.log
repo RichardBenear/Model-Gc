@@ -1,0 +1,19 @@
+flat 0.25 2.5013401972511185e-16
+speed 0.25 C k 2.0702 1 s
+bend 0.25 C 6.0 angle -0.02963 thN -0.01439 ratio 2.0596 1 s
+bend 0.25 C 8.0 angle -0.02665 thN -0.01270 ratio 2.0987 1 s
+bend 0.25 C 10.0 angle -0.02007 thN -0.00934 ratio 2.1487 1 s
+speed 0.25 U k 1.5526 1 s
+bend 0.25 U 6.0 angle -0.02206 thN -0.01439 ratio 1.5334 1 s
+bend 0.25 U 8.0 angle -0.01986 thN -0.01270 ratio 1.5637 1 s
+bend 0.25 U 10.0 angle -0.01498 thN -0.00934 ratio 1.6030 1 s
+flat 0.125 2.5002756138530714e-16
+speed 0.125 C k 2.0178 4 s
+bend 0.125 C 6.0 angle -0.02848 thN -0.01439 ratio 1.9793 7 s
+bend 0.125 C 8.0 angle -0.02559 thN -0.01270 ratio 2.0152 8 s
+bend 0.125 C 10.0 angle -0.01925 thN -0.00934 ratio 2.0609 8 s
+speed 0.125 U k 1.5134 5 s
+bend 0.125 U 6.0 angle -0.02121 thN -0.01439 ratio 1.4737 8 s
+bend 0.125 U 8.0 angle -0.01907 thN -0.01270 ratio 1.5017 7 s
+bend 0.125 U 10.0 angle -0.01436 thN -0.00934 ratio 1.5376 7 s
+cpu-h 0.01717206176
