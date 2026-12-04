@@ -1,5 +1,12 @@
 # Handoff — current state
 
+## EX-GC97 planned (Claude, exploratory) — awaiting PI go-ahead
+
+[Plan](spec/EX-GC97_plan.md). Tests whether event counting (each term weighted by its sites' tick rates) gives matter's coupling weights, or whether 75's weights only encode the equivalence principle.
+- **Stage A (derivation):** the counting weight against the covariant weight for each kind of term.
+- **Stage B (1+1D numerics):** solitary waves of a counted Dirac field with an on-site versus a nearest-neighbour contact. Counting forecasts an Eötvös violation of −E_int/E for the on-site version and none otherwise.
+- **Budget:** cap 1 core-h requested.
+
 ## EX-GC96 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC96_plan.md) · [Note](results/EX-GC96/EX-GC96_note.md). About 1.5 core-h of the 2 core-h cap.
