@@ -43,7 +43,7 @@ poles = {}
 for m in MS:
     L = max(k[1] for k in A); r1, r0 = A[(m, L, '100', 1)], A[(m, L, '100', 0)]
     for i, t in enumerate(('p', 'x')):
-        g = np.array(r1[f'pole_{t}']['g']); Dl = np.array(r1[f'pole_{t}']['Delta']); Pren = r1['Pi'][i][i] - r0['Pi'][i][i]
+        g = np.array(r1[f'pole_{t}']['g_summed']); Dl = np.array(r1[f'pole_{t}']['Delta_unique']); Pren = r1['Pi'][i][i] - r0['Pi'][i][i]
         DR = lambda w: Pren - 2 * (g * w * w / (Dl * (Dl ** 2 - w * w))).sum(); gap = float(Dl.min()); out = dict(Pi_ren=Pren, gap=gap)
         try:
             w = brentq(DR, 1e-9, gap * (1 - 1e-9)); h = 1e-6 * w; out.update(root=w, Z=float(-1 / ((DR(w + h) - DR(w - h)) / (2 * h * 2 * w))))

@@ -346,8 +346,9 @@ def jobA(args):
     out = dict(part='A', m=m, L=L, dir=dn, j=j, q=q.tolist(), k2=float(q @ q), Pi=r['Pi'], kappa_t=r['kappa_t'], omegas=oms, Epp_dyn=r['Epp_dyn'], Pi_lon=lon)
     if dn == '100' and j == 1:
         for k in ('p', 'x'):
-            rr = respA(m, L, q, [tolist(B[k])], pole=True); keep = rr['g'] > 1e-14 * rr['g'].max()
-            out[f'pole_{k}'] = dict(g=rr['g'][keep].tolist(), Delta=rr['Delta'][keep].tolist())
+            rr = respA(m, L, q, [tolist(B[k])], pole=True); keep = rr['g'] > 1e-14 * rr['g'].max(); g, Dl = rr['g'][keep], rr['Delta'][keep]
+            u, inv = np.unique(np.round(Dl, 11), return_inverse=True)        # g summed over equal Delta: exact for D_R(omega)
+            out[f'pole_{k}'] = dict(Delta_unique=(np.bincount(inv, weights=Dl) / np.bincount(inv)).tolist(), g_summed=np.bincount(inv, weights=g).tolist())
     out.update(cpu_s=time.process_time() - t0, meta=meta()); return out
 
 
