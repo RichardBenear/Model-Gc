@@ -1,6 +1,6 @@
 # EX-GC102 plan — does the counted vacuum make N a field in time? (time stiffness and N-waves)
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("write up the vacuum stiffness test", 13:13 UTC). **Not run; needs the PI's go-ahead. Cap requested 0.5 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("write up the vacuum stiffness test", 13:13 UTC). **PI go-ahead 2026-12-04 13:24 UTC ("close gc101 and run 102"), cap 0.5 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 

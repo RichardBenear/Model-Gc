@@ -1,6 +1,6 @@
 # EX-GC101 — what does the gauge field count? A gauge-bound quantum meson (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC101_plan.md) (with pre-production implementation notes). PI go-ahead 03:23 UTC ("go ahead"), cap 1 core-h. Used 0.144 core-h in production plus about 0.03 in development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC101_plan.md) (with pre-production implementation notes). PI go-ahead 03:23 UTC ("go ahead"), cap 1 core-h. Used 0.144 core-h in production plus about 0.03 in development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 13:24 UTC (Richard: "close gc101 and run 102").**
 
 ## Result in one paragraph
 
