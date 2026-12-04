@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC101 running (Claude, exploratory) — PI go-ahead 2026-12-04 03:23 UTC, cap 1 core-h
+## EX-GC101 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC101_plan.md). What does the gauge field count? U-geometric (counts on cells, weight from lapse and proper sizes) derives the covariant gauge weights in every d; 1D quantum Schwinger meson (exact diagonalisation) tests flux weight N^0 (geometric) vs N^2 (GC99 literal).
+[Plan](spec/EX-GC101_plan.md) · [Note](results/EX-GC101/EX-GC101_note.md). 0.144 core-h. Mixed: Stage A passes (counts on cells + proper geometry give covariant weights in every d, no rescale); B4 passes (N² flux weight ruled out: meson would gravitate 20–76% too strongly); B2/B3 fail (exact diagonalisation too small: lattice errors 2–9%, heavy-meson infinite-box limit unsettled; light/medium Q₀/M 1.011/0.997). Next if wanted: DMRG-sized Schwinger to settle B3, or move to the source side (why matter sources N).
 
 ## EX-GC100 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 03:18 UTC
 
