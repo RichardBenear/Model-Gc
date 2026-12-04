@@ -86,3 +86,19 @@ Active charge: Q_c = 2T + M_m + c·W (meson minus vacuum).
 - Exact diagonalisation limits sizes to about 22 sites, so the continuum and infinite-box limits are extrapolations.
 - The B2 identity is close to exact lattice algebra; the physical content is that the box and lattice terms vanish in the limit, and the size of the U-literal violation.
 - The vacuum's own N-dependence is subtracted, not explained (the vacuum counterterm question from GC50 and GC85 remains).
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc101_stageA.py` (sympy; imports GC99's covariant Maxwell and fermion powers) and `src/exgc101.py` (exact diagonalisation: zero-charge basis of C(Ns, Ns/2) bit strings, sparse T, mass and flux operators, scipy `eigsh` for the two lowest states, tol 1e-13).
+- **Stage A ran before this note** (a derivation, seconds): A1 and A2 hold in d = 1, 2, 3.
+- **Hop sign:** the phase χ_n → i^n c_n makes the hop real, (1/2a)Σ(c†_n c_{n+1} + h.c.); nearest-neighbour Jordan–Wigner strings are trivial and the overall hop sign is a unitary relabelling.
+- **Grid:** Ns = 12, 14, 16, 18, 20, 22 at every L = 6, 8, 10 and m = 0.1, 0.3, 1.0 (a = L/Ns, from 0.83 down to 0.27). Finite-difference checks (Hellmann–Feynman in N, exact scaling identity) only for Ns ≤ 18 to save cost; they test algebra that does not depend on Ns.
+- **Estimators:**
+  - B2: D = −a ∂E/∂a at fixed L, from a quadratic in a through Ns = 18, 20, 22, evaluated at Ns = 22; also from Ns = 14, 16, 18 at Ns = 18 to show the trend. Since Q₀ = E − a∂E/∂a|_Ns exactly, Q₀ − (E − L∂E/∂L) = D.
+  - B3: continuum values at each L from a quadratic fit in a over Ns = 16–22 (E_c and Q₀_c); infinite box from fitting X(L) = X_∞ + κ_X/L² over L = 6, 8, 10 (three points, two parameters; the residual is reported). Score Q₀_∞/M_∞ with M_∞ = E_∞. Reading: κ_Q versus 3κ_E (forecast Q₀ = M + 3κ/L², the E(1 + v²) of a box mode).
+  - B4: η(c) = (Q_c/E)_∞(m = 0.1) − (Q_c/E)_∞(m = 1.0), with each ratio from the same continuum and infinite-box pipeline (finite boxes are not used for η, because the box kinetic term differs between mesons).
+- **Reading, not scored:** the improved staggered mass m − g²a/8 (Dempsey, Klebanov, Pufu and Søgaard 2022), with the shift carried at the flux-energy weight. In development it converges from the other side, so plain and shifted values bracket the continuum.
+- **Development run (discarded):** Hellmann–Feynman agrees with the N finite difference to ≤ 7e-10; scaling identity ≤ 5e-9 relative; eigen residuals ≤ 3e-14. The meson energy still moves by about 0.5% per step at Ns = 22 (for example m = 0.3, L = 6: 1.2731, 1.2679, 1.2636 at Ns = 18, 20, 22). The finest-spacing D/E is about 2–4%.
+- **Disclosed risk: B2 is expected to fail its 1% bound** because O(a) staggered artifacts are larger than planned at these sizes. B3's extrapolations carry this uncertainty too. The bounds are not changed.
+- W/E at Ns = 16, L = 6: 0.34, 0.26, 0.13 for m = 0.1, 0.3, 1.0.
+- Cost: Ns = 22 is about 35 s per eigenproblem; the grid is about 0.25 core-h with the reading.

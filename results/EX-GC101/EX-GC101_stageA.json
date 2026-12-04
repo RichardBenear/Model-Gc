@@ -1,0 +1,106 @@
+{
+ "d=1": {
+  "mass": {
+   "geo": "1",
+   "cov": "1",
+   "match": true
+  },
+  "hop": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "contact4": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "contact6": {
+   "geo": "3",
+   "cov": "3",
+   "match": true
+  },
+  "E2_flux": {
+   "geo": "0",
+   "cov": "0",
+   "match": true
+  },
+  "B2_holonomy": {
+   "geo": "4",
+   "cov": "4",
+   "match": true
+  },
+  "U_literal_E2": 2,
+  "A2_differs": true
+ },
+ "d=2": {
+  "mass": {
+   "geo": "1",
+   "cov": "1",
+   "match": true
+  },
+  "hop": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "contact4": {
+   "geo": "3",
+   "cov": "3",
+   "match": true
+  },
+  "contact6": {
+   "geo": "5",
+   "cov": "5",
+   "match": true
+  },
+  "E2_flux": {
+   "geo": "1",
+   "cov": "1",
+   "match": true
+  },
+  "B2_holonomy": {
+   "geo": "3",
+   "cov": "3",
+   "match": true
+  },
+  "U_literal_E2": 2,
+  "A2_differs": true
+ },
+ "d=3": {
+  "mass": {
+   "geo": "1",
+   "cov": "1",
+   "match": true
+  },
+  "hop": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "contact4": {
+   "geo": "4",
+   "cov": "4",
+   "match": true
+  },
+  "contact6": {
+   "geo": "7",
+   "cov": "7",
+   "match": true
+  },
+  "E2_flux": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "B2_holonomy": {
+   "geo": "2",
+   "cov": "2",
+   "match": true
+  },
+  "U_literal_E2": 2,
+  "A2_differs": false
+ },
+ "A1_pass": true,
+ "A2_pass": true
+}
