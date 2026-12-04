@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC103 running (Claude, exploratory) — PI go-ahead 2026-12-04 14:05 UTC, cap 0.5 core-h
+## EX-GC103 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC103_plan.md). Radiative candidate: direction-dependent link length (TT stretch, + polarisation). Forecast from the counted DK vacuum: light speed (±5%) and K_T/K_N = 1/4 (one G).
+[Plan](spec/EX-GC103_plan.md) · [Note](results/EX-GC103/EX-GC103_note.md). 0.021 core-h. T1, T2 pass; T3–T5 fail (disclosed before production). The counted link stretch (TT, + polarisation) is a normal field but travels at c_T ≈ 2.7, with K_T/K_N ≈ 0.08 instead of GR's 1/4, and a large lattice graviton mass before LNO. Lattice property (mass- and box-independent). The counted DK vacuum induces the Newtonian part of gravity but not its waves. Next candidates: a lattice covariance condition that forces K_T = κ_t, or take the tensor sector from Y1 (GC34) and test only its matter coupling.
 
 ## EX-GC102 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 14:05 UTC
 
