@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC102 planned (Claude, exploratory) — awaiting PI go-ahead, cap 0.5 core-h requested
+
+[Plan](spec/EX-GC102_plan.md). Time stiffness of N from the counted DK vacuum (GC90 machinery + frequency). GR (EH on the counted family) gives the N-mode an opposite-sign time term (constraint); the counted lattice vacuum must give κ_t ≥ 0. Forecast: c_N > 1 and growing as m falls (κ_t(0) ∝ m²). Corrects the earlier chat sketch that forecast c_N = 1.
+
 ## EX-GC101 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC101_plan.md) · [Note](results/EX-GC101/EX-GC101_note.md). 0.144 core-h. Mixed: Stage A passes (counts on cells + proper geometry give covariant weights in every d, no rescale); B4 passes (N² flux weight ruled out: meson would gravitate 20–76% too strongly); B2/B3 fail (exact diagonalisation too small: lattice errors 2–9%, heavy-meson infinite-box limit unsettled; light/medium Q₀/M 1.011/0.997). Next if wanted: DMRG-sized Schwinger to settle B3, or move to the source side (why matter sources N).
