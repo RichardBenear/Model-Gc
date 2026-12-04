@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC99 planned (Claude, exploratory, cloud) — PI go-ahead 2026-12-04 02:47 UTC
+
+[Plan](spec/EX-GC99_plan.md). Candidate single counting rule U: weight N^(1 + ℓ + d(p−1)). Forecast: covers matter and light; forbids second-order scalars (bending 3/2). Cap 0.2 core-h.
+
 ## EX-GC98 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:47 UTC
 
 [Plan](spec/EX-GC98_plan.md) · [Note](results/EX-GC98/EX-GC98_note.md). Used 0.025 core-h. All predictions pass.
