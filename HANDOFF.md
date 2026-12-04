@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC105 planned (Claude, exploratory) — not run, awaiting PI go-ahead, cap 1 core-h requested
+## EX-GC105 running (Claude, exploratory) — PI go-ahead 2026-12-04 16:45 UTC, cap 1 core-h
 
 [Plan](spec/EX-GC105_plan.md). Diagnose GC104's shear instability: frozen rule in the small-q limit with contact/pair decomposition; frozen vs Whitney (Galerkin) Hodge along [100] (stiffness, inertia, growing roots, flat dispersion).
 

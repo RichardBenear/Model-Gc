@@ -1,6 +1,6 @@
 # EX-GC105 plan — where does the shear instability come from? (frozen versus Galerkin Hodge, small-q limit)
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("go ahead", 16:43 UTC, on the Codex-ordered follow-up to GC104, `review/EX-GC104_codex_review.md`). **Not run; needs the PI's go-ahead. Cap requested: 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("go ahead", 16:43 UTC, on the Codex-ordered follow-up to GC104, `review/EX-GC104_codex_review.md`). **PI go-ahead 2026-12-04 16:45 UTC ("go ahead and run it"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
