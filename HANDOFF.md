@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC104 running (Claude, exploratory) — PI go-ahead 2026-12-04 15:27 UTC, cap 2 core-h
+## EX-GC104 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC104_plan.md). Both tensor polarisations, all metric couplings from one Hodge operator. Part A diagnoses the space-only sea in 4 directions; Part B tests a Euclidean 4D (time-counted) DK sea for light-speed, isotropic tensor waves with one G.
+[Plan](spec/EX-GC104_plan.md) · [Note](results/EX-GC104/EX-GC104_note.md). About 1.5 core-h. C1 passes; C2–C5 fail (disclosed before production). The frozen cube-local Hodge quadrature makes the × shear a ghost-like mode along axes (negative stiffness; in 4D also negative inertia), confirmed by exact recomputes. Space-only sea superluminal and 5× anisotropic; Euclidean 4D sea gives c = 1 on axes by symmetry but 0.86–1.70 off axis; G not shared (0.11 vs 0.25). Next candidate: Whitney (Galerkin) mass matrix, check × stiffness first.
 
 ## EX-GC103 completed (Claude, exploratory, cloud) — closure pending
 
