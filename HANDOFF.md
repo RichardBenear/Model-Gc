@@ -1,6 +1,14 @@
 # Handoff — current state
 
-## EX-GC97 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC98 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC98_plan.md) · [Note](results/EX-GC98/EX-GC98_note.md). Used 0.025 core-h. All predictions pass.
+- **Site rule R1 on light:** counting light by the sites each term touches makes it travel as N³ and bend ×3.
+- **Two-cell rule R2 on light:** gives GR's N² and ×2. R2 equals the covariant weights in 3D.
+- **Consequence:** matter's terms are counted per site (GC97) and light's per two-cell coincidence, so there is no single rule yet.
+- **Next candidates:** find one counting rule that gives mass N, hop N², link and plaquette energy N², and a 3D contact N⁴. Or build a 3D gauge-bound body with R1 matter and R2 light, which is covariant by construction.
+
+## EX-GC97 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:27 UTC
 
 [Plan](spec/EX-GC97_plan.md) · [Note](results/EX-GC97/EX-GC97_note.md). About 0.01 core-h.
 - **Counting gives GR's weights** for hops, masses and gauge couplings on hops in any dimension, so these are derived rather than chosen.
@@ -10,7 +18,7 @@
 - **Skyrme weights** stay an assumption about the knot's microscopic origin.
 - **Suggested next:** a body bound by a counted link-gauge field (1+1D Schwinger meson).
 
-## EX-GC96 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC96 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:27 UTC
 
 [Plan](spec/EX-GC96_plan.md) · [Note](results/EX-GC96/EX-GC96_note.md). About 1.5 core-h of the 2 core-h cap.
 - **All six predictions pass.** Active, passive and inertial (Laue) mass agree for relaxed, squeezed and stretched knots as h → 0, each gap ∝ h^2.1–2.2.

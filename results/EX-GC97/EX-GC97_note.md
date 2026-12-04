@@ -1,6 +1,6 @@
 # EX-GC97 — do matter's coupling weights follow from event counting? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC97_plan.md) (with pre-production implementation notes). PI go-ahead 01:47 UTC ("go ahead"), cap 1 core-h. Used about 0.01 core-h (Stage B records 0.006, development and Stage A a few cpu-minutes). Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC97_plan.md) (with pre-production implementation notes). PI go-ahead 01:47 UTC ("go ahead"), cap 1 core-h. **PI CLOSED 2026-12-04 02:27 UTC** (Richard: "close 96 and 97"). Used about 0.01 core-h (Stage B records 0.006, development and Stage A a few cpu-minutes). Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Result in one paragraph
 

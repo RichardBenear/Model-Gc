@@ -1,6 +1,6 @@
 # EX-GC96 — equivalence principle for bound knots (results)
 
-2026-12-03/04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC96_plan.md) (with pre-production implementation notes). PI go-ahead 2026-12-03 22:19 UTC ("run 96"), cap 2 core-h. About 1.5 core-h used (records 1.32; equal-energy bisection in the main process about 0.13; development run, OOM-killed workers and a failed pair start about 0.05). Cloud, Linux, Python 3.13, numpy 2.x (versions in each record). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-03/04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC96_plan.md) (with pre-production implementation notes). PI go-ahead 2026-12-03 22:19 UTC ("run 96"), cap 2 core-h. **PI CLOSED 2026-12-04 02:27 UTC** (Richard: "close 96 and 97"). About 1.5 core-h used (records 1.32; equal-energy bisection in the main process about 0.13; development run, OOM-killed workers and a failed pair start about 0.05). Cloud, Linux, Python 3.13, numpy 2.x (versions in each record). Our construction; not LaViolette's Model G and not Chain Theory. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Result in one paragraph
 
