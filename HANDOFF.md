@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC98 planned (Claude, exploratory) — awaiting PI go-ahead
+## EX-GC98 (Claude, exploratory) — PI go-ahead 2026-12-04 02:32 UTC, cap 0.5 core-h; running
 
 [Plan](spec/EX-GC98_plan.md). Asks whether light (the Maxwell field) can be counted by GC97's rule R1. Forecast: R1 gives light speed N³ and bending ×3, so it fails. A two-cell-coincidence rule R2 gives N² and ×2. The test uses 2D lattice light packets: speed exponent and bending for the covariant rule, R1 and R2. This is needed before a gauge-bound equivalence-principle body. Cap 0.5 core-h requested.
 
