@@ -84,3 +84,50 @@ We hold no strong prior on C4's diagonals or on C5. Hypercubic symmetry makes ra
 - Part B is Euclidean. A pass shows equal time and space stiffness of the induced action at O(q²), not yet a Lorentzian propagator with positive spectral weight.
 - The Hodge quadrature (lumped same-orientation, constant-form cross terms, cube-centred metric) is one frozen choice. Another quadrature could move the O(k²) numbers; it would be a separate study.
 - Part A's + mode along [100] differs from GC103 at finite k, because the metric is sampled on cubes rather than sites. Only the uniform limit is required to agree (C1b); the K_T difference is reported.
+
+## Implementation notes (before production, 2026-12-04)
+
+- **Code:** `src/exgc104.py`, one Bloch engine for D = 3 and D = 4, written for this study.
+  - The flat operator is checked: d² = 0, and dd† + d†d = p̂² exactly (≤ 4e-15), so H(p)² = (p̂² + m²)·1 and the Euclidean propagator is (m − D₀)/(p̂² + m²). No eigen decompositions are needed in the sums.
+  - Hodge derivatives G₁ and G₂ (the ε and ε² coefficients) come from sympy for each tensor.
+  - Part B uses a faster bilinear route, `respB2`, which shares phases and propagators. It equals the direct route `respB` to 6e-16.
+  - Time is axis 3. The lapse family is e_N = diag(−2, −2, −2, +2).
+- **C1 in development:**
+  - (a) Flat M = 1 exactly.
+  - (b) Uniform + at m = 0.2, L = 32 gives Π(0) = −2.839817813347796 and κ_t(0) = 0.054049658494854 (in GC103's normalisation, ×2). GC103's recompute gives −2.839817813347806 and 0.054049658494854505, a difference of about 1e-14.
+  - (c) Perturbative uniform Π against the exact energy, using exact M(ε) and exact matrix square roots: ≤ 8e-9 relative for +, × and the 4D lapse.
+    - Deviation in the instrument, tolerance unchanged: a 5-point difference at h = 1e-3 replaces the 3-point ±1e-4 difference, whose round-off was about 1e-6.
+  - (d) Hermiticity: 0.
+  - (e) t ↔ x equality: 3e-14 relative at L = 8.
+  - (f) The ω-fit agrees to 1e-9.
+  - **Added check (C1g, reported):** at finite wavelength, the Bloch route agrees with an exact real-space calculation (dense M(ε) on the whole L = 4 lattice, 5-point difference in ε). D = 3, at j = 1 along [100] and [110] for both polarisations: ≤ 5e-8. D = 4, at [110] ×: 2.5e-6, limited by the difference step.
+- **Shortcut for Part B's time direction and uniform mode.** Spatial reflections and axis permutations fix q = (0, 0, 0, q₀). The response to spatial tensors is therefore a cubic-invariant bilinear form a Σe_ii f_ii + b Σ_{i≠j} e_ii f_jj + c Σ_{i≠j} e_ij f_ij. It is computed from three tensors (E_xx, E_xx + E_yy, E_xy) and contracted with each direction's e₊ and e×. Checked against direct runs for [123] at L = 8, both q₀ = 0 and q₀ = 2π/8: agreement ≤ 2e-15. Part B's [100] spatial stiffness equals its time stiffness by the t ↔ x symmetry (C1e), so it is not run separately. Spatial runs are [110], [111] and [123] at j = 1–3.
+- **Normalisation in C5 (clarification, not a change).** GR's 1/4 is for GC103's mode h_yy = −h_zz = ε, that is the tensor √2·e₊. In the normalised basis used here, K_T = 2K₊₊ is compared with 1/4 (equivalently K₊₊/K_N = 1/8).
+- **Deviation before production: Part B box sizes.** The measured cost of the fast route is about 46 cpu-s per two-tensor evaluation at L = 16, scaling as L⁴. That puts L = 32 at about 10 core-h, far above the 2 core-h cap, and L = 24 at about 2.5 core-h for Part B alone.
+  - Part B therefore runs at **L = 12 and 16**. C4 and C5 are scored at **L = 16**, with C4's box-change clause read as L = 12 → 16. Bounds are not changed.
+  - The L = 12 → 16 change may exceed 2% at m = 0.2 (mL = 3.2). Part A keeps L = 24 and 32 as planned.
+  - Larger Part B boxes need a higher cap from the PI.
+- **Development runs (discarded):**
+  - **Part A**, m = 0.5, L = 16 (speeds are generalised eigenvalues of K against κ(0)):
+
+    | direction | K | κ(0) | speeds |
+    |---|---|---|---|
+    | [100] | K₊₊ = 0.203, K×× = −0.016 | 0.0255, 0.0042 | + 2.82; × imaginary |
+    | [110] | K×× = −0.013 | | + 2.51; × imaginary |
+    | [111] | | | 1.90 and 1.90 |
+    | [123] | | | 0.32 and 2.29 |
+
+  - **Part B**, m = 0.5, L = 12:
+
+    | direction | speeds |
+    |---|---|
+    | [100] | exactly 1 by symmetry; but for × K and κ are both negative (−0.0125) |
+    | [110] | 0.94 and 0.94 |
+    | [111] | 0.887 and 0.887 |
+    | [123] | 1.64 and 0.75 |
+
+    K_N^(4D) = 4.61; 2K₊₊/K_N = 0.112 along [100].
+- **Disclosed before production: C2 is expected to fail, and C4 and C5 are expected to fail.**
+  - The × shear along a lattice axis (and along [110] in Part A) has negative gradient stiffness, and in Part B also negative inertia. The exact real-space check (C1g) shows that this is a property of the frozen Hodge quadrature, not a coding error.
+  - The frozen reading for C2 applies: the shear coupling as frozen gives a ghost or instability, and the Hodge construction must be revisited before the speeds are read physically. Production still runs and scores every prediction as frozen, so the pattern is recorded.
+- **Cost estimate:** Part A about 0.3 core-h; Part B at L = 12 and 16 about 0.5 core-h. In-run stop at 1.8 core-h total.
