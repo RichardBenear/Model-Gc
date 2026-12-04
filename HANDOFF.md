@@ -1,12 +1,16 @@
 # Handoff — current state
 
-## EX-GC96 (Claude, exploratory) — PI go-ahead 2026-12-03 22:19 UTC, cap 2 core-h; running
+## EX-GC96 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC96_plan.md). This is the roadmap's equivalence-principle step, prompted by GC95's active/passive gap.
-- **Bodies:** relaxed, squeezed and stretched B = 1 knots (equal energy for the last two) at h = 0.2, 0.15, 0.12 and 0.1.
-- **Measured at t = 0:** active charge, passive charge (imposed gradient) and inertial mass (boost).
-- **Scored:** the gap vanishes as h²; stress is felt as it is sourced; Laue inertia; a prospective third-law forecast for a squeezed + stretched pair in the DK field.
-- **Budget:** about 1 core-h, cap 2.
+[Plan](spec/EX-GC96_plan.md) · [Note](results/EX-GC96/EX-GC96_note.md). About 1.5 core-h of the 2 core-h cap.
+- **All six predictions pass.** Active, passive and inertial (Laue) mass agree for relaxed, squeezed and stretched knots as h → 0, each gap ∝ h^2.1–2.2.
+- **Third law between different knots:** forecast from single-body charges, frozen in advance, matched to ≤ 0.017%, and the imbalance vanishes as h².
+- **GC95's 4.4% gap** is this lattice active/passive effect.
+- **Caveats:**
+  - the plan's power-law extrapolation has limit 0 by construction (alternative intercepts are reported, all inside the bands);
+  - the free-fall centroid lags the momentum over t ≤ 1 (unresolved reading);
+  - time-averaged free fall of breathing bodies is untested.
+- **Next candidates:** time-averaged free fall (long runs), moving sources, B = 2.
 
 ## EX-GC95 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-03 22:19 UTC
 

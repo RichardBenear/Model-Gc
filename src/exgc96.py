@@ -150,10 +150,17 @@ def knot_box(h, which):
     G1, p1, info, s = body(h, which); return G1, p1
 
 
+def green200(cal):
+    """GC95's Green function with the offset table extended from 180 to 200 (the h = 0.15 pair box has n = 195); entries at
+    offsets <= 180 are the same numbers as GC95's."""
+    Z.NB = 200; col, K = Z.dk_column(32); assert abs(K - cal['K']['K_tr']) < 1e-12
+    return Z.Green(Z.bessel_table(200), col, K)
+
+
 def pair_job(h):
     tag = f'pair_h{h:g}'
     if (REC / f'{tag}.json').exists(): return json.loads((REC / f'{tag}.json').read_text())
-    c0 = time.process_time(); X.load(); cal = json.loads(Z.CAL.read_text()); Gr = Z.green_from_cal(cal); eps = cal['eps'][str(h)]
+    c0 = time.process_time(); X.load(); cal = json.loads(Z.CAL.read_text()); Gr = green200(cal); eps = cal['eps'][str(h)]
     j = PAIR_J[h]; G1, pc = knot_box(h, 'c'); _, pd = knot_box(h, 'd'); G = X.ref.Grid(h, j * h + 9.6); assert G.n == G1.n + 2 * j
     P = G.vacuum(); corner = {}
     for sgn, pk in ((-1, pc), (1, pd)):

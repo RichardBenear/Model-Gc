@@ -1,0 +1,20 @@
+single_h0.12_r done 302 cpu-s Qp/Qa 0.986008 M/Laue 0.998176 lin 8.2e-13 dt 1.4e-07 fd 3.6e-11
+cpu-h so far 0.084
+single_h0.1_d done 533 cpu-s Qp/Qa 0.992445 M/Laue 0.998969 lin 9.6e-13 dt 4.9e-07 fd 1.0e-11
+cpu-h so far 0.232
+single_h0.12_c done 287 cpu-s Qp/Qa 0.982694 M/Laue 0.997829 lin 7.4e-13 dt 8.0e-08 fd 2.8e-11
+cpu-h so far 0.312
+single_h0.12_d done 294 cpu-s Qp/Qa 0.988966 M/Laue 0.998496 lin 1.1e-12 dt 4.4e-07 fd 2.0e-11
+cpu-h so far 0.393
+single_h0.15_r done 148 cpu-s Qp/Qa 0.977588 M/Laue 0.997062 lin 1.0e-12 dt 1.2e-07 fd 4.1e-11
+cpu-h so far 0.434
+single_h0.15_c done 145 cpu-s Qp/Qa 0.972350 M/Laue 0.996495 lin 4.6e-13 dt 7.6e-08 fd 8.3e-12
+cpu-h so far 0.475
+single_h0.15_d done 146 cpu-s Qp/Qa 0.982263 M/Laue 0.997577 lin 8.4e-13 dt 4.1e-07 fd 3.9e-11
+cpu-h so far 0.515
+single_h0.2_r done 52 cpu-s Qp/Qa 0.957582 M/Laue 0.994331 lin 2.5e-12 dt 1.1e-07 fd 1.2e-11
+cpu-h so far 0.53
+single_h0.2_c done 55 cpu-s Qp/Qa 0.948000 M/Laue 0.993190 lin 1.7e-12 dt 5.8e-08 fd 3.3e-11
+cpu-h so far 0.545
+single_h0.2_d done 55 cpu-s Qp/Qa 0.966140 M/Laue 0.995344 lin 2.7e-12 dt 3.4e-07 fd 1.8e-11
+cpu-h so far 0.56
