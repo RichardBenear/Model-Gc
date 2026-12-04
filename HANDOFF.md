@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC98 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC98 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 02:47 UTC
 
 [Plan](spec/EX-GC98_plan.md) · [Note](results/EX-GC98/EX-GC98_note.md). Used 0.025 core-h. All predictions pass.
 - **Site rule R1 on light:** counting light by the sites each term touches makes it travel as N³ and bend ×3.

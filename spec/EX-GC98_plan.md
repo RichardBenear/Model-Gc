@@ -1,6 +1,6 @@
 # EX-GC98 plan — can light be counted by the same rule as matter?
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 96 and 97 and go to the next plan", 02:27 UTC). **PI go-ahead 2026-12-04 02:32 UTC ("ok go ahead"), cap 0.5 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 96 and 97 and go to the next plan", 02:27 UTC). **PI go-ahead 2026-12-04 02:32 UTC ("ok go ahead"), cap 0.5 core-h.** **PI CLOSED 2026-12-04 02:47 UTC (Richard: "close 98").** Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why this study, and why it comes before the gauge-bound body
 
