@@ -72,3 +72,19 @@ Tolerances follow GC97's experience: the h → 0 limits are scored, not a single
 - Classical fields, t = 0 measurements, static N; two tastes are present in the lattice but the body is placed in one.
 - Mostly a check that lattice bodies obey 2D Derrick scaling with the counted weights; the forecast follows from the weight exponents once that holds. The new content is the dimension dependence (s = d + 1).
 - It does not test why matter sources N, nor dynamics.
+
+## Implementation notes (before production, 2026-12-04)
+
+- Code: `src/exgc100.py`. Box: sites at ((i − K)h, (j − K)h), n = 2K per side with K = 2·round(L/2h), L = 16; the origin is an even (ε = +1) cell-corner site. Cells are the 2 × 2 blocks with even corner (2I, 2J); corners ordered (0,0), (1,0), (0,1), (1,1), so s = 3 is the triangle (0,0), (1,0), (0,1). G = 1 (kept).
+- **Solver (B0 passed in development):** the stationary state has φ = u (real) on even sites and iv (real v) on odd sites, which the flat equations preserve; one real unknown per site. Sparse Newton (scipy spsolve) on D φ − (G/a²) S_c ε φ = ωφ. Start at ω = 0.9 from the non-relativistic guess: u = √2 h √(E_b/G) R(√(2mE_b) r) on even sites with R the Townes profile and E_b = m − ω, v = (hop u)/(m + ω) on odd sites. Continue in ω by steps of 0.05 to 0.6, each from the previous solution. (Direct starts converged at 0.9 and 0.75 but not at 0.6.)
+- **Measurements:** as GC97. Lattice momentum P = Σ Re[χ*(−i)(χ_{x+2e₁} − χ_{x−2e₁})/(2a)]. Q_p from the ±δt RK4 momentum rate in N = 1 ± g x. Boost: S = exp(θα_x/2), where α_x maps sublattice (p, q) to (1 − p, q) (η₁ = 1), with bicubic splines per sublattice for φ(γx, y) and the phase e^{iωγux}. R1-mono's on-site and cross monomials are the expansion of S_c².
+- **FD check:** each site's N moved by ±1e-4 and H differenced piece by piece (development: ≤ 1e-10).
+- **h → 0 limits:** h² Richardson from h = 0.14 and 0.1 (scored); h = 0.2 is reported and used by the separate recompute (h² Richardson from 0.2 and 0.1).
+- **Development run (h = 0.2 and 0.1, discarded and re-run in production):**
+  - all Newton residuals ≤ 1.4e-11; E_int/E = −0.089, −0.192, −0.267 at ω = 0.9, 0.75, 0.6, nearly h-independent;
+  - Derrick (E_hop + 2E_int)/E: 8.6e-4, 3.0e-3, 4.4e-3 at h = 0.2 and 2.1e-4, 7.2e-4, 1.1e-3 at h = 0.1 (falls by 4 per halving);
+  - 1 − Q_p/Q_a falls by 4 per halving (0.0086 → 0.0021 at ω = 0.9; differs slightly by weighting at ω = 0.6, 0.957–0.977 at h = 0.2);
+  - M_i/E 0.993 → 0.998 (ω = 0.9); boosted H/(γE) = 1 within 3e-6; one flat step keeps |χ| to 4e-16;
+  - h = 0.1 lattice Q_a/E: C and s = 3 1.0002–1.0011, s = 1 1.179–1.535, s = 2 1.090–1.268, s = 4 0.911–0.734 (forecast 1 − (3 − s)E_int/E).
+  - Edge amplitude: 1.3e-3 of peak at ω = 0.9 (L = 16 kept; field energy there ~1e-6 of E).
+  - Cost: about 1.5 cpu-min per h = 0.1 body set; development total about 0.05 core-h.
