@@ -1,6 +1,6 @@
 # EX-GC100 — must a contact span a d-simplex? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC100_plan.md) (with pre-production implementation notes). PI go-ahead 03:03 UTC ("go ahead"), cap 1 core-h. Used 0.038 core-h in production plus about 0.05 in development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC100_plan.md) (with pre-production implementation notes). PI go-ahead 03:03 UTC ("go ahead"), cap 1 core-h. Used 0.038 core-h in production plus about 0.05 in development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 03:18 UTC (Richard: "close 100. Plan the next").**
 
 ## Result in one paragraph
 

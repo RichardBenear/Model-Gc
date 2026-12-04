@@ -1,6 +1,6 @@
 # EX-GC100 plan — must a contact span a d-simplex? (2D bound bodies)
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 99 and plan the next test", 03:00 UTC). **PI go-ahead 2026-12-04 03:03 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 99 and plan the next test", 03:00 UTC). **PI go-ahead 2026-12-04 03:03 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 03:18 UTC (Richard: "close 100. Plan the next").**
 
 ## Why
 
