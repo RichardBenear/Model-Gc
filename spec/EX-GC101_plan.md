@@ -1,6 +1,6 @@
 # EX-GC101 plan — what does the gauge field count? A gauge-bound body (1D quantum meson)
 
-2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 100. Plan the next", 03:18 UTC). **PI go-ahead 2026-12-04 03:23 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | Planned at the PI's request ("close 100. Plan the next", 03:18 UTC). **PI go-ahead 2026-12-04 03:23 UTC ("go ahead"), cap 1 core-h.** Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 13:24 UTC (Richard: "close gc101 and run 102").**
 
 ## Why
 

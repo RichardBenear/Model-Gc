@@ -1,0 +1,7 @@
+{
+ "L2": "24*f(t, x)*Derivative(f(t, x), (t, 2)) + 18*Derivative(f(t, x), t)**2 - 2*Derivative(f(t, x), x)**2",
+ "ft2": "-6",
+ "fx2": "-2",
+ "rest": "0",
+ "S1_pass": true
+}
