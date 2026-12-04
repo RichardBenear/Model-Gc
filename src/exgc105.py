@@ -173,8 +173,6 @@ def dev():
     print('cpu', time.process_time() - t0)
 
 
-if __name__ == '__main__':
-    {'checks': lambda: print(json.dumps(checks(), indent=1)), 'dev': dev}[sys.argv[1]]()
 
 
 def name(r):
@@ -200,5 +198,5 @@ def _dispatch(ka):
     k, a = ka; return job2(a) if k == 'S2' else job1(a)
 
 
-if __name__ == '__main__' and sys.argv[1] == 'run':
-    run()
+if __name__ == '__main__':
+    {'checks': lambda: print(json.dumps(checks(), indent=1)), 'dev': dev, 'run': run}[sys.argv[1]]()
