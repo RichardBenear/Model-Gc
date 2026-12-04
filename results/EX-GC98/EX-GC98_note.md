@@ -1,6 +1,6 @@
 # EX-GC98 — can light be counted by the same rule as matter? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC98_plan.md) (with pre-production implementation notes). PI go-ahead 02:32 UTC ("ok go ahead"), cap 0.5 core-h. Used 0.025 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC98_plan.md) (with pre-production implementation notes). PI go-ahead 02:32 UTC ("ok go ahead"), cap 0.5 core-h. **PI CLOSED 2026-12-04 02:47 UTC** (Richard: "close 98"). Used 0.025 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Result in one paragraph
 

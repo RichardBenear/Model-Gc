@@ -1,0 +1,208 @@
+{
+ "d=1": {
+  "fermion": {
+   "mass": {
+    "cov": "1",
+    "U": "1",
+    "match": true
+   },
+   "hop": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "link_phase": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "contact4": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "contact6": {
+    "cov": "3",
+    "U": "3",
+    "match": true
+   }
+  },
+  "gauge": {
+   "E2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "B2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "E2_raw": "0",
+   "B2_raw": "4",
+   "speed2_raw": "4"
+  },
+  "KG": {
+   "cov": {
+    "pi2": "2 - 2*b",
+    "grad": "2*b + 2",
+    "mass": "2*b"
+   },
+   "U": {
+    "pi2": "1",
+    "grad": "2",
+    "mass": "1"
+   },
+   "grad_minus_mass_cov": "2",
+   "grad_minus_mass_U": "1",
+   "b_solutions": [],
+   "U_speed2": "3",
+   "U_speed_exponent": "3/2",
+   "cov_speed2": "4",
+   "U_rest_redshift_pi2_plus_mass": "2",
+   "cov_rest_pi2_plus_mass": "2"
+  },
+  "A3_simplex_sites": {
+   "contact4": 2,
+   "contact6": 3
+  }
+ },
+ "d=2": {
+  "fermion": {
+   "mass": {
+    "cov": "1",
+    "U": "1",
+    "match": true
+   },
+   "hop": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "link_phase": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "contact4": {
+    "cov": "3",
+    "U": "3",
+    "match": true
+   },
+   "contact6": {
+    "cov": "5",
+    "U": "5",
+    "match": true
+   }
+  },
+  "gauge": {
+   "E2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "B2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "E2_raw": "1",
+   "B2_raw": "3",
+   "speed2_raw": "4"
+  },
+  "KG": {
+   "cov": {
+    "pi2": "3 - 2*b",
+    "grad": "2*b + 1",
+    "mass": "2*b - 1"
+   },
+   "U": {
+    "pi2": "1",
+    "grad": "2",
+    "mass": "1"
+   },
+   "grad_minus_mass_cov": "2",
+   "grad_minus_mass_U": "1",
+   "b_solutions": [],
+   "U_speed2": "3",
+   "U_speed_exponent": "3/2",
+   "cov_speed2": "4",
+   "U_rest_redshift_pi2_plus_mass": "2",
+   "cov_rest_pi2_plus_mass": "2"
+  },
+  "A3_simplex_sites": {
+   "contact4": 3,
+   "contact6": 5
+  }
+ },
+ "d=3": {
+  "fermion": {
+   "mass": {
+    "cov": "1",
+    "U": "1",
+    "match": true
+   },
+   "hop": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "link_phase": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "contact4": {
+    "cov": "4",
+    "U": "4",
+    "match": true
+   },
+   "contact6": {
+    "cov": "7",
+    "U": "7",
+    "match": true
+   }
+  },
+  "gauge": {
+   "E2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "B2": {
+    "cov": "2",
+    "U": "2",
+    "match": true
+   },
+   "E2_raw": "2",
+   "B2_raw": "2",
+   "speed2_raw": "4"
+  },
+  "KG": {
+   "cov": {
+    "pi2": "4 - 2*b",
+    "grad": "2*b",
+    "mass": "2*b - 2"
+   },
+   "U": {
+    "pi2": "1",
+    "grad": "2",
+    "mass": "1"
+   },
+   "grad_minus_mass_cov": "2",
+   "grad_minus_mass_U": "1",
+   "b_solutions": [],
+   "U_speed2": "3",
+   "U_speed_exponent": "3/2",
+   "cov_speed2": "4",
+   "U_rest_redshift_pi2_plus_mass": "2",
+   "cov_rest_pi2_plus_mass": "2"
+  },
+  "A3_simplex_sites": {
+   "contact4": 4,
+   "contact6": 7
+  }
+ },
+ "A1_pass": true,
+ "A2_pass": true
+}
