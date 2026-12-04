@@ -1,10 +1,10 @@
 # Handoff — current state
 
-## EX-GC105 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC105 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 17:13 UTC
 
 [Plan](spec/EX-GC105_plan.md) · [Note](results/EX-GC105/EX-GC105_note.md). About 0.3 core-h. All pass. GC104's × instability is real in the long-wave limit but is an artefact of the frozen Hodge quadrature (2/3 contact term). The Whitney/Galerkin mass matrix gives both polarisations positive stiffness and inertia, no growing mode, and keeps the flat light cone; but its fitted infrared tensor slopes are 4.3–4.8 (space-only sea). Codex review applied: these are kernel slopes, not measured waves (L = 16 poles sit at the pair threshold with small residue); the cause of the contact sign flip is not isolated. Next candidates: W at small q (|q| ≲ 0.04, m = 0.2, [100]/[111]) for a direct speed, and/or W in the Euclidean 4D sea (isotropy at [111], one G), then lapse/shift gauge identity with Y1 control.
 
-## EX-GC104 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC104 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-04 17:13 UTC
 
 [Plan](spec/EX-GC104_plan.md) · [Note](results/EX-GC104/EX-GC104_note.md). About 1.5 core-h. C1 passes; C2–C5 fail (disclosed before production). The frozen cube-local Hodge quadrature makes the × shear a ghost-like mode along axes (negative stiffness; in 4D also negative inertia), confirmed by exact recomputes. Space-only sea superluminal and 5× anisotropic; Euclidean 4D sea gives c = 1 on axes by symmetry but 0.86–1.70 off axis; G not shared (0.11 vs 0.25). Next candidate: Whitney (Galerkin) mass matrix, check × stiffness first.
 

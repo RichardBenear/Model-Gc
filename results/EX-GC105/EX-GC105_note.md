@@ -1,6 +1,6 @@
 # EX-GC105 — where does the shear instability come from? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC105_plan.md) (with pre-production implementation notes). PI go-ahead 16:45 UTC ("go ahead and run it"), cap 1 core-h. Used about 0.3 core-h: 0.22 production, plus development, checks and recompute. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC105_plan.md) (with pre-production implementation notes). PI go-ahead 16:45 UTC ("go ahead and run it"), cap 1 core-h. Used about 0.3 core-h: 0.22 production, plus development, checks and recompute. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 17:13 UTC.**
 
 ## Result in one paragraph
 

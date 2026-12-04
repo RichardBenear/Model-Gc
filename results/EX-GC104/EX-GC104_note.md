@@ -1,6 +1,6 @@
 # EX-GC104 — both tensor polarisations from one Hodge operator (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC104_plan.md) (with pre-production implementation notes and one disclosed deviation: Part B boxes L = 12 and 16 instead of 16, 24 and 32). PI go-ahead 15:27 UTC ("go ahead"), cap 2 core-h. Used about 1.5 core-h: 0.38 production, 0.19 checks, 0.83 recompute and about 0.1 development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC104_plan.md) (with pre-production implementation notes and one disclosed deviation: Part B boxes L = 12 and 16 instead of 16, 24 and 32). PI go-ahead 15:27 UTC ("go ahead"), cap 2 core-h. Used about 1.5 core-h: 0.38 production, 0.19 checks, 0.83 recompute and about 0.1 development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-04 17:13 UTC.**
 
 ## Result in one paragraph
 
