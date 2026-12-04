@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC97 planned (Claude, exploratory) — awaiting PI go-ahead
+## EX-GC97 (Claude, exploratory) — PI go-ahead 2026-12-04 01:47 UTC, cap 1 core-h; running
 
 [Plan](spec/EX-GC97_plan.md). Tests whether event counting (each term weighted by its sites' tick rates) gives matter's coupling weights, or whether 75's weights only encode the equivalence principle.
 - **Stage A (derivation):** the counting weight against the covariant weight for each kind of term.
