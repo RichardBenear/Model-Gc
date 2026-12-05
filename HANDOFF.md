@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC115 attribution (Claude, exploratory, post hoc) — closure pending
+
+[Note](results/EX-GC115/EX-GC115_attribution_note.md). From GC114 records: each DK fermion's Weyl-squared coefficient is c = −55.99, matching −56 for Hodge-coupled Grassmann forms (−2 × massive forms of degree 0–3); Dirac spinors would give +24. So the **fermions** are negative-norm (spin–statistics), and the CVM bosons are healthy physical forms. This reverses GC114's attribution; GC114's P0 passed via a lattice term. Direct real-frequency check (`src/exgc115.py`) validated but unconverged at L = 20; paused. Next: screen fermions with spinor metric coupling that keep the STr cancellations.
+
 ## EX-GC114 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC114_plan.md) · [Note](results/EX-GC114/EX-GC114_note.md). 1.58 core-h. Lorentzian check: the CVM's induced tensor propagator has a massive spin-2 ghost below the pair threshold (C: 1.22μ at μ = 0.1, 1.18μ at μ = 0.05; A: 1.77μ). Control fermion is positive-norm (F′(0) < 0). P0–P3 pass; P4 fails (A also ghosted); S1 fails (grid 1.55% at Q/μ = 1.5, fit spread 5.2% at μ = 0.05), small next to the effect. Cause: Hodge-form bosons (W_B = −W_F) have negative norm. Next: positive-norm bosons keeping STr 1 = STr M² = STr M⁴ = 0, then repeat this check.

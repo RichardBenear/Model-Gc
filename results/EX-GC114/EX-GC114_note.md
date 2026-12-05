@@ -64,3 +64,7 @@ Zero spatial momentum; × polarisation only; continuation trusted only below 2μ
 ## Files
 
 `src/exgc114.py` (run), `src/exgc114_score.py`, `src/exgc114_recompute.py`; `results/EX-GC114/records/` (121), `EX-GC114_results.json`, `EX-GC114_recompute.json`, `run.log`. Platform: cloud container, Linux, Python 3.13.18, numpy 2.5.3.
+
+## Addendum (2026-12-05, after the Codex review): attribution corrected
+
+Post hoc analysis of these records ([EX-GC115 attribution note](../EX-GC115/EX-GC115_attribution_note.md)) shows the negative spectral weight comes from the **Dirac–Kähler fermions**, not from the bosons. The single-flavour log-mass coefficient gives a Weyl-squared coefficient of c = −55.99, against −56 predicted for Hodge-coupled Grassmann forms and +24 for four Dirac spinors. P0 passed through a lattice local term, not through positivity. The scores above stand. The "bosons are not positive-norm" reading and the proposed fix (positive-norm bosons) are withdrawn. The fix is fermions with spinor metric coupling.
