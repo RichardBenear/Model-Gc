@@ -1,10 +1,10 @@
 # Handoff — current state
 
-## EX-GC119 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC119 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 22:21 UTC
 
 [Plan](spec/EX-GC119_plan.md) · [Note](results/EX-GC119/EX-GC119_note.md). 0.52 core-h. U1 FAIL, U2/U3 pass. A fourth PV field with STr M⁶ = 0 shrinks GC118's tachyonic uniform term 4× but leaves it tachyonic (m_g 1.79μ). Imposing STr M⁴ ln M² = 0 (the cosmological-type term) flips it to normal sign and gives one G 0.2500, speeds 1.000 ± 0.0002, gauge 2.1%/0.6%. Post hoc, a mix tuned to Π(0) = 0 gives one G 0.248, speeds 0.993–0.995. Reading: induced gravity with one Λ-type tuning, as in continuum Sakharov. Next: gauge check at L 20 on the tuned design, then lighter PV fields (larger L).
 
-## EX-GC118 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC118 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 22:21 UTC
 
 [Plan](spec/EX-GC118_plan.md) · [Note](results/EX-GC118/EX-GC118_note.md). 1.18 core-h; all six pass. Physical spinor-coupled fermions μ, 2μ, 3μ plus three heavy spinor-coupled Pauli–Villars fields (STr M^0,2,4 = 0, no Hodge bosons): positive-norm below 2μ, F(0) = 3.10e-4 (forecast 3.1e-4), one G 2K₊/K_N = 0.2447 (improves as PV fields get lighter: 0.2390 for PV ×1.5), speeds 0.982–0.987, balanced full gauge identity 2.6%/4.6% (L 16). Open problem: the uniform term gives a tachyonic graviton mass ≈ 3μ (needs STr M⁶ = 0, lighter PV fields, or a counterterm). Next: fourth PV field with STr M⁶ = 0, gauge check at L 20.
 
