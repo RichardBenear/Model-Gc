@@ -1,6 +1,6 @@
 # EX-GC117 note — one G and the gauge identity with spinor-coupled fermions
 
-2026-12-05 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC117_plan.md) (committed before the run) | PI go-ahead 20:13 UTC, default cap 2 core-h; used **0.61 core-h** (6 records). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
+2026-12-05 | EXPLORATORY | Claude | PI CLOSED 2026-12-05 20:40 UTC | [Plan](../../spec/EX-GC117_plan.md) (committed before the run) | PI go-ahead 20:13 UTC, default cap 2 core-h; used **0.61 core-h** (6 records). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
 
 ## Result first
 

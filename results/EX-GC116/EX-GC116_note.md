@@ -1,6 +1,6 @@
 # EX-GC116 note — spinor-coupled counted fermions remove the ghost
 
-2026-12-05 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC116_plan.md) (Stage A committed before the run) | PI go-ahead for Stage B on decision card 19:44 UTC, cap 1.5 core-h; used **0.67 core-h** (55 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
+2026-12-05 | EXPLORATORY | Claude | PI CLOSED 2026-12-05 20:40 UTC | [Plan](../../spec/EX-GC116_plan.md) (Stage A committed before the run) | PI go-ahead for Stage B on decision card 19:44 UTC, cap 1.5 core-h; used **0.67 core-h** (55 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
 
 ## Result first
 
