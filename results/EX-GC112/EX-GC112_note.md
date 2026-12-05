@@ -1,6 +1,6 @@
 # EX-GC112 — is the 2% one-G deficit a finite-momentum effect? (results)
 
-2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC112_plan.md) (committed before the run). PI go-ahead 13:08 UTC ("go ahead"), default cap 2 core-h; used 1.92 core-h, plus about 0.03 of development. All 42 jobs completed; the in-run stop (1.9) tripped on the last one. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC112_plan.md) (committed before the run). PI go-ahead 13:08 UTC ("go ahead"), default cap 2 core-h; used 1.92 core-h, plus about 0.03 of development. All 42 jobs completed; the in-run stop (1.9) tripped on the last one. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 14:54 UTC.**
 
 ## Result in one paragraph
 

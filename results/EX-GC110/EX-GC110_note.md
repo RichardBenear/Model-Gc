@@ -1,6 +1,6 @@
 # EX-GC110 — a quadrature pilot for the balanced lapse stiffness (results)
 
-2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC110_plan.md) (committed before the run). PI go-ahead 00:50 UTC ("go ahead"), cap 3 core-h; used 2.42 core-h of production plus 0.10 of development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC110_plan.md) (committed before the run). PI go-ahead 00:50 UTC ("go ahead"), cap 3 core-h; used 2.42 core-h of production plus 0.10 of development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 14:54 UTC.**
 
 ## Result in one paragraph
 

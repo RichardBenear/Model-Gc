@@ -1,6 +1,6 @@
 # EX-GC111 — isotropy and one G of the balanced vacuum at μ = 0.05 (results)
 
-2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC111_plan.md) (committed before the run). PI go-ahead 03:44 UTC ("go ahead with the next step"), default cap 2 core-h; used 1.64 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC111_plan.md) (committed before the run). PI go-ahead 03:44 UTC ("go ahead with the next step"), default cap 2 core-h; used 1.64 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 14:54 UTC.**
 
 ## Result in one paragraph
 
