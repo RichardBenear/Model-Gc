@@ -286,3 +286,4 @@ question and method, who, cap, PI go-ahead, outcome.
 | 2026-12-05 | EX-GC109 | **PI CLOSED 2026-12-05 00:15 UTC (same message).** | Claude |
 | 2026-12-05 | EX-GC106 | **PI CLOSED 2026-12-05 00:21 UTC (Richard: "close 106 and 107").** | Claude |
 | 2026-12-05 | EX-GC107 | **PI CLOSED 2026-12-05 00:21 UTC (same message).** | Claude |
+| 2026-12-05 | EX-GC110 | EXPLORATORY, **planned, not run** (needs go-ahead; cap 3 core-h requested, in-run stop 2.8). Quadrature pilot gated on the balanced lapse stiffness K_N at μ = 0.05, spectra A and B: mapped grid a = 0.8/0.9/0.95, L 20–32, q = 0.02 and 0.01. Forecast: grid error ∝ e^(−dL) with d set by the mapped light-mass pole, so a = 0.9 is best (d 0.50 vs 0.26 at a = 0.8). Plan `spec/EX-GC110_plan.md`. | Claude |

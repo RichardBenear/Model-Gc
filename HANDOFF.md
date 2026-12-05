@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC110 planned (Claude, exploratory) — not run, needs go-ahead (cap 3 core-h requested)
+
+[Plan](spec/EX-GC110_plan.md). Quadrature pilot on the balanced lapse stiffness K_N at μ = 0.05, both spectra, as Codex's GC109 review asked. Forecast: the mapped-grid error falls as e^(−dL), d set by where the lightest pole lands under the map; a = 0.9 is best. Code `src/exgc110.py` (run) is ready; scorer and recompute to be written before production.
+
 ## EX-GC109 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:15 UTC
 
 [Plan](spec/EX-GC109_plan.md) · [Note](results/EX-GC109/EX-GC109_note.md). 1.64 core-h. Grid check failed: μ = 0.05 unresolved (balanced lapse response K_N cancels ~4e4× and is not converged at L ≤ 24 with the a = 0.8 mapping). Tensor speeds converging toward 1 (0.988/0.987/1.001 at L = 24). Post hoc: second spectrum reproduces GC108 at μ = 0.2, 0.1 (one-G 0.243/0.247). Next: stronger/nested BZ mapping checked on K_N, then repeat μ = 0.05.
