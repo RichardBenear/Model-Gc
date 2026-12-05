@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC113 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC113_plan.md) · [Note](results/EX-GC113/EX-GC113_note.md). 1.91 core-h; in-run stop hit before the grid check finished (S1 fails). Spectrum A carries a non-covariant uniform shear term equal to a wrong-sign graviton mass ≈ 4.4μ (the gauge breaking); spectrum C (fermions μ, 2μ, 3μ; bosons √(7/3)μ ×2, √(28/3)μ ×1; STr 1 = STr M² = STr M⁴ = 0) shrinks it (m_g/μ 1.41 → 0.95 → 0.58) with stiffness within 1% of continuum. Derivative-order gauge modes: axial ≤ 1.3%, mixed time–space 2–4% (P1 fails; grid vs lattice unresolved). Corrects GC112's "Einstein–Hilbert" claim for spectrum A. Next: finish grid check (C μ = 0.1, L = 24, incl. mixed modes), then Lorentzian check with C.
+
 ## EX-GC112 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 14:54 UTC
 
 [Plan](spec/EX-GC112_plan.md) · [Note](results/EX-GC112/EX-GC112_note.md). 1.92 core-h. At q → 0 the balanced vacuum's one-G ratio is 0.2490 at μ = 0.05 (0.2462 at μ = 0.1) and the stiffnesses are within 1.5% of the continuum Sakharov values; every deviation falls as μ², so the limit is Einstein–Hilbert with one G. GC111's 0.245 plateau was a finite-q term and a lattice term nearly cancelling. Tensor speeds 0.993–0.995 are a lattice effect (not q), still shrinking. P3, P4 narrowly fail. Next: lapse–shift Ward identity, Lorentzian check.
