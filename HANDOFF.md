@@ -8,11 +8,11 @@
 
 [Plan](spec/EX-GC108_plan.md) · [Note](results/EX-GC108/EX-GC108_note.md). 0.82 core-h. Boson–fermion counted vacuum (DK fermions μ, 3μ + complex bosonic forms √5μ, STr 1 = STr M² = 0) in the 4D Whitney sea: all stiffnesses positive; tensor speeds → 1 as μ → 0 ([111] × 0.83 → 0.93 → 0.976), one-G ratio → 0.246 (GR 0.25), polarisations equalise. P3 (μ² scaling), P5 (placement 2.4–3.1%) narrowly fail; S1 fails at L = 12, μ = 0.1 (L = 20 agrees with L = 16). Next: smaller μ, gauge identity, spectrum independence.
 
-## EX-GC107 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC107 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:21 UTC
 
 [Plan](spec/EX-GC107_plan.md) · [Note](results/EX-GC107/EX-GC107_note.md). 0.22 core-h. Claude's vacuum-energy-leak objection to Codex's varying-metric pilot was wrong: after Pauli–Villars cancellation of the uniform TT response, smooth vs centre placement still differ 5–20% (P1 fail). Cancellation brings centre speeds to 1.04–1.12 (from 0.54–0.90) and equalises axial polarisations, but stiffness shrinks ~300x and depends on regulators/grid (S1c 1.2%, P3 fail). Single-flavour smooth placement makes [110] × unstable.
 
-## EX-GC106 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC106 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:21 UTC
 
 [Plan](spec/EX-GC106_plan.md) · [Note](results/EX-GC106/EX-GC106_note.md). About 0.5 core-h. S1, A1–A3, B1 pass; B2, B3 fail. Whitney Hodge rule: stable tensor sector in all tested directions in both seas. Space-only: real tensor waves (pole, Z·κ = 1) at 2.2–4.9 c, strongly anisotropic; GC105 slopes right to 2%. Euclidean 4D: signs healthy, but off-axis speeds 0.55/0.89 ([110]) and 0.75 ([111]), worse than F; 2K₊₊/K_N = 0.111 (same as F). Anisotropy belongs to the cubic counted vacuum, not the quadrature. Next idea: gauge (Ward) identity in the 4D W sea; or a more symmetric complex.
 

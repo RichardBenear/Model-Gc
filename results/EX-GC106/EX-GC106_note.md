@@ -1,6 +1,6 @@
 # EX-GC106 — the Whitney Hodge rule at small momentum and in the 4D counted sea (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC106_plan.md), committed before production, with implementation notes. PI go-ahead 17:13 UTC ("close 104 and 105. Can you do both 1 and 2."), default cap 2 core-h. Used about 0.5 core-h: 0.45 production, plus checks, recompute and development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC106_plan.md), committed before production, with implementation notes. PI go-ahead 17:13 UTC ("close 104 and 105. Can you do both 1 and 2."), default cap 2 core-h. Used about 0.5 core-h: 0.45 production, plus checks, recompute and development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 00:21 UTC.**
 
 ## Result in one paragraph
 

@@ -284,3 +284,5 @@ question and method, who, cap, PI go-ahead, outcome.
 | 2026-12-04 | EX-GC109 | EXPLORATORY, done (1.64 core-h of 2): S1 FAIL — μ = 0.05 unresolved (lapse K_N not grid-converged: cancellation ~4e4× amplifies 1e-4 per-flavour error); all Q fail as consequence. Tensor speeds at L = 24 0.988/0.987/1.001 (converging). Post hoc: spectrum B reproduces A at μ = 0.2/0.1 (speeds within 1–2%, one-G 0.243/0.247). Note `results/EX-GC109/EX-GC109_note.md`. Closure pending. | Claude |
 | 2026-12-05 | EX-GC108 | **PI CLOSED 2026-12-05 00:15 UTC (Richard: "close 108 and 109").** | Claude |
 | 2026-12-05 | EX-GC109 | **PI CLOSED 2026-12-05 00:15 UTC (same message).** | Claude |
+| 2026-12-05 | EX-GC106 | **PI CLOSED 2026-12-05 00:21 UTC (Richard: "close 106 and 107").** | Claude |
+| 2026-12-05 | EX-GC107 | **PI CLOSED 2026-12-05 00:21 UTC (same message).** | Claude |
