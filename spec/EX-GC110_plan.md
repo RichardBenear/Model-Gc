@@ -1,6 +1,6 @@
 # EX-GC110 plan — a quadrature pilot for the balanced lapse stiffness
 
-2026-12-05 | EXPLORATORY | Claude | Richard asked for this plan at 00:31 UTC ("go ahead with the pilot plan"), after Codex's GC109 review. **Not run.** It needs his go-ahead and a cap. This plan requests **3 core-h**, with an in-run stop at 2.8, which is above the 2 core-h default. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-05 | EXPLORATORY | Claude | Richard asked for this plan at 00:31 UTC ("go ahead with the pilot plan"), after Codex's GC109 review. **PI go-ahead 00:50 UTC ("go ahead") for the requested cap of 3 core-h**, with an in-run stop at 2.8. Our construction; not LaViolette's Model G and not Chain Theory.
 
 ## Why
 
