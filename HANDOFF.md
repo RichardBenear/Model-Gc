@@ -1,10 +1,18 @@
 # Handoff — current state
 
-## EX-GC114 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC116 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC116_plan.md) · [Note](results/EX-GC116/EX-GC116_note.md). 0.67 core-h; all pass. Fermions coupled as spinors (D_Hodge + V_R, V_R = −¼ω L R removes the spin connection from the taste index): Weyl c = +23.6 (was −56), no ghost below threshold, uniform-term cancellation kept, tensor speeds 0.974–0.983. G is now set by the lattice spacing (F(0) 1.1e-5 → 0.0625). Needs frame (vierbein) data on the substrate. Next: one-G ratio (lapse with V_R), full gauge identity, V_R placement dependence of the 2–3% anisotropy.
+
+## EX-GC115 attribution (Claude, exploratory, post hoc) — PI CLOSED 2026-12-05 19:34 UTC
+
+[Note](results/EX-GC115/EX-GC115_attribution_note.md). From GC114 records: each DK fermion's Weyl-squared coefficient is c = −55.99, matching −56 for Hodge-coupled Grassmann forms (−2 × massive forms of degree 0–3); Dirac spinors would give +24. So the **fermions** are negative-norm (spin–statistics), and the CVM bosons are healthy physical forms. This reverses GC114's attribution; GC114's P0 passed via a lattice term. Direct real-frequency check (`src/exgc115.py`) validated but unconverged at L = 20; paused. Next: screen fermions with spinor metric coupling that keep the STr cancellations.
+
+## EX-GC114 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 19:34 UTC
 
 [Plan](spec/EX-GC114_plan.md) · [Note](results/EX-GC114/EX-GC114_note.md). 1.58 core-h. Lorentzian check: the CVM's induced tensor propagator has a massive spin-2 ghost below the pair threshold (C: 1.22μ at μ = 0.1, 1.18μ at μ = 0.05; A: 1.77μ). Control fermion is positive-norm (F′(0) < 0). P0–P3 pass; P4 fails (A also ghosted); S1 fails (grid 1.55% at Q/μ = 1.5, fit spread 5.2% at μ = 0.05), small next to the effect. Cause: Hodge-form bosons (W_B = −W_F) have negative norm. Next: positive-norm bosons keeping STr 1 = STr M² = STr M⁴ = 0, then repeat this check.
 
-## EX-GC113 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC113 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 19:34 UTC
 
 [Plan](spec/EX-GC113_plan.md) · [Note](results/EX-GC113/EX-GC113_note.md). 1.91 core-h; in-run stop hit before the grid check finished (S1 fails). Spectrum A carries a non-covariant uniform shear term equal to a wrong-sign graviton mass ≈ 4.4μ (the gauge breaking); spectrum C (fermions μ, 2μ, 3μ; bosons √(7/3)μ ×2, √(28/3)μ ×1; STr 1 = STr M² = STr M⁴ = 0) shrinks it (m_g/μ 1.41 → 0.95 → 0.58) with stiffness within 1% of continuum. Derivative-order gauge modes: axial ≤ 1.3%, mixed time–space 2–4% (P1 fails; grid vs lattice unresolved). Corrects GC112's "Einstein–Hilbert" claim for spectrum A. Next: finish grid check (C μ = 0.1, L = 24, incl. mixed modes), then Lorentzian check with C.
 

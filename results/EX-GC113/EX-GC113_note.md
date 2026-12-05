@@ -1,6 +1,6 @@
 # EX-GC113 — the vector gauge identity, and a vacuum with STr M⁴ = 0 (results)
 
-2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC113_plan.md) (committed before the run). PI go-ahead 14:54 UTC; default cap 2 core-h. Used 1.91 core-h of production plus about 0.4 of development. **The in-run stop (1.9) tripped before the grid-check run finished**: 2 of 5 flavours for C at μ = 0.1, L = 24 and all of the q = 0.02 run are missing. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-05 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC113_plan.md) (committed before the run). PI go-ahead 14:54 UTC; default cap 2 core-h. Used 1.91 core-h of production plus about 0.4 of development. **The in-run stop (1.9) tripped before the grid-check run finished**: 2 of 5 flavours for C at μ = 0.1, L = 24 and all of the q = 0.02 run are missing. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 19:34 UTC.**
 
 ## Result in one paragraph
 
