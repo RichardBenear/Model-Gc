@@ -55,6 +55,13 @@ A separate recompute from the raw records, with explicit supertrace sums (`EX-GC
 - **Spectrum independence is supported where the grid is adequate (post hoc, not scored).** Two different balanced spectra give the same speeds and the same one-G ratio, within 1–2%, at μ = 0.2 and 0.1. That is what lattice-scale cancellation predicts.
 - **Lesson.** Check grid convergence of *every* scored quantity in development, especially strongly cancelling ones, not just a proxy.
 
+## Codex review (2026-12-05, [review](../../review/EX-GC109_codex_review.md))
+
+Codex rebuilt the stiffnesses independently from the per-flavour records and agrees with them. Scores stand. Points added:
+- **A stronger spectrum check than the note made.** In the continuum, A's absolute stiffnesses should be 3.819 times B's, the ratio of their STr M² ln M² terms. At μ = 0.1 (L = 16) the measured ratios are 3.859 (axial K₊) and 3.876 (K_N), within 1.1% and 1.5%. At μ = 0.2 they are 4.04 and 4.13. So changing the spectrum changes the overall G by the predicted amount, and the tensor and lapse stiffnesses move together. (I checked the factor, 3.8192.) This is still unscored: B has one grid per mass.
+- **μ = 0.05.** A's axial K₊ at L = 24 is within 0.4% of its continuum value but still moved 8.8% on the last refinement, so convergence is unresolved. B's continuum K_N target there is only 4.07e-5, which makes B the harder test. The q = 0.01 shift (K_N −11%, one-G +8%) used a single internal grid, so it cannot yet be separated from grid error.
+- **Recommended next step.** Run a small quadrature pilot whose pass/fail quantity is the balanced K_N itself, for both spectra at two matched small q/μ. Compare a stronger map (a = 0.95 puts the first axial grid momentum at about 0.016 instead of 0.055 at L = 24; I checked this) with a split inner/outer integration. Do this before another direction scan or the gauge identity.
+
 ## Possible next steps (not planned)
 
 - **Fix the quadrature before going smaller.** All flavours already share one grid, so the cancellation is already point by point. The problem is that the balanced integrand is concentrated at |p| ≲ a few μ, and the grid does not resolve that region. A stronger or nested mapping is needed (for example a = 0.95, or a two-level grid with a fine inner block), and it should be checked on K_N itself before production.
