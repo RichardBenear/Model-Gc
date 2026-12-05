@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC112 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC112_plan.md) · [Note](results/EX-GC112/EX-GC112_note.md). 1.92 core-h. At q → 0 the balanced vacuum's one-G ratio is 0.2490 at μ = 0.05 (0.2462 at μ = 0.1) and the stiffnesses are within 1.5% of the continuum Sakharov values; every deviation falls as μ², so the limit is Einstein–Hilbert with one G. GC111's 0.245 plateau was a finite-q term and a lattice term nearly cancelling. Tensor speeds 0.993–0.995 are a lattice effect (not q), still shrinking. P3, P4 narrowly fail. Next: lapse–shift Ward identity, Lorentzian check.
+
 ## EX-GC111 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC111_plan.md) · [Note](results/EX-GC111/EX-GC111_note.md). 1.64 core-h, all pass. Balanced vacuum at μ = 0.05 on the converged grid: tensor speeds 0.993–0.995 (|c − 1| ≈ μ^1.5), polarisations equal to 1.5%, both stiffnesses ∝ μ². One G plateaus at 0.245 (2% below GR), forecast in advance. Next idea: continuum supertrace integrals for K₊ and K_N to decide whether the 2% is a lattice-cell effect or belongs to the induced action.
