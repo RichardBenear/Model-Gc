@@ -1,6 +1,6 @@
 # EX-GC115 note — which fields carry the CVM's negative tensor weight?
 
-2026-12-05 | EXPLORATORY, post hoc | Claude | closure pending | No new lattice compute (GC114 records only); development of the direct real-frequency check used 0.17 core-h. Richard chose this check on a decision card (18:55 UTC). CVM, our construction.
+2026-12-05 | EXPLORATORY, post hoc | Claude | PI CLOSED 2026-12-05 19:34 UTC | No new lattice compute (GC114 records only); development of the direct real-frequency check used 0.17 core-h. Richard chose this check on a decision card (18:55 UTC). CVM, our construction.
 
 ## Result first
 

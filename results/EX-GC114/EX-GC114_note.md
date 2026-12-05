@@ -1,6 +1,6 @@
 # EX-GC114 note — Lorentzian check of the CVM tensor sector
 
-2026-12-05 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC114_plan.md) | 1.58 core-h of 2 (in-run stop not reached; 121 records). CVM, our construction.
+2026-12-05 | EXPLORATORY | Claude | PI CLOSED 2026-12-05 19:34 UTC | [Plan](../../spec/EX-GC114_plan.md) | 1.58 core-h of 2 (in-run stop not reached; 121 records). CVM, our construction.
 
 ## Result first
 
