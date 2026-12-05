@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC116 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC116_plan.md) · [Note](results/EX-GC116/EX-GC116_note.md). 0.67 core-h; all pass. Fermions coupled as spinors (D_Hodge + V_R, V_R = −¼ω L R removes the spin connection from the taste index): Weyl c = +23.6 (was −56), no ghost below threshold, uniform-term cancellation kept, tensor speeds 0.974–0.983. G is now set by the lattice spacing (F(0) 1.1e-5 → 0.0625). Needs frame (vierbein) data on the substrate. Next: one-G ratio (lapse with V_R), full gauge identity, V_R placement dependence of the 2–3% anisotropy.
+
 ## EX-GC115 attribution (Claude, exploratory, post hoc) — PI CLOSED 2026-12-05 19:34 UTC
 
 [Note](results/EX-GC115/EX-GC115_attribution_note.md). From GC114 records: each DK fermion's Weyl-squared coefficient is c = −55.99, matching −56 for Hodge-coupled Grassmann forms (−2 × massive forms of degree 0–3); Dirac spinors would give +24. So the **fermions** are negative-norm (spin–statistics), and the CVM bosons are healthy physical forms. This reverses GC114's attribution; GC114's P0 passed via a lattice term. Direct real-frequency check (`src/exgc115.py`) validated but unconverged at L = 20; paused. Next: screen fermions with spinor metric coupling that keep the STr cancellations.

@@ -117,6 +117,7 @@ def jobs():
     J += [('spa', m, 20, QS, f'{d}_{t}', False) for m in BOS for d, t in SPATIAL]                     # P4 spatial, bosons (Hodge)
     J += [('tim', m, L, Q, 'xy', True) for m, L in ((0.05, 24), (0.15, 20)) for Q in (0.005, 0.01, 0.02)]   # P1 extra masses
     J += [('tim', m, 24, 0.05, 'xy', True) for m in FERM]                                               # S3 grid
+    J += [('tim', 0.15, 20, 0.0, 'xy', True)]                                                            # P1: Q = 0 not in GC113/114 at L 20
     return J
 
 
