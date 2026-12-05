@@ -1,10 +1,10 @@
 # Handoff — current state
 
-## EX-GC109 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC109 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:15 UTC
 
 [Plan](spec/EX-GC109_plan.md) · [Note](results/EX-GC109/EX-GC109_note.md). 1.64 core-h. Grid check failed: μ = 0.05 unresolved (balanced lapse response K_N cancels ~4e4× and is not converged at L ≤ 24 with the a = 0.8 mapping). Tensor speeds converging toward 1 (0.988/0.987/1.001 at L = 24). Post hoc: second spectrum reproduces GC108 at μ = 0.2, 0.1 (one-G 0.243/0.247). Next: stronger/nested BZ mapping checked on K_N, then repeat μ = 0.05.
 
-## EX-GC108 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC108 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:15 UTC
 
 [Plan](spec/EX-GC108_plan.md) · [Note](results/EX-GC108/EX-GC108_note.md). 0.82 core-h. Boson–fermion counted vacuum (DK fermions μ, 3μ + complex bosonic forms √5μ, STr 1 = STr M² = 0) in the 4D Whitney sea: all stiffnesses positive; tensor speeds → 1 as μ → 0 ([111] × 0.83 → 0.93 → 0.976), one-G ratio → 0.246 (GR 0.25), polarisations equalise. P3 (μ² scaling), P5 (placement 2.4–3.1%) narrowly fail; S1 fails at L = 12, μ = 0.1 (L = 20 agrees with L = 16). Next: smaller μ, gauge identity, spectrum independence.
 

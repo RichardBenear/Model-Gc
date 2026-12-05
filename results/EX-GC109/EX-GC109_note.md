@@ -1,6 +1,6 @@
 # EX-GC109 — the balanced counted vacuum at μ = 0.05, and a second spectrum (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC109_plan.md) (committed before the run). PI go-ahead 23:26 UTC ("go ahead with the next step"), default cap 2 core-h; used 1.64 core-h of production, plus about 0.05 for development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC109_plan.md) (committed before the run). PI go-ahead 23:26 UTC ("go ahead with the next step"), default cap 2 core-h; used 1.64 core-h of production, plus about 0.05 for development. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 00:15 UTC.**
 
 ## Result in one paragraph
 
