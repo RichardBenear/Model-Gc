@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC111 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC111_plan.md) · [Note](results/EX-GC111/EX-GC111_note.md). 1.64 core-h, all pass. Balanced vacuum at μ = 0.05 on the converged grid: tensor speeds 0.993–0.995 (|c − 1| ≈ μ^1.5), polarisations equal to 1.5%, both stiffnesses ∝ μ². One G plateaus at 0.245 (2% below GR), forecast in advance. Next idea: continuum supertrace integrals for K₊ and K_N to decide whether the 2% is a lattice-cell effect or belongs to the induced action.
+
 ## EX-GC110 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC110_plan.md) · [Note](results/EX-GC110/EX-GC110_note.md). 2.42 core-h. The balanced lapse stiffness at μ = 0.05 is resolved with the mapping a = 0.9 at L = 28–32: K_N = 1.650e-4 (A), 4.42e-5 (B), both positive; A/B = 3.73 (continuum 3.82); K_N/μ² = 0.066, unchanged from μ = 0.1. GC109's failures were grid error. P1 (single-pole error law) fails for B. Next: GC109 tensor channels at μ = 0.05 with a = 0.9, L = 28 (and 32), to score one G and isotropy.
