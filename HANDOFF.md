@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC110 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC110_plan.md) · [Note](results/EX-GC110/EX-GC110_note.md). 2.42 core-h. The balanced lapse stiffness at μ = 0.05 is resolved with the mapping a = 0.9 at L = 28–32: K_N = 1.650e-4 (A), 4.42e-5 (B), both positive; A/B = 3.73 (continuum 3.82); K_N/μ² = 0.066, unchanged from μ = 0.1. GC109's failures were grid error. P1 (single-pole error law) fails for B. Next: GC109 tensor channels at μ = 0.05 with a = 0.9, L = 28 (and 32), to score one G and isotropy.
+
 ## EX-GC109 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 00:15 UTC
 
 [Plan](spec/EX-GC109_plan.md) · [Note](results/EX-GC109/EX-GC109_note.md). 1.64 core-h. Grid check failed: μ = 0.05 unresolved (balanced lapse response K_N cancels ~4e4× and is not converged at L ≤ 24 with the a = 0.8 mapping). Tensor speeds converging toward 1 (0.988/0.987/1.001 at L = 24). Post hoc: second spectrum reproduces GC108 at μ = 0.2, 0.1 (one-G 0.243/0.247). Next: stronger/nested BZ mapping checked on K_N, then repeat μ = 0.05.
