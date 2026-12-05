@@ -1,0 +1,6 @@
+todo [(0.1, ('mix_v1', 'mix_v2')), (0.2, ('mix_v1', 'mix_v2')), (0.30000000000000004, ('mix_v1', 'mix_v2')), (np.float64(0.1527525231651947), ('ax_v', 'mix_v1', 'mix_v2')), (np.float64(0.3055050463303894), ('ax_v', 'mix_v1', 'mix_v2'))]
+m0.200000_L24_grid_q0.01.json cpu 139 used 0.039
+m0.100000_L24_grid_q0.01.json cpu 141 used 0.078
+m0.300000_L24_grid_q0.01.json cpu 143 used 0.118
+m0.152753_L24_grid_q0.01.json cpu 570 used 0.276
+m0.305505_L24_grid_q0.01.json cpu 570 used 0.434

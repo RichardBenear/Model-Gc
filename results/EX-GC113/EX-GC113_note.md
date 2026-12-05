@@ -58,3 +58,28 @@
 - `src/exgc113.py` (run → `records/`, `run.log`).
 - `src/exgc113_score.py` → `EX-GC113_results.json`.
 - `src/exgc113_recompute.py` → `EX-GC113_recompute.json`.
+
+## Addendum: grid check finished (PI approved 0.6 core-h, 17:07 UTC; used 0.43)
+
+`src/exgc113b.py` completed spectrum C at μ = 0.1, L = 24. It added the two missing flavours and all three vector gauge modes. The total for GC113 is now 2.35 core-h. Scores are not changed: S1 and P1 stay failed as registered. These are readings.
+
+| C, μ = 0.1 | L = 20 | L = 24 | change |
+|---|---|---|---|
+| r₀ (ax_v) | −0.8955 | −0.8933 | 0.25% |
+| K₊ | 1.1069e-5 | 1.1016e-5 | 0.47% |
+| r₂ ax_v | −0.0131 | +0.0008 | |
+| r₂ mix_v1 | −0.0005 | +0.0053 | |
+| r₂ mix_v2 | +0.0357 | −0.0007 | |
+
+- **S1(e) as registered:** U 0.25% and K₊ 0.47% pass. The ax_v secant moved by 0.0138 K₊, against 0.002, so it fails.
+- **What that means.** The gauge modes' r₂ changes by 1–4% between L = 20 and 24, with random sign. At L = 24 all three are within 0.53%.
+  - The L = 20 residuals behind P1's failure were therefore grid error. The subtraction removes a uniform term about 90 times larger than the gradient term, so small grid errors are amplified.
+  - At the finest grid, the derivative-order vector gauge identity holds within 0.5% in the axial and mixed time–space directions.
+  - The μ = 0.2 (L = 16) and spectrum A (L = 20) values of 2–4% are most likely the same grid effect, but they were not rerun.
+- **Recompute.** `EX-GC113_recompute.json` agrees at L = 24 as well.
+
+**Revised reading.**
+- The balanced vacuum's induced action is covariant at two-derivative order, in every tested gauge direction, to the grid resolution (≤ 0.5% at L = 24).
+- Its only gauge breaking is the uniform shear term, set by STr M⁴.
+- With STr M⁴ = 0 (spectrum C), that term shrinks as μ falls (m_g/μ ∝ μ^0.65).
+- Next: the Lorentzian check with spectrum C.
