@@ -1,0 +1,7 @@
+todo 6 used 0.0
+lapse_m0.200000_L20_Q0.010000_spin.json cpu 37 used 0.010
+lapse_m0.300000_L20_Q0.010000_spin.json cpu 38 used 0.021
+lapse_m0.100000_L20_Q0.010000_spin.json cpu 40 used 0.032
+bil_m0.100000_L20_Q0.000000_spin.json cpu 508 used 0.173
+bil_m0.100000_L20_Q0.020000_hodge.json cpu 748 used 0.381
+bil_m0.100000_L20_Q0.020000_spin.json cpu 810 used 0.606
