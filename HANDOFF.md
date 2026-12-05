@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC117 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC117_plan.md) · [Note](results/EX-GC117/EX-GC117_note.md). 0.61 core-h. The GC116 spinor term's uncancelled lattice-scale stiffness is not covariant: one G 2K₊/K_N = 0.163 (GR 0.25), and post hoc its own gauge-identity violation is 27–42%. The registered single-flavour gauge test was badly designed (lone lattice flavours are not covariant; Hodge control fails at 35–145%). Tension: Hodge coupling is covariant after cancellation but ghostly; spinor coupling is healthy but not covariant at the lattice scale. Next suggested: heavy spinor Pauli–Villars partners to cancel the V_R lattice-scale terms (ghost moved to the cutoff), or a covariant lattice spinor discretisation.
+
 ## EX-GC116 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC116_plan.md) · [Note](results/EX-GC116/EX-GC116_note.md). 0.67 core-h; all pass. Fermions coupled as spinors (D_Hodge + V_R, V_R = −¼ω L R removes the spin connection from the taste index): Weyl c = +23.6 (was −56), no ghost below threshold, uniform-term cancellation kept, tensor speeds 0.974–0.983. G is now set by the lattice spacing (F(0) 1.1e-5 → 0.0625). Needs frame (vierbein) data on the substrate. Next: one-G ratio (lapse with V_R), full gauge identity, V_R placement dependence of the 2–3% anisotropy.
