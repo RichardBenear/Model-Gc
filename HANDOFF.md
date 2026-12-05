@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC114 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC114_plan.md) · [Note](results/EX-GC114/EX-GC114_note.md). 1.58 core-h. Lorentzian check: the CVM's induced tensor propagator has a massive spin-2 ghost below the pair threshold (C: 1.22μ at μ = 0.1, 1.18μ at μ = 0.05; A: 1.77μ). Control fermion is positive-norm (F′(0) < 0). P0–P3 pass; P4 fails (A also ghosted); S1 fails (grid 1.55% at Q/μ = 1.5, fit spread 5.2% at μ = 0.05), small next to the effect. Cause: Hodge-form bosons (W_B = −W_F) have negative norm. Next: positive-norm bosons keeping STr 1 = STr M² = STr M⁴ = 0, then repeat this check.
+
 ## EX-GC113 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC113_plan.md) · [Note](results/EX-GC113/EX-GC113_note.md). 1.91 core-h; in-run stop hit before the grid check finished (S1 fails). Spectrum A carries a non-covariant uniform shear term equal to a wrong-sign graviton mass ≈ 4.4μ (the gauge breaking); spectrum C (fermions μ, 2μ, 3μ; bosons √(7/3)μ ×2, √(28/3)μ ×1; STr 1 = STr M² = STr M⁴ = 0) shrinks it (m_g/μ 1.41 → 0.95 → 0.58) with stiffness within 1% of continuum. Derivative-order gauge modes: axial ≤ 1.3%, mixed time–space 2–4% (P1 fails; grid vs lattice unresolved). Corrects GC112's "Einstein–Hilbert" claim for spectrum A. Next: finish grid check (C μ = 0.1, L = 24, incl. mixed modes), then Lorentzian check with C.
