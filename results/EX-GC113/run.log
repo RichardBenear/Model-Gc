@@ -1,0 +1,30 @@
+todo 35 used 0.0
+m0.100000_L20_all_q0.01.json cpu 439 used 0.122
+m0.200000_L20_all_q0.01.json cpu 434 used 0.243
+m0.300000_L20_all_q0.01.json cpu 444 used 0.366
+m0.152753_L20_all_q0.01.json cpu 447 used 0.490
+m0.305505_L20_all_q0.01.json cpu 414 used 0.605
+m0.100000_L20_gauge_q0.01.json cpu 145 used 0.645
+m0.300000_L20_gauge_q0.01.json cpu 143 used 0.685
+m0.223607_L20_gauge_q0.01.json cpu 139 used 0.724
+m0.100000_L20_repro_q0.01.json cpu 170 used 0.771
+m0.300000_L20_repro_q0.01.json cpu 166 used 0.817
+m0.200000_L16_all_q0.01.json cpu 167 used 0.863
+m0.400000_L16_all_q0.01.json cpu 167 used 0.909
+m0.600000_L16_all_q0.01.json cpu 165 used 0.955
+m0.305505_L16_all_q0.01.json cpu 165 used 1.001
+m0.611010_L16_all_q0.01.json cpu 168 used 1.048
+m0.050000_L24_uni_q0.json cpu 138 used 1.086
+m0.100000_L24_uni_q0.json cpu 137 used 1.124
+m0.150000_L24_uni_q0.json cpu 140 used 1.163
+m0.076376_L24_uni_q0.json cpu 134 used 1.200
+m0.152753_L24_uni_q0.json cpu 136 used 1.238
+m0.050000_L28_uni_q0.json cpu 244 used 1.305
+m0.100000_L28_uni_q0.json cpu 239 used 1.372
+m0.150000_L28_uni_q0.json cpu 239 used 1.438
+m0.076376_L28_uni_q0.json cpu 238 used 1.504
+m0.152753_L28_uni_q0.json cpu 240 used 1.571
+m0.100000_L24_grid_q0.01.json cpu 414 used 1.686
+m0.200000_L24_grid_q0.01.json cpu 407 used 1.799
+m0.300000_L24_grid_q0.01.json cpu 415 used 1.914
+STOP: in-run cap reached
