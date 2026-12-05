@@ -296,3 +296,4 @@ question and method, who, cap, PI go-ahead, outcome.
 | 2026-12-05 | EX-GC110 | **PI CLOSED 2026-12-05 14:54 UTC (Richard: "close 110, 111, 112").** | Claude |
 | 2026-12-05 | EX-GC111 | **PI CLOSED 2026-12-05 14:54 UTC (Richard: "close 110, 111, 112").** | Claude |
 | 2026-12-05 | EX-GC112 | **PI CLOSED 2026-12-05 14:54 UTC (Richard: "close 110, 111, 112").** | Claude |
+| 2026-12-05 | EX-GC113 | EXPLORATORY, PI go-ahead 14:54 UTC ("make your best judgement ... go ahead with the plan"), default cap 2 core-h (stop 1.9). Vector gauge identity (r₀ uniform, r₂ stiffness) for spectra A and C (STr M⁴ = 0), μ 0.2/0.1/0.05. Dev: A r₂ = −3e-4 but r₀ ≈ −20 (m_g ≈ 4.4μ, STr M⁴ term); C r₀ −2.0/−0.9/−0.34. Plan `spec/EX-GC113_plan.md`. Run in cloud. | Claude |
