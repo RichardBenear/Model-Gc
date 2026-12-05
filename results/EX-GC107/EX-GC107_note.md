@@ -1,6 +1,6 @@
 # EX-GC107 — is the varying-metric improvement a vacuum-energy leak? (results)
 
-2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC107_plan.md) (committed before the run). PI go-ahead 21:37 UTC ("run it"), cap 0.5 core-h; used 0.22 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory.
+2026-12-04 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC107_plan.md) (committed before the run). PI go-ahead 21:37 UTC ("run it"), cap 0.5 core-h; used 0.22 core-h. Cloud, Linux, Python 3.13, numpy 2.x. Our construction; not LaViolette's Model G and not Chain Theory. **PI CLOSED 2026-12-05 00:21 UTC.**
 
 ## Result in one paragraph
 
