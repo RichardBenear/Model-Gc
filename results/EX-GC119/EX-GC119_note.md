@@ -55,3 +55,10 @@ Responses are linear in the weights, and any affine mix of M6 and M4ln weights s
 ## Files
 
 `spec/EX-GC119_plan.md`, `src/exgc119.py` (driver), `src/exgc119_score.py`, `src/exgc119_recompute.py`, `results/EX-GC119/records/` (40), `EX-GC119_results.json`, `EX-GC119_recompute.json`, `run.log`.
+
+## Addendum (2026-12-06, after closure): the uniform TT term is not the cosmological term
+
+The GC121 paper check found that the response engine measures uniform responses along g = exp(h), which preserves volume for traceless h. A covariant Λ√g therefore contributes nothing to the TT uniform term. The reading above, "the survivor is the continuum cosmological-type term", is withdrawn.
+- The covariant vacuum energy sits in the trace direction: a = b ≈ ρ/4, matching the continuum STr m⁴ ln m² to 6–18%.
+- The TT Π(0) is a non-covariant lattice term. STr M⁴ ln M² = 0 cancelled it as a lattice m⁴ ln m² dependence.
+- The registered scores are unchanged. See `results/EX-GC121/EX-GC121_note.md`.
