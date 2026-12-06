@@ -10,3 +10,6 @@ results/EX-GC18/*.npy
 results/EX-GC26A/*.npy
 results/*/partial_*.npz
 results/*/partial_*.npy
+results/EX-GC122/stage1b/*.npz
+results/EX-GC122/stage1b/*.running
+results/EX-GC122/stage1b/*.tmp
