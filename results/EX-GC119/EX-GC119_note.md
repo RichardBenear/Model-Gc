@@ -1,6 +1,6 @@
 # EX-GC119 note — a fourth Pauli–Villars field and the uniform (graviton-mass) term
 
-2026-12-05 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC119_plan.md) (committed before the run) | PI go-ahead 22:00 UTC, default cap 2 core-h; used **0.52 core-h** (40 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
+2026-12-05 | EXPLORATORY | Claude | PI CLOSED 2026-12-05 22:21 UTC ("close gc118 and gc119") | [Plan](../../spec/EX-GC119_plan.md) (committed before the run) | PI go-ahead 22:00 UTC, default cap 2 core-h; used **0.52 core-h** (40 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
 
 ## Result first
 

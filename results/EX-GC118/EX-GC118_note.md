@@ -1,6 +1,6 @@
 # EX-GC118 note — Pauli–Villars-regulated spinor fermions give linearised GR below the cutoff
 
-2026-12-05 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC118_plan.md) (committed before the run) | PI go-ahead 20:45 UTC, default cap 2 core-h; used **1.18 core-h** (84 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
+2026-12-05 | EXPLORATORY | Claude | PI CLOSED 2026-12-05 22:21 UTC ("close gc118 and gc119") | [Plan](../../spec/EX-GC118_plan.md) (committed before the run) | PI go-ahead 20:45 UTC, default cap 2 core-h; used **1.18 core-h** (84 records, in-run stop not reached). Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
 
 ## Result first
 
