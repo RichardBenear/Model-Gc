@@ -47,6 +47,11 @@ def fit(m):
     sel = np.where(m > 0.05 * peak)[0]
     t = sel.astype(float)
     y = m[sel]
+    if len(sel) < 4:
+        # Fewer slices than 3 parameters + 1: no cos^2 fit possible (post-run fix, disclosed
+        # in the note: the scorer crashed here). Counted as "not cos^2" (RMS = inf).
+        return dict(A=float(peak), t0=float(np.argmax(m)), w=float("nan"), rms=float("inf"),
+                    peak=float(peak), nsel=int(len(sel)))
     p0 = (peak, float(np.argmax(m)), max(len(sel), 2) / np.pi)
     p, _ = curve_fit(cos2, t, y, p0=p0, maxfev=20000)
     res = y - cos2(t, *p)
