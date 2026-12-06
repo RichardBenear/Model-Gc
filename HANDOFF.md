@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC122 Stage 1b completed (Claude, exploratory, PI PC) — closure pending
+## EX-GC122 Stage 1b completed (Claude, exploratory, PI PC) — PI CLOSED 2026-12-06 20:12 UTC
 
 [Plan](spec/EX-GC122_stage1b_plan.md) · [Pre-run note](spec/EX-GC122_stage1b_prerun.md) · [Constraint design](spec/EX-GC122_constraint_design.md) · [Note](results/EX-GC122/stage1b/EX-GC122_stage1b_note.md). 9.25 core-h (cap raised to 12 by the PI). Marked worldline + counted mass weight in 2+1 CDT (k0 4, T 64, 16k). The deficit grows with M as pure linear response (FDT slope matches); size 0.25–0.4 of 2+1 GR's 8πG_eff slope. B1, B2, B3, C1 pass; B0 fails (identical-code runs differ by 2.8σ, so errors ~2× too small; B3 margin ~1σ). Worldline sits on high-coordination vertices (⟨n⟩ 19.3 vs 10.75). Next ideas: frozen-particle run (selection vs deformation), independent base states. White paper editions renamed to `paper/Exploration_History_v0.x.md` (PI, 2026-12-06); CVM paper outline drafted (Claude Doc), repo `cvm-induced-gravity` planned.
 
