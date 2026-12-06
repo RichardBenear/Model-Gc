@@ -1,6 +1,6 @@
 # EX-GC123 note — prospective absolute-amplitude knot test at h = 0.12: PASSES
 
-2026-12-06 | EXPLORATORY | Claude | Plan `spec/EX-GC123_plan.md` (commit 48b28eb). PI go-ahead 20:38 UTC, cap 1 core-h. Used 0.33 core-h (+ 0.05 development smoke test at h = 0.2, not recorded). **PI closure pending.** CVM, our construction. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-06 | EXPLORATORY | Claude | Plan `spec/EX-GC123_plan.md` (commit 48b28eb). PI go-ahead 20:38 UTC, cap 1 core-h. Used 0.33 core-h (+ 0.05 development smoke test at h = 0.2, not recorded). **PI CLOSED 2026-12-06 22:35 UTC (Richard: "close gc123").** CVM, our construction. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Result
 
