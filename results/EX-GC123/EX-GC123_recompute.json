@@ -1,0 +1,20 @@
+{
+ "ratio": 0.9860081550830342,
+ "ratio_diff": 0.0,
+ "42": {
+  "F_over_pred": 0.9976492024418906,
+  "F_over_aa": 0.9836902495197891,
+  "pass_": true,
+  "act_miss": true,
+  "diff_vs_scored": 0.0
+ },
+ "33": {
+  "F_over_pred": 0.9997699732850368,
+  "F_over_aa": 0.9857813468661935,
+  "pass_": true,
+  "act_miss": true,
+  "diff_vs_scored": 0.0
+ },
+ "slope": -2.0088021131426346,
+ "agrees_with_scored": true
+}

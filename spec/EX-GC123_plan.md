@@ -1,6 +1,6 @@
 # EX-GC123 plan — prospective absolute-amplitude test: does a knot pair's pull follow from separately measured active and passive charges at a new lattice spacing?
 
-2026-12-06 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-06 20:12 UTC: "Let's do the optional test before trying to publish"), following Codex's review of the CVM paper draft, which named this as the next decisive test. **Not run. Needs the PI's go-ahead and a cap (requested: 1 core-h).** CVM, our construction. The Skyrme knot is a reference matter model, not Model Gc.
+2026-12-06 | EXPLORATORY | Claude | Planned at the PI's request (2026-12-06 20:12 UTC: "Let's do the optional test before trying to publish"), following Codex's review of the CVM paper draft, which named this as the next decisive test. **PI go-ahead 2026-12-06 20:38 UTC, cap 1 core-h. Run done: all scored predictions pass (`results/EX-GC123/EX-GC123_note.md`).** CVM, our construction. The Skyrme knot is a reference matter model, not Model Gc.
 
 ## Why this study
 
