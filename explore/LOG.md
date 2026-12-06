@@ -317,3 +317,4 @@ question and method, who, cap, PI go-ahead, outcome.
 | 2026-12-06 | EX-GC120 | Plan committed (not run; needs go-ahead, cap 1.5 core-h requested). Weighted vacuum entanglement entropy across a plane (Kogut–Susskind Hamiltonian lattice, GC119 PV designs) vs 1/4G from measured F(0): forecast S/A = 4π F(0) within 10%. Dev 0.08 core-h: α = 0.0286 per KS field (continuum 0.0265). Plan `spec/EX-GC120_plan.md`. | Claude |
 | 2026-12-06 | EX-GC120 | PI go-ahead 00:11 UTC ("go ahead"), cap 1.5 core-h, in-run stop 1.4. Driver `src/exgc120.py` (same Hamiltonian as dev; both cut parities from one diagonalisation). | Claude |
 | 2026-12-06 | EX-GC120 | EXPLORATORY, done (0.66 core-h of 1.5): S1/E3/E4 pass, E1/E2 FAIL for M6 only. Entanglement per area = 1/4G from GC119 F(0): M4ln +3.7%, both −1.6%, M6 +12.8% (lattice m⁴ ln m², 3.1% at μ .05). Note `results/EX-GC120/EX-GC120_note.md`. | Claude |
+| 2026-12-06 | EX-GC120 | PI CLOSED 00:27 UTC ("close GC120"). | Claude |

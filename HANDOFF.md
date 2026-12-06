@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC120 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC120 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-06 00:27 UTC
 
 [Plan](spec/EX-GC120_plan.md) · [Note](results/EX-GC120/EX-GC120_note.md). 0.66 core-h. S1/E3/E4 pass; E1/E2 fail for M6 only. Vacuum entanglement per area across a plane (KS Hamiltonian lattice) equals 1/4G from GC119's measured F(0): M4ln +3.7%, both −1.6%, M6 +12.8% (lattice m⁴ ln m² term, falls to 3.1% at μ .05). At μ .05 all within 3.1% of continuum (M4ln/both 0.4%). Reading: induced G = entanglement per area in the CVM. Next: step 3 (rates from cell counts, causal triangulations) or fixed-cell-count Λ check.
 

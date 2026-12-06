@@ -1,6 +1,6 @@
 # EX-GC120 note — the induced G is the vacuum's entanglement per unit area
 
-2026-12-06 | EXPLORATORY | Claude | closure pending | [Plan](../../spec/EX-GC120_plan.md) (committed before the run) | PI go-ahead 00:11 UTC, cap 1.5 core-h; used **0.66 core-h** (25 records, in-run stop not reached), plus 0.08 core-h development. Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
+2026-12-06 | EXPLORATORY | Claude | PI CLOSED 2026-12-06 00:27 UTC ("close GC120") | [Plan](../../spec/EX-GC120_plan.md) (committed before the run) | PI go-ahead 00:11 UTC, cap 1.5 core-h; used **0.66 core-h** (25 records, in-run stop not reached), plus 0.08 core-h development. Cloud, Linux, Python 3.13.18, numpy 2.5.3. CVM, our construction.
 
 ## Result first
 
