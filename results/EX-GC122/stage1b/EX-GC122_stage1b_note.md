@@ -1,6 +1,6 @@
 # EX-GC122 Stage 1b: result note (heavy test particle on a marked worldline)
 
-2026-12-06 | EXPLORATORY | Claude | CVM, our construction.
+2026-12-06 | EXPLORATORY | Claude | CVM, our construction. **PI CLOSED 2026-12-06 20:12 UTC** (Richard: "close 122 1b").
 - **Specs, committed before the run:** plan `spec/EX-GC122_stage1b_plan.md`; pre-run note `spec/EX-GC122_stage1b_prerun.md`; scorer `src/exgc122b_score.py`; recompute `src/exgc122b_recompute.py`.
 - **Run:** on the PI's PC with 8 workers, from 07:34 to 09:32 local.
 - **Compute:** **9.25 core-h** of summed job time against a cap of 12. The PI raised the cap from 10 at 16:16 UTC.
