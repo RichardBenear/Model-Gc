@@ -1,0 +1,173 @@
+{
+ "runs": [
+  {
+   "exact": {
+    "pairs": 126,
+    "missing_reverse": 0,
+    "max_dev": 1.7763568394002505e-15,
+    "max_rowsum": 0.7777777777777777,
+    "passed": true
+   },
+   "T": 3,
+   "seed": 1,
+   "Mc": 0.3,
+   "N0": 13,
+   "N3": 45,
+   "n_worldlines": 25,
+   "used": 25,
+   "X_range": [
+    16,
+    30
+   ],
+   "chi2": 29.571084182386997,
+   "dof": 24,
+   "bound": 44.78460969082653,
+   "maxabsz": 2.7895138071397696,
+   "stat_passed": true,
+   "passed": true,
+   "acc": 0.2396645
+  },
+  {
+   "exact": {
+    "pairs": 174,
+    "missing_reverse": 0,
+    "max_dev": 3.552713678800501e-15,
+    "max_rowsum": 0.7908931627741178,
+    "passed": true
+   },
+   "T": 3,
+   "seed": 2,
+   "Mc": 0.6,
+   "N0": 16,
+   "N3": 62,
+   "n_worldlines": 31,
+   "used": 28,
+   "X_range": [
+    19,
+    38
+   ],
+   "chi2": 27.74999584529289,
+   "dof": 27,
+   "bound": 49.0454076850486,
+   "maxabsz": 2.4149106918092964,
+   "stat_passed": true,
+   "passed": true,
+   "acc": 0.145756
+  },
+  {
+   "exact": {
+    "pairs": 218,
+    "missing_reverse": 0,
+    "max_dev": 0.0,
+    "max_rowsum": 1.0,
+    "passed": true
+   },
+   "T": 3,
+   "seed": 3,
+   "Mc": 0.0,
+   "N0": 14,
+   "N3": 55,
+   "n_worldlines": 36,
+   "used": 36,
+   "X_range": [
+    20,
+    33
+   ],
+   "chi2": 50.08168858389274,
+   "dof": 35,
+   "bound": 60.099800796022265,
+   "maxabsz": 3.3033730809039605,
+   "stat_passed": true,
+   "passed": true,
+   "acc": 0.565014
+  },
+  {
+   "exact": {
+    "pairs": 938,
+    "missing_reverse": 0,
+    "max_dev": 3.552713678800501e-15,
+    "max_rowsum": 0.6915676363411689,
+    "passed": true
+   },
+   "T": 4,
+   "seed": 4,
+   "Mc": 0.3,
+   "N0": 22,
+   "N3": 90,
+   "n_worldlines": 127,
+   "used": 127,
+   "X_range": [
+    25,
+    47
+   ],
+   "chi2": 160.90210668715966,
+   "dof": 126,
+   "bound": 173.62352359916264,
+   "maxabsz": 4.346887496965531,
+   "stat_passed": true,
+   "passed": true,
+   "acc": 0.21129675
+  },
+  {
+   "exact": {
+    "pairs": 642,
+    "missing_reverse": 0,
+    "max_dev": 3.552713678800501e-15,
+    "max_rowsum": 0.6306698720805883,
+    "passed": true
+   },
+   "T": 4,
+   "seed": 5,
+   "Mc": 0.6,
+   "N0": 19,
+   "N3": 74,
+   "n_worldlines": 94,
+   "used": 62,
+   "X_range": [
+    20,
+    45
+   ],
+   "chi2": 106.06236087008878,
+   "dof": 61,
+   "bound": 94.13608305156178,
+   "maxabsz": 4.528959514732766,
+   "stat_passed": false,
+   "passed": true,
+   "acc": 0.0254015
+  },
+  {
+   "exact": {
+    "pairs": 310,
+    "missing_reverse": 0,
+    "max_dev": 0.0,
+    "max_rowsum": 0.7916666666666667,
+    "passed": true
+   },
+   "T": 4,
+   "seed": 6,
+   "Mc": 1.0,
+   "N0": 17,
+   "N3": 53,
+   "n_worldlines": 51,
+   "used": 19,
+   "X_range": [
+    21,
+    37
+   ],
+   "chi2": 18.608941629066663,
+   "dof": 18,
+   "bound": 36.0,
+   "maxabsz": 2.2276798935426068,
+   "stat_passed": true,
+   "passed": true,
+   "acc": 0.02748725
+  }
+ ],
+ "passed": true,
+ "wall_s": 49.58465838432312,
+ "platform": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "os": "linux"
+ }
+}
