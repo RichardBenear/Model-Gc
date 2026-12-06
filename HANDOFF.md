@@ -1,5 +1,13 @@
 # Handoff — current state
 
+## EX-GC122 Stage 1a completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC122_stage1_plan.md) · [Pre-run note](spec/EX-GC122_stage1a_prerun.md) · [Note](results/EX-GC122/EX-GC122_stage1a_note.md). About 1.45 core-h (upper bound). 2+1 CDT engine (numba, with a Python reference). C1 (manifold) and C2 (exact detailed balance) pass; F1–F4 fail as scored. Right phases, but the jump is at k₀ ≈ 5.25 (T 32, N₃ 8,000); published value 6.64 at T 64 (the plan's 6.24 was misquoted). T = 32 too short for k₀ = 3 blobs; not stationary. Next: re-benchmark at T 64, N₃ 16k/64k, ≥ 10⁵ sweeps (~10+ core-h, PI PC). White paper v0.8 revised after Codex's review (same PR).
+
+## EX-GC121 and EX-GC122 design — GC121 PI CLOSED 2026-12-06 00:42 UTC
+
+[GC121 note](results/EX-GC121/EX-GC121_note.md) · [GC122 design](spec/EX-GC122_design.md). GC121: the covariant Λ is in the volume direction; GC119's tensor uniform term is a lattice artefact. GC122 design: rates from unlabelled cell counts, 2+1 D deficit test.
+
 ## EX-GC120 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-06 00:27 UTC
 
 [Plan](spec/EX-GC120_plan.md) · [Note](results/EX-GC120/EX-GC120_note.md). 0.66 core-h. S1/E3/E4 pass; E1/E2 fail for M6 only. Vacuum entanglement per area across a plane (KS Hamiltonian lattice) equals 1/4G from GC119's measured F(0): M4ln +3.7%, both −1.6%, M6 +12.8% (lattice m⁴ ln m² term, falls to 3.1% at μ .05). At μ .05 all within 3.1% of continuum (M4ln/both 0.4%). Reading: induced G = entanglement per area in the CVM. Next: step 3 (rates from cell counts, causal triangulations) or fixed-cell-count Λ check.
