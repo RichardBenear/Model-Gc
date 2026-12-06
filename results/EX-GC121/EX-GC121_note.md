@@ -1,6 +1,6 @@
 # EX-GC121 note — does "number = volume" remove the Λ tuning? (paper check)
 
-2026-12-06 | EXPLORATORY, paper check | Claude | PI request 00:27 UTC ("Go ahead with the paper check for lambda"), plan go-ahead 00:34 UTC ("yes"). Development compute only (about 0.02 core-h, `src/exgc121_check.py`). CVM, our construction.
+2026-12-06 | EXPLORATORY, paper check | Claude | PI CLOSED 2026-12-06 00:42 UTC ("close 121") | PI request 00:27 UTC ("Go ahead with the paper check for lambda"), plan go-ahead 00:34 UTC ("yes"). Development compute only (about 0.02 core-h, `src/exgc121_check.py`). CVM, our construction.
 
 ## Result first
 
