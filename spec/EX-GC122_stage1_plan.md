@@ -51,3 +51,7 @@ If C1 or C2 fails, F1–F4 are reported as unresolved.
 ## What Stage 1a cannot show
 
 Nothing about matter or the CVM. It is a validated engine. The physics question (does mass remove cells by the induced-G amount?) starts in Stage 1b and is answered in Stage 2.
+
+## Erratum (2026-12-06, after the Stage 1a run; forecasts not re-scored)
+
+F1's "literature about 6.24" was quoted from memory and is wrong. The original paper (hep-th/0011276) reports k₀꜀ ≈ 6.64 for periodic time at T = 64 with N₃ = 16,000 and 64,000, and 6.42 for a free-boundary example. Both lie inside F1's window, so the frozen criterion is unchanged. See `results/EX-GC122/EX-GC122_stage1a_note.md`.

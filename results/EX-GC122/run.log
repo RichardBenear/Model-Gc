@@ -1,0 +1,10 @@
+done /home/user/model-gc/src/../results/EX-GC122/run_k3.0_N4000.json 109s
+done /home/user/model-gc/src/../results/EX-GC122/run_k3.0_N8000.json 217s
+done /home/user/model-gc/src/../results/EX-GC122/run_k5.0_N8000.json 257s
+done /home/user/model-gc/src/../results/EX-GC122/run_k5.5_N8000.json 258s
+done /home/user/model-gc/src/../results/EX-GC122/run_k3.0_N16000.json 450s
+done /home/user/model-gc/src/../results/EX-GC122/run_k6.0_N8000.json 258s
+done /home/user/model-gc/src/../results/EX-GC122/run_k6.5_N8000.json 257s
+done /home/user/model-gc/src/../results/EX-GC122/run_k7.0_N8000.json 258s
+done /home/user/model-gc/src/../results/EX-GC122/run_k7.5_N8000.json 263s
+{'wall_s': 713.056492805481, 'workers': 4, 'core_h_upper': 0.7922849920060899, 'core_h_sum_jobs': 0.646422597501013, 'dev_core_h': 0.75, 'stopped': False, 'done': [('run_k3.0_N4000.json', 108.56486296653748), ('run_k3.0_N8000.json', 217.14025235176086), ('run_k5.0_N8000.json', 257.4979465007782), ('run_k5.5_N8000.json', 257.9333155155182), ('run_k3.0_N16000.json', 449.678174495697), ('run_k6.0_N8000.json', 257.841068983078), ('run_k6.5_N8000.json', 257.23953914642334), ('run_k7.0_N8000.json', 257.92103099823), ('run_k7.5_N8000.json', 263.3051600456238)]}

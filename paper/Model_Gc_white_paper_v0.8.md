@@ -2,7 +2,7 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.8, draft (2026-12-06). Results through EX-GC121, plus the EX-GC122 design.**
+**Version 0.8, draft revised after Codex's review (2026-12-06). Results through EX-GC121, plus the EX-GC122 design and the Stage 1a engine benchmark.**
 
 Principal investigator: Richard Benear. This edition adds Section 12 (Claude): the counted vacuum as the source of gravity's dynamics, EX-GC84–121, and the EX-GC122 design. Sections 1–11 are unchanged from v0.7 (Codex synthesis through GC83, source revision `33d2077`) except where noted in Appendix C. Section 12 rests on the notes in `results/EX-GC84` to `results/EX-GC121` at the v0.8 source cutoff. [Previous edition](Model_Gc_white_paper_v0.7.md)
 
@@ -60,8 +60,8 @@ construction, and all but one are exploratory.
   - the equivalence principle for stressed knots, with gaps falling as h²;
   - one counting rule for matter and light.
 
-  Pauli–Villars-regulated spinor matter gives a tensor sector with one G (2K₊/K_N = 0.245–0.250), one light cone (speeds 0.98–1.00), no ghost, and the gauge identity at a few per cent. The induced 1/G matches the vacuum's entanglement entropy per unit area to 2–4% (three designs; up to 13% where a lattice term is uncancelled). The covariant cosmological term is identified, and it drops out if each cell is a fixed proper volume. The metric itself is still a prescribed field on a labelled lattice.
-- **Open mechanism.** Why local rates (the metric) exist at all, rather than being supplied, is the remaining question; the EX-GC122 design argues it requires sums over unlabelled cell complexes. Why a microscopic substrate should supply the counting rule and the matter spectrum also remains open. The knot studies employ reference matter; connecting these results to the original carrier remains a separate task.
+  With Pauli–Villars-regulated spinor matter, the *gradient* (two-derivative) part of the induced tensor response is close to linearised GR: one G (2K₊/K_N = 0.245–0.250) and derivative speed ratios of 0.98–1.00. These numbers describe the response after its constant part is subtracted. The raw response still carries a uniform tensor term: in the best design Π(0)/F(0) ≈ 0.053 in lattice units, so at q = 0.01 the constant term is about 530 times the derivative term. The no-ghost result is a fitted check of one polarisation at zero spatial momentum, below the first pair threshold. The gauge identity holds at a few per cent on the tested directions. A massless graviton in the raw spectrum, and the physical status of the signed PV regulator fields, are open. The PV-weighted entanglement entropy per unit area matches the induced 1/G to −1.6% and +3.7% for two designs (+12.8% for a third), which supports a match of continuum coefficients, not yet the entropy of a physical subsystem. The covariant vacuum energy is identified in the volume direction; fixing each cell's proper volume removes it, but not the lattice tensor term, and does not by itself fix Λ. The metric itself is still a prescribed field on a labelled lattice.
+- **Open mechanism.** Why local rates (the metric) exist at all, rather than being supplied, is the remaining question; the EX-GC122 design argues it requires sums over unlabelled cell complexes. A first 2 + 1 D causal-triangulation engine passes its validity gates but does not yet reproduce the published benchmarks (Section 12.9). Why a microscopic substrate should supply the counting rule and the matter spectrum also remains open. The knot studies employ reference matter; connecting these results to the original carrier remains a separate task.
 
 ---
 
@@ -89,9 +89,9 @@ construction, and all but one are exploratory.
 | The empty-sea kernel forecasts N-mediated forces with no fit: planar defects 0.7%, 3D point sources 1.7% (with a direction-dependent sign), two knots 1/d² (exponent −2.007) at 4.4% below the active-charge forecast | Exploratory; one prospective pass, sign pattern explained | EX-GC91–95 |
 | Stressed knots satisfy the equivalence principle as h → 0 (passive → active charge, Laue inertia 0.1%, third-law forecast 0.017%) | Exploratory; extrapolation rule disclosed as weak | EX-GC96 |
 | One counting rule (lapse × proper cell geometry) gives covariant weights for every fermion and gauge term and for light; contacts must span a d-simplex | Exploratory | EX-GC97–101 |
-| A supertrace-balanced counted vacuum with spinor-coupled Pauli–Villars matter gives one G (0.245–0.250), one light cone (0.98–1.00), no ghost and the gauge identity at 2–5% | Exploratory; L ≤ 20, uniform tensor lattice artefact remains | EX-GC108–119, Section 12.5–12.7 |
-| The induced 1/G equals the vacuum's entanglement entropy per unit area (−1.6% to +3.7% for designs that cancel M⁴ ln M²; +12.8% for M6, a lattice term) | Exploratory; different lattice regulators, PV entropies formal | EX-GC120 |
-| The covariant vacuum energy sits in the trace (volume) direction and matches the continuum value to 6–18%; number = volume (unimodular) removes it | Paper check with exact uniform-metric calculation | EX-GC121 |
+| A supertrace-balanced counted vacuum with spinor-coupled Pauli–Villars matter gives two-derivative tensor coefficients close to linearised GR: one G (0.245–0.250) and derivative speed ratios 0.98–1.00 after the constant term is subtracted; no ghost in a fitted one-polarisation check below pair threshold; gauge residuals 2.6–4.6% (two directions, L = 16) | Exploratory; L ≤ 24. The raw uniform tensor term dominates at small q (Π(0)/F(0) ≈ 0.053), so a massless raw spectrum is not shown | EX-GC108–119, Section 12.5–12.7 |
+| The PV-weighted, taste-matched planar entanglement entropy per unit area matches the induced 1/G from a different lattice (−1.6% and +3.7% for designs that cancel M⁴ ln M²; +12.8% for M6, a lattice term) | Exploratory; supports a continuum coefficient match; different regulators; PV entropies formal, so not the entropy of a physical subsystem | EX-GC120 |
+| The covariant vacuum energy sits in the trace (volume) direction and matches the continuum value to 6–18%; with fixed cell volume it cannot act on volume-preserving shear and is constant | Paper check with exact uniform-metric calculation; the lattice tensor term survives, and a global count alone does not fix Λ | EX-GC121 |
 | The original shift kinetic action has an exponentially growing vacuum mode (the re-slicing direction, off the lattice axes), so the linear dynamics is not stable GR | Found by ChatGPT's review, confirmed post hoc; growth rate ≈ 1.4–2.1 k, not shrinking with spacing | EX-GC34E (post hoc) |
 
 ---
@@ -1045,11 +1045,15 @@ energy.]
 - **Quadrature (109–110).** The small-mass failures of GC109 were grid error. A mapped Brillouin-zone grid
   p = u − 0.9 sin u converges as forecast from the complex root of u − a sin u = iμ.
 - **The continuum limit (111–112).** At μ = 0.05 the speeds are 0.993–0.995 and the one-G ratio 0.2450. Taken to
-  q → 0, the ratio is 0.2490, and K₊, K× and K_N agree with Codex's continuum Sakharov values to 1.5%. Every deviation
-  falls fourfold from μ = 0.1 to 0.05.
-- **Gauge identity and a uniform term (113).** The full-metric gauge identity holds on balanced sums to 0.53% at
-  L = 24. The residuals at L = 20 were grid error. A uniform shear term (a wrong-sign "graviton mass") survives; a
-  three-condition spectrum (STr M⁰,², ⁴ = 0) reduces it.
+  q → 0, the ratio is 0.2490, and K₊, K× and K_N agree with Codex's continuum Sakharov values to 1.5%. From μ = 0.1
+  to 0.05 the plus stiffness, the lapse stiffness and the deficit of 2K₊/K_N from 1/4 each fall about fourfold (μ²);
+  the cross stiffness does not (−0.8% to −0.53%).
+- **Gauge identity and a uniform term (113).** On balanced sums, after subtraction, the diagonal gauge-mode
+  stiffness g†Hg of each of three vector gauge strains is within 0.53% at L = 24; the L = 20 values moved 1–4% with
+  random sign, so they were grid-limited. This is not a bound on the full identity Hg = 0, and the registered grid
+  comparison (S1) still failed. The complementary full test came later: GC118–119 checked Hg on all ten metric
+  components for two gauge directions at one grid (L = 16), with residuals 2.6% and 4.6% (GC118). A uniform shear term
+  (a wrong-sign "graviton mass") survives; a three-condition spectrum (STr M⁰,², ⁴ = 0) reduces it.
 
 ### 12.6 Positive norm requires spinor matter (114–118)
 
@@ -1058,7 +1062,9 @@ energy.]
 - **The attribution (115).** The single-flavour Weyl coefficient, from the ln m dependence of F′(0), is −55.99. That
   is −56, the value for Hodge-coupled Grassmann forms (−2 × massive forms of degree 0–3). Four Dirac spinors give +24.
   So the counted DK fermions carried the negative norm, a spin-statistics failure, and the Hodge bosons were healthy.
-  This reversed the first reading of GC114.
+  This reversed the first reading of GC114 and Codex's earlier advice to replace the bosons. The attribution rests on
+  the Weyl coefficient; the direct complex-frequency check of the GC114 pole did not converge (the lightest flavour
+  needed about L = 40), so the pole itself is not directly verified.
 - **Spinor coupling (116–117).** The 16 cochain components carry two commuting Clifford algebras, so a spin
   connection V_R = −¼ ω_μ^{ab} L^μ R_ab couples them as Dirac spinors. With it, c = +23.6 and there is no ghost, but G
   becomes lattice-scale (F(0) = 0.0625). V_R alone breaks the gauge identity by 27–42%. Lesson: test the gauge
@@ -1071,27 +1077,38 @@ energy.]
   - speeds 0.982–0.987;
   - balanced gauge residuals 2.6% and 4.6% at L = 16.
 
-  A uniform tensor term remains.
+  A uniform tensor term remains. The no-ghost check fits the kernel of one polarisation at zero spatial momentum and
+  continues it below the first matter-pair threshold; it is not a full spectral analysis.
 
 ### 12.7 The uniform term, entanglement and the cosmological constant (119–121)
 
 - **A fourth PV field (119).** STr M⁶ = 0 shrinks the uniform tensor term fourfold, but it stays wrong-sign (U1
-  fails). Imposing STr M⁴ ln M² = 0 instead flips its sign and gives one G 0.2500 and speeds 1.0000 ± 0.0002.
+  fails). Imposing STr M⁴ ln M² = 0 instead flips its sign and gives one G 0.2500 (2K₊/K_N = 0.25004) and
+  derivative speed ratios 1.0000 ± 0.0002. These are ratios of the *subtracted* response. The raw uniform tensor term
+  of that design is +7.54e-6; divided by the tensor stiffness F(0) it is Π(0)/F(0) ≈ 0.053 in lattice units, so at
+  q = 0.01 the constant term is about 530 times the q² term. Whether the raw spectrum has a massless graviton is
+  therefore open.
 - **What the uniform term is (121, correction).** The response engine varies the metric as g = exp(h), which keeps
   the volume fixed for traceless h. A covariant Λ√g therefore contributes nothing to the uniform *tensor* term (checked
   against an exact uniform-metric calculation to 1e-9). The covariant vacuum energy appears in the trace direction
   instead. There its size matches the continuum −STr m⁴ ln m²/(4π²) per counted flavour to 6–18%. So the tensor
   uniform term of GC113–119 is a lattice artefact, not the cosmological constant. GC119's reading is withdrawn in an
   addendum; its scores stand.
-- **Number = volume (121).** If each cell is a fixed unit of proper 4-volume (unimodular gravity), the trace direction
-  is frozen and the vacuum energy drops out with no tuning. Λ is then set by the global count, as in causal dynamical
-  triangulations (Λ ∝ 1/√V₄) and in Sorkin's causal-set estimate Λ ~ 1/√N.
-- **G is entanglement per area (120).** On a separate Kogut–Susskind Hamiltonian lattice, the PV-weighted vacuum
-  entanglement entropy across a plane, per unit area, matched 1/4G from GC119's measured F(0) with no fit:
+- **Number = volume (121).** If each cell is a fixed unit of proper 4-volume (unimodular gravity), a covariant volume
+  term cannot act on volume-preserving shear and is a constant in the fixed-volume ensemble, so the computed vacuum
+  energy drops out of the dynamics with no tuning. Two limits: the lattice uniform *tensor* term survives this
+  restriction, and a global cell count alone does not fix the value of Λ. The analogy with causal dynamical
+  triangulations (Λ ∝ 1/√V₄) and Sorkin's causal-set estimate (Λ ~ 1/√N) holds only if the count fluctuates as in
+  those ensembles, which the CVM has not shown.
+- **Entanglement per area and 1/4G (120).** On a separate Kogut–Susskind Hamiltonian lattice, the taste-matched,
+  PV-weighted vacuum entanglement entropy across a plane, per unit area, was compared with 1/4G from GC119's measured
+  F(0) on the 4D engine, with no fit:
   - +3.7% and −1.6% for the two designs that cancel M⁴ ln M²;
   - +12.8% for M6, a lattice m⁴ ln m² term in the entanglement lattice, which fails the registered 10%.
 
-  At half the masses, all three designs are within 3.1% of the continuum.
+  At half the masses, all three designs are within 3.1% of the continuum. This supports a match of continuum
+  coefficients across two regulators. The PV entropies are formal (negative-weight fields are not states), so the
+  entropy of a physical CVM subsystem is not established.
 
 ### 12.8 What Section 12 does and does not show
 
@@ -1100,11 +1117,12 @@ energy.]
 - forces between bodies forecast from the empty-sea kernel (planar 0.7%, knots 1/d² with a 4.4% active/passive gap);
 - the equivalence principle for stressed knots, with gaps falling as h²;
 - one counting rule for matter and light;
-- with spinor Pauli–Villars matter, a tensor sector with one G (0.245–0.250), one light cone (0.98–1.00), no ghost and
-  the gauge identity at the few-per-cent level.
+- with spinor Pauli–Villars matter, two-derivative tensor coefficients close to linearised GR: one G (0.245–0.250),
+  derivative speed ratios 0.98–1.00, no ghost in a fitted one-polarisation check, and gauge residuals of a few per
+  cent on the tested directions.
 
-The induced 1/G equals the vacuum's entanglement per unit area. The covariant cosmological term is identified, and it
-can be removed by number = volume.
+The PV-weighted entanglement per unit area matches the induced 1/G's continuum coefficient. The covariant
+cosmological term is identified, and fixing cell volume removes it from the dynamics.
 
 **Imposed.** The lapse and metric are prescribed fields on a fixed, labelled hypercubic lattice:
 - the counting rule;
@@ -1112,7 +1130,8 @@ can be removed by number = volume.
 - the Pauli–Villars spectrum and its supertrace conditions.
 
 **Not shown.** Why local rates (the metric) exist at all. Nonlinear and strong-field gravity. Moving or radiating
-sources in the induced theory. A lattice tensor artefact that shrinks only with lighter PV fields. G of a realistic
+sources in the induced theory. A massless raw tensor spectrum: the uniform tensor artefact dominates at small q and
+shrinks only with lighter PV fields. The physical status of the signed PV regulator sector. The value of Λ. G of a realistic
 size: with the tested PV masses, 1/(16πG) ≈ 4e-4 per cell, very weak stiffness.
 
 ### 12.9 Next: local rates from cell counts (122, design)
@@ -1125,8 +1144,28 @@ A paper design (`spec/EX-GC122_design.md`) draws three conclusions:
    Painlevé–Gullstrand form, which is unimodular, and gravity appears as an inward flow of the cell order. That links
    back to the sink-flow picture of Section 3.
 3. The smallest decisive test is in 2 + 1 dimensions, where a point mass makes a deficit angle 8πGM: in a triangulation
-   that is missing cells around its worldline. Stage 1 is a Regge-weighted control. Stage 2 drops the gravity action
-   and weights configurations only by the counted PV matter.
+   that is missing cells around its worldline.
+
+The plan was refined into three steps (`spec/EX-GC122_stage1_plan.md`). In CDT every edge has a fixed length, so a
+term M × (worldline length) is the same in every configuration and couples to nothing.
+- **Stage 1a:** validate a pure-gravity 2 + 1 D CDT engine against published results.
+- **Stage 1b:** a heavy test particle coupled through its propagator (a sum over paths weighted e^(−M·length)) under
+  the Regge action, with ⟨deficit⟩ compared with 8πG_eff M and G_eff calibrated from volume fluctuations.
+- **Stage 2:** no gravity action; configurations weighted only by the counted PV matter. Before it, G_ind must be
+  calibrated in 2 + 1 D with the same simplicial matter operator: the 4D M² ln M² formula does not carry over (the
+  three-dimensional induced Einstein–Hilbert coefficient scales with |M|). The deficit should be measured against a
+  matched no-source ensemble, by a spacetime holonomy or a calibrated coarse-grained deficit; a vertex's triangle
+  count on a fluctuating slice is not yet a validated proxy. Summing unlabelled triangulations removes label
+  multiplicity, but a local lapse gauge identity still needs its own demonstration.
+
+**Stage 1a result (2026-12-06, exploratory).** The engine (`src/exgc122_nb.py`, with a Python reference) passes its
+validity gates: every configuration is a simplicial manifold, and an exact detailed-balance identity built from
+enumerated move counts holds. It shows the expected phases: an extended blob with a stalk at low k₀, and decoupled,
+spiky slices with almost no (2,2) tetrahedra at high k₀. All four literature forecasts failed as scored. The jump sits
+at k₀ ≈ 5.25 (N₃ = 8,000, T = 32). The plan had quoted about 6.24 from memory; the original paper reports 6.64 for its
+periodic set-up at T = 64 with N₃ = 16,000–64,000 (and 6.42 for a free-boundary example). T = 32 was too short for
+the k₀ = 3 blobs, and those runs were not stationary. A re-benchmark at the published settings comes before Stage 1b.
+[Stage 1a note](../results/EX-GC122/EX-GC122_stage1a_note.md)
 
 ---
 
@@ -1233,14 +1272,16 @@ rate reduces its depth trend. The strength of the shift is still put in by hand.
   (53, 55); axial spin precession within about 1% of the weak-field rate in a one-way pre-reflection test (61); and a
   4.5- to 37-fold smaller depth trend once the shift's source is weighted by the two-site coincidence rate (66).
 
-- From the counted vacuum (EX-GC84–121, Section 12): induced lapse stiffness with the attractive sign; kernel-forecast forces (planar 0.7%, knots 1/d² with a 4.4% gap); the equivalence principle for stressed knots as h → 0; one counting rule for matter and light; with spinor Pauli–Villars matter, one G 0.245–0.250, speeds 0.98–1.00, no ghost, gauge identity at 2–5%; induced 1/G equal to the entanglement per area to 2–4% (13% where a lattice term is uncancelled); the covariant Λ identified in the volume direction.
+- From the counted vacuum (EX-GC84–121, Section 12): induced lapse stiffness with the attractive sign; kernel-forecast forces (planar 0.7%, knots 1/d² with a 4.4% gap); the equivalence principle for stressed knots as h → 0; one counting rule for matter and light; with spinor Pauli–Villars matter, two-derivative tensor coefficients near linearised GR (one G 0.245–0.250, derivative speed ratios 0.98–1.00 after subtracting the uniform term), no ghost in a fitted one-polarisation check, gauge residuals 2.6–4.6% on two directions; the PV-weighted entanglement per area matching the induced 1/G's continuum coefficient (−1.6% and +3.7%; +12.8% where a lattice term is uncancelled); the covariant Λ identified in the volume direction.
 
 - In the counting construction with reference knots, the held-out moving-pair force forecast passed. The weak-field continuum extrapolation is consistent with unity for that observable. For a single knot, internal stress changes the active source at matched energy, and the early-time core balance includes measurable surface transfer and a lattice residual (Sections 11.9–11.10).
 
 **Open questions:**
 - Why local rates (the metric) exist: in the CVM they are prescribed fields on a labelled lattice (Section 12.9).
 - A realistic G: the tested Pauli–Villars spectrum gives very weak stiffness (1/(16πG) ≈ 4e-4 per cell).
-- The lattice uniform tensor term, which shrinks only with lighter Pauli–Villars fields.
+- The lattice uniform tensor term, which dominates the raw response at small q (Π(0)/F(0) ≈ 0.053) and shrinks only with lighter Pauli–Villars fields; whether the raw tensor spectrum is massless.
+- The physical status of the signed Pauli–Villars regulator fields, and of a PV-weighted entropy as a subsystem entropy.
+- The value of Λ: fixed cell volume removes the computed vacuum energy from the dynamics but does not set Λ.
 - Derivation of universal tick and hop weights, the variational source and λ = 4 from microscopic dynamics. Packet crossings depend on preparation; the knot benchmark retains the input value of 4.
 - A reciprocal interaction that simultaneously retains the successful depth and conservation benchmarks (GC70).
 - Lorentz covariance of the link dynamics itself, which the λ = 4 target (62) presupposes.
@@ -1266,7 +1307,9 @@ a relative light-deflection factor near two and axial spin precession near the w
 constrain how matter must couple to a lattice field. Deriving the coupling, its normalisation, and a reciprocal
 dynamics from the underlying event or entanglement model remains open.
 
-**Current priority.** EX-GC122: local rates from cell counts. The design (Section 12.9) argues that rates must be relabelling directions of an unlabelled cell complex, not free local counts. It proposes a 2 + 1 D causal-triangulation test in which a point mass's deficit angle, a count of missing cells, is compared with 8πG_ind M. Stage 1 uses a Regge control; Stage 2 weights configurations only by counted Pauli–Villars matter. [Design](../spec/EX-GC122_design.md)
+**Current priority.** EX-GC122: local rates from cell counts. The design (Section 12.9) argues that rates must be relabelling directions of an unlabelled cell complex, not free local counts. It proposes a 2 + 1 D causal-triangulation test in which a point mass's deficit angle, a count of missing cells, is compared with 8πG_ind M. The sequence is: validate a pure-gravity engine against published results (Stage 1a, engine valid but benchmarks not yet reproduced; next a re-benchmark at the published T = 64, N₃ = 16,000–64,000); a propagator-coupled source under Regge gravity (1b); then the matter-only induced test (Stage 2), after an independent 2 + 1 D calibration of G_ind with the same simplicial matter operator. [Design](../spec/EX-GC122_design.md) · [Stage 1a note](../results/EX-GC122/EX-GC122_stage1a_note.md)
+
+**A focused 4D check alongside.** Lower the whole GC119 spinor/PV spectrum relative to the cutoff and track the raw uniform tensor term against the gradient term, with all four gauge directions and a matched matter cone. This asks whether the near-GR coefficients approach a massless, constrained tensor sector. It is distinct from GC122, which asks whether the geometry responds to matter once the geometry itself can vary.
 
 **Previous priority (GC84, now complete).** GC84 Stage A passed: the stressed knots' mean core stress returned toward the relaxed control within the 20% band (Section 12 preamble).
 
@@ -1404,7 +1447,7 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [119](../results/EX-GC119/) | Fourth PV field | U1 failed; M4ln one-G 0.2500 (reading corrected in 121) | Exploratory, PI closed |
 | [120](../results/EX-GC120/) | Entanglement vs induced G | S/A = 1/4G to −1.6/+3.7%; M6 +12.8% (E1, E2 failed) | Exploratory, PI closed |
 | [121](../results/EX-GC121/) | Λ and number = volume (paper) | Λ in the volume direction; uniform tensor term is lattice | Exploratory, PI closed |
-| [122](../spec/EX-GC122_design.md) | Rates from cell counts (design) | 2 + 1 D deficit test proposed | Design only |
+| [122](../spec/EX-GC122_design.md) | Rates from cell counts (design); Stage 1a 2 + 1 D CDT engine | Design: 2 + 1 D deficit test. Stage 1a: gates C1, C2 pass; F1–F4 fail (transition k₀ ≈ 5.25 at T = 32, N₃ = 8,000; box too short) | Design; [1a exploratory](../results/EX-GC122/EX-GC122_stage1a_note.md) |
 
 Each study's note is in `results/<ID>/` (EX002–EX007 in `docs/lineage/`); plans in `explore/LOG.md` and `spec/`;
 figures in `paper/figures/`.
@@ -1448,6 +1491,27 @@ EX-GC36–67 deviations, all recorded in the log and the study notes:
 
 GC70–83 remain exploratory. GC73 failed its validation gate. GC74’s box-size attribution followed its registered misses. GC76–77 retained the failed evolved-force scores. GC82 dynamics were reduced to one spacing with PI approval after the timing pilot. GC83 revised its stress-trace comparison before evolution; the dimensionally inconsistent clause of R2 was unscored. Independent analyses of archived records share the original kernel and trajectories.
 
+GC84–122 remain exploratory. Registered failures, later numerical checks and revised interpretations, all recorded in the study notes:
+
+| Study | Registered outcome | Later numerical check | Revised interpretation |
+|---|---|---|---|
+| 91 | S3–S8 failed (nonlinear defect charges; S6 badly designed) | Post hoc charges + kernel within 1%; Codex: weak-limit fit biased 55% | Prospective test moved to 92 (passed) |
+| 93 | Forecast passed (1.7%); point sources repel along two directions | — | Charge-profile effect, not images (Codex) |
+| 95 | P3, P5a, P6 failed (4.4% below active charge) | Passive charge explains pairs to 0.996–0.999 (post hoc) | Tested prospectively in 96 |
+| 97, 101 | B2 failed (97); B2, B3 failed (101) | — | Bounds too tight / heavy mesons; disclosed |
+| 103, 104 | T3–T5 (103) and C2–C5 (104) failed, disclosed pre-run | Codex: real superluminal pole (103); growing roots (104) | Lattice tensor sector unhealthy before 105–106 |
+| 108 | S1 (coarse grid), P3, P5 narrowly failed | L = 20 agrees with L = 16 to 0.2% | Grid error at L = 12 |
+| 109 | S1 failed; μ = 0.05 unresolved | 110: a = 0.9 mapped grid converges | Grid error |
+| 112 | P3, P4 failed | — | Finite-q and lattice terms nearly cancel in 111's plateau |
+| 113 | S1 (stop before the grid finished), P1 failed; registered reconstruction check failed (0.62) | L = 24 addendum: gauge-mode g†Hg ≤ 0.53% (not full Hg; S1 still failed) | Uniform term = lattice graviton mass; corrected 112's "EH" claim |
+| 114 | P4 and S1 (continuation fit spread) failed | Direct complex-frequency check unconverged (115) | Ghost attributed to the fermions' Hodge coupling (115), not the bosons |
+| 117 | Q1 failed; single-flavour gauge test was a design flaw | — | Test gauge identities on balanced combinations |
+| 119 | U1 failed (uniform term still wrong-sign) | — | "Cosmological term" reading withdrawn by 121: the tensor term is a lattice artefact |
+| 120 | E1, E2 failed for M6 (+12.8%) | M6 gap 3.1% at μ = 0.05 | Lattice m⁴ ln m² term; continuum coefficient match |
+| 122 (1a) | F1–F4 failed; C2 at 10⁷ moves narrowly failed (8×10⁷ form passed, set before production) | — | Box too short, not stationary; forecast value misquoted (6.24 vs 6.64) |
+
+Budget overruns: GC93 used 3.05 core-h (cap raised to 3.5); GC110 2.42 core-h (cap 3); GC113 2.35 core-h including its approved grid addendum. GC84 used 15.7 core-h against a cap of 12 (parallel jobs ran slower than the solo benchmark).
+
 The post hoc analyses are labelled as such, and none re-scores a registered result.
 
 ## Appendix C. Revision record
@@ -1457,6 +1521,14 @@ The post hoc analyses are labelled as such, and none re-scores a registered resu
 - Sections 12–14 renumbered 13–15 (references in older revision entries keep the old numbers).
 - Updates the header, attribution line (now "our construction", including the CVM), abstract, principal findings, evolution diagram, construction table, status, research direction and study index.
 - Sections 1–11 are otherwise unchanged from v0.7.
+
+**v0.8 revision after Codex's review (Claude, 2026-12-06; `review/Model_Gc_white_paper_v0.8_codex_review.md`).**
+- Abstract, principal findings, Sections 12.5–12.8 and 14: the near-GR tensor numbers are stated as properties of the subtracted (two-derivative) response, next to the raw uniform tensor term (Π(0)/F(0) ≈ 0.053); "no ghost" qualified as a fitted one-polarisation check below threshold.
+- Section 12.5: the 0.53% gauge figure restated as the diagonal g†Hg of three vector strains, with GC118's full ten-component test as the complementary result; "every deviation falls fourfold" narrowed to K₊, K_N and the 2K₊/K_N deficit.
+- Section 12.6: GC115's Weyl-coefficient attribution separated from the unconverged direct pole check.
+- Section 12.7: GC120 stated as a continuum coefficient match; GC121's limits added (tensor artefact survives fixed volume; a global count does not fix Λ; conditions for the CDT analogy).
+- Section 12.9 and 15: the GC122 sequence (1a engine, 1b propagator-coupled source, Stage 2 matter-only after a 2 + 1 D G_ind calibration), the Stage 1a result, the corrected published transition (6.64, not 6.24), and a focused 4D check of the raw uniform term.
+- Appendix B extended through GC122.
 
 **v0.6 → v0.7 (Codex, draft 2026-12-02).** Adds Sections 11.8–11.10 and Figure 12, extends the study index through GC83, and updates the abstract, notation, findings, construction map, evidence limits and research direction. Distinguishes free-packet crossings from the moving-knot weak-field extrapolation, the two reference-knot source laws, and finite-window stress averaging from established long-time cancellation. Records the approved GC84 design separately from completed measurements.
 
