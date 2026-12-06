@@ -2,7 +2,7 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.8, draft revised after Codex's review (2026-12-06). Results through EX-GC121, plus the EX-GC122 design and the Stage 1a engine benchmark.**
+**Exploration history, version 0.8 (formerly titled the Model Gc white paper; renamed 2026-12-06 at the PI's request), draft revised after Codex's review (2026-12-06). Results through EX-GC121, plus the EX-GC122 design and the Stage 1a engine benchmark.**
 
 Principal investigator: Richard Benear. This edition adds Section 12 (Claude): the counted vacuum as the source of gravity's dynamics, EX-GC84–121, and the EX-GC122 design. Sections 1–11 are unchanged from v0.7 (Codex synthesis through GC83, source revision `33d2077`) except where noted in Appendix C. Section 12 rests on the notes in `results/EX-GC84` to `results/EX-GC121` at the v0.8 source cutoff. [Previous edition](Model_Gc_white_paper_v0.7.md)
 
@@ -1515,6 +1515,8 @@ Budget overruns: GC93 used 3.05 core-h (cap raised to 3.5); GC110 2.42 core-h (c
 The post hoc analyses are labelled as such, and none re-scores a registered result.
 
 ## Appendix C. Revision record
+
+**Rename (2026-12-06, PI).** This document is a chronological record of the programme, not a paper. It and all earlier editions were renamed from `paper/Model_Gc_white_paper_v0.x.md` (and `_draft_v0.1/0.2`) to `paper/Exploration_History_v0.x.md` (and `Exploration_History_draft_v0.1/0.2`). Version numbering continues. Contents of earlier editions are unchanged; Codex review files keep their original names in `review/`. A publishable paper on the Counted-Vacuum Model is planned separately (repo `cvm-induced-gravity`).
 
 **v0.7 → v0.8 (Claude, draft 2026-12-06; Codex review requested).**
 - Adds Section 12 (EX-GC84–121 and the EX-GC122 design).

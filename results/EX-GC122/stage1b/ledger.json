@@ -1,0 +1,91 @@
+{
+ "core_h_sum_jobs": 9.25422813600964,
+ "stopped": false,
+ "jobs": {
+  "base_A": {
+   "complete": true,
+   "wall_s": 1964.0998365879059,
+   "npz_sha256": "63f38c1e613747a27e5be0d0139b3ff692d465dcf71ecd57a9748f691343b2c8",
+   "meas_sweeps": null
+  },
+  "base_B": {
+   "complete": true,
+   "wall_s": 2423.4735074043274,
+   "npz_sha256": "a7af4861a85effcda87273eb37c5cd1443120732ef6ed0fd2701b2ceda4ad99a",
+   "meas_sweeps": null
+  },
+  "run_cnt_M0.00_A": {
+   "complete": true,
+   "wall_s": 2610.3264379501343,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.00_B": {
+   "complete": true,
+   "wall_s": 2609.840146303177,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.05_A": {
+   "complete": true,
+   "wall_s": 2848.449486017227,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.05_B": {
+   "complete": true,
+   "wall_s": 2571.79128241539,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.10_A": {
+   "complete": true,
+   "wall_s": 2589.046377658844,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.10_B": {
+   "complete": true,
+   "wall_s": 2556.1765007972717,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.20_A": {
+   "complete": true,
+   "wall_s": 2517.5618352890015,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.20_B": {
+   "complete": true,
+   "wall_s": 2771.758099794388,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.40_A": {
+   "complete": true,
+   "wall_s": 1925.651165485382,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_cnt_M0.40_B": {
+   "complete": true,
+   "wall_s": 1900.2802650928497,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_len_M0.40_A": {
+   "complete": true,
+   "wall_s": 2013.0961034297943,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  },
+  "run_len_M0.40_B": {
+   "complete": true,
+   "wall_s": 2013.6702454090118,
+   "npz_sha256": null,
+   "meas_sweeps": 50000
+  }
+ },
+ "platform": "win32"
+}

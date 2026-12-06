@@ -1,0 +1,56 @@
+{
+ "burn": 200000,
+ "seed0": 9300,
+ "nchain": 80,
+ "nmov": 2000000,
+ "c2": {
+  "26/62": {
+   "dof": 1325,
+   "chi2": 1395.42863683607,
+   "bound": 1427.95630140987,
+   "maxabsz": 3.8764168552858345,
+   "passed": true,
+   "mean_z": 0.03556179883482429,
+   "mean_z_err": 0.028175850045160912,
+   "chi2_per_dof": 1.053153688178166
+  },
+  "23/32": {
+   "dof": 2552,
+   "chi2": 2535.1741500720323,
+   "bound": 2694.884568795934,
+   "maxabsz": 3.929567991906308,
+   "passed": true,
+   "mean_z": -0.010231159131584086,
+   "mean_z_err": 0.019728785300567545,
+   "chi2_per_dof": 0.9934067986175675
+  },
+  "44": {
+   "dof": 1126,
+   "chi2": 1268.8089260585605,
+   "bound": 1220.9104841416374,
+   "maxabsz": 3.723052865169467,
+   "passed": false,
+   "mean_z": -0.03695467857332997,
+   "mean_z_err": 0.031615233457313235,
+   "chi2_per_dof": 1.1268285311354889
+  },
+  "particle": {
+   "dof": 2856,
+   "chi2": 2934.098990125507,
+   "bound": 3007.1555490215296,
+   "maxabsz": 4.686475907439454,
+   "passed": true,
+   "mean_z": 0.051003352851721744,
+   "mean_z_err": 0.018942122546698196,
+   "chi2_per_dof": 1.0273455847778385
+  },
+  "flux": {
+   "dof": 10274,
+   "chi2": 7042.176420729666,
+   "bound": 10560.69147179503,
+   "maxabsz": 3.167189303294256,
+   "passed": true
+  }
+ },
+ "note": "per-relation rows dropped to keep the repo small; the gate is seeded and reproduces bit for bit (src/exgc122b_gates.py). sha256 of the full file: ad004b1a20e8246c015a8d4a935ab61d4a31ef88e7d2bae67ba9516195c887f3"
+}
