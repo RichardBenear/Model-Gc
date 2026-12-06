@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC120 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC120_plan.md) · [Note](results/EX-GC120/EX-GC120_note.md). 0.66 core-h. S1/E3/E4 pass; E1/E2 fail for M6 only. Vacuum entanglement per area across a plane (KS Hamiltonian lattice) equals 1/4G from GC119's measured F(0): M4ln +3.7%, both −1.6%, M6 +12.8% (lattice m⁴ ln m² term, falls to 3.1% at μ .05). At μ .05 all within 3.1% of continuum (M4ln/both 0.4%). Reading: induced G = entanglement per area in the CVM. Next: step 3 (rates from cell counts, causal triangulations) or fixed-cell-count Λ check.
+
 ## EX-GC119 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-05 22:21 UTC
 
 [Plan](spec/EX-GC119_plan.md) · [Note](results/EX-GC119/EX-GC119_note.md). 0.52 core-h. U1 FAIL, U2/U3 pass. A fourth PV field with STr M⁶ = 0 shrinks GC118's tachyonic uniform term 4× but leaves it tachyonic (m_g 1.79μ). Imposing STr M⁴ ln M² = 0 (the cosmological-type term) flips it to normal sign and gives one G 0.2500, speeds 1.000 ± 0.0002, gauge 2.1%/0.6%. Post hoc, a mix tuned to Π(0) = 0 gives one G 0.248, speeds 0.993–0.995. Reading: induced gravity with one Λ-type tuning, as in continuum Sakharov. Next: gauge check at L 20 on the tuned design, then lighter PV fields (larger L).
