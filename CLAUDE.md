@@ -47,6 +47,6 @@ Model Gc is our own construction: always say so, and never present it as LaViole
   table), `exgc09_lattice.py` (3D lattice Gc1, tokens), `exgc12_soliton.py` (lattice knot, degree),
   `exgc14_knotgc.py` (knot-gated Gc particle), `exgc16_recoil.py` (token recoil absorbers), `exgc20_wave.py` (wave-like
   G medium), `exgc23_transport.py` (+ C++ kernel; ChatGPT), `exgc24_impedance.py` (ChatGPT), `exgc25_framefree.py`, `exgc26e1.py` (+ `exgc26e1_stencil.cpp`: Nordström-weighted 26B2 stencil, B = 2 rational map, baryon centroid), `exgc26c.py` (knot + dynamical Nordström field on a larger box, common action), `exgc26d.py` (boosted knot with its own field), `exgc26f.py` (two knots attracting through their own field).
-- `whitepaper_figures.py`: white-paper figures computed from committed records only.
-- White paper: `paper/Model_Gc_white_paper_v0.4.md` (frozen 2026-11-22, through EX-GC26); v0.3 frozen through EX-GC25.
+- `whitepaper_figures.py`: exploration-history figures computed from committed records only.
+- Exploration history (called the white paper until 2026-12-06; all editions renamed): `paper/Exploration_History_v0.8.md` is current; v0.3–v0.5 frozen. A CVM paper is planned in a separate repo, `cvm-induced-gravity`.
 - Test: `python tests/test_regression.py` (seconds; add `--pair` for the 2D pair regression, about 1 minute).

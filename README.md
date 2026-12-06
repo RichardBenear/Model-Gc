@@ -27,12 +27,16 @@ A = 140/9, B = 29, G∞ = 1. (c_x, c_y) = (1, 0) is "G feeds X"; (0, 1) is "G fe
 (EX010). The full definition is in `spec/MODEL_Gc.md`.
 
 ## Where the programme stands (2026-12-06)
-The full account is the white paper **[`paper/Model_Gc_white_paper_v0.8.md`](paper/Model_Gc_white_paper_v0.8.md)**
+The full account is the exploration history **[`paper/Exploration_History_v0.8.md`](paper/Exploration_History_v0.8.md)**
 (draft through EX-GC121 plus the EX-GC122 design and Stage 1a, revised after Codex's
 [review](review/Model_Gc_white_paper_v0.8_codex_review.md)). Earlier editions are kept in `paper/`: v0.5 (frozen
 2026-11-24, through EX-GC35O), v0.4 (frozen, through EX-GC26) and v0.3 (frozen, through EX-GC25); v0.6 and v0.7 are
 drafts through GC69 and GC83. Everything except MG195 is EXPLORATORY and supports no claim on its own. Current state
 and next steps are in `HANDOFF.md`.
+
+The exploration history was called the "white paper" up to 2026-12-06. All editions were renamed from
+`paper/Model_Gc_white_paper_v0.x.md` to `paper/Exploration_History_v0.x.md`; review files in `review/` keep their
+original names. A paper on the Counted-Vacuum Model (CVM) is planned in a separate repo, `cvm-induced-gravity`.
 
 The goal throughout is the **mechanism** of gravity: what discrete rules make matter "curve spacetime". The work moved
 from Model Gc's reaction–diffusion particles to lattice field configurations, a shared lattice geometry, gravity as
