@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC122 Stage 1b completed (Claude, exploratory, PI PC) — closure pending
+
+[Plan](spec/EX-GC122_stage1b_plan.md) · [Pre-run note](spec/EX-GC122_stage1b_prerun.md) · [Constraint design](spec/EX-GC122_constraint_design.md) · [Note](results/EX-GC122/stage1b/EX-GC122_stage1b_note.md). 9.25 core-h (cap raised to 12 by the PI). Marked worldline + counted mass weight in 2+1 CDT (k0 4, T 64, 16k). The deficit grows with M as pure linear response (FDT slope matches); size 0.25–0.4 of 2+1 GR's 8πG_eff slope. B1, B2, B3, C1 pass; B0 fails (identical-code runs differ by 2.8σ, so errors ~2× too small; B3 margin ~1σ). Worldline sits on high-coordination vertices (⟨n⟩ 19.3 vs 10.75). Next ideas: frozen-particle run (selection vs deformation), independent base states. White paper editions renamed to `paper/Exploration_History_v0.x.md` (PI, 2026-12-06); CVM paper outline drafted (Claude Doc), repo `cvm-induced-gravity` planned.
+
 ## EX-GC122 Stage 1a completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC122_stage1_plan.md) · [Pre-run note](spec/EX-GC122_stage1a_prerun.md) · [Note](results/EX-GC122/EX-GC122_stage1a_note.md). About 1.45 core-h (upper bound). 2+1 CDT engine (numba, with a Python reference). C1 (manifold) and C2 (exact detailed balance) pass; F1–F4 fail as scored. Right phases, but the jump is at k₀ ≈ 5.25 (T 32, N₃ 8,000); published value 6.64 at T 64 (the plan's 6.24 was misquoted). T = 32 too short for k₀ = 3 blobs; not stationary. Next: re-benchmark at T 64, N₃ 16k/64k, ≥ 10⁵ sweeps (~10+ core-h, PI PC). White paper v0.8 revised after Codex's review (same PR).
