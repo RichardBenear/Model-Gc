@@ -56,6 +56,6 @@ The engine is valid, but it has not been shown to reproduce published numbers. B
 - a k₀ scan around 6–7 using N₂₂/N₃;
 - 10⁵ sweeps or more.
 
-That run costs more than one session's cap: about 5–10 core-h, better on the PI's PC. It needs its own go-ahead.
+That run needs roughly 10 core-h or more (one 64,000 job at 10⁵ sweeps is about 2 core-h on its own), so it belongs on the PI's PC. It needs its own go-ahead.
 
 Sources: AJL, "Non-perturbative 3d Lorentzian quantum gravity", [hep-th/0011276](https://arxiv.org/abs/hep-th/0011276); "Computer simulations of 3d Lorentzian quantum gravity", [hep-lat/0011055](https://arxiv.org/abs/hep-lat/0011055). Some details (sweep counts, exponents) were read from summaries only and still need checking against the full texts.
