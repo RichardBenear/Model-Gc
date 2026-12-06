@@ -1,0 +1,32 @@
+{
+ "core_h_sum_jobs": 5.7401279851463105,
+ "stopped": true,
+ "jobs": {
+  "N16000_A": {
+   "complete": true,
+   "wall_s": 4184.408382892609,
+   "meas_sweeps": 100000
+  },
+  "N16000_B": {
+   "complete": true,
+   "wall_s": 4168.611034870148,
+   "meas_sweeps": 100000
+  },
+  "N32000_A": {
+   "complete": false,
+   "wall_s": 8227.713963985443,
+   "meas_sweeps": 90000
+  },
+  "N8000_A": {
+   "complete": true,
+   "wall_s": 2036.6701352596283,
+   "meas_sweeps": 100000
+  },
+  "N8000_B": {
+   "complete": true,
+   "wall_s": 2047.0572295188904,
+   "meas_sweeps": 100000
+  }
+ },
+ "platform": "win32"
+}
