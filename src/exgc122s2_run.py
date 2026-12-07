@@ -46,7 +46,7 @@ B = 50
 MC1 = 0.2 / 10.75
 MASSES = (0.2, 0.5, 1.0)
 CHECK_EVERY = 50_000_000
-STOP_CORE_H = 40.9   # PI cap 48 (decision card 14:43 UTC 2026-12-07) minus ~5.1 core-h lost when the first Phase 2 launch was interrupted (Ctrl+C at 08:21 local, no records); stop sums records + heartbeats only, so the lost time is subtracted here
+STOP_CORE_H = 69.9   # PI raised cap to ~75 (decision card 21:03 UTC 2026-12-07) minus 5.1 core-h lost in the interrupted first Phase 2 launch (earlier: 38, 46, 40.9)
 UV_MOVES = 300
 OUT = os.path.join(HERE, "..", "results", "EX-GC122", "stage2")
 STATE = ("tv", "tn", "tlo", "tkind", "tlist", "tpos", "tfree", "vtime", "vtet", "vlist", "vpos", "vfree", "n31", "wl")
@@ -309,12 +309,19 @@ def busy_core_h():
     return s / 3600
 
 
+PARTIAL_MIN_BLOCKS = 400   # deviation 2026-12-07: F jobs ended by the 40.9 in-run stop with >= 400 measurement
+                           # blocks are kept as partial records (not rerun); see the result note
+
+
 def complete(name):
     fn = os.path.join(OUT, f"run_{name}.json")
     try:
-        return json.load(open(fn)).get("complete", False)
+        r = json.load(open(fn))
     except Exception:
         return False
+    if r.get("complete", False):
+        return True
+    return name.startswith("F_") and r.get("da", {}).get("blocks", 0) >= PARTIAL_MIN_BLOCKS
 
 
 def ledger(stopped, calib_done):

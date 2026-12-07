@@ -37,6 +37,9 @@ def load(arm, mi):
         r = json.load(open(f))
         if r.get("complete") and not r.get("stopped"):
             out.append(r)
+        elif arm == "F" and not r.get("complete") and r.get("da", {}).get("blocks", 0) >= 400:
+            out.append(r)   # deviation 2026-12-07 (before any F data were analysed): partial F records ended
+                            # by the 40.9 in-run stop, >= 400 of 1000 measurement blocks, are kept
     return out
 
 
