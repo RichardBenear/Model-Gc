@@ -1,0 +1,119 @@
+{
+ "core_h_sum_jobs": 18.216484915216764,
+ "stop_core_h": 38.0,
+ "in_run_stop": false,
+ "calibration_done": true,
+ "jobs": {
+  "E_M0_r0": {
+   "complete": true,
+   "wall_s": 3248.608656167984,
+   "stopped": null
+  },
+  "E_M0_r1": {
+   "complete": true,
+   "wall_s": 3142.9860174655914,
+   "stopped": null
+  },
+  "E_M0_r2": {
+   "complete": true,
+   "wall_s": 3735.442754507065,
+   "stopped": null
+  },
+  "E_M0_r3": {
+   "complete": true,
+   "wall_s": 3161.8394043445587,
+   "stopped": null
+  },
+  "E_M0_r4": {
+   "complete": true,
+   "wall_s": 3134.497065782547,
+   "stopped": null
+  },
+  "E_M0_r5": {
+   "complete": true,
+   "wall_s": 3177.787615299225,
+   "stopped": null
+  },
+  "E_M1_r0": {
+   "complete": true,
+   "wall_s": 3652.2539949417114,
+   "stopped": null
+  },
+  "E_M1_r1": {
+   "complete": true,
+   "wall_s": 3092.70906996727,
+   "stopped": null
+  },
+  "E_M1_r2": {
+   "complete": true,
+   "wall_s": 3378.546159505844,
+   "stopped": null
+  },
+  "E_M1_r3": {
+   "complete": true,
+   "wall_s": 3846.614878177643,
+   "stopped": null
+  },
+  "E_M1_r4": {
+   "complete": true,
+   "wall_s": 3484.5550742149353,
+   "stopped": null
+  },
+  "E_M1_r5": {
+   "complete": true,
+   "wall_s": 3356.8563389778137,
+   "stopped": null
+  },
+  "R_M0_r0": {
+   "complete": true,
+   "wall_s": 2742.6870119571686,
+   "stopped": null
+  },
+  "R_M0_r1": {
+   "complete": true,
+   "wall_s": 2376.6366243362427,
+   "stopped": null
+  },
+  "R_M0_r2": {
+   "complete": true,
+   "wall_s": 2276.0549099445343,
+   "stopped": null
+  },
+  "R_M0_r3": {
+   "complete": true,
+   "wall_s": 2165.3176259994507,
+   "stopped": null
+  },
+  "R_M1_r0": {
+   "complete": true,
+   "wall_s": 2199.8958106040955,
+   "stopped": null
+  },
+  "R_M1_r1": {
+   "complete": true,
+   "wall_s": 2315.0188035964966,
+   "stopped": null
+  },
+  "R_M1_r2": {
+   "complete": true,
+   "wall_s": 2182.757441520691,
+   "stopped": null
+  },
+  "R_M1_r3": {
+   "complete": true,
+   "wall_s": 2117.2435133457184,
+   "stopped": null
+  },
+  "UV": {
+   "complete": true,
+   "wall_s": 6791.036924123764,
+   "stopped": null
+  }
+ },
+ "platform": {
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1",
+  "os": "win32"
+ }
+}
