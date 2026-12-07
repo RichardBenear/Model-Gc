@@ -13,3 +13,6 @@ results/*/partial_*.npy
 results/EX-GC122/stage1b/*.npz
 results/EX-GC122/stage1b/*.running
 results/EX-GC122/stage1b/*.tmp
+results/EX-GC122/stage2/*.running
+results/EX-GC122/stage2/*.tmp
+results/EX-GC122/stage2/*.out
