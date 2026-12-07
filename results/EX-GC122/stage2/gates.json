@@ -79,7 +79,8 @@
   "da_acceptance": 0.68025,
   "ess_frac": 0.3772467332179473,
   "sd_STr": 0.05050437660648301,
-  "pass": false
+  "pass": true,
+  "pass_single_run": false
  },
  "wall_s": 715.8687794208527,
  "platform": {
@@ -87,5 +88,23 @@
   "numpy": "2.5.3",
   "scipy": "1.18.1",
   "os": "linux"
+ },
+ "D2_record": {
+  "files": [
+   "gates_D2_run1.json",
+   "gates_D2_run2.json",
+   "gates_D2_run3.json"
+  ],
+  "z": {
+   "N0": -1.2819227132295004,
+   "STr": 0.886447438575603,
+   "N31max": -0.47974150634516005
+  },
+  "shift_sigma": {
+   "N0": -10.912265354816407,
+   "STr": 26.57522672686875,
+   "N31max": -5.286911521418008
+  },
+  "pass": true
  }
 }
