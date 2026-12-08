@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC127 Stage 2 completed (Claude, exploratory, cloud) — FAILED as registered, closure pending
+
+[Plan](spec/EX-GC127_stage2_plan.md) · [Note](results/EX-GC127/stage2/EX-GC127_stage2_note.md). 0.76 core-h. New exact planar (nonlinear) engine for the Hodge-coupled vacuum, validated (6.5e-16 vs uniform, 7e-8 vs linear engine). N1–N3 fail because the physical tensor-wave yardstick is near/past the Hodge kernel's zero at q = 0.26–0.39 (design error). Post hoc: pure-gauge cost per A² falls with amplitude (does not grow). Next: EH-cost yardstick or Lz ≳ 64; spinor term needs a nonlinear definition.
+
 ## EX-GC127 Stage 1 completed (Claude, exploratory, cloud) — closure pending
 
 [Note](results/EX-GC127/EX-GC127_note.md). 1.62 core-h of 2.5; all pass. All static metric components free + number = volume + LNO by cell shape: clocks slow, γ = 1.0070, G_clock/G_tensor = 0.9956, normal link ∝ N (1.014). Raw (nothing removed): response 150× weaker and wrong sign; post hoc raw γ = 1/3 (isotropic cells). Next: Stage 2 (nonlinear, planar) or random number = volume cells to remove the lattice term by symmetry.
