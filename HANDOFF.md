@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC124 planned (Claude, exploratory) — not run, awaiting PI go-ahead and caps
+
+[Plan](spec/EX-GC124_plan.md). Back to the CVM tensor sector after closing GC122. Part A: is GC118's tachyonic raw graviton mass (2.98μ) a lattice artefact that scales away as all masses shrink relative to the lattice (forecast m_g/μ ∝ s, no tuning)? Part B: Lorentzian ghost check on the spinor + PV design (spectral-weight sign without continuation, both polarisations at nonzero momentum, residues). Requested caps 4 + 4 core-h.
+
 ## EX-GC122 Stage 2 completed (Claude, exploratory, PI PC) — PI CLOSED 2026-12-08 00:20 UTC ("go ahead and close 122")
 
 [Plan](spec/EX-GC122_stage2_plan.md) · [Pre-run note](spec/EX-GC122_stage2_prerun.md) · [Note](results/EX-GC122/stage2/EX-GC122_stage2_note.md). ≈ 52.5 core-h on the PC (47.4 counted + 5.1 lost; cap ~75). k₀ = 0 CDT with a counted Dirac–Kähler + PV vacuum as the only gravity. A2/A3/C1 pass; A1, B1 (additivity), B4, B5 (sampler check) fail; B2 unresolved. B3: the point-mass deficit is the same at k₀ = 4 and 0 although G_eff differs 5.7× — the deficit is entropic, not sourced through G. Next, if pursued: the constraint route (`spec/EX-GC122_constraint_design.md`).
