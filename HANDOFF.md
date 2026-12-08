@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC125 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC125_plan.md) · [Note](results/EX-GC125/EX-GC125_note.md). 1.77 core-h of 2. Exact periodic-time-lattice spectral-weight test: all three predictions pass (the Hodge control shows its negative norm; the spinor series are one-signed with PSD Hankel windows). But post hoc the spinor tail is a mass-independent zone-edge artefact: the V_R vertex is not 2π-periodic in time. So positive weight of the physical pairs is not isolated. Next: a periodic lattice V_R, then rerun the same test (~1.4 core-h).
+
 ## EX-GC124 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 18:33 UTC
 
 [Plan](spec/EX-GC124_plan.md) · [Note](results/EX-GC124/EX-GC124_note.md). 6.67 core-h of 8. Part A (all pass): GC118's raw tachyonic graviton mass shrinks as all masses scale down relative to the lattice, with no tuning (m_g/μ 2.98 → 2.51 → 2.05, slope 0.54, rising); G ∝ PV scale; one G 0.2490 and [111]× speed 0.995 at s = 1/2. Part B: graviton zero on the light cone with normal residue in both polarisations at k = 0.5μ, no other zero below 1.8μ (pass); the Euclidean-time spectral-weight test failed its gate (tail at grid-error floor), so a positive matter spectral weight is not yet shown. Next: a precision spectral-weight test (mass differences or 1e-7 grids).
