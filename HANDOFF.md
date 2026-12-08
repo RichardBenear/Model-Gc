@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC122 Stage 2 completed (Claude, exploratory, PI PC) — PI CLOSED 2026-12-08 00:20 UTC ("go ahead and close 122")
+
+[Plan](spec/EX-GC122_stage2_plan.md) · [Pre-run note](spec/EX-GC122_stage2_prerun.md) · [Note](results/EX-GC122/stage2/EX-GC122_stage2_note.md). ≈ 52.5 core-h on the PC (47.4 counted + 5.1 lost; cap ~75). k₀ = 0 CDT with a counted Dirac–Kähler + PV vacuum as the only gravity. A2/A3/C1 pass; A1, B1 (additivity), B4, B5 (sampler check) fail; B2 unresolved. B3: the point-mass deficit is the same at k₀ = 4 and 0 although G_eff differs 5.7× — the deficit is entropic, not sourced through G. Next, if pursued: the constraint route (`spec/EX-GC122_constraint_design.md`).
+
 ## EX-GC123 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-06 22:35 UTC
 
 [Plan](spec/EX-GC123_plan.md) · [Note](results/EX-GC123/EX-GC123_note.md). 0.33 core-h. Prospective absolute-amplitude knot test for the CVM paper: relaxed knot pair at a new spacing h = 0.12, forecast F_pred = (Q_p/Q_a) F_aa frozen (6b10b60) before the pair runs. F/F_pred 0.99765 (d 10.08) and 0.99977 (d 7.92); active-only forecast misses by 1.63% / 1.42%. All scored predictions pass. Paper section 3.4 in `cvm-induced-gravity`; v1.0.0 release to Zenodo in preparation.
