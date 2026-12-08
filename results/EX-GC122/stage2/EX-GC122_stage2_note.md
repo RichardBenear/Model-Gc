@@ -2,7 +2,7 @@
 
 Our construction (Counted-Vacuum Model, CVM). Plan: `spec/EX-GC122_stage2_plan.md`; pre-run note: `spec/EX-GC122_stage2_prerun.md`.
 Run on the PI's PC (Windows, Python 3.13.2, numpy 2.2.4, scipy 1.16.1), 2026-12-07/08. Implementation, run and analysis: Claude.
-Closure: pending PI sign-off.
+Closure: PI CLOSED 2026-12-08 00:20 UTC (Richard, all of EX-GC122: Stages 1a-1a4, 1b, 2).
 
 ## Result first
 
