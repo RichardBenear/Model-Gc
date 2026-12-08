@@ -93,6 +93,8 @@ def run(stop_h=1.9):
 if __name__ == '__main__':
     if sys.argv[1] == 'gates':
         OUT.mkdir(parents=True, exist_ok=True); r = gates(); print(r); (OUT / 'gates.json').write_text(json.dumps(r, indent=1, default=float))
+    elif sys.argv[1] == 'run':
+        run(float(sys.argv[2]) if len(sys.argv) > 2 else 1.9)
     elif sys.argv[1] == 'time':
         ks = kset(LT); t = time.process_time(); Gs = [E.tt_g(f) for f in E.profile(0.05, LZ)]
         _ = W_fast.__wrapped__ if False else None
