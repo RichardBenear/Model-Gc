@@ -1,5 +1,13 @@
 # Handoff — current state
 
+## EX-GC127 Stage 1 completed (Claude, exploratory, cloud) — closure pending
+
+[Note](results/EX-GC127/EX-GC127_note.md). 1.62 core-h of 2.5; all pass. All static metric components free + number = volume + LNO by cell shape: clocks slow, γ = 1.0070, G_clock/G_tensor = 0.9956, normal link ∝ N (1.014). Raw (nothing removed): response 150× weaker and wrong sign; post hoc raw γ = 1/3 (isotropic cells). Next: Stage 2 (nonlinear, planar) or random number = volume cells to remove the lattice term by symmetry.
+
+### Plan (2026-12-08)
+
+[Plan](spec/EX-GC127_plan.md). Clock rates and cell shapes as the vacuum's own variables (static, number = volume). Paper: with number = volume, isotropic cells bend light only 2/3 of GR; GR needs anisotropic cells (Schwarzschild coordinates are exactly number = volume). Desk check of GC124 records: freeing the clock rate on the labelled lattice gives it a tachyonic uniform cost (m ≈ 1.51μ at s = 1/2), so it is not long-range unless that lattice term is removed; GC95/96 avoided this with an imposed family and LNO. Stage 1 (requested): all static components free + number = volume + LNO by cell shape; forecast clocks slow, γ = 1, one G (±2%). Stage 2 (nonlinear, planar) outlined only.
+
 ## EX-GC126 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 19:37 UTC (reading accepted)
 
 [Plan](spec/EX-GC126_plan.md) · [Note](results/EX-GC126/EX-GC126_note.md). 0.72 core-h of 2. Consistent spinor vertex (centred difference of centre-placed h; corrects GC125's diagnosis). On the exact periodic-time lattice the spinor TT spectral weight is positive (P2) and the tail is fermion pairs (P3). G0 fails on a too-strict resolution floor (m 0.2, τ ≥ 24), so formally unresolved; m 0.1 passes every clause. With GC124 B3, this is the evidence for no ghost below the PV threshold, if the PI accepts the reading.
