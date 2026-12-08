@@ -1,6 +1,6 @@
 # EX-GC127 Stage 2c note — the counted vacuum stays coordinate-free at large amplitude
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2c_plan.md) (committed before production) | PI chose "Run Stage 2c, cap 1.5" (22:42 UTC). Used **0.955 core-h** of 1.5. Cloud, Linux, Python 3.13.18, numpy 2.5.3 (in each record). Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2c_plan.md) (committed before production) | PI chose "Run Stage 2c, cap 1.5" (22:42 UTC). Used **0.955 core-h** of 1.5. Cloud, Linux, Python 3.13.18, numpy 2.5.3 (in each record). PI CLOSED 2026-12-08 23:19 UTC ("I sign off on gc127"). CVM, our construction.
 
 ## Result first
 

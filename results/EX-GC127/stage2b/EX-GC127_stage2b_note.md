@@ -1,6 +1,6 @@
 # EX-GC127 Stage 2b note — gate G0 failed; the cause is the coarse transverse grid, which also explains Stage 2
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2b_plan.md) (committed before production) | PI go-ahead 22:23 UTC, default cap 2 core-h. Used **0.28 core-h** in phase 1, plus 0.08 core-h of post-gate diagnosis (development). Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2b_plan.md) (committed before production) | PI go-ahead 22:23 UTC, default cap 2 core-h. Used **0.28 core-h** in phase 1, plus 0.08 core-h of post-gate diagnosis (development). PI CLOSED 2026-12-08 23:19 UTC ("I sign off on gc127"). CVM, our construction.
 
 ## Result first
 

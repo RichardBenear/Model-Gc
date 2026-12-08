@@ -1,6 +1,6 @@
 # EX-GC127 note — with nothing imposed but number = volume, the counted vacuum selects GR's clock-to-space relation (once the lattice term is removed)
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC127_plan.md) (committed before the run) | PI go-ahead on decision card 21:06 UTC ("Run Stage 1, cap 2.5"). Used **1.62 core-h** (42 jobs + 0.034 dev) of 2.5. Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (in each record). Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC127_plan.md) (committed before the run) | PI go-ahead on decision card 21:06 UTC ("Run Stage 1, cap 2.5"). Used **1.62 core-h** (42 jobs + 0.034 dev) of 2.5. Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (in each record). PI CLOSED 2026-12-08 23:19 UTC ("I sign off on gc127"). CVM, our construction.
 
 ## Result first
 
