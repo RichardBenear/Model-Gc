@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC124 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC124_plan.md) · [Note](results/EX-GC124/EX-GC124_note.md). 6.67 core-h of 8. Part A (all pass): GC118's raw tachyonic graviton mass shrinks as all masses scale down relative to the lattice, with no tuning (m_g/μ 2.98 → 2.51 → 2.05, slope 0.54, rising); G ∝ PV scale; one G 0.2490 and [111]× speed 0.995 at s = 1/2. Part B: graviton zero on the light cone with normal residue in both polarisations at k = 0.5μ, no other zero below 1.8μ (pass); the Euclidean-time spectral-weight test failed its gate (tail at grid-error floor), so a positive matter spectral weight is not yet shown. Next: a precision spectral-weight test (mass differences or 1e-7 grids).
+
 ## EX-GC122 Stage 2 completed (Claude, exploratory, PI PC) — PI CLOSED 2026-12-08 00:20 UTC ("go ahead and close 122")
 
 [Plan](spec/EX-GC122_stage2_plan.md) · [Pre-run note](spec/EX-GC122_stage2_prerun.md) · [Note](results/EX-GC122/stage2/EX-GC122_stage2_note.md). ≈ 52.5 core-h on the PC (47.4 counted + 5.1 lost; cap ~75). k₀ = 0 CDT with a counted Dirac–Kähler + PV vacuum as the only gravity. A2/A3/C1 pass; A1, B1 (additivity), B4, B5 (sampler check) fail; B2 unresolved. B3: the point-mass deficit is the same at k₀ = 4 and 0 although G_eff differs 5.7× — the deficit is entropic, not sourced through G. Next, if pursued: the constraint route (`spec/EX-GC122_constraint_design.md`).
