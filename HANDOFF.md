@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC126 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC126 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 19:37 UTC (reading accepted)
 
 [Plan](spec/EX-GC126_plan.md) · [Note](results/EX-GC126/EX-GC126_note.md). 0.72 core-h of 2. Consistent spinor vertex (centred difference of centre-placed h; corrects GC125's diagnosis). On the exact periodic-time lattice the spinor TT spectral weight is positive (P2) and the tail is fermion pairs (P3). G0 fails on a too-strict resolution floor (m 0.2, τ ≥ 24), so formally unresolved; m 0.1 passes every clause. With GC124 B3, this is the evidence for no ghost below the PV threshold, if the PI accepts the reading.
 
