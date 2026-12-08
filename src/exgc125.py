@@ -89,3 +89,17 @@ if __name__ == '__main__' and sys.argv[1] == 'dev':
     t0 = time.process_time(); r = respT(0.1, LS, T0, 2 * np.pi * 3 / T0, X.INV['xy']); print('timing', r, time.process_time() - t0)
 elif __name__ == '__main__' and sys.argv[1] == 'run':
     run(float(sys.argv[2]) if len(sys.argv) > 2 else 1.9)
+
+
+def djob(j):
+    m, T, n = j; t0 = time.process_time(); res = respT(m, LS, T, 2 * np.pi * n / T, X.INV['xy'])
+    return dict(m=m, pol='xy', spin=1, Ls=LS, T=T, n=n, resp=res, cpu_s=time.process_time() - t0, meta=Z.meta())
+
+
+if __name__ == '__main__' and sys.argv[1] == 'diag':      # post hoc: T dependence of the slow spinor tail (logged)
+    D = OUT / 'diag'; D.mkdir(parents=True, exist_ok=True)
+    J = [(m, T, n) for m in (0.1, 0.2) for T in (32, 48) for n in range(T // 2 + 1)]
+    J = [j for j in J if not (D / f"ct_m{j[0]:.6f}_T{j[1]}_n{j[2]:02d}.json").exists()]
+    with Pool(4) as pool:
+        for r in pool.imap_unordered(djob, J):
+            (D / f"ct_m{r['m']:.6f}_T{r['T']}_n{r['n']:02d}.json").write_text(json.dumps(r) + '\n')
