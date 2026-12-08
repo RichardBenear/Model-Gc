@@ -1,6 +1,6 @@
 # EX-GC124 note — the raw graviton mass scales away; the ghost check passes at nonzero momentum, but the spectral-weight test is unresolved
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC124_plan.md) (committed before the run, 9cf6ce7) | PI go-ahead on decision card 16:30 UTC ("Run A and B, cap 8 core-h"). Used **3.32 core-h (A) + 3.35 core-h (B) = 6.67** of 8; in-run stops not reached. 405 records. Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC124_plan.md) (committed before the run, 9cf6ce7) | PI go-ahead on decision card 16:30 UTC ("Run A and B, cap 8 core-h"). Used **3.32 core-h (A) + 3.35 core-h (B) = 6.67** of 8; in-run stops not reached. 405 records. Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). PI CLOSED 2026-12-08 18:33 UTC ("close 124"). CVM, our construction.
 
 ## Result first
 
