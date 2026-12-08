@@ -349,3 +349,4 @@ question and method, who, cap, PI go-ahead, outcome.
 
 - 2026-12-08 EX-GC122 Stage 2 RESULT (EXPLORATORY, closure pending): A2/A3/C1 pass; A1, B1, B4, B5 fail; B2 unresolved; B3 "entropic" (deficit slope same at k0 0 and 4 though G_eff differs 5.7x). ~52.5 core-h actual (47.4 counted + 5.1 lost). Note: results/EX-GC122/stage2/EX-GC122_stage2_note.md.
 - 2026-12-08 EX-GC122 **PI CLOSED** 00:20 UTC (Richard: "go ahead and close 122").
+- 2026-12-08 EX-GC122 follow-up: literature go/no-go on locally causal triangulations (reading only, no compute; Richard: "ok, do that", 15:27 UTC). Recommendation NO-GO for now: non-foliated freedom barely used in Jordan–Loll 2+1 runs; in 2+1 a static mass gives a deficit, not time dilation; large engine build; no CDT paper measures a mass's field, and no Monte Carlo induced-G study found. `spec/EX-GC122_lcdt_gonogo.md`.
