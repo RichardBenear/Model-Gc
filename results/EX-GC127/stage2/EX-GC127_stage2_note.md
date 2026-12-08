@@ -1,6 +1,6 @@
 # EX-GC127 Stage 2 note — nonlinear covariance test FAILED as registered (bad control); post hoc, the pure-gauge cost does not grow with amplitude
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2_plan.md) (committed before production) | PI: "go ahead with the next stage" (21:46 UTC), default cap 2 core-h. Used **0.76 core-h** (124 jobs; gates 0.002). Cloud, Linux, Python 3.13.18, numpy 2.5.3 (in each record). Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../../spec/EX-GC127_stage2_plan.md) (committed before production) | PI: "go ahead with the next stage" (21:46 UTC), default cap 2 core-h. Used **0.76 core-h** (124 jobs; gates 0.002). Cloud, Linux, Python 3.13.18, numpy 2.5.3 (in each record). PI CLOSED 2026-12-08 23:19 UTC ("I sign off on gc127"). CVM, our construction.
 
 ## Result first
 
