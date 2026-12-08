@@ -1,6 +1,6 @@
 # EX-GC125 note — exact spectral-weight test: the predictions pass, but the spinor tail is a vertex artefact
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC125_plan.md) (committed before the run) | PI go-ahead 18:36 UTC ("go ahead"), default cap 2 core-h. Used **1.36 core-h** (production, 165 records), plus 0.38 (post hoc T diagnostic, logged before running) and about 0.03 (development), so **1.77 in all**. Cloud, Linux, Python 3.13, numpy 2.x. Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC125_plan.md) (committed before the run) | PI go-ahead 18:36 UTC ("go ahead"), default cap 2 core-h. Used **1.36 core-h** (production, 165 records), plus 0.38 (post hoc T diagnostic, logged before running) and about 0.03 (development), so **1.77 in all**. Cloud, Linux, Python 3.13, numpy 2.x. PI CLOSED 2026-12-08 19:16 UTC ("close gc125"). CVM, our construction.
 
 ## Result first
 
