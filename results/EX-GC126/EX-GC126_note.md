@@ -1,6 +1,6 @@
 # EX-GC126 note — with a consistent spinor vertex, the TT spectral weight is positive (one gate clause fails on a too-strict floor)
 
-2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC126_plan.md) (committed before the run) | PI go-ahead 19:16 UTC ("close gc125 then go ahead with the suggested next step"), default cap 2 core-h. Used **0.70 core-h** (99 records + one zone-edge evaluation), plus about 0.02 of development. Cloud, Linux, Python 3.13, numpy 2.x. Closure pending. CVM, our construction.
+2026-12-08 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC126_plan.md) (committed before the run) | PI go-ahead 19:16 UTC ("close gc125 then go ahead with the suggested next step"), default cap 2 core-h. Used **0.70 core-h** (99 records + one zone-edge evaluation), plus about 0.02 of development. Cloud, Linux, Python 3.13, numpy 2.x. PI CLOSED 2026-12-08 19:37 UTC ("close 126. I accept the results"); the PI accepted the reading despite the G0 floor clause. CVM, our construction.
 
 ## Result first
 
