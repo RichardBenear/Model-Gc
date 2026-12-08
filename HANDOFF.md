@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC124 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC124 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 18:33 UTC
 
 [Plan](spec/EX-GC124_plan.md) · [Note](results/EX-GC124/EX-GC124_note.md). 6.67 core-h of 8. Part A (all pass): GC118's raw tachyonic graviton mass shrinks as all masses scale down relative to the lattice, with no tuning (m_g/μ 2.98 → 2.51 → 2.05, slope 0.54, rising); G ∝ PV scale; one G 0.2490 and [111]× speed 0.995 at s = 1/2. Part B: graviton zero on the light cone with normal residue in both polarisations at k = 0.5μ, no other zero below 1.8μ (pass); the Euclidean-time spectral-weight test failed its gate (tail at grid-error floor), so a positive matter spectral weight is not yet shown. Next: a precision spectral-weight test (mass differences or 1e-7 grids).
 
