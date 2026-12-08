@@ -46,3 +46,7 @@ Pure-gauge cost per unit A² (per site, PV-weighted):
 
 - Hodge-coupled vacuum only (spinor term left out, disclosed in the plan).
 - One profile shape, two boxes, a 12³ transverse grid.
+
+## Addendum (2026-12-08, after Stage 2b): the diagnosis above is wrong
+
+The failure was not the Hodge vacuum's tensor kernel turning over. A sub-threshold ghost makes the Euclidean kernel larger, not negative. The cause is the engine's **uniform 12-point transverse momentum grid**, which gets the sign of the balanced (PV-cancelled) stiffness wrong. With the linear engine at μ = 0.2 and q = 0.098, the stiffness per q̂² is −5.2e-4 on that grid, against +9.5e-5 on the mapped grid used in GC108–126; see the [Stage 2b note](../stage2b/EX-GC127_stage2b_note.md). The scores stand as registered. The post hoc amplitude reading above is also suspect, because it used the same grid.

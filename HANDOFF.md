@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC127 Stages 2b/2c completed (Claude, exploratory, cloud) — closure pending
+
+[2b note](results/EX-GC127/stage2b/EX-GC127_stage2b_note.md) · [2c note](results/EX-GC127/stage2c/EX-GC127_stage2c_note.md). 2b (0.36 core-h): gate failed; cause = coarse uniform transverse grid (also explains Stage 2; addendum there). 2c (0.955 core-h, mapped grid, Lz 64, q 0.49μ): all pass. Pure-gauge shear up to A 0.5 costs ≤ 0.16% of a tensor wave; tensor cost per A² constant to 1.2% (EH form). Hodge-coupled vacuum; spinor nonlinear form still undefined.
+
 ## EX-GC127 Stage 2 completed (Claude, exploratory, cloud) — FAILED as registered, closure pending
 
 [Plan](spec/EX-GC127_stage2_plan.md) · [Note](results/EX-GC127/stage2/EX-GC127_stage2_note.md). 0.76 core-h. New exact planar (nonlinear) engine for the Hodge-coupled vacuum, validated (6.5e-16 vs uniform, 7e-8 vs linear engine). N1–N3 fail because the physical tensor-wave yardstick is near/past the Hodge kernel's zero at q = 0.26–0.39 (design error). Post hoc: pure-gauge cost per A² falls with amplitude (does not grow). Next: EH-cost yardstick or Lz ≳ 64; spinor term needs a nonlinear definition.

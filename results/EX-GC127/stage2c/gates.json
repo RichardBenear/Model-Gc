@@ -1,0 +1,12 @@
+{
+ "M1_mapped_planar_vs_uniform": 1.1102230246251565e-16,
+ "M2_a0_vs_stage2": 6.661338147750939e-16,
+ "pass": true,
+ "cpu_s": 0.5137690330000001,
+ "meta": {
+  "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}
