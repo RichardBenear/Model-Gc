@@ -348,3 +348,4 @@ question and method, who, cap, PI go-ahead, outcome.
 | 2026-12-07 | EX-GC122 Stage 2 | F jobs ran ~2.5× slower than estimated; the 40.9 in-run stop ended the 8 running F jobs at 40–80% of measurement (13:12 local). PI raised cap to ~75 (decision card 21:03 UTC); stop 69.9 (minus the 5.1 lost). Deviation, fixed before any F data were analysed: partial F records with ≥ 400 of 1000 measurement blocks are kept (no state checkpoints, so a rerun would restart from zero); only F_M1_r2–r5 are run. | Claude |
 
 - 2026-12-08 EX-GC122 Stage 2 RESULT (EXPLORATORY, closure pending): A2/A3/C1 pass; A1, B1, B4, B5 fail; B2 unresolved; B3 "entropic" (deficit slope same at k0 0 and 4 though G_eff differs 5.7x). ~52.5 core-h actual (47.4 counted + 5.1 lost). Note: results/EX-GC122/stage2/EX-GC122_stage2_note.md.
+- 2026-12-08 EX-GC122 **PI CLOSED** 00:20 UTC (Richard: "go ahead and close 122").
