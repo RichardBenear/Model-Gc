@@ -1,0 +1,13 @@
+{
+ "F3_identity_vs_stage2_eig": 6.661338147750939e-16,
+ "F1_fast_vs_stage2": 6.661338147750939e-16,
+ "F2_fast_vs_uniform": 3.3306690738754696e-16,
+ "pass": true,
+ "cpu_s": 0.438565635,
+ "meta": {
+  "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}
