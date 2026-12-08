@@ -1,0 +1,22 @@
+phase 1 todo 19 used 0.0001218237875
+uni_tt_A0.007336523723.json cpu 9 used 0.003
+uni_tt_A0.002453383716.json cpu 10 used 0.005
+uni_tt_A0.016844492670.json cpu 8 used 0.008
+uni_tt_A0.012149008995.json cpu 11 used 0.011
+uni_tt_A0.021377754672.json cpu 10 used 0.014
+uni_tt_A0.025705137210.json cpu 11 used 0.017
+uni_tt_A0.029784965225.json cpu 9 used 0.019
+uni_tt_A0.033577947742.json cpu 10 used 0.022
+uni_tt_A0.037047556268.json cpu 10 used 0.025
+uni_tt_A0.040160376574.json cpu 8 used 0.027
+uni_tt_A0.045199464656.json cpu 8 used 0.030
+uni_tt_A0.042886430500.json cpu 10 used 0.032
+uni_tt_A0.047077203259.json cpu 8 used 0.035
+uni_tt_A0.048501562660.json cpu 9 used 0.037
+uni_tt_A0.049458825498.json cpu 8 used 0.039
+uni_tt_A0.049939772810.json cpu 11 used 0.042
+uni_flat_A0.000000000000.json cpu 8 used 0.045
+cfg_tt_A0.050000000000.json cpu 423 used 0.162
+cfg_flat_A0.000000000000.json cpu 427 used 0.281
+G0 tt_LNO(0.05) = -2.132150324609096e-09
+G0 FAIL: phase 2 not run
