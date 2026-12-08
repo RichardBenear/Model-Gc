@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC126 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC126_plan.md) · [Note](results/EX-GC126/EX-GC126_note.md). 0.72 core-h of 2. Consistent spinor vertex (centred difference of centre-placed h; corrects GC125's diagnosis). On the exact periodic-time lattice the spinor TT spectral weight is positive (P2) and the tail is fermion pairs (P3). G0 fails on a too-strict resolution floor (m 0.2, τ ≥ 24), so formally unresolved; m 0.1 passes every clause. With GC124 B3, this is the evidence for no ghost below the PV threshold, if the PI accepts the reading.
+
 ## EX-GC125 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 19:16 UTC
 
 [Plan](spec/EX-GC125_plan.md) · [Note](results/EX-GC125/EX-GC125_note.md). 1.77 core-h of 2. Exact periodic-time-lattice spectral-weight test: all three predictions pass (the Hodge control shows its negative norm; the spinor series are one-signed with PSD Hankel windows). But post hoc the spinor tail is a mass-independent zone-edge artefact: the V_R vertex is not 2π-periodic in time. So positive weight of the physical pairs is not isolated. Next: a periodic lattice V_R, then rerun the same test (~1.4 core-h).
