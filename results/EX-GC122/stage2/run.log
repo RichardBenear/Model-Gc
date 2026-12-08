@@ -56,3 +56,75 @@
 23:25:25 finished R_M1_r3 rc 0 complete True
 23:25:45 finished R_M1_r2 rc 0 complete True
 23:26:25 finished R_M1_r1 rc 0 complete True
+07:44:23 started F_M0_r0
+07:44:23 started F_M0_r1
+07:44:23 started F_M0_r2
+07:44:23 started F_M0_r3
+07:44:23 started F_M0_r4
+07:44:23 started F_M0_r5
+07:44:23 started F_M1_r0
+07:44:23 started F_M1_r1
+07:44:23 busy core-h 18.22, running 8, queued 4
+07:54:28 busy core-h 19.56, running 8, queued 4
+08:04:41 busy core-h 20.92, running 8, queued 4
+08:14:56 busy core-h 22.29, running 8, queued 4
+10:21:29 started F_M0_r0
+10:21:29 started F_M0_r1
+10:21:29 started F_M0_r2
+10:21:29 started F_M0_r3
+10:21:29 started F_M0_r4
+10:21:29 started F_M0_r5
+10:21:29 started F_M1_r0
+10:21:29 started F_M1_r1
+10:21:29 busy core-h 18.22, running 8, queued 4
+10:21:41 started F_M0_r0
+10:21:41 started F_M0_r1
+10:21:41 started F_M0_r2
+10:21:41 started F_M0_r3
+10:21:41 started F_M0_r4
+10:21:41 started F_M0_r5
+10:21:41 started F_M1_r0
+10:21:41 started F_M1_r1
+10:21:41 busy core-h 18.22, running 8, queued 4
+10:31:52 busy core-h 19.57, running 8, queued 4
+10:42:04 busy core-h 20.93, running 8, queued 4
+10:52:15 busy core-h 22.29, running 8, queued 4
+11:02:28 busy core-h 23.65, running 8, queued 4
+11:12:40 busy core-h 25.02, running 8, queued 4
+11:22:53 busy core-h 26.38, running 8, queued 4
+11:33:06 busy core-h 27.74, running 8, queued 4
+11:43:18 busy core-h 29.10, running 8, queued 4
+11:53:31 busy core-h 30.46, running 8, queued 4
+12:03:44 busy core-h 31.82, running 8, queued 4
+12:13:57 busy core-h 33.19, running 8, queued 4
+12:24:11 busy core-h 34.55, running 8, queued 4
+12:34:25 busy core-h 35.91, running 8, queued 4
+12:44:39 busy core-h 37.28, running 8, queued 4
+12:54:52 busy core-h 38.64, running 8, queued 4
+13:05:06 busy core-h 40.01, running 8, queued 4
+13:08:51 finished F_M0_r4 rc 0 complete True
+13:08:51 started F_M1_r2
+13:11:56 IN-RUN STOP at busy core-h 40.91
+14:05:09 started F_M1_r2
+14:05:09 started F_M1_r3
+14:05:09 started F_M1_r4
+14:05:09 started F_M1_r5
+14:05:09 busy core-h 38.91, running 4, queued 0
+14:15:18 busy core-h 39.58, running 4, queued 0
+14:25:27 busy core-h 40.26, running 4, queued 0
+14:35:35 busy core-h 40.94, running 4, queued 0
+14:45:44 busy core-h 41.61, running 4, queued 0
+14:55:53 busy core-h 42.29, running 4, queued 0
+15:06:02 busy core-h 42.96, running 4, queued 0
+15:16:11 busy core-h 43.64, running 4, queued 0
+15:26:20 busy core-h 44.32, running 4, queued 0
+15:36:29 busy core-h 44.99, running 4, queued 0
+15:46:38 busy core-h 45.67, running 4, queued 0
+15:52:03 finished F_M1_r2 rc 0 complete True
+15:56:47 busy core-h 46.26, running 3, queued 0
+16:05:35 finished F_M1_r3 rc 0 complete True
+16:06:56 busy core-h 46.74, running 2, queued 0
+16:17:03 busy core-h 47.08, running 2, queued 0
+16:19:45 finished F_M1_r4 rc 0 complete True
+16:27:10 busy core-h 47.29, running 1, queued 0
+16:33:14 finished F_M1_r5 rc 0 complete True
