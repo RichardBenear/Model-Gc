@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC130 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC130 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-09 15:53 UTC
 
 [Plan](spec/EX-GC130_plan.md) · [Note](results/EX-GC130/EX-GC130_note.md). ~2.2 core-h of 5.5. GC128 and GC129 are PI CLOSED (2026-12-09 13:39 UTC). Free connection: only axial torsion couples (exact); the vacuum pins it with a positive contact cost 0.86 of the continuum PV value (B1–B3 pass). Free frame: local rotations LOWER the cost by 21–22% of a TT wave (A1, A3 fail; A2 pass); post hoc this is a mass term of the right-index (taste) connection, so the site-form construction does not make the frame free. Next: link Spin(4) transporters, screened with the uniform constant-connection formula (`src/exgc130_posthoc.py`).
 

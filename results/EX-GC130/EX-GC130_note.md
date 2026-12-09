@@ -4,7 +4,7 @@
 
 **Compute: about 2.2 core-h of 5.5.** Production took 2.17, gates 0.01, the recompute's route checks 0.005 and the post hoc diagnostic 0.014. A first launch was also lost. It was started detached, and the container stopped it shortly after start without writing any records. Its CPU time was not measured; it was probably under 0.3 core-h.
 
-Platform: cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. **Closure pending.** CVM, our construction.
+Platform: cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. **PI CLOSED 2026-12-09 15:53 UTC** (Richard: "go ahead and close 130"); registered verdicts unchanged (A1, A3 fail). CVM, our construction.
 
 ## Result first
 
