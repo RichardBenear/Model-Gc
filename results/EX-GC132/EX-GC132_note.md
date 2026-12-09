@@ -1,6 +1,6 @@
 # EX-GC132 note — dynamic gravity in the CVM: GR's waves and Newton's G come out right, but at finite lattice spacing the Newtonian sector grows slowly
 
-2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC132_plan.md) (forecasts frozen f8adfed; driver, scorer, recompute 74c02e6, before any record) | PI go-ahead on decision card 18:18 UTC ("Run it, cap 8 core-h (cloud)"). Used **7.44 core-h** of 8 (Phase 1 3.30, Phase 2 4.14). 74 records. Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). Counted-Vacuum Model (CVM), our construction.
+2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC132_plan.md) (forecasts frozen f8adfed; driver, scorer, recompute 74c02e6, before any record) | PI go-ahead on decision card 18:18 UTC ("Run it, cap 8 core-h (cloud)"). Used **7.44 core-h** of 8 (Phase 1 3.30, Phase 2 4.14). 74 records. **PI CLOSED 2026-12-09 20:28 UTC** ("close gc132"). Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). Counted-Vacuum Model (CVM), our construction.
 
 ## Result first
 
