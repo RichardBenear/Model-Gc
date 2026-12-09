@@ -1,7 +1,10 @@
 """EX-GC129 post hoc grid diagnostic (logged before running, not scored): static set (TT, CN, CI, NI at A 0.05) and TT at
 A 0.6 on the transverse grid Lt 14, same engine and LNO, to see whether the P3 (one G), N2 (TT growth) and S1 misses
 move with the grid. CVM, our construction.      python src/exgc129_posthoc.py run [stop_h]"""
-import json, os, sys
+import os
+for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ[k] = "1"
+import json, sys
 from multiprocessing import Pool
 from pathlib import Path
 import numpy as np
