@@ -17,6 +17,7 @@ BOX = (-28.0, 28.0, -16.0, 24.0)
 A_LENS, S_LENS = 0.02, 4.0
 K0, ENV, X0 = 2.0, 6.0, -20.0
 SPONGE = 4.0
+RSM = 1.0
 
 
 def lapse(Y, A=A_LENS):
@@ -109,12 +110,34 @@ def packet(Z, b, flat_k=K0):
 class Run:
     """field in {'kg','mx','dk'}"""
 
-    def __init__(self, field, geo, vs, b, dt=0.05):
+    def __init__(self, field, geo, vs, b, dt=0.05, weights="count"):
         self.f, self.g, self.vs, self.b, self.dt = field, geo, vs, b, dt
         cx = geo["cx"]
         T = cx.T
+        if weights == "count":
+            w0 = np.full(cx.V, vs)              # each site one unit of proper area
+            w2 = np.full(len(T), 2.0 / vs)      # each triangle half a unit
+        else:
+            # "smoothed count": proper area per coordinate area f = v_s / <site coordinate area> averaged over the
+            # sites within RSM (a count of sites in a region = its proper area); site weight f * (its barycentric
+            # coordinate area), triangle weight 1 / (f * its coordinate area). Count = volume holds at scale RSM;
+            # the shapes distribute it below that scale. (weights="geomcoord" uses f = 1: no metric at all.)
+            from scipy.spatial import cKDTree
+            a0 = np.zeros(cx.V)
+            np.add.at(a0, T.ravel(), np.repeat(geo["A"] / 3.0, 3))
+            a0[a0 == 0] = vs
+            if weights == "geomcoord":
+                f = np.ones(cx.V)
+            else:
+                Y = geo["Y"]
+                nb = cKDTree(Y).query_ball_point(Y, RSM)
+                f = vs / np.array([a0[n].mean() for n in nb])
+            fT = f[T].mean(1)
+            w0 = f * a0
+            w2 = 1.0 / (fT * geo["A"])
+        self.w0, self.w2 = w0, w2
         if field == "kg":
-            self.Mv = vs / geo["Nv"]
+            self.Mv = w0 / geo["Nv"]
             Kg, _ = cx.assemble(geo["K"], geo["M"], wT=geo["NT"])
             self.S = Kg.tocsc()
             Y = geo["Y"]
@@ -127,7 +150,7 @@ class Run:
             self.damp = sponge(Y, dt)
         elif field == "mx":
             _, M1 = cx.assemble(geo["K"], geo["M"], wM=1.0 / geo["NT"])
-            M2N = sp.diags(2.0 / vs * geo["NT"])
+            M2N = sp.diags(w2 * geo["NT"])
             self.S = (cx.d1.T @ M2N @ cx.d1).tocsc()
             self.Mm = M1.tocsc()
             Y = geo["Y"]
@@ -144,12 +167,12 @@ class Run:
         elif field == "dk":
             V, E, F = cx.V, cx.E, len(T)
             _, M1 = cx.assemble(geo["K"], geo["M"])
-            M2 = 2.0 / vs
-            H = sp.bmat([[None, cx.d0.T @ M1, None], [M1 @ cx.d0, None, M2 * cx.d1.T], [None, M2 * cx.d1, None]])
+            M2 = sp.diags(w2)
+            H = sp.bmat([[None, cx.d0.T @ M1, None], [M1 @ cx.d0, None, cx.d1.T @ M2], [None, M2 @ cx.d1, None]])
             nh = np.sqrt(np.concatenate([geo["Nv"], geo["NE"], geo["NT"]]))
             Dn = sp.diags(nh)
             self.H = (Dn @ H @ Dn).tocsc()
-            self.Mt = sp.block_diag([vs * sp.identity(V), M1, M2 * sp.identity(F)]).tocsc()
+            self.Mt = sp.block_diag([sp.diags(w0), M1, M2]).tocsc()
             Y = geo["Y"]
             G, Gx, dx = packet(Y, b)
             psi = np.zeros(V + E + F, complex)
@@ -184,14 +207,14 @@ class Run:
             aT = self.v[cx.tri_e] * cx.tri_s
             el = 0.5 * geo_quad(g["M"], aT) / g["NT"]
             B = cx.d1 @ self.x
-            mag = 0.5 * (2.0 / self.vs) * g["NT"] * B ** 2
+            mag = 0.5 * self.w2 * g["NT"] * B ** 2
             return el + mag, g["cen"]
         V, E, F = self.VEF
         p = self.x
-        s0 = self.vs * np.abs(p[:V]) ** 2
+        s0 = self.w0 * np.abs(p[:V]) ** 2
         pT = p[V:V + E][cx.tri_e] * cx.tri_s
         s1 = np.real(np.einsum('fi,fij,fj->f', np.conj(pT), g["M"], pT))
-        s2 = 2.0 / self.vs * np.abs(p[V + E:]) ** 2
+        s2 = self.w2 * np.abs(p[V + E:]) ** 2
         return np.concatenate([s0, s1, s2]), np.vstack([g["Y"], g["cen"], g["cen"]])
 
     def centroid(self, half=8.0, it=5):
@@ -211,8 +234,8 @@ def geo_quad(Kloc, uT):
     return np.einsum('fi,fij,fj->f', uT, Kloc, uT)
 
 
-def track(field, geo, vs, b, t_end=44.0, dt=0.05, every=0.5):
-    r = Run(field, geo, vs, b, dt)
+def track(field, geo, vs, b, t_end=44.0, dt=0.05, every=0.5, weights="count"):
+    r = Run(field, geo, vs, b, dt, weights)
     nst = int(round(t_end / dt))
     ev = int(round(every / dt))
     out = []
