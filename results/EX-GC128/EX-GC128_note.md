@@ -1,6 +1,6 @@
 # EX-GC128 note — where the counting rule comes from: one event = one unit of proper 4-volume
 
-2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC128_plan.md) (committed before the run) with pre-production amendments in `explore/LOG.md` | PI go-ahead 00:33 UTC ("I like it. Go ahead"), caps Stage 1 1.5 and Stage 2 1.0 core-h. Used: Stage 2 **0.51 core-h** production, development about 0.25 core-h (Stage 1 and Stage 2 together, unscored). Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. CVM, our construction. Closure pending.
+2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC128_plan.md) (committed before the run) with pre-production amendments in `explore/LOG.md` | PI go-ahead 00:33 UTC ("I like it. Go ahead"), caps Stage 1 1.5 and Stage 2 1.0 core-h. Used: Stage 2 **0.51 core-h** production, development about 0.25 core-h (Stage 1 and Stage 2 together, unscored). Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. CVM, our construction. **PI CLOSED 2026-12-09 13:39 UTC** (Richard: "close gc128").
 
 ## Result first
 
