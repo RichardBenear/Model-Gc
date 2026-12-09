@@ -1,6 +1,6 @@
 # EX-GC131 note — the frame-rotation cost is a lattice artefact: it shrinks as s^1.5 relative to gravity
 
-2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC131_plan.md) (committed before the run) | PI go-ahead 15:53 UTC ("go ahead and close 130 and continue to next step"), default cap 2 core-h, cloud. Platform: Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. CVM, our construction. **Closure pending.**
+2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC131_plan.md) (committed before the run) | PI go-ahead 15:53 UTC ("go ahead and close 130 and continue to next step"), default cap 2 core-h, cloud. Platform: Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. CVM, our construction. **PI CLOSED 2026-12-09 17:32 UTC** (Richard: "close 130 and 131"); registered verdicts unchanged.
 
 **Compute: about 1.85 core-h of 2.** The records take 1.32. On top of that, about 0.5 core-h was lost: the first s = 1/4, L 48 job was stopped by the session's background time limit, wrote no record, and was rerun alone.
 

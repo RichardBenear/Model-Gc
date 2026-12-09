@@ -1,6 +1,6 @@
 # Handoff — current state
 
-## EX-GC131 completed (Claude, exploratory, cloud) — closure pending
+## EX-GC131 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-09 17:32 UTC
 
 [Plan](spec/EX-GC131_plan.md) · [Note](results/EX-GC131/EX-GC131_note.md). ~1.85 core-h of 2. GC130's frame-rotation cost (right-index connection mass) shrinks relative to gravity as all masses shrink vs the lattice: r = 0.61 (s 1/√2), 0.35 (s 1/2), slope ~1.5, sign negative (F1, F2 pass). In the continuum limit a free frame is pure gauge up to its metric; at finite spacing it would twist. Exact local rotations at finite spacing need an explicit-spinor lattice fermion with Spin(4) links (new build).
 
