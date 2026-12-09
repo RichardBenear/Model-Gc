@@ -1,0 +1,13 @@
+phase 2 todo 12 used (study) 3.299
+ax_m0.050000_L28_q0.005000_B.json cpu 1253 used 3.646
+dg_m0.050000_L28_q0.005000_B.json cpu 1268 used 3.999
+ax_m0.100000_L28_q0.005000_B.json cpu 1267 used 4.351
+dg_m0.100000_L28_q0.005000_B.json cpu 1279 used 4.706
+dg_m0.150000_L28_q0.005000_B.json cpu 1254 used 5.054
+ax_m0.200000_L28_q0.005000_B.json cpu 1256 used 5.403
+dg_m0.200000_L28_q0.005000_B.json cpu 1275 used 5.757
+ax_m0.150000_L28_q0.005000_B.json cpu 1303 used 6.119
+dg_m0.300000_L28_q0.005000_B.json cpu 1168 used 6.444
+ax_m0.250000_L28_q0.005000_B.json cpu 1201 used 6.777
+dg_m0.250000_L28_q0.005000_B.json cpu 1197 used 7.110
+ax_m0.300000_L28_q0.005000_B.json cpu 1191 used 7.441
