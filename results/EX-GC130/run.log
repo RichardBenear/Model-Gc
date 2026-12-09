@@ -1,0 +1,16 @@
+todo 14 used 0.010242123030000001
+todo 14 used 0.010242123030000001
+cfg_flat_A0.000000000000_Lt12.json cpu 449 used 0.135
+cfg_tor_z_A0.010000000000_Lt12.json cpu 448 used 0.259
+cfg_tor_x_A0.010000000000_Lt12.json cpu 746 used 0.467
+uni_tor_z_A0.010000000000_Lt12.json cpu 7 used 0.469
+uni_tor_x_A0.010000000000_Lt12.json cpu 7 used 0.470
+uni_flat_A0.000000000000_Lt12.json cpu 7 used 0.472
+cfg_flat_A0.000000000000_Lt14.json cpu 625 used 0.646
+cfg_rot_zx_A0.050000000000_Lt14.json cpu 1029 used 0.932
+cfg_rot_xy_A0.050000000000_Lt14.json cpu 578 used 1.093
+cfg_rot_zx_A0.600000000000_Lt14.json cpu 1026 used 1.377
+cfg_rot_xy_A0.600000000000_Lt14.json cpu 571 used 1.536
+cfg_ttxy_A0.050000000000_Lt14.json cpu 1046 used 1.827
+cfg_tt_A0.050000000000_Lt14.json cpu 596 used 1.992
+cfg_rot_zx_A0.050000000000_Lt12.json cpu 696 used 2.185

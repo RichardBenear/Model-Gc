@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC130 planned (Claude, exploratory) — not run, needs PI go-ahead and cap (requested 5.5 core-h, cloud)
+## EX-GC130 completed (Claude, exploratory, cloud) — closure pending
 
-[Plan](spec/EX-GC130_plan.md). Where the frame comes from. GC128 and GC129 are PI CLOSED (2026-12-09 13:39 UTC; see their notes in `results/`). GC129's vierbein is computed from an imposed metric; GC130 frees it. Part A: local rotations of a free frame should cost nothing (then the frame is cell shape up to rotation). Part B: a free connection; Stage 0 shows spinors feel only axial torsion (4 of 24 components), so the vacuum can pin at most that; forecast positive contact cost near the continuum PV value 0.0287.
+[Plan](spec/EX-GC130_plan.md) · [Note](results/EX-GC130/EX-GC130_note.md). ~2.2 core-h of 5.5. GC128 and GC129 are PI CLOSED (2026-12-09 13:39 UTC). Free connection: only axial torsion couples (exact); the vacuum pins it with a positive contact cost 0.86 of the continuum PV value (B1–B3 pass). Free frame: local rotations LOWER the cost by 21–22% of a TT wave (A1, A3 fail; A2 pass); post hoc this is a mass term of the right-index (taste) connection, so the site-form construction does not make the frame free. Next: link Spin(4) transporters, screened with the uniform constant-connection formula (`src/exgc130_posthoc.py`).
 
 ## EX-GC127 Stages 2b/2c completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 23:19 UTC (all stages)
 
