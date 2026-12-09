@@ -1,6 +1,10 @@
 # Handoff — current state
 
-## EX-GC133 planned (Claude, exploratory, cloud) — not run, awaiting PI go-ahead and cap (0.5 core-h requested)
+## EX-GC133 Stage A RUN (Claude, exploratory, cloud, 0.135 of 0.5 core-h) — closure pending
+
+[Note](results/EX-GC133/EX-GC133_note.md). A pure relabelling costs nothing on a Poisson substrate built intrinsically (exact distances: ≤ 1e-12 per strain²) and costs 0.28–0.62 on the regular lattice and ~0.48 on Poisson points with frozen connectivity. Midpoint-metric lengths leave −0.09 q² (≤ 0.6% of R at the longest wave). A1, A2, A4–A6 pass; A3 FAIL as scored: 2 of 10 L48 P-exact samples carried a constant 0.0048 offset because the ε = 0 reference skipped the Delaunay flip pass (post hoc: flipped references give 2.6e-12). Recompute (LS over ε, P-exact congruence check) matches every score. Stage B (4D random spinor substrate) needs its own go-ahead.
+
+### Plan (as registered)
 
 [Plan](spec/EX-GC133_plan.md). Does a random substrate remove GC132's relabelling defect? Stage 0 (desk): with number = volume Poisson events and intrinsic rules (Delaunay in the metric, exact distances) relabelling is free at every order. Development (1+1D, GC128 engine): regular lattice 0.28–0.62 and random-with-frozen-connectivity 0.5 per strain²; random + intrinsic −0.08 q² (midpoint-length error). Stage A registers R, P-fix, P-mid, P-exact over five channels incl. the shift channel. Stage B (4D random spinor substrate) outlined only.
 

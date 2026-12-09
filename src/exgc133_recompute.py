@@ -1,8 +1,10 @@
 """EX-GC133 recomputation (separate path from exgc133.score; shared dependency: exgc128 engine and the records).
 (1) K from records by least squares over all four strains (W(e) - W0 = a e + b e^2 + c e^3 + d e^4 fit, K = 2b/L^2/0.5,
     the e -> 0 curvature) vs the scorer's central difference at e = 0.12; A1-A6 re-evaluated with the LS values.
-(2) Pexact rebuilt for 3 samples at L32 without flips: each triangle re-embedded from its exact side lengths
-    (Gram/embed route), W compared with W0 of the flat Poisson Delaunay.  CVM, our construction.
+(2) Pexact congruence check for 3 samples at L32, all channels, eps +-0.12: after flips, the mapped complex has the
+    same triangles (as vertex sets) as the flipped flat Delaunay of Y, with side lengths equal.  (Changed after the
+    run: the first version re-embedded triangles and skipped flips; X's coordinate Delaunay is not Delaunay in the
+    mapped geometry, so it gave dW ~ -250, and re-embedded local frames break the flip routine's edge matching.)  CVM, our construction.
   python src/exgc133_recompute.py
 """
 import json, os, sys
@@ -42,19 +44,25 @@ def main():
     fq = [T["Pmid|L16|long_x(x)|1"]["mean"], T["Pmid|L32|long_x(x)|2"]["mean"], T["Pmid|L48|long_x(x)|3"]["mean"]]
     S["A5"] = all(abs(x / np.mean(fq) - 1) <= 0.4 for x in fq)
     S["A6"] = all(abs(T[f"Pmid|L32|{ch}|1"]["mean"]) <= 0.05 * T[f"R|L32|{ch}|1"]["mean"] for ch in E.CH)
-    # (2) Pexact rebuild via exact side lengths, no flips
+    # (2) Pexact rebuild: congruence check instead of W (embedded local frames break the flip routine's edge matching)
     reb = []
     for k in range(3):
-        L = 32; Y = E.points("Pexact", L, k); W0 = E.Wcx(V.base_complex(Y, L))
+        L = 32; Y = E.points("Pexact", L, k); ref, _ = Gm.flip_to_delaunay(V.base_complex(Y, L), E.FLAT)
+        side = lambda P: np.sort(np.stack([np.linalg.norm(P[:, i] - P[:, j], axis=1) for i, j in ((0, 1), (0, 2), (1, 2))], 1), 1)
+        key = lambda T: {tuple(sorted(t)): i for i, t in enumerate(np.asarray(T).tolist())}
+        kr = key(ref.T); sr = side(ref.P)
         for (LL, ch, n) in E.combos():
-            if LL != L or n != 1: continue
-            xi, g, qq = E.phi(0.12, L, ch, n); X, _ = E.inv(Y, xi, L); X = np.mod(X, L); cx = V.base_complex(X, L)
-            P2 = cx.P + xi(cx.P); l = lambda i, j: np.linalg.norm(P2[:, i] - P2[:, j], axis=1)
-            cxe = Gm.Complex(np.mod(X + xi(X), L), cx.T, Gm.embed(l(0, 1), l(0, 2), l(1, 2)), box=L)
-            reb.append(dict(k=k, ch=ch, dW=float(E.Wcx(cxe) - W0), W0=float(W0)))
+            if LL != L: continue
+            for e in (0.12, -0.12):
+                xi, g, qq = E.phi(e, L, ch, n); X, _ = E.inv(Y, xi, L); X = np.mod(X, L); cx = V.base_complex(X, L)
+                P2 = cx.P + xi(cx.P); cx2, nf = Gm.flip_to_delaunay(Gm.Complex(np.mod(X + xi(X), L), cx.T, P2, box=L), E.FLAT)
+                kp = key(cx2.T); same = set(kp) == set(kr)
+                dl = float(np.abs(side(cx2.P)[[kp[t] for t in kr]] - sr).max()) if same else float("nan")
+                reb.append(dict(k=k, ch=ch, n=n, eps=e, flips=nf, same_triangles=same, max_side_diff=dl))
+    reb_ok = all(r["same_triangles"] for r in reb); reb_max = max(r["max_side_diff"] for r in reb)
     sc = json.load(open(os.path.join(E.OUT, "EX-GC133_results.json")))["scores"]
     out = dict(scores_LS={a: "pass" if v else "FAIL" for a, v in S.items()}, scores_match=all((sc[a] == "pass") == v for a, v in S.items()),
-               A4_coeffs_LS=lo, A4_slope_LS=sl, A5_LS=fq, pexact_rebuild=reb, pexact_rebuild_max=max(abs(r["dW"]) for r in reb), table_LS=T)
+               A4_coeffs_LS=lo, A4_slope_LS=sl, A5_LS=fq, pexact_rebuild=reb, pexact_rebuild_same_triangles=reb_ok, pexact_rebuild_max_side_diff=reb_max, table_LS=T)
     json.dump(out, open(os.path.join(E.OUT, "EX-GC133_recompute.json"), "w"), indent=1)
     print(json.dumps({k: v for k, v in out.items() if k not in ("table_LS", "pexact_rebuild")}, indent=1))
 
