@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC133 planned (Claude, exploratory, cloud) — not run, awaiting PI go-ahead and cap (0.5 core-h requested)
+
+[Plan](spec/EX-GC133_plan.md). Does a random substrate remove GC132's relabelling defect? Stage 0 (desk): with number = volume Poisson events and intrinsic rules (Delaunay in the metric, exact distances) relabelling is free at every order. Development (1+1D, GC128 engine): regular lattice 0.28–0.62 and random-with-frozen-connectivity 0.5 per strain²; random + intrinsic −0.08 q² (midpoint-length error). Stage A registers R, P-fix, P-mid, P-exact over five channels incl. the shift channel. Stage B (4D random spinor substrate) outlined only.
+
 ## EX-GC132 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-09 20:28 UTC
 
 [Plan](spec/EX-GC132_plan.md) · [Note](results/EX-GC132/EX-GC132_note.md). 7.44 core-h of 8; 9 of 10 pass (D5 fails). Dynamic O(p²) kernel of design A at s = 1 and 1/2. Radiation G ÷ Newton G 1.026 → 1.004; N time stiffness 0.13% → 0.004% (a constraint, as in GR); tensor waves at light speed. But the relabelling (gauge-identity) residual 2.4% → 0.54% (∝ s^2.1, in the time–space shift couplings, 7–8% → 2% weak) turns GR's constraint sectors into slowly growing near-light-speed modes (v ≈ 1 ± 0.18i → 1 ± 0.09i, rate ∝ s). Matter couples to them ∝ √ρ_g (D5 forecast ∝ ρ_g failed). Reading: GR dynamics only in the continuum limit; stable causal dynamics needs relabelling invariance. Next idea: does a random (Poisson) substrate remove the shift-coupling deficit? Stages B, C outlined.
