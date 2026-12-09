@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC133 Stage C RUN (Claude, exploratory, cloud, 0.17 of 0.2 core-h) — closure pending
+
+[Note](results/EX-GC133/stageC/EX-GC133C_note.md). Exact Bloch sums on the regular lattice to L 96: Stage B's shared term = exponential finite-box tail (κ ≈ 0.51–0.55 ≈ lightest mass) + extensive density 0.00122 (diag) / 0.00097 (off) per strain². Stage B's "global O(1)" reading withdrawn. C1, C2, C4 pass; C3 FAIL (density 2–2.4× above ≤5e-4 forecast). Poisson comparison needs L ≳ 16 or a heavier lightest flavour (~2–4 core-h).
+
 ## EX-GC133 Stage B RUN (Claude, exploratory, cloud, 1.06 of 2 core-h) — closure pending
 
 [Note](results/EX-GC133/stageB/EX-GC133B_note.md), [plan](spec/EX-GC133B_plan.md). 2+1D Hodge DK vacuum (PV-balanced) under uniform traceless strain, regular (Freudenthal) vs Poisson Delaunay-in-metric. B3, B4, B5 pass: per-flavour random roughness from 3D flips is large and mass-independent, PV cancels it to ~1.1e-4. B1 (narrow) and B2 FAIL: the Poisson mean uniform term ≈ the regular lattice's (0.0074 vs 0.0100 at L8). Post hoc it is a global O(1) term (total 4–5, per volume ∝ 1/V, 100–1000× continuum Casimir), not an extensive graviton mass; origin unknown. Recompute disagrees on B4 (robust spread). Suggested next: identify the global term (~0.2 core-h) before the 4D build.

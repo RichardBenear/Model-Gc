@@ -48,3 +48,8 @@ cancels it to ~10⁻⁴. Not settled: whether the random substrate removes the 4
 because in this 3D Hodge setup there is no extensive artefact to remove, only the global O(1) term both share.
 Suggested next (not requested): identify the global term on the regular lattice (L 6–16 per flavour, plus the exact
 lattice momentum sum), about 0.2 core-h, before committing to the 4D build.
+
+## Addendum (2026-12-09, Stage C; scores unchanged)
+Point 3 above is withdrawn. Exact momentum sums (Stage C note) show the regular-lattice term is an exponential
+finite-box tail (rate ≈ the lightest mass) plus an extensive density 0.00122 (diag) / 0.00097 (off). It is not a
+volume-independent global term. Stage B's boxes were too small to compare the substrates' extensive parts.
