@@ -1,0 +1,51 @@
+{
+ "algebra": {
+  "clifford_err": 0.0,
+  "L_hermitian_err": 0.0,
+  "L5_square_err": 0.0,
+  "LdL5_antiherm_err": 0.0,
+  "L5_commutes_with_R": 0.0,
+  "vector_tensor_part_max": 3.3306690738754696e-16,
+  "axial_part_min": 0.33182585158516065
+ },
+ "continuum": {
+  "masses": [
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6
+  ],
+  "weights": [
+   1.0,
+   1.0,
+   1.0,
+   -10.800000000000006,
+   11.0909090909091,
+   -3.290909090909094
+  ],
+  "STr": [
+   4.440892098500626e-16,
+   0.0,
+   5.551115123125783e-17
+  ],
+  "sum_c_m2_lnm2": 0.14174084278563126,
+  "sum_c_lnm2": -2.4532151652054064,
+  "K_T0_per_Dirac": 0.007180674980751337,
+  "K_T0_DK_4tastes": 0.028722699923005347,
+  "direct_2W_over_b2_per_Dirac": {
+   "0.01": 0.007180536650254815,
+   "0.02": 0.00718069537879462
+  },
+  "q2_coeff_per_Dirac_estimate": 0.02071355535566208,
+  "range_lattice_units_estimate": 1.6984184142671486,
+  "ratio_minus1_at_q_2pi_64_estimate": 0.02778051670503452
+ },
+ "meta": {
+  "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}

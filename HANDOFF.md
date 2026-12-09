@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC130 planned (Claude, exploratory) — not run, needs PI go-ahead and cap (requested 5.5 core-h, cloud)
+
+[Plan](spec/EX-GC130_plan.md). Where the frame comes from. GC128 and GC129 are PI CLOSED (2026-12-09 13:39 UTC; see their notes in `results/`). GC129's vierbein is computed from an imposed metric; GC130 frees it. Part A: local rotations of a free frame should cost nothing (then the frame is cell shape up to rotation). Part B: a free connection; Stage 0 shows spinors feel only axial torsion (4 of 24 components), so the vacuum can pin at most that; forecast positive contact cost near the continuum PV value 0.0287.
+
 ## EX-GC127 Stages 2b/2c completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 23:19 UTC (all stages)
 
 [2b note](results/EX-GC127/stage2b/EX-GC127_stage2b_note.md) · [2c note](results/EX-GC127/stage2c/EX-GC127_stage2c_note.md). 2b (0.36 core-h): gate failed; cause = coarse uniform transverse grid (also explains Stage 2; addendum there). 2c (0.955 core-h, mapped grid, Lz 64, q 0.49μ): all pass. Pure-gauge shear up to A 0.5 costs ≤ 0.16% of a tensor wave; tensor cost per A² constant to 1.2% (EH form). Hodge-coupled vacuum; spinor nonlinear form still undefined.
