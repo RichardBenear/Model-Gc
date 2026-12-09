@@ -12,7 +12,7 @@
   - The random part on P shrinks as **L^(−1.05)**.
 
   So in 1+1D, events placed at random with fixed density remove the term that GC127 had to remove by the local normal ordering (LNO) rule. A substrate with a preferred cell shape or regular ticks does not.
-- **Stage 1 (waves) was not run in production.** Development showed it cannot resolve the planned lens with count-only weights (details below). The PI was asked whether to skip it; see "Stage 1" for the status.
+- **Stage 1 (waves) was not run in production.** Development showed it cannot resolve the planned lens with count-only weights (details below). The PI chose to skip it and record the finding (decision card, 01:29 UTC).
 
 ## Stage 2 scores (registered; ε and normalisation amended before production, LOG)
 
@@ -44,7 +44,7 @@ L = 32, ε = 0.12, mass 0.5. K is the second-difference cost per unit area. For 
 3. **Light bending of 2 is not produced by counting alone.** Bending follows the site packing (γ), and γ = 1 came from the vacuum in GC127, given LNO. Stage 2 now removes the need to choose LNO, but only in 1+1D, where gravity has no propagating modes. The chain "random events at fixed density → no LNO needed → γ = 1 → ×2" is shown link by link, not end to end in 3+1D.
 4. **The price is a random part.** On the random substrate, the shape cost has zero mean but fluctuates from sample to sample, with spread ∝ L⁻¹ per unit area (Q4). In 3+1D, power counting makes this marginal: it shrinks at the same rate as the Einstein–Hilbert q² term. Its size relative to G is the open question for the 4D version (plan, "After GC128").
 
-## Stage 1 (waves): development finding, production not run
+## Stage 1 (waves): development finding, production not run (PI: skip, 01:29 UTC)
 
 These are development runs, unscored (`results/EX-GC128/stage1_dev/dev_findings.json`). Klein–Gordon field, GC98 lens (A = 0.02, σ = 4), b = 8, one seed.
 
