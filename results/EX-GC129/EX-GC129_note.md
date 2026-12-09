@@ -1,6 +1,6 @@
 # EX-GC129 note — one nonlinear spinor construction gives clock slowing, attraction, coordinate freedom and GR's static and wave structure (three bounds missed on grid error)
 
-2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC129_plan.md) (committed before the run) with pre-production amendments in `explore/LOG.md` | PI go-ahead on decision card 01:52 UTC ("Run it, cap 6 core-h (cloud)"). Used **~5.1 core-h** of 6: production 1.99 (including gates and G0 reference), post hoc grid diagnostic 1.12, and ~2.0 lost to a thread-setting mistake in the first diagnostic launch (no records, logged). Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. Closure pending. CVM, our construction.
+2026-12-09 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC129_plan.md) (committed before the run) with pre-production amendments in `explore/LOG.md` | PI go-ahead on decision card 01:52 UTC ("Run it, cap 6 core-h (cloud)"). Used **~5.1 core-h** of 6: production 1.99 (including gates and G0 reference), post hoc grid diagnostic 1.12, and ~2.0 lost to a thread-setting mistake in the first diagnostic launch (no records, logged). Cloud, Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. **PI CLOSED 2026-12-09 13:39 UTC** (Richard: "close gc129"); registered verdicts unchanged (P3, N2, S1 fail). CVM, our construction.
 
 ## Result first
 
