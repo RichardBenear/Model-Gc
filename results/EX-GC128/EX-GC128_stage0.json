@@ -1,0 +1,147 @@
+{
+ "rows": [
+  {
+   "d": 1,
+   "terms": {
+    "mass": {
+     "equal": true,
+     "exponent_37B": "1",
+     "U_GC99_GC101": 1,
+     "U_agrees": true
+    },
+    "hop": {
+     "equal": true,
+     "exponent_37B": "2",
+     "U_GC99_GC101": 2,
+     "U_agrees": true
+    },
+    "contact_p": {
+     "equal": true,
+     "exponent_37B": "(N*n)**p",
+     "U_agrees": true
+    },
+    "E2": {
+     "equal": true,
+     "exponent_37B": "0",
+     "U_GC99_GC101": 0,
+     "U_agrees": true
+    },
+    "kg_grad": {
+     "equal": true,
+     "exponent_37B": "2"
+    },
+    "kg_mass": {
+     "equal": true,
+     "exponent_37B": "0"
+    },
+    "kg_grad_minus_mass": {
+     "substrate": "2",
+     "U_GC99": 1,
+     "differs_by_one": true
+    }
+   }
+  },
+  {
+   "d": 2,
+   "terms": {
+    "mass": {
+     "equal": true,
+     "exponent_37B": "1",
+     "U_GC99_GC101": 1,
+     "U_agrees": true
+    },
+    "hop": {
+     "equal": true,
+     "exponent_37B": "2",
+     "U_GC99_GC101": 2,
+     "U_agrees": true
+    },
+    "contact_p": {
+     "equal": true,
+     "exponent_37B": "(N**2*n)**p/N",
+     "U_agrees": true
+    },
+    "E2": {
+     "equal": true,
+     "exponent_37B": "1",
+     "U_GC99_GC101": 1,
+     "U_agrees": true
+    },
+    "kg_grad": {
+     "equal": true,
+     "exponent_37B": "1"
+    },
+    "kg_mass": {
+     "equal": true,
+     "exponent_37B": "-1"
+    },
+    "B2": {
+     "equal": true,
+     "exponent_37B": "3",
+     "U_GC99_GC101": 3,
+     "U_agrees": true
+    },
+    "kg_grad_minus_mass": {
+     "substrate": "2",
+     "U_GC99": 1,
+     "differs_by_one": true
+    }
+   }
+  },
+  {
+   "d": 3,
+   "terms": {
+    "mass": {
+     "equal": true,
+     "exponent_37B": "1",
+     "U_GC99_GC101": 1,
+     "U_agrees": true
+    },
+    "hop": {
+     "equal": true,
+     "exponent_37B": "2",
+     "U_GC99_GC101": 2,
+     "U_agrees": true
+    },
+    "contact_p": {
+     "equal": true,
+     "exponent_37B": "(N**3*n)**p/N**2",
+     "U_agrees": true
+    },
+    "E2": {
+     "equal": true,
+     "exponent_37B": "2",
+     "U_GC99_GC101": 2,
+     "U_agrees": true
+    },
+    "kg_grad": {
+     "equal": true,
+     "exponent_37B": "0"
+    },
+    "kg_mass": {
+     "equal": true,
+     "exponent_37B": "-2"
+    },
+    "B2": {
+     "equal": true,
+     "exponent_37B": "2",
+     "U_GC99_GC101": 2,
+     "U_agrees": true
+    },
+    "kg_grad_minus_mass": {
+     "substrate": "2",
+     "U_GC99": 1,
+     "differs_by_one": true
+    }
+   }
+  }
+ ],
+ "pass": true,
+ "platform": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "system": "Linux",
+  "machine": "x86_64"
+ }
+}
