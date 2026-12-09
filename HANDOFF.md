@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC132 planned (Claude, exploratory, cloud) — not run, awaiting PI go-ahead and cap (8 core-h requested)
+
+[Plan](spec/EX-GC132_plan.md). Dynamic gravity in the CVM. Stage 0 (done, seconds): on the 4D counted vacuum, low-frequency dynamics is the rotated O(p²) kernel, so the dynamic content is the gauge-identity (relabelling) residual ρ_g. Small non-covariant terms split GR's degenerate scalar/vector light cone into extra modes at v ≈ 1 ± √ρ_g (complex, i.e. growing, about half the time); TT waves stay on the light cone; matter couples to the extra modes with weight ~ρ_g. Stage A measures the full block kernel at s = 1 and 1/2: radiation G vs Newton G, lapse time stiffness, ρ_g, extra-mode speeds and stability. Stages B (real-time ticks) and C (nonlinear) outlined only. Parked (PI): GC130/131's small negative frame-rotation term may matter for cosmology.
+
 ## EX-GC131 completed (Claude, exploratory, cloud) — closure pending
 
 [Plan](spec/EX-GC131_plan.md) · [Note](results/EX-GC131/EX-GC131_note.md). ~1.85 core-h of 2. GC130's frame-rotation cost (right-index connection mass) shrinks relative to gravity as all masses shrink vs the lattice: r = 0.61 (s 1/√2), 0.35 (s 1/2), slope ~1.5, sign negative (F1, F2 pass). In the continuum limit a free frame is pure gauge up to its metric; at finite spacing it would twist. Exact local rotations at finite spacing need an explicit-spinor lattice fermion with Spin(4) links (new build).
