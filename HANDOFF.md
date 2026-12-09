@@ -1,5 +1,13 @@
 # Handoff — current state
 
+## EX-GC131 completed (Claude, exploratory, cloud) — closure pending
+
+[Plan](spec/EX-GC131_plan.md) · [Note](results/EX-GC131/EX-GC131_note.md). ~1.85 core-h of 2. GC130's frame-rotation cost (right-index connection mass) shrinks relative to gravity as all masses shrink vs the lattice: r = 0.61 (s 1/√2), 0.35 (s 1/2), slope ~1.5, sign negative (F1, F2 pass). In the continuum limit a free frame is pure gauge up to its metric; at finite spacing it would twist. Exact local rotations at finite spacing need an explicit-spinor lattice fermion with Spin(4) links (new build).
+
+## EX-GC130 completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-09 15:53 UTC
+
+[Plan](spec/EX-GC130_plan.md) · [Note](results/EX-GC130/EX-GC130_note.md). ~2.2 core-h of 5.5. GC128 and GC129 are PI CLOSED (2026-12-09 13:39 UTC). Free connection: only axial torsion couples (exact); the vacuum pins it with a positive contact cost 0.86 of the continuum PV value (B1–B3 pass). Free frame: local rotations LOWER the cost by 21–22% of a TT wave (A1, A3 fail; A2 pass); post hoc this is a mass term of the right-index (taste) connection, so the site-form construction does not make the frame free. Next: link Spin(4) transporters, screened with the uniform constant-connection formula (`src/exgc130_posthoc.py`).
+
 ## EX-GC127 Stages 2b/2c completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-08 23:19 UTC (all stages)
 
 [2b note](results/EX-GC127/stage2b/EX-GC127_stage2b_note.md) · [2c note](results/EX-GC127/stage2c/EX-GC127_stage2c_note.md). 2b (0.36 core-h): gate failed; cause = coarse uniform transverse grid (also explains Stage 2; addendum there). 2c (0.955 core-h, mapped grid, Lz 64, q 0.49μ): all pass. Pure-gauge shear up to A 0.5 costs ≤ 0.16% of a tensor wave; tensor cost per A² constant to 1.2% (EH form). Hodge-coupled vacuum; spinor nonlinear form still undefined.
