@@ -1,0 +1,1 @@
+{"kind": "uni", "m": 0.3, "L": 20, "q": 0.0, "label": "xy", "resp": {"Pi": -0.8184969504504751}, "cpu_s": 23.49473383700024, "meta": {"platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39", "python": "3.13.18", "numpy": "2.5.3", "scipy": "1.18.1"}}
