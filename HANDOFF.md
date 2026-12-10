@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC133 Stage E RUN (Claude, exploratory, cloud, 1.89 of 2 core-h) — closure pending
+
+[Note](results/EX-GC133/stageE/EX-GC133E_note.md). 4D Hodge DK, xy shear: random substrate −0.0015 ± 0.0008 vs regular lattice 0.0098 (box 4), 0.0114 (large box), 13.6 SE apart. E1, E2 pass; recompute agrees. General-d engine `src/exgc133e.py` (CHOLMOD) + 4D Bloch `src/exgc133f.py`. Next: 4D random spinor substrate (multi-day), or box 5 (~8× per sample).
+
 ## EX-GC133 Stage D RUN (Claude, exploratory, cloud, 1.66 + ~0.3 lost of 4 core-h) — closure pending
 
 [Note](results/EX-GC133/stageD/EX-GC133D_note.md). Random intrinsic substrate has no extensive uniform (graviton-mass-type) term: Poisson off −0.00007 ± 0.00023 vs lattice 0.00397 (17.7 SE), diag likewise (5–6 SE). F1–F3 pass (recompute agrees); F4 noise-scaling FAIL narrow (0.48). Next suggested: 4D Hodge version, then 4D random spinor build.
