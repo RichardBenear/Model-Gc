@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC133 Stage D RUN (Claude, exploratory, cloud, 1.66 + ~0.3 lost of 4 core-h) — closure pending
+
+[Note](results/EX-GC133/stageD/EX-GC133D_note.md). Random intrinsic substrate has no extensive uniform (graviton-mass-type) term: Poisson off −0.00007 ± 0.00023 vs lattice 0.00397 (17.7 SE), diag likewise (5–6 SE). F1–F3 pass (recompute agrees); F4 noise-scaling FAIL narrow (0.48). Next suggested: 4D Hodge version, then 4D random spinor build.
+
 ## EX-GC133 Stage C RUN (Claude, exploratory, cloud, 0.17 of 0.2 core-h) — closure pending
 
 [Note](results/EX-GC133/stageC/EX-GC133C_note.md). Exact Bloch sums on the regular lattice to L 96: Stage B's shared term = exponential finite-box tail (κ ≈ 0.51–0.55 ≈ lightest mass) + extensive density 0.00122 (diag) / 0.00097 (off) per strain². Stage B's "global O(1)" reading withdrawn. C1, C2, C4 pass; C3 FAIL (density 2–2.4× above ≤5e-4 forecast). Poisson comparison needs L ≳ 16 or a heavier lightest flavour (~2–4 core-h).
