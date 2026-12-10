@@ -1,7 +1,7 @@
 # EX-GC133 Stage D: the random substrate removes the lattice's extensive uniform term (2+1D) — EXPLORATORY
 
 Status: run 2026-12-09/10 (cloud, 1.66 core-h in the ledger + up to ~0.3 lost to a cloud restart, of the 4 cap),
-closure pending. Plan `spec/EX-GC133D_plan.md` (frozen in 023e035 before production). CVM, our construction.
+**PI CLOSED 2026-12-10 13:59 UTC** (Richard: "close 129 and 133"); registered verdicts unchanged. Plan `spec/EX-GC133D_plan.md` (frozen in 023e035 before production). CVM, our construction.
 Claude: all roles.
 
 ## Conclusion

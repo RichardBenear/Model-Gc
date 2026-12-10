@@ -1,7 +1,7 @@
 # EX-GC133 Stage E: the random-substrate result holds in 4D (Hodge forms) — EXPLORATORY
 
 Status: run 2026-12-10 (cloud, 1.89 core-h of the default 2 cap in the production ledger; development and gates,
-about 0.5 core-h more, are outside it), closure pending. Plan `spec/EX-GC133E_plan.md` (frozen in 9b2859c before
+about 0.5 core-h more, are outside it), **PI CLOSED 2026-12-10 13:59 UTC** (Richard: "close 129 and 133"); registered verdicts unchanged. Plan `spec/EX-GC133E_plan.md` (frozen in 9b2859c before
 production). CVM, our construction. Claude: all roles.
 
 ## Conclusion

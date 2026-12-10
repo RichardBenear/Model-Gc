@@ -1,6 +1,6 @@
 # EX-GC133 Stage A: relabelling cost on labelled vs random substrates (1+1D) — EXPLORATORY
 
-Status: run 2026-12-09 (cloud, 0.135 core-h of the 0.5 cap), closure pending. Plan `spec/EX-GC133_plan.md` (forecasts
+Status: run 2026-12-09 (cloud, 0.135 core-h of the 0.5 cap), **PI CLOSED 2026-12-10 13:59 UTC** (Richard: "close 129 and 133"); registered verdicts unchanged. Plan `spec/EX-GC133_plan.md` (forecasts
 frozen in 4bd01a3; driver, scorer, recompute and gates committed before production in b55947f). CVM, our construction.
 Claude did the design, code, run and analysis.
 

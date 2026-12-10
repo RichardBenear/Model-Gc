@@ -1,6 +1,6 @@
 # EX-GC133 Stage C: origin of the shared uniform-strain term — EXPLORATORY
 
-Status: run 2026-12-09 (cloud, 0.17 of 0.2 core-h), closure pending. Plan `spec/EX-GC133C_plan.md` (forecasts frozen
+Status: run 2026-12-09 (cloud, 0.17 of 0.2 core-h), **PI CLOSED 2026-12-10 13:59 UTC** (Richard: "close 129 and 133"); registered verdicts unchanged. Plan `spec/EX-GC133C_plan.md` (forecasts frozen
 in 4b70ec0 before any computation). CVM, our construction. Claude: design, code, run, analysis.
 
 ## Conclusion

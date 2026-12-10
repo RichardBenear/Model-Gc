@@ -1,6 +1,6 @@
 # EX-GC133 Stage B: uniform strain of a 2+1D random substrate with a PV-balanced vacuum — EXPLORATORY
 
-Status: run 2026-12-09 (cloud, 1.06 core-h of the default 2 cap), closure pending. Plan `spec/EX-GC133B_plan.md`
+Status: run 2026-12-09 (cloud, 1.06 core-h of the default 2 cap), **PI CLOSED 2026-12-10 13:59 UTC** (Richard: "close 129 and 133"); registered verdicts unchanged. Plan `spec/EX-GC133B_plan.md`
 (forecasts frozen in d5e46d8, before production). CVM, our construction. Claude did design, code, run and analysis.
 
 ## Conclusion
