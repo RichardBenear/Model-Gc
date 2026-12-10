@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC135 PLANNED (Claude, exploratory) — not run, needs PI go-ahead and cap (requested 9 core-h, cloud)
+
+[Plan](spec/EX-GC135_plan.md). Paper open question "full dynamics", real-time part. New real-frequency engine (`src/exgc135.py`, exact continuation of the lattice sums below pair threshold). Stage A measures, at k = 0.5μ and μ (s = 1), the graviton's real-frequency speed and coupling and whether GC132's growing constraint modes persist to the vacuum's mass scale; that decides whether a regular counted lattice can be a real-time substrate. Desk: on an intrinsic random substrate the growing modes cannot arise (exact relabelling invariance); the mean low-frequency kernel is linearised GR.
+
 ## EX-GC133 Stage E RUN (Claude, exploratory, cloud, 1.89 of 2 core-h) — PI CLOSED 2026-12-10
 
 [Note](results/EX-GC133/stageE/EX-GC133E_note.md). 4D Hodge DK, xy shear: random substrate −0.0015 ± 0.0008 vs regular lattice 0.0098 (box 4), 0.0114 (large box), 13.6 SE apart. E1, E2 pass; recompute agrees. General-d engine `src/exgc133e.py` (CHOLMOD) + 4D Bloch `src/exgc133f.py`. Next: 4D random spinor substrate (multi-day), or box 5 (~8× per sample).
