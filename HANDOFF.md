@@ -1,5 +1,29 @@
 # Handoff — current state
 
+## EX-GC133 Stage E RUN (Claude, exploratory, cloud, 1.89 of 2 core-h) — PI CLOSED 2026-12-10
+
+[Note](results/EX-GC133/stageE/EX-GC133E_note.md). 4D Hodge DK, xy shear: random substrate −0.0015 ± 0.0008 vs regular lattice 0.0098 (box 4), 0.0114 (large box), 13.6 SE apart. E1, E2 pass; recompute agrees. General-d engine `src/exgc133e.py` (CHOLMOD) + 4D Bloch `src/exgc133f.py`. Next: 4D random spinor substrate (multi-day), or box 5 (~8× per sample).
+
+## EX-GC133 Stage D RUN (Claude, exploratory, cloud, 1.66 + ~0.3 lost of 4 core-h) — PI CLOSED 2026-12-10
+
+[Note](results/EX-GC133/stageD/EX-GC133D_note.md). Random intrinsic substrate has no extensive uniform (graviton-mass-type) term: Poisson off −0.00007 ± 0.00023 vs lattice 0.00397 (17.7 SE), diag likewise (5–6 SE). F1–F3 pass (recompute agrees); F4 noise-scaling FAIL narrow (0.48). Next suggested: 4D Hodge version, then 4D random spinor build.
+
+## EX-GC133 Stage C RUN (Claude, exploratory, cloud, 0.17 of 0.2 core-h) — PI CLOSED 2026-12-10
+
+[Note](results/EX-GC133/stageC/EX-GC133C_note.md). Exact Bloch sums on the regular lattice to L 96: Stage B's shared term = exponential finite-box tail (κ ≈ 0.51–0.55 ≈ lightest mass) + extensive density 0.00122 (diag) / 0.00097 (off) per strain². Stage B's "global O(1)" reading withdrawn. C1, C2, C4 pass; C3 FAIL (density 2–2.4× above ≤5e-4 forecast). Poisson comparison needs L ≳ 16 or a heavier lightest flavour (~2–4 core-h).
+
+## EX-GC133 Stage B RUN (Claude, exploratory, cloud, 1.06 of 2 core-h) — PI CLOSED 2026-12-10
+
+[Note](results/EX-GC133/stageB/EX-GC133B_note.md), [plan](spec/EX-GC133B_plan.md). 2+1D Hodge DK vacuum (PV-balanced) under uniform traceless strain, regular (Freudenthal) vs Poisson Delaunay-in-metric. B3, B4, B5 pass: per-flavour random roughness from 3D flips is large and mass-independent, PV cancels it to ~1.1e-4. B1 (narrow) and B2 FAIL: the Poisson mean uniform term ≈ the regular lattice's (0.0074 vs 0.0100 at L8). Post hoc it is a global O(1) term (total 4–5, per volume ∝ 1/V, 100–1000× continuum Casimir), not an extensive graviton mass; origin unknown. Recompute disagrees on B4 (robust spread). Suggested next: identify the global term (~0.2 core-h) before the 4D build.
+
+## EX-GC133 Stage A RUN (Claude, exploratory, cloud, 0.135 of 0.5 core-h) — PI CLOSED 2026-12-10
+
+[Note](results/EX-GC133/EX-GC133_note.md). A pure relabelling costs nothing on a Poisson substrate built intrinsically (exact distances: ≤ 1e-12 per strain²) and costs 0.28–0.62 on the regular lattice and ~0.48 on Poisson points with frozen connectivity. Midpoint-metric lengths leave −0.09 q² (≤ 0.6% of R at the longest wave). A1, A2, A4–A6 pass; A3 FAIL as scored: 2 of 10 L48 P-exact samples carried a constant 0.0048 offset because the ε = 0 reference skipped the Delaunay flip pass (post hoc: flipped references give 2.6e-12). Recompute (LS over ε, P-exact congruence check) matches every score. Stage B (4D random spinor substrate) needs its own go-ahead.
+
+### Plan (as registered)
+
+[Plan](spec/EX-GC133_plan.md). Does a random substrate remove GC132's relabelling defect? Stage 0 (desk): with number = volume Poisson events and intrinsic rules (Delaunay in the metric, exact distances) relabelling is free at every order. Development (1+1D, GC128 engine): regular lattice 0.28–0.62 and random-with-frozen-connectivity 0.5 per strain²; random + intrinsic −0.08 q² (midpoint-length error). Stage A registers R, P-fix, P-mid, P-exact over five channels incl. the shift channel. Stage B (4D random spinor substrate) outlined only.
+
 ## EX-GC132 Stage A completed (Claude, exploratory, cloud) — PI CLOSED 2026-12-09 20:28 UTC
 
 [Plan](spec/EX-GC132_plan.md) · [Note](results/EX-GC132/EX-GC132_note.md). 7.44 core-h of 8; 9 of 10 pass (D5 fails). Dynamic O(p²) kernel of design A at s = 1 and 1/2. Radiation G ÷ Newton G 1.026 → 1.004; N time stiffness 0.13% → 0.004% (a constraint, as in GR); tensor waves at light speed. But the relabelling (gauge-identity) residual 2.4% → 0.54% (∝ s^2.1, in the time–space shift couplings, 7–8% → 2% weak) turns GR's constraint sectors into slowly growing near-light-speed modes (v ≈ 1 ± 0.18i → 1 ± 0.09i, rate ∝ s). Matter couples to them ∝ √ρ_g (D5 forecast ∝ ρ_g failed). Reading: GR dynamics only in the continuum limit; stable causal dynamics needs relabelling invariance. Next idea: does a random (Poisson) substrate remove the shift-coupling deficit? Stages B, C outlined.
