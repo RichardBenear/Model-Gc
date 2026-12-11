@@ -446,3 +446,6 @@ question and method, who, cap, PI go-ahead, outcome.
 - 2026-12-11 EX-GC136 RESULT (EXPLORATORY, 1.34 core-h of 2; closure pending). All gates and S1-S3, T1, T2 pass. Random-sphere Wilson spinor = exact Dirac spectrum (error 0.28% -> 0.021%, ~1/N); naive doublers persist; random torus shape response = universal c = 1 (0.2746 +- 0.018 vs 0.2740 at L24, eps .3; L32 1.0-1.6 SE low); labelled grid 24x / 42x off, scaling with area (1.777). Recompute agrees (logdet 9e-12). Note results/EX-GC136/EX-GC136_note.md. Claude.
 - 2026-12-10 EX-GC134 **PI CLOSED** 22:26 UTC (Richard: "close gc134"). Registered verdicts unchanged (C6 fail stands). Claude.
 - 2026-12-11 EX-GC135 and EX-GC136 **PI CLOSED** 15:09 UTC (Richard: "go ahead and close 135 / 136 and start designing the 4D construction"). Registered verdicts unchanged. Claude.
+
+## EX-GC137 (design only, 2026-12-11)
+4D random spinor substrate: design in spec/EX-GC137_design.md (vertex spinors on 4D Poisson-Delaunay torus, P1/Voronoi weights, Spin(4) transport, intrinsic Wilson, PV). Desk benchmark: universal 4D AP shape response Delta(0.15)=0.136153, Delta(0.3)=0.596180. Nothing run; Stage A needs PI go-ahead and cap.
