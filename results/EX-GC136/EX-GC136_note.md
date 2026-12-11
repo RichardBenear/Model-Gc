@@ -1,6 +1,6 @@
 # EX-GC136 note: a spinor vacuum on a 2D random substrate works. Frames and spin connection read off the geometry give the exact Dirac fermion, and the vacuum's shape response is the universal one, while a labelled lattice is off by 25–40×
 
-2026-12-11 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC136_plan.md) (forecasts, driver, scorer and recompute frozen 2a9c2bf, before production) | PI go-ahead in words 02:14 UTC ("go ahead with the exploration"). Used **1.34 core-h** of the default 2 (development ~0.02 more). 815 records. Cloud, Linux, Python 3.13, numpy 2.x, scipy (platform in each record). Counted-Vacuum Model (CVM), our construction. **Closure pending.**
+2026-12-11 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC136_plan.md) (forecasts, driver, scorer and recompute frozen 2a9c2bf, before production) | PI go-ahead in words 02:14 UTC ("go ahead with the exploration"). Used **1.34 core-h** of the default 2 (development ~0.02 more). 815 records. Cloud, Linux, Python 3.13, numpy 2.x, scipy (platform in each record). Counted-Vacuum Model (CVM), our construction. **PI CLOSED 2026-12-11 15:09 UTC** (Richard: "go ahead and close 135 / 136").
 
 ## Result first
 
