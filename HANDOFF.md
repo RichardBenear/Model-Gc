@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC136 RUN (Claude, exploratory, cloud, 1.34 of 2 core-h) — closure pending
+
+[Plan](spec/EX-GC136_plan.md) · [Note](results/EX-GC136/EX-GC136_note.md). 2D random spinor prototype: frames + spin connection read off the geometry (`src/exgc136.py`). All pass: exact Dirac spectrum on a random sphere (Wilson term needed: naive doublers persist); flat-torus shape response = universal c = 1 on the random substrate, labelled grid 24-42x off (extensive). Proof of principle for the 4D random spinor build (needs an intrinsic Wilson term and PV partners against re-linking noise).
+
 ## EX-GC135 RUN (Claude, exploratory, cloud, 7.26 + ~0.65 lost of 9 core-h) — closure pending
 
 [Plan](spec/EX-GC135_plan.md) · [Note](results/EX-GC135/EX-GC135_note.md). Real-frequency CVM kernel (new exact continuation engine `src/exgc135.py`), s = 1, k = 0.5μ and μ. All gates and T1, T2, X1, X2 pass. Graviton is a light-speed wave (1.0007 at k = μ) carrying Newton's G (1.026, = GC132) at every frequency tested; the constraint-sector modes stay complex with growth ≈ 0.18 c k from k = 0.1μ to μ (no fading). Reading: a regular counted lattice is viable only as a continuum approximation; real discreteness needs the relabelling-invariant random substrate (desk 0c). Next: 4D random spinor build; cheaper: s = 1/2 at k = μ, above-threshold response.
