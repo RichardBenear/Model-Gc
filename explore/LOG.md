@@ -460,3 +460,4 @@ EX-GC137 B1 RESULT (2026-12-11, ~0.6 core-h of 3): curved engine (const metric e
 
 ## EX-GC138 (planned 2026-12-11, not run)
 2+1D curved one-G test on random spinor substrate: spec/EX-GC138_plan.md. PI picked "Plan a 2+1D curved one-G test" (card 17:11 UTC). Needs go-ahead + cap (8 core-h cloud requested). Dev under GC137 B1 cap: B1 total ~2.5 of 3 core-h.
+EX-GC138 go-ahead 2026-12-11 17:54 UTC (card "Run it, cap 8 core-h (cloud)"). Driver src/exgc138_run.py (committed before production), in-run stop 7.5. EXPLORATORY.
