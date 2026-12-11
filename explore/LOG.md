@@ -457,3 +457,6 @@ EX-GC137 Stage A RESULT (2026-12-11): all gates + S1, S2, T1, T2 pass. No extens
 ## EX-GC137 Stage B1 (pre-run, 2026-12-11)
 PI go-ahead 16:37 UTC (card "Run B1, cap 3 core-h (cloud)"). Plan spec/EX-GC137B_plan.md: curved engine (per-vertex local-vierbein Voronoi, edge-averaged weights, Levi-Civita spin transport), pure-gauge gate (diffeomorphism of flat space, compared sample by sample with flat Delaunay of the mapped points), continuum spectral target code, noise-cut development. In-run stop 2.8 core-h. Deliverable: costed B2 plan or a stop. EXPLORATORY.
 EX-GC137 B1 RESULT (2026-12-11, ~0.6 core-h of 3): curved engine (const metric exact 7e-13; pure-gauge leftover -0.036 after 2nd-order normal coords) + continuum target code (gauge 3e-5, strain to 1%). Lattice curved response dominated by lattice vacuum energy (-0.30/vol); residual TT/conf 30-40x off continuum at L4 (k a ~1.6). Massive-only PV cuts noise 4x. 4D B2 judged unaffordable; recommend 2+1D curved one-G test. Note results/EX-GC137/EX-GC137B1_note.md.
+
+## EX-GC138 (planned 2026-12-11, not run)
+2+1D curved one-G test on random spinor substrate: spec/EX-GC138_plan.md. PI picked "Plan a 2+1D curved one-G test" (card 17:11 UTC). Needs go-ahead + cap (8 core-h cloud requested). Dev under GC137 B1 cap: B1 total ~2.5 of 3 core-h.
