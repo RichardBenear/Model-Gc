@@ -1,6 +1,6 @@
 # EX-GC134 note — GC129's three misses were grid error: on a converged grid, one G is 0.996 and the wave cost stays quadratic to 0.8%
 
-2026-12-10 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC134_plan.md) (frozen before the run) | PI go-ahead on decision card 19:59 UTC ("Run core, cap 8 core-h (cloud)"). Used **7.74 core-h** of 8: phase 0 gates and linear reference 0.40, production 6.96, post hoc linear L 24 check 0.38. The development probe (0.83 core-h) ran before the plan and is outside the ledger. Cloud, Linux, 4 workers, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. Closure pending. CVM, our construction. Design, implementation, runs: Claude.
+2026-12-10 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC134_plan.md) (frozen before the run) | PI go-ahead on decision card 19:59 UTC ("Run core, cap 8 core-h (cloud)"). Used **7.74 core-h** of 8: phase 0 gates and linear reference 0.40, production 6.96, post hoc linear L 24 check 0.38. The development probe (0.83 core-h) ran before the plan and is outside the ledger. Cloud, Linux, 4 workers, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. **PI CLOSED 2026-12-10 22:26 UTC** (Richard: "close gc134"); registered verdicts unchanged (C6 fail stands). CVM, our construction. Design, implementation, runs: Claude.
 
 ## Result first
 
