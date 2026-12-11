@@ -24,7 +24,10 @@ class GammaTable:
         self.tab = [G[:, l, m, k] for (l, m, k) in self.comps]
 
     def vals(self, x):
-        t = (x[:, 2] % self.L) * (self.M / self.L); i = np.minimum(t.astype(np.int64), self.M - 1); f = t - i; g = 1 - f
+        # non-finite / runaway coordinates (diverging far-pair shots) are mapped into the table; those pairs are
+        # rejected by logmap's finiteness and residual checks, so converged pairs are unaffected
+        t = np.nan_to_num(x[:, 2] % self.L, nan=0.0, posinf=0.0, neginf=0.0) * (self.M / self.L)
+        i = np.clip(t.astype(np.int64), 0, self.M - 1); f = t - i; g = 1 - f
         return [g * tb[i] + f * tb[i + 1] for tb in self.tab]
 
     def __call__(self, x):
@@ -73,6 +76,10 @@ def logmap(G, xa, xb, ns=16, iters=12, tol=1e-11):
     """initial velocity v with exp_xa(v) = xb (coordinates; xb may be a periodic image).  Chord Newton (Jacobian
     from the first iterate), then damped full Newton for stragglers.  Returns v, max residual of converged pairs,
     and a mask of converged pairs (non-converged pairs are far candidates near conjugate points; callers drop them)."""
+    with np.errstate(all='ignore'): return _logmap(G, xa, xb, ns, iters, tol)
+
+
+def _logmap(G, xa, xb, ns, iters, tol):
     d = xa.shape[1]; D = xb - xa; v = D + 0.5 * np.einsum('nlmk,nm,nk->nl', G(xa), D, D); hfd = 1e-6; n0 = np.linalg.norm(D, axis=1)
     x1, _, _ = integrate(G, xa, v, ns); J = np.zeros((len(xa), d, d))
     for c in range(d):
