@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC135 PLANNED (Claude, exploratory) — not run, needs PI go-ahead and cap (requested 9 core-h, cloud)
+## EX-GC135 RUN (Claude, exploratory, cloud, 7.26 + ~0.65 lost of 9 core-h) — closure pending
 
-[Plan](spec/EX-GC135_plan.md). Paper open question "full dynamics", real-time part. New real-frequency engine (`src/exgc135.py`, exact continuation of the lattice sums below pair threshold). Stage A measures, at k = 0.5μ and μ (s = 1), the graviton's real-frequency speed and coupling and whether GC132's growing constraint modes persist to the vacuum's mass scale; that decides whether a regular counted lattice can be a real-time substrate. Desk: on an intrinsic random substrate the growing modes cannot arise (exact relabelling invariance); the mean low-frequency kernel is linearised GR.
+[Plan](spec/EX-GC135_plan.md) · [Note](results/EX-GC135/EX-GC135_note.md). Real-frequency CVM kernel (new exact continuation engine `src/exgc135.py`), s = 1, k = 0.5μ and μ. All gates and T1, T2, X1, X2 pass. Graviton is a light-speed wave (1.0007 at k = μ) carrying Newton's G (1.026, = GC132) at every frequency tested; the constraint-sector modes stay complex with growth ≈ 0.18 c k from k = 0.1μ to μ (no fading). Reading: a regular counted lattice is viable only as a continuum approximation; real discreteness needs the relabelling-invariant random substrate (desk 0c). Next: 4D random spinor build; cheaper: s = 1/2 at k = μ, above-threshold response.
 
 ## EX-GC133 Stage E RUN (Claude, exploratory, cloud, 1.89 of 2 core-h) — PI CLOSED 2026-12-10
 
