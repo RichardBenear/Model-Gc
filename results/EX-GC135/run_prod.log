@@ -15,3 +15,20 @@ c_m0.400000_L20_k0.100000_j1.json cpu 519 used 2.363
 c_m0.400000_L20_k0.100000_j4.json cpu 519 used 2.508
 c_m0.400000_L20_k0.100000_j0.json cpu 521 used 2.652
 c_m0.400000_L20_k0.100000_j5.json cpu 529 used 2.799
+todo 56 used 2.799
+c_m0.500000_L20_k0.100000_j4.json cpu 556 used 2.954
+c_m0.500000_L20_k0.100000_j0.json cpu 560 used 3.109
+c_m0.500000_L20_k0.100000_j5.json cpu 571 used 3.268
+c_m0.500000_L20_k0.100000_j1.json cpu 572 used 3.427
+c_m0.600000_L20_k0.100000_j5.json cpu 601 used 3.594
+c_m0.600000_L20_k0.100000_j0.json cpu 621 used 3.766
+c_m0.600000_L20_k0.100000_j1.json cpu 623 used 3.939
+c_m0.600000_L20_k0.100000_j4.json cpu 616 used 4.111
+c_m0.100000_L16_k0.100000_j0.json cpu 234 used 4.175
+c_m0.100000_L16_k0.100000_j1.json cpu 234 used 4.240
+c_m0.100000_L16_k0.100000_j4.json cpu 238 used 4.307
+c_m0.100000_L16_k0.100000_j5.json cpu 238 used 4.373
+c_m0.200000_L16_k0.100000_j1.json cpu 232 used 4.437
+c_m0.200000_L16_k0.100000_j0.json cpu 237 used 4.503
+c_m0.200000_L16_k0.100000_j4.json cpu 236 used 4.568
+c_m0.200000_L16_k0.100000_j5.json cpu 234 used 4.633
