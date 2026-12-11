@@ -470,3 +470,4 @@ EX-GC139 RESULT (2026-12-11, ~1.25 of 2 core-h): exact-geodesic cells; transvers
 
 ## EX-GC140 (planned 2026-12-11, not run)
 One-G rerun of GC138's design with the EX-GC139 exact-geodesic engine, on the PI PC: spec/EX-GC140_plan.md, driver src/exgc140_run.py. PI picked "Plan it for my PC (~25 core-h)" (card). Needs go-ahead + cap (65 PC core-h requested, in-run stop 60). Driver smoke test in the cloud at L6 (not a plan point; ~80 s, under EX-GC139's cap): runs, gauge leftovers 2e-8 / 3e-5 at that much stronger curvature. EXPLORATORY.
+EX-GC140 go-ahead 2026-12-11 23:11 UTC (card "Run it on my PC, cap 65 core-h"). PI runs it on his PC: `$env:MODELG_WORKERS=8; python src/exgc140_run.py run 60` (in-run stop 60). EXPLORATORY.
