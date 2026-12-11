@@ -452,3 +452,4 @@ question and method, who, cap, PI go-ahead, outcome.
 
 ## EX-GC137 Stage A (pre-run, 2026-12-11)
 PI go-ahead 15:19 UTC (card "Plan and run Stage A, cap 2 core-h"). Plan spec/EX-GC137_plan.md (frozen before production). 4D Poisson-Delaunay Wilson-Dirac (Voronoi weights) + PV (0,.6,.9; 1,-1.8,.8); strain eps 0.3 at L4 (80), L5 (40), L6 (6); gates, spectrum/doublers, no-extensive-term T1, size T2. Dev ~0.55 core-h; production stop 1.40. EXPLORATORY.
+EX-GC137 Stage A RESULT (2026-12-11): all gates + S1, S2, T1, T2 pass. No extensive shape term on the random substrate (a = 3.2e-5 +- 7.5e-5 vs grid 8.7e-3); grid off 38-74x; random/target 1.14 +- .22 (L4), .70 +- .23 (L5). Noise ~L^3. ~1.9 core-h. Note results/EX-GC137/EX-GC137_note.md. PI closure pending.

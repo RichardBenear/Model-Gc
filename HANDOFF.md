@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC137 Stage A RUN (Claude, exploratory, cloud, ~1.9 of 2 core-h) — PI closure pending
+
+[Design](spec/EX-GC137_design.md) · [Plan](spec/EX-GC137_plan.md) · [Note](results/EX-GC137/EX-GC137_note.md). 4D random spinor substrate (`src/exgc137.py`: Poisson-Delaunay, Voronoi weights, Wilson-Dirac, PV). All pass: no extensive shape term on random points (0.4% of the labelled grid's, consistent with 0); grid off 38-74x; size matches continuum within +-22% at L4/L5. Re-linking noise grows ~L^3: must be cut before Stage B (curved response, one-G ratio).
+
 ## EX-GC136 RUN (Claude, exploratory, cloud, 1.34 of 2 core-h) — PI CLOSED 2026-12-11 15:09 UTC
 
 [Plan](spec/EX-GC136_plan.md) · [Note](results/EX-GC136/EX-GC136_note.md). 2D random spinor prototype: frames + spin connection read off the geometry (`src/exgc136.py`). All pass: exact Dirac spectrum on a random sphere (Wilson term needed: naive doublers persist); flat-torus shape response = universal c = 1 on the random substrate, labelled grid 24-42x off (extensive). Proof of principle for the 4D random spinor build (needs an intrinsic Wilson term and PV partners against re-linking noise).
