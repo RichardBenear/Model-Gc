@@ -6,18 +6,16 @@ import os
 for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_k] = "1"
 import itertools
 import numpy as np
-import exgc137 as A
-
-GAM = A.GAM
+import exgc137 as A, exgc137b as B
 
 
 def fields(met, L, Nz, sgn=1.0):
-    z = np.arange(Nz) * L / Nz; X = np.zeros((Nz, 4)); X[:, 2] = z
+    d = met.d; GAM = B.gam(d); z = np.arange(Nz) * L / Nz; X = np.zeros((Nz, d)); X[:, 2] = z
     E = met.E(X); e = np.linalg.inv(E)                        # e[n, nu, b] = e_b^nu
     G = met.Gamma(X); h = 1e-5; Xp = X.copy(); Xp[:, 2] += h; Xm = X.copy(); Xm[:, 2] -= h
     de2 = (np.linalg.inv(met.E(Xp)) - np.linalg.inv(met.E(Xm))) / (2 * h)       # d_2 e
-    w = np.zeros((Nz, 4, 4, 4))                                # w[n, mu, a, b]
-    for mu in range(4):
+    w = np.zeros((Nz, d, d, d))                                # w[n, mu, a, b]
+    for mu in range(d):
         dmu = de2 if mu == 2 else np.zeros_like(de2)
         w[:, mu] = np.einsum('nav,nvb->nab', E, dmu + np.einsum('nvl,nlb->nvb', G[:, :, mu, :], e))
     Om = sgn * 0.25 * np.einsum('nmab,aij,bjk->nmik', w, GAM, GAM)   # (Nz, mu, 4, 4)
@@ -31,23 +29,24 @@ def dz_ap(L, Nz):
 
 
 def logdet_curved(met, L, m, Lam, Nz, sgn=1.0, fl=None):
-    z, e, Om, w = fl if fl is not None else fields(met, L, Nz, sgn); Dz = dz_ap(L, Nz)
+    z, e, Om, w = fl if fl is not None else fields(met, L, Nz, sgn); Dz = dz_ap(L, Nz); d = met.d; GAM = B.gam(d); ns = GAM.shape[1]
     nmax = int(np.floor((Lam * L / np.pi - 1) / 2)); ps = np.pi * (2 * np.arange(-nmax - 1, nmax + 1) + 1) / L
     # e^mu_a gamma_a per grid point: Gm[n, mu] = sum_a e[n, mu, a] gamma_a
     Gm = np.einsum('nma,aij->nmij', e, GAM); conn = np.einsum('nmij,nmjk->nik', Gm, Om)
-    base = np.zeros((4 * Nz, 4 * Nz), complex)
+    base = np.zeros((ns * Nz, ns * Nz), complex)
     for n in range(Nz):
-        base[4 * n:4 * n + 4, 4 * n:4 * n + 4] += conn[n] + m * np.eye(4)
+        base[ns * n:ns * n + ns, ns * n:ns * n + ns] += conn[n] + m * np.eye(ns)
     # derivative along x2: sum_n Gm[n,2] (Dz psi)(n)
-    G2 = np.zeros((4 * Nz, 4 * Nz), complex)
+    G2 = np.zeros((ns * Nz, ns * Nz), complex)
     for n in range(Nz):
-        G2[4 * n:4 * n + 4, :] = np.einsum('ij,l->ilj', Gm[n, 2], Dz[n]).reshape(4, 4 * Nz)
+        G2[ns * n:ns * n + ns, :] = np.einsum('ij,l->ilj', Gm[n, 2], Dz[n]).reshape(ns, ns * Nz)
     base = base + G2
-    Gd = [np.zeros((4 * Nz, 4 * Nz), complex) for _ in range(4)]
-    for mu in (0, 1, 3):
-        for n in range(Nz): Gd[mu][4 * n:4 * n + 4, 4 * n:4 * n + 4] = 1j * Gm[n, mu]
+    tr = [mu for mu in range(d) if mu != 2]
+    Gd = {mu: np.zeros((ns * Nz, ns * Nz), complex) for mu in tr}
+    for mu in tr:
+        for n in range(Nz): Gd[mu][ns * n:ns * n + ns, ns * n:ns * n + ns] = 1j * Gm[n, mu]
     tot = 0.0
-    for p0, p1, p3 in itertools.product(ps, ps, ps):
-        M = base + p0 * Gd[0] + p1 * Gd[1] + p3 * Gd[3]
+    for pp in itertools.product(*([ps] * len(tr))):
+        M = base + sum(p * Gd[mu] for p, mu in zip(pp, tr))
         tot += np.linalg.slogdet(M)[1]
     return tot
