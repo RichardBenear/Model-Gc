@@ -1,10 +1,14 @@
 # Handoff — current state
 
-## EX-GC136 RUN (Claude, exploratory, cloud, 1.34 of 2 core-h) — closure pending
+## EX-GC137 Stage A RUN (Claude, exploratory, cloud, ~1.9 of 2 core-h) — PI closure pending
+
+[Design](spec/EX-GC137_design.md) · [Plan](spec/EX-GC137_plan.md) · [Note](results/EX-GC137/EX-GC137_note.md). 4D random spinor substrate (`src/exgc137.py`: Poisson-Delaunay, Voronoi weights, Wilson-Dirac, PV). All pass: no extensive shape term on random points (0.4% of the labelled grid's, consistent with 0); grid off 38-74x; size matches continuum within +-22% at L4/L5. Re-linking noise grows ~L^3: must be cut before Stage B (curved response, one-G ratio).
+
+## EX-GC136 RUN (Claude, exploratory, cloud, 1.34 of 2 core-h) — PI CLOSED 2026-12-11 15:09 UTC
 
 [Plan](spec/EX-GC136_plan.md) · [Note](results/EX-GC136/EX-GC136_note.md). 2D random spinor prototype: frames + spin connection read off the geometry (`src/exgc136.py`). All pass: exact Dirac spectrum on a random sphere (Wilson term needed: naive doublers persist); flat-torus shape response = universal c = 1 on the random substrate, labelled grid 24-42x off (extensive). Proof of principle for the 4D random spinor build (needs an intrinsic Wilson term and PV partners against re-linking noise).
 
-## EX-GC135 RUN (Claude, exploratory, cloud, 7.26 + ~0.65 lost of 9 core-h) — closure pending
+## EX-GC135 RUN (Claude, exploratory, cloud, 7.26 + ~0.65 lost of 9 core-h) — PI CLOSED 2026-12-11 15:09 UTC
 
 [Plan](spec/EX-GC135_plan.md) · [Note](results/EX-GC135/EX-GC135_note.md). Real-frequency CVM kernel (new exact continuation engine `src/exgc135.py`), s = 1, k = 0.5μ and μ. All gates and T1, T2, X1, X2 pass. Graviton is a light-speed wave (1.0007 at k = μ) carrying Newton's G (1.026, = GC132) at every frequency tested; the constraint-sector modes stay complex with growth ≈ 0.18 c k from k = 0.1μ to μ (no fading). Reading: a regular counted lattice is viable only as a continuum approximation; real discreteness needs the relabelling-invariant random substrate (desk 0c). Next: 4D random spinor build; cheaper: s = 1/2 at k = μ, above-threshold response.
 

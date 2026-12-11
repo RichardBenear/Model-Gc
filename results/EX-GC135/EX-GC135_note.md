@@ -1,6 +1,6 @@
 # EX-GC135 note: real-time gravity in the CVM. The graviton is a light-speed wave carrying Newton's G at every frequency tested, and the slow growth does not fade at short wavelengths
 
-2026-12-11 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC135_plan.md) (forecasts frozen 61f1340; driver, scorer, recompute 951a4cc, before any production record) | PI go-ahead on decision card 2026-12-10 23:40 UTC ("Run it, cap 9 core-h (cloud)"). Used **7.26 core-h** in the ledger (phase 0 0.28, production 6.98), plus about 0.65 lost when the cloud container restarted mid-run (logged), so about 7.9 of 9. 93 records. Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). Counted-Vacuum Model (CVM), our construction. **Closure pending.**
+2026-12-11 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC135_plan.md) (forecasts frozen 61f1340; driver, scorer, recompute 951a4cc, before any production record) | PI go-ahead on decision card 2026-12-10 23:40 UTC ("Run it, cap 9 core-h (cloud)"). Used **7.26 core-h** in the ledger (phase 0 0.28, production 6.98), plus about 0.65 lost when the cloud container restarted mid-run (logged), so about 7.9 of 9. 93 records. Cloud, Linux, Python 3.13, numpy 2.x (platform in each record). Counted-Vacuum Model (CVM), our construction. **PI CLOSED 2026-12-11 15:09 UTC** (Richard: "go ahead and close 135 / 136").
 
 ## Result first
 
