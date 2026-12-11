@@ -462,3 +462,7 @@ EX-GC137 B1 RESULT (2026-12-11, ~0.6 core-h of 3): curved engine (const metric e
 2+1D curved one-G test on random spinor substrate: spec/EX-GC138_plan.md. PI picked "Plan a 2+1D curved one-G test" (card 17:11 UTC). Needs go-ahead + cap (8 core-h cloud requested). Dev under GC137 B1 cap: B1 total ~2.5 of 3 core-h.
 EX-GC138 go-ahead 2026-12-11 17:54 UTC (card "Run it, cap 8 core-h (cloud)"). Driver src/exgc138_run.py (committed before production), in-run stop 7.5. EXPLORATORY.
 EX-GC138 RESULT (2026-12-11, ~7.7 of 8 core-h): G2, F1, F3 pass; G1 narrow fail (incomplete stars only in reading points); F2 (one covariant action) FAIL chi2 44/2. Post hoc: longitudinal pure-gauge leftover 2.57 +- .02 -> construction not intrinsic under longitudinal re-spacing; conformal channel unreliable. TT channel: pure-EH scaling, lattice kappa ~6x continuum, no graviton mass. Note results/EX-GC138/EX-GC138_note.md. PI closure pending.
+2026-12-11 19:57 UTC: PI CLOSED EX-GC137 (Stage A + B1) and EX-GC138 ("close 137 and 138").
+
+## EX-GC139 (pre-run, 2026-12-11)
+PI 19:57 UTC: "Go ahead and rebuild the construction." No cap named -> default exploratory cap 2 core-h (cloud). Rebuild the curved star construction with exact geodesics (exact inverse exponential map by vectorised shooting, parallel transport along the geodesic), so that any pure coordinate change is exact. Gates: transverse and longitudinal pure gauge leftovers ~ 0; constant metric = old engine. Then a small dev look at the conformal channel. A rerun of GC138 needs its own plan and cap. EXPLORATORY.
