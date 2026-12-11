@@ -43,6 +43,8 @@ class Metric:
             I[:, 0, 1] += e * c; I[:, 1, 0] += e * c; return I
         if self.kind == 'conf':
             return I * np.exp(2 * e * c)[:, None, None]
+        if self.kind == 'gaugez':                                # pull-back of flat space by x2 -> x2 + (eps/k) sin(k x2)
+            I[:, 2, 2] = (1 + e * c) ** 2; return I
         if self.kind == 'tt1':                                   # det g = 1 pointwise (no proper-volume change)
             a = np.sqrt(1 + (e * c) ** 2); I[:, 0, 0] = a; I[:, 1, 1] = a; I[:, 0, 1] = e * c; I[:, 1, 0] = e * c; return I
         if self.kind == 'conf1':                                 # conformal, total proper volume unchanged
@@ -53,6 +55,8 @@ class Metric:
     def remap(self, X):
         """Map uniform (unit-density) points to Poisson points with density sqrt(g), keeping their number; exact for
         metrics depending on x2 only whose total proper volume equals L^d (flat, gauge, tt1, conf1)."""
+        if self.kind == 'gaugez':                                # X = flat coordinates; return x = phi^-1(X)
+            z = np.linspace(0, self.L, 20001); Y = X.copy(); Y[:, 2] = np.interp(X[:, 2], z + self.eps / self.k * np.sin(self.k * z), z); return Y
         if self.kind not in ('conf1',): return X
         d = X.shape[1]; z = np.linspace(0, self.L, 20001); Xz = np.zeros((len(z), d)); Xz[:, 2] = z
         rho = self.sqrtg(Xz); cdf = np.concatenate([[0], np.cumsum(0.5 * (rho[1:] + rho[:-1]) * np.diff(z))]); cdf *= self.L / cdf[-1]
@@ -60,7 +64,9 @@ class Metric:
 
     def phi(self, X):
         """gauge only: the diffeomorphism to flat space."""
-        Y = X.copy(); Y[:, 0] += self.eps / self.k * np.sin(self.k * X[:, 2]); return Y
+        Y = X.copy()
+        if self.kind == 'gaugez': Y[:, 2] += self.eps / self.k * np.sin(self.k * X[:, 2]); return Y
+        Y[:, 0] += self.eps / self.k * np.sin(self.k * X[:, 2]); return Y
 
     def sqrtg(self, X): return np.sqrt(np.linalg.det(self.g(X)))
 

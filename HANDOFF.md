@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC138 RUN (Claude, exploratory, cloud, ~7.7 of 8 core-h) — PI closure pending
+
+[Plan](spec/EX-GC138_plan.md) · [Note](results/EX-GC138/EX-GC138_note.md). 2+1D curved random spinor substrate, one-G test. F2 (one covariant action) FAILED, but post hoc the curved construction costs 2.57 under a longitudinal coordinate change, so the conformal channel is construction error; TT channel looks like one Newton term (~6x continuum), no graviton mass (F1 pass). Next: make the star construction exactly intrinsic for x2-only metrics, gate on both gauge checks, rerun. EX-GC137 B1 note: results/EX-GC137/EX-GC137B1_note.md.
+
 ## EX-GC137 Stage A RUN (Claude, exploratory, cloud, ~1.9 of 2 core-h) — PI closure pending
 
 [Design](spec/EX-GC137_design.md) · [Plan](spec/EX-GC137_plan.md) · [Note](results/EX-GC137/EX-GC137_note.md). 4D random spinor substrate (`src/exgc137.py`: Poisson-Delaunay, Voronoi weights, Wilson-Dirac, PV). All pass: no extensive shape term on random points (0.4% of the labelled grid's, consistent with 0); grid off 38-74x; size matches continuum within +-22% at L4/L5. Re-linking noise grows ~L^3: must be cut before Stage B (curved response, one-G ratio).
