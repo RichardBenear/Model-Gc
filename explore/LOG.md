@@ -449,3 +449,6 @@ question and method, who, cap, PI go-ahead, outcome.
 
 ## EX-GC137 (design only, 2026-12-11)
 4D random spinor substrate: design in spec/EX-GC137_design.md (vertex spinors on 4D Poisson-Delaunay torus, P1/Voronoi weights, Spin(4) transport, intrinsic Wilson, PV). Desk benchmark: universal 4D AP shape response Delta(0.15)=0.136153, Delta(0.3)=0.596180. Nothing run; Stage A needs PI go-ahead and cap.
+
+## EX-GC137 Stage A (pre-run, 2026-12-11)
+PI go-ahead 15:19 UTC (card "Plan and run Stage A, cap 2 core-h"). Plan spec/EX-GC137_plan.md (frozen before production). 4D Poisson-Delaunay Wilson-Dirac (Voronoi weights) + PV (0,.6,.9; 1,-1.8,.8); strain eps 0.3 at L4 (80), L5 (40), L6 (6); gates, spectrum/doublers, no-extensive-term T1, size T2. Dev ~0.55 core-h; production stop 1.40. EXPLORATORY.
