@@ -1,0 +1,24 @@
+{
+ "note": "EX-GC135 development probe (not scored). One circle-type point k=0.1 (mu at s=1), Q=-ik+0.18k, scalar+vector tensors (6), m 0.1 and 0.6, L 12/16/20, symmetric routing. Uniform subtracted (L20 from GC132 records, L12/16 computed here).",
+ "per_flavour_rel_change_vs_L20": {
+  "L12": 0.032,
+  "L16": 0.0036
+ },
+ "per_flavour_note": "mass-independent (same for m 0.1 and 0.6): cancels under STr 1 = 0",
+ "balanced_m01_minus_m06_rel_change_vs_L20": {
+  "L12": 0.00193,
+  "L16": 0.000173
+ },
+ "cpu_s_6tensors_4workers": {
+  "L12": 60,
+  "L16": 188,
+  "L20": 445
+ },
+ "dev_L8": {
+  "noshift_vs_respB": 4.1e-15,
+  "shift_vs_respB": 0.000106,
+  "cauchy_mean_rel": 3.5e-15,
+  "cpu_respB": 13.1,
+  "cpu_respBc": 14.1
+ }
+}

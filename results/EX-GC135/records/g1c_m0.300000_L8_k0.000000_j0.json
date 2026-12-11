@@ -1,0 +1,1 @@
+{"kind": "g1c", "m": 0.3, "L": 8, "k": 0.0, "j": 0, "cauchy_rel": 3.509036562407184e-15, "cpu_s": 137.13985565, "meta": {"platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39", "python": "3.13.18", "numpy": "2.5.3", "scipy": "1.18.1"}}
