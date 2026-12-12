@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC141 PLANNED (Claude, exploratory, PI PC) — not run, awaiting go-ahead + cap
+
+[Plan](spec/EX-GC141_plan.md). Is the 4D random spinor substrate (exact-geodesic cells, `src/exgc139.py` run in 4D) exactly relabelling-invariant? Pure-gauge leftovers in a shift-type and a longitudinal channel at L4-L6, PV-combined, vs the GC137 B1 construction as a failing control. Supports the paper's dynamics argument (no relabelling residual -> no growing constraint modes); computes no dynamics. Dev: transverse ~1e-8, longitudinal ~2e-5 per mass (step^4 error, cancels in PV). Requested cap 12 PC core-h (stop 11, estimate ~8). Run: `$env:MODELG_WORKERS=8; python src/exgc141_run.py run 11`, then `python src/exgc141_score.py`.
+
 ## EX-GC140 RUN (Claude, exploratory, PI PC, 57.3 of 65 core-h) — PI CLOSED 2026-12-12 13:42 UTC
 
 [Plan](spec/EX-GC140_plan.md) · [Note](results/EX-GC140/EX-GC140_note.md). One-G rerun on exact-geodesic cells (`src/exgc139.py`). F1 (no graviton mass), F2 (one covariant action, p 0.99), F3 (continuum signs) pass; G1 fails (L16 incomplete stars 11%, Poisson voids, also in flat builds), G2 narrow fail (longitudinal leftover 1.1e-5 per mass, cancels in PV sum). Lattice = continuum within noise in both channels; Newton-only fit also acceptable, so "one G" is shown only to ~30-60%. Sharper answer needs ~10x samples or a lower-noise observable.
