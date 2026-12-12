@@ -1,4 +1,4 @@
-# EX-GC142 result: the photon's vacuum weakens the lapse stiffness (EXPLORATORY, cloud) — closure pending
+# EX-GC142 result: the photon's vacuum weakens the lapse stiffness (EXPLORATORY, cloud) — PI CLOSED 2026-12-12 19:16 UTC
 
 Plan [spec/EX-GC142_plan.md](../../spec/EX-GC142_plan.md). Go-ahead 2026-12-12 18:37 UTC (card, cap 0.5 core-h).
 Run 2026-12-12, cloud (Linux, 4 workers), **0.045 core-h**, 7 jobs, none failed. CVM, our construction.
