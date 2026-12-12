@@ -1,6 +1,6 @@
 # EX-GC141 note: the 4D random spinor substrate is exactly relabelling-invariant
 
-2026-12-12 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC141_plan.md) (forecasts, driver and scorer frozen b691684, before any production record) | PI go-ahead on decision card 14:44 UTC ("Run it in the cloud, cap 3 core-h"). Used **2.47 core-h** in production (37 jobs, none failed), plus ~0.5 development before the plan and ~0.2 recompute, all in the cloud. Cloud, Linux, 4 workers, Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (platform in each record). Counted-Vacuum Model (CVM), our construction. Status: done, PI closure pending.
+2026-12-12 | EXPLORATORY | Claude | [Plan](../../spec/EX-GC141_plan.md) (forecasts, driver and scorer frozen b691684, before any production record) | PI go-ahead on decision card 14:44 UTC ("Run it in the cloud, cap 3 core-h"). Used **2.47 core-h** in production (37 jobs, none failed), plus ~0.5 development before the plan and ~0.2 recompute, all in the cloud. Cloud, Linux, 4 workers, Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (platform in each record). Counted-Vacuum Model (CVM), our construction. Status: done. **PI CLOSED 2026-12-12 17:03 UTC** (Richard: "go ahead and close 141").
 
 ## Result first
 
