@@ -1,7 +1,7 @@
 # EX-GC137 Stage A result: 4D random spinor substrate (EXPLORATORY)
 
 CVM, our construction. Plan `spec/EX-GC137_plan.md` (frozen, commit dd9f46f, before production). Run 2026-12-11, cloud,
-4 workers. Status: done, PI closure pending.
+4 workers. Status: PI CLOSED 2026-12-11 19:57 UTC.
 
 ## Conclusion
 All gates and all four scored forecasts pass. On 4D random points with no labels, the Wilson-Dirac vacuum (with PV

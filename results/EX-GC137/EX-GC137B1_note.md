@@ -1,7 +1,7 @@
 # EX-GC137 Stage B1 result: curved metrics on the 4D random spinor substrate (EXPLORATORY, development stage)
 
 CVM, our construction. Plan `spec/EX-GC137B_plan.md`; go-ahead 2026-12-11 16:37 UTC, cap 3 core-h; used ~0.6.
-Development seeds only (137800000+); nothing here is a scored test. Status: done, PI review pending.
+Development seeds only (137800000+); nothing here is a scored test. Status: PI CLOSED 2026-12-11 19:57 UTC.
 
 ## Conclusion
 The curved machinery works, but the 4D curved measurement (B2 as planned) is **not affordable and would not be

@@ -2,7 +2,7 @@
 
 CVM, our construction. Plan `spec/EX-GC138_plan.md` (frozen, commit 2c57922; driver committed before production).
 Run 2026-12-11, cloud, 4 workers; stopped by the in-run limit at 7.19 core-h (+0.2 post hoc diagnostic, ~0.1
-recompute, a few cut jobs; total ~7.7 of 8). Status: done, PI closure pending.
+recompute, a few cut jobs; total ~7.7 of 8). Status: PI CLOSED 2026-12-11 19:57 UTC.
 
 ## Conclusion
 **Not decided, and the main forecast failed.** The covariant "one G" fit (F2) is rejected (chi^2 44 on 2 dof). But a
