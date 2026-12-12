@@ -1,8 +1,8 @@
 # Handoff — current state
 
-## EX-GC142 PLANNED (Claude, exploratory, cloud) — not run, needs PI go-ahead + cap (0.5 core-h requested)
+## EX-GC142 RUN (Claude, exploratory, cloud, 0.045 of 0.5 core-h) — closure pending
 
-[Plan](spec/EX-GC142_plan.md). Lapse stiffness of the counted photon vacuum (`src/exgc142.py`). Development: negative, K = -eps1/2 (rule G) and -eps1/4 (rule A), about -25% of one DK field; run = held-out L 48/64 confirmation with a separate full-3D path.
+[Plan](spec/EX-GC142_plan.md) · [Note](results/EX-GC142/EX-GC142_note.md). ALL PASS. Counted photon vacuum lapse stiffness is negative, K = -eps1/2 (rule G, -1.194) and -eps1/4 (rule A), about -25% of one DK field; deviation 0.41/L^2; one DK + one photon still attractive (G x1.33).
 
 ## EX-GC141 RUN (Claude, exploratory, cloud, 2.47 of 3 core-h) — PI CLOSED 2026-12-12 17:03 UTC
 
