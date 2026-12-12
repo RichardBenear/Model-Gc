@@ -482,3 +482,4 @@ EX-GC141 RESULT (2026-12-12, cloud, 2.47 of 3 core-h, 37 jobs, none failed or ex
 
 ## EX-GC142 (planned 2026-12-12, not run)
 PI: "Yes, let's do the photon study" (does the photon's own vacuum change the induced stiffness K?). Plan spec/EX-GC142_plan.md, engine src/exgc142.py, driver src/exgc142_run.py, separate path src/exgc142_recompute.py, scorer src/exgc142_score.py (forecasts frozen). Development (cloud, seconds): counted Maxwell vacuum gives NEGATIVE lapse stiffness, K -> -eps1/2 (rule G, -1.195) and -eps1/4 (rule A), eps1 = photon zero-point energy per site; about -25% of K_DK. Production = held-out confirmation at L 48/64. Needs go-ahead + cap (0.5 core-h cloud requested, stop 0.45, estimate < 0.1). EXPLORATORY.
+EX-GC142 go-ahead 2026-12-12 18:37 UTC (card "Run it in the cloud, cap 0.5 core-h"). Cloud, 4 workers, in-run stop 0.45. EXPLORATORY.
