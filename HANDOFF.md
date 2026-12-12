@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC142 PLANNED (Claude, exploratory, cloud) — not run, needs PI go-ahead + cap (0.5 core-h requested)
+
+[Plan](spec/EX-GC142_plan.md). Lapse stiffness of the counted photon vacuum (`src/exgc142.py`). Development: negative, K = -eps1/2 (rule G) and -eps1/4 (rule A), about -25% of one DK field; run = held-out L 48/64 confirmation with a separate full-3D path.
+
 ## EX-GC141 RUN (Claude, exploratory, cloud, 2.47 of 3 core-h) — PI CLOSED 2026-12-12 17:03 UTC
 
 [Plan](spec/EX-GC141_plan.md) · [Note](results/EX-GC141/EX-GC141_note.md). ALL PASS: 4D random spinor substrate exactly relabelling-invariant (shift-type leftover <= 9e-8 per flavour, PV <= 1.3e-8, L4-6; longitudinal 2e-5 per flavour = RK4 step error (ratio 17 at 2x steps), PV <= 1.9e-7; rho 5e-5 of TT signal; old GC137 B1 control 0.31). Recompute agrees to 2e-11. Original plan text: Is the 4D random spinor substrate (exact-geodesic cells, `src/exgc139.py` run in 4D) exactly relabelling-invariant? Pure-gauge leftovers in a shift-type and a longitudinal channel at L4-L6, PV-combined, vs the GC137 B1 construction as a failing control. Supports the paper's dynamics argument (no relabelling residual -> no growing constraint modes); computes no dynamics. Dev: transverse ~1e-8, longitudinal ~2e-5 per mass (step^4 error, cancels in PV). Requested cap 12 PC core-h (stop 11, estimate ~8). Run: `$env:MODELG_WORKERS=8; python src/exgc141_run.py run 11`, then `python src/exgc141_score.py`.
