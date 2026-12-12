@@ -1,10 +1,10 @@
 # Handoff — current state
 
-## EX-GC140 RUN (Claude, exploratory, PI PC, 57.3 of 65 core-h) — PI closure pending
+## EX-GC140 RUN (Claude, exploratory, PI PC, 57.3 of 65 core-h) — PI CLOSED 2026-12-12 13:42 UTC
 
 [Plan](spec/EX-GC140_plan.md) · [Note](results/EX-GC140/EX-GC140_note.md). One-G rerun on exact-geodesic cells (`src/exgc139.py`). F1 (no graviton mass), F2 (one covariant action, p 0.99), F3 (continuum signs) pass; G1 fails (L16 incomplete stars 11%, Poisson voids, also in flat builds), G2 narrow fail (longitudinal leftover 1.1e-5 per mass, cancels in PV sum). Lattice = continuum within noise in both channels; Newton-only fit also acceptable, so "one G" is shown only to ~30-60%. Sharper answer needs ~10x samples or a lower-noise observable.
 
-## EX-GC139 (Claude, exploratory, cloud, ~1.25 of 2 core-h) — PI closure pending
+## EX-GC139 (Claude, exploratory, cloud, ~1.25 of 2 core-h) — PI CLOSED 2026-12-12 13:42 UTC
 
 [Note](results/EX-GC139/EX-GC139_note.md). Exact-geodesic curved cells: pure-gauge leftovers -2e-10 / -9e-8 (old 2.57); dev L12 near continuum.
 

@@ -1,7 +1,7 @@
 # EX-GC139: exact-geodesic curved construction (EXPLORATORY, development)
 
 CVM, our construction. PI 2026-12-11 19:57 UTC: "Go ahead and rebuild the construction" (default cap 2 core-h;
-used ~1.25, cloud). Dev seeds 139700000+. Status: done, PI review pending.
+used ~1.25, cloud). Dev seeds 139700000+. Status: done. **PI CLOSED 2026-12-12 13:42 UTC.**
 
 ## Conclusion
 The rebuilt construction is exact under coordinate changes, and with it the GC138 discrepancies largely disappear:

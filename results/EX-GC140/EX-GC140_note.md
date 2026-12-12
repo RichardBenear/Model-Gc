@@ -2,7 +2,7 @@
 
 CVM, our construction. Plan spec/EX-GC140_plan.md (frozen, commit 073644f). PI go-ahead 2026-12-11 23:11 UTC (card,
 cap 65 PC core-h). Run on the PI PC (Windows 11, Python 3.13.2, numpy 2.2.4, scipy 1.16.1, 8 workers); in-run stop at
-**57.3 core-h** (stop rule 60). Status: done, PI review pending.
+**57.3 core-h** (stop rule 60). Status: done. **PI CLOSED 2026-12-12 13:42 UTC.**
 
 ## Conclusion
 With exact cells, the random spinor substrate gives the continuum one-loop gravity response in both channels to
