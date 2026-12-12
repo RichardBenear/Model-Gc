@@ -84,7 +84,7 @@ def run(stop_h):
         for r in pool.imap_unordered(safe_job, todo):
             (REC / name((r['tag'], r['s']))).write_text(json.dumps(r) + '\n'); used += r['cpu_s'] / 3600
             print(r['tag'], r['s'], '%.0f s' % r['cpu_s'], r.get('error', ''), 'used %.3f' % used, flush=True)
-            if used + (W - 1) * 1000 / 3600 >= stop_h:          # ~1000 s = a mean job on the PC
+            if used + (W - 1) * float(os.environ.get('GC141_RESERVE_S', 1000)) / 3600 >= stop_h:   # ~1000 s = a mean job on the PC
                 print('STOP at %.3f core-h' % used, flush=True); pool.terminate(); break
 
 
