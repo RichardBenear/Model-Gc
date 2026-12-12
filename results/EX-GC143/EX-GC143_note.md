@@ -3,7 +3,7 @@
 CVM, our construction. Plan `spec/EX-GC143_plan.md` (frozen, commit 320be96). PI go-ahead 2026-12-12 20:26 UTC
 (card "Run it, cap 2.5 core-h (cloud)"). Run in the cloud (Linux, Python 3.13.18, numpy 2.5.3, scipy 1.18.1).
 Cost: 1.70 core-h ledger + ~0.2 lost (one worker killed for lack of memory, run restarted with 2 workers) + 0.12
-recompute = ~2.0 of 2.5. Closure pending.
+recompute = ~2.0 of 2.5. **PI CLOSED 2026-12-12 22:24 UTC** (verdicts unchanged; F5 fail stands).
 
 ## Result in one paragraph
 Light on the CVM's random substrate has **no linear energy dependence** of its speed (the effect Fermi and LHAASO rule
