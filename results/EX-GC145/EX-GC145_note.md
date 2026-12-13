@@ -3,7 +3,7 @@
 2026-12-13 | cloud (Linux, 4 workers) | Claude: all roles | CVM, our construction.
 Plan `spec/EX-GC145_plan.md` (frozen in 9c90945). PI go-ahead 03:02 UTC (card "Run it, cap 2.5 core-h (cloud)").
 Compute: 1.99 core-h production ledger + ~0.2 recompute (SuperLU re-factorisation of one L16 sample) ≈ 2.2 of 2.5.
-Desk background: `EX-GC145_desk_note.md`. Closure pending.
+Desk background: `EX-GC145_desk_note.md`. **PI CLOSED 2026-12-13 16:15 UTC** ("go ahead and add the lambda story into the paper and then close 145"). Registered verdicts unchanged (H4 fail stands).
 
 ## Result first
 - **Lighter vacuum fields shrink the amplitude, and faster than forecast.** From s = 1 down to s = 0.25 (fields 4×
