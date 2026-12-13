@@ -42,3 +42,5 @@ The verdict is unchanged; only the label is inaccurate (recorded here, scorer no
 ## Files
 `results/EX-GC147/stage1/records/D_L8_000-007.json`, `stage1_scores.json`, `recompute.json`,
 `recompute_fresh_s000.json`, `ledger.jsonl`; log `results/EX-GC147/stage1_run_log.txt`.
+
+**PI CLOSED 2026-12-13 23:23 UTC (Richard: "go ahead and close stage 0 and stage 1").**

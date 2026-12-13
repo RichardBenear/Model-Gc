@@ -71,3 +71,5 @@ smaller than the heat-kernel estimate, or the lattice suppresses it at these wav
 `src/exgc147.py` (fast build), `src/exgc147_g0.py`, `src/exgc147_g1.py`, `src/exgc147_g3.py`, `src/exgc147_run.py`
 (G2/N1 driver), `src/exgc147_score.py`, `src/exgc147_recompute.py`, `src/exgc147_ledger.py`; records in
 `results/EX-GC147/stage0/`.
+
+**PI CLOSED 2026-12-13 23:23 UTC (Richard: "go ahead and close stage 0 and stage 1").**
