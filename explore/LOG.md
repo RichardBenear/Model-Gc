@@ -508,3 +508,4 @@ EX-GC145 RESULT (2026-12-13, cloud, 1.99 core-h ledger + ~0.2 recompute of 2.5; 
 ## EX-GC146 (planned 2026-12-13, not run)
 PI 14:38 UTC: "doing the 4D lambda study would be a definitive test". Plan spec/EX-GC146_plan.md; src/exgc146_run.py/_score.py/_recompute.py frozen. 4D fixed-count, s 0.5/0.707/1/1.414, box 5 (40 new) + box 4 (40, = GC144 B4L4 events). F1 alpha exponent s .707-1.414 L5 in [1.5,2.6]; F2 sigma/rho exponent [-0.1,0.8]; F3 L5/L4 [0.75,1.33]; F4 alpha(s1,L5) [1.4,3.0]. Box 6 unaffordable (>50 min/sample/4 masses cloud). ~19 cloud core-h or 50-70 PC core-h (needs CHOLMOD; 4 workers). Dev timing ~1.0 core-h. Needs go-ahead + machine + cap. EXPLORATORY. Claude.
 EX-GC146 go-ahead 2026-12-13 15:54 UTC (card "My PC, cap 75 core-h"). PI PC, 4 workers, in-run stop 70; check command first. EXPLORATORY.
+2026-12-12 22:24 UTC: PI CLOSED EX-GC143 ("close gc143"). Registered verdicts unchanged (F5 fail stands).
