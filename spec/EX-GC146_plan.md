@@ -1,5 +1,7 @@
 # EX-GC146 plan: the everpresent-Λ amplitude in 4D at lighter vacuum fields (EXPLORATORY)
 
+**ABORTED by the PI 2026-12-13 16:07 UTC before any production run** ("I would like to abort this GC146. It is not worth the effort."; the PC run needed a CHOLMOD install that did not build). No records exist.
+
 CVM, our construction. PI 2026-12-13 14:38 UTC: "doing the 4D lambda study would be a definitive test" (after
 EX-GC144 and EX-GC145). **Not run.** Needs a go-ahead, a machine and a cap (options below). Driver
 `src/exgc146_run.py`, scorer `src/exgc146_score.py`, separate recompute `src/exgc146_recompute.py` are frozen with
