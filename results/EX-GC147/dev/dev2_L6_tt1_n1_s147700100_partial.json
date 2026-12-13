@@ -1,0 +1,30 @@
+{
+ "L": 6,
+ "seed": 147700100,
+ "note": "run stopped by hand during the distance-3 colouring (too slow); exact and plain-probe numbers were only written at the end and are lost",
+ "colour_r1": {
+  "ncol": 19,
+  "solves_per_estimate": 608,
+  "reps": [
+   0.039985297509012134,
+   0.26976948361783487,
+   -0.025273302989248715,
+   0.22913812876155276
+  ],
+  "sd": 0.14325518612699525,
+  "err": -0.08503308012887095
+ },
+ "colour_r2": {
+  "ncol": 113,
+  "solves_per_estimate": 3616,
+  "reps": [
+   0.19582267713289728,
+   0.18544361471258572,
+   0.2049120121390195,
+   0.1847966232830729
+  ],
+  "sd": 0.009556763643997754,
+  "err": -0.02069425003676484
+ },
+ "exact_PV_implied": 0.2134379818536587
+}

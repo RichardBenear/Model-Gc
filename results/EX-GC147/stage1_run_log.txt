@@ -1,0 +1,12 @@
+todo 12 used 0.000
+[8, 2] 4276 s  used 1.188
+[8, 0] 4378 s  used 2.404
+[8, 1] 4594 s  used 3.680
+--- restart Sun Dec 13 20:53:49 UTC 2026 detached, GC147_MAXS=9 (3 full batches; samples 3-5 restarted after ~3 min lost)
+todo 6 used 3.680
+[8, 3] 4312 s  used 5.596
+[8, 4] 4442 s  used 6.829
+[8, 5] 4502 s  used 8.080
+[8, 6] 4325 s  used 9.281
+[8, 7] 4297 s  used 10.475
+--- Sun Dec 13 23:20:53 UTC 2026 runner stopped by hand after 8 samples (sample 8 dropped at start, ~1 s lost); ledger 10.475 core-h incl. 0.718 recompute
