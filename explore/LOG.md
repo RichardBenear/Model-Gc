@@ -498,3 +498,6 @@ PI 23:05 UTC: "yes, go ahead" (plan steps 1 and 2 of the everpresent-Λ outline:
 EX-GC144 go-ahead 2026-12-13 00:02 UTC (card "Run it, cap 3 core-h (cloud)"). Cloud, 4 workers, in-run stop 2.6. EXPLORATORY.
 EX-GC144 RESULT (2026-12-13, cloud, 2.45 core-h ledger + 0.10 recompute of 3; closure pending): G1-G3, F1 (3 scales), F2, F3, F4 all pass. 1/sqrt(N) law holds (3D exponents -0.49/-0.46/-0.56 over 19x in N; 4D L4/L3 0.98); alpha_CVM = 8piG sigma = 2.14 +- 0.18 at s 1 (5.33 at s 2), ~100x the 0.01-0.02 everpresent-Lambda fits use; alpha 0.015 would need s ~0.02. In-run stop left 4D at 47/44 of 48 samples. Note results/EX-GC144/EX-GC144_note.md. Claude.
 2026-12-13 01:54 UTC: PI CLOSED EX-GC144 ("go ahead and close and let's find why the scale is wrong").
+
+## EX-GC145 (development only, 2026-12-13)
+PI 01:54 UTC: "let's find why the scale is wrong" (EX-GC144 alpha ~2 vs 0.01-0.02). Desk breakdown + dev check (src/exgc145_dev.py, ~0.1 core-h cloud, dev seeds 20261214): alpha = (sigma/rho) x Lambda_bare a^2 = 0.128 x 16.7; noise ~10% of the bare cell-scale vacuum energy -> CC problem returns via the noise. Fixing cell counts: alpha 2.1->1.5; 5th PV (STr m^4 ln m^2=0): 4D L3 alpha 1.70->0.61 (G weakens 3x). Fix needs hierarchy s~0.02 if alpha~s^1.3 holds. Note results/EX-GC145/EX-GC145_desk_note.md. EXPLORATORY. Claude.
