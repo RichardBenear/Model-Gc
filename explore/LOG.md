@@ -510,3 +510,4 @@ PI 14:38 UTC: "doing the 4D lambda study would be a definitive test". Plan spec/
 EX-GC146 go-ahead 2026-12-13 15:54 UTC (card "My PC, cap 75 core-h"). PI PC, 4 workers, in-run stop 70; check command first. EXPLORATORY.
 2026-12-12 22:24 UTC: PI CLOSED EX-GC143 ("close gc143"). Registered verdicts unchanged (F5 fail stands).
 2026-12-13 16:07 UTC: PI ABORTED EX-GC146 before any production run ("not worth the effort"; scikit-sparse/CHOLMOD would not build on the PC). No records. EX-GC145 closure still pending.
+2026-12-13 16:15 UTC: PI CLOSED EX-GC145 ("go ahead and add the lambda story into the paper and then close 145"). Registered verdicts unchanged (H4 box-check fail stands). Lambda story (GC144+145) added to the CVM paper as v3.2 (cvm-induced-gravity PR #19).
