@@ -19,3 +19,21 @@
 {"tag": "N1", "cpu_s": 114.05203281600001, "utc": "2026-12-13T19:02:14Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 2]}
 {"tag": "N1", "cpu_s": 318.730480778, "utc": "2026-12-13T19:02:16Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 1]}
 {"tag": "N1", "cpu_s": 576.467146253, "utc": "2026-12-13T19:04:55Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 0]}
+{"tag": "N1", "cpu_s": 115.08601671300005, "utc": "2026-12-13T19:06:52Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 3]}
+{"tag": "N1", "cpu_s": 592.2671642, "utc": "2026-12-13T19:06:59Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 1]}
+{"tag": "N1", "cpu_s": 307.123060556, "utc": "2026-12-13T19:07:25Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 2]}
+{"tag": "N1", "cpu_s": 103.30172540600006, "utc": "2026-12-13T19:09:10Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 4]}
+{"tag": "N1", "cpu_s": 567.060697659, "utc": "2026-12-13T19:11:50Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 2]}
+{"tag": "N1", "cpu_s": 334.38963622100005, "utc": "2026-12-13T19:12:30Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 3]}
+{"tag": "N1", "cpu_s": 115.98219763799989, "utc": "2026-12-13T19:14:27Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 5]}
+{"tag": "N1", "cpu_s": 318.8957284490001, "utc": "2026-12-13T19:14:32Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 4]}
+{"tag": "N1", "cpu_s": 653.7813596110001, "utc": "2026-12-13T19:17:59Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 3]}
+{"tag": "N1", "cpu_s": 108.97314712100001, "utc": "2026-12-13T19:19:49Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 6]}
+{"tag": "N1", "cpu_s": 359.914119239, "utc": "2026-12-13T19:20:29Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 5]}
+{"tag": "N1", "cpu_s": 607.557064844, "utc": "2026-12-13T19:22:02Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 4]}
+{"tag": "N1", "cpu_s": 110.61644036300004, "utc": "2026-12-13T19:22:20Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 7]}
+{"tag": "N1", "cpu_s": 104.95328309599995, "utc": "2026-12-13T19:24:06Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 8]}
+{"tag": "N1", "cpu_s": 598.1111734660001, "utc": "2026-12-13T19:24:36Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 5]}
+{"tag": "N1", "cpu_s": 301.78548531699994, "utc": "2026-12-13T19:24:53Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 6]}
+{"tag": "recompute", "cpu_s": 258.059048324, "utc": "2026-12-13T19:31:19Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"}
+{"tag": "recompute", "cpu_s": 265.003506109, "utc": "2026-12-13T19:31:26Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"}

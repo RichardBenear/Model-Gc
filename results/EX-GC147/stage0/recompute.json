@@ -1,0 +1,27 @@
+{
+ "out": {
+  "0": {
+   "P_recompute": 0.15557783886572896,
+   "channels": {
+    "cos": 0.08798126925414351,
+    "sin": 0.060620290501637086,
+    "uni": -0.006976279109948358
+   },
+   "P_record_exact": 0.15559265063658856,
+   "P_record_stoch": 0.15678913638531697,
+   "diff": -1.4811770859601836e-05
+  },
+  "4": {
+   "P_recompute": 0.13732142178922668,
+   "channels": {
+    "cos": -0.22178963782998373,
+    "sin": -0.0614104465057661,
+    "uni": -0.4205215061249765
+   },
+   "P_record_exact": 0.1373356488849149,
+   "P_record_stoch": 0.12349382415956252,
+   "diff": -1.4227095688212898e-05
+  }
+ },
+ "note": "two parallel runs (samples 0 and 4) wrote the same file; both results copied from their logs; CPU of each is in the ledger"
+}
