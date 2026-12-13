@@ -1,0 +1,2 @@
+5 0.707 n [625, 11753, 40762, 49390, 19756] build 10 s 4 masses 366 s peak RSS 2.54 GB
+L6 s0.707 4 masses: still in CHOLMOD factorisation after 50 min cpu (cloud), stopped
