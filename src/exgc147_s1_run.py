@@ -60,7 +60,7 @@ def used_h(): return sum(json.loads(l)['cpu_s'] for l in LED.read_text().splitli
 
 
 def run(stop_h):
-    REC.mkdir(parents=True, exist_ok=True); todo = [s for s in range(NS) if not (REC / f'D_L8_{s:03d}.json').exists()]
+    REC.mkdir(parents=True, exist_ok=True); todo = [s for s in range(int(os.environ.get('GC147_MAXS', NS))) if not (REC / f'D_L8_{s:03d}.json').exists()]
     W = int(os.environ.get('MODELG_WORKERS', 3)); print('todo', len(todo), 'used %.3f' % used_h(), flush=True)
     with Pool(W, maxtasksperchild=1) as pool:
         for r in pool.imap_unordered(safe_job, todo):
