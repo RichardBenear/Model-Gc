@@ -1,0 +1,21 @@
+{"tag": "G1", "cpu_s": 146.89926205999998, "utc": "2026-12-13T18:24:07Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001000}
+{"tag": "G1", "cpu_s": 226.262815049, "utc": "2026-12-13T18:32:59Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001000}
+{"tag": "G0", "cpu_s": 1500.0, "utc": "2026-12-13T18:35:25Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "note": "run hit the 1500 s timeout during seed 1; CPU counted at the timeout; seed 0 results kept from the log"}
+{"tag": "G1", "cpu_s": 226.941128547, "utc": "2026-12-13T18:37:09Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001000}
+{"tag": "G1", "cpu_s": 206.946271808, "utc": "2026-12-13T18:42:16Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001000}
+{"tag": "G1", "cpu_s": 144.451033691, "utc": "2026-12-13T18:45:42Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001000}
+{"tag": "G1", "cpu_s": 126.908533484, "utc": "2026-12-13T18:48:01Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "tt1", "seed": 147001002}
+{"tag": "G1", "cpu_s": 145.588605779, "utc": "2026-12-13T18:48:20Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 4, "kind": "conf1", "seed": 147001001}
+{"tag": "G1", "cpu_s": 412.549581568, "utc": "2026-12-13T18:52:49Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 5, "kind": "tt1", "seed": 147001100}
+{"tag": "G1", "cpu_s": 470.957160985, "utc": "2026-12-13T18:53:49Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "L": 5, "kind": "conf1", "seed": 147001101}
+{"tag": "smoke", "cpu_s": 106.5, "utc": "2026-12-13T18:55:02Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "note": "driver smoke test L4 s0 into /tmp (not a record)"}
+{"tag": "G3", "cpu_s": 1.7434863889999999, "utc": "2026-12-13T18:55:32Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "which": "tt", "L": 4}
+{"tag": "G3", "cpu_s": 4.622273023, "utc": "2026-12-13T18:55:45Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "which": "tt", "L": 4}
+{"tag": "G3", "cpu_s": 9.329611277, "utc": "2026-12-13T18:55:55Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "which": "other", "L": 4}
+{"tag": "G3", "cpu_s": 14.733871698, "utc": "2026-12-13T18:56:10Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "which": "tt", "L": 5}
+{"tag": "N1", "cpu_s": 101.650252205, "utc": "2026-12-13T18:56:54Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 0]}
+{"tag": "N1", "cpu_s": 107.094795653, "utc": "2026-12-13T18:57:00Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 1]}
+{"tag": "N1", "cpu_s": 304.287609089, "utc": "2026-12-13T19:00:19Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 0]}
+{"tag": "N1", "cpu_s": 114.05203281600001, "utc": "2026-12-13T19:02:14Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [4, 2]}
+{"tag": "N1", "cpu_s": 318.730480778, "utc": "2026-12-13T19:02:16Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [5, 1]}
+{"tag": "N1", "cpu_s": 576.467146253, "utc": "2026-12-13T19:04:55Z", "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "job": [6, 0]}
