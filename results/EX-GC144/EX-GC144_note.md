@@ -2,7 +2,7 @@
 
 2026-12-13 | cloud (Linux, 4 workers) | Claude: all roles | CVM, our construction.
 Plan `spec/EX-GC144_plan.md` (frozen in 0dc2cfe). PI go-ahead 2026-12-13 00:02 UTC (card "Run it, cap 3 core-h (cloud)").
-Compute: 2.45 core-h production ledger + ~0.10 recompute + gates (seconds) ≈ 2.56 of 3. Closure pending.
+Compute: 2.45 core-h production ledger + ~0.10 recompute + gates (seconds) ≈ 2.56 of 3. **PI CLOSED 2026-12-13 01:54 UTC** ("go ahead and close").
 
 ## Result first
 - **The 1/√N law holds.** On the fixed-count ("number = volume") random substrate, the realised vacuum term of a sample
