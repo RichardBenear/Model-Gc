@@ -1,0 +1,6 @@
+[L6 s0] N 1305 setup 64 s, y-solves 18 s, peak 804 MB
+[L6 s0] cos1 Pi +0.93393  geo 130 s  cpu 0.06 h  peak 1066 MB
+[L6 s0] sin1 Pi +0.93313  geo 126 s  cpu 0.10 h  peak 1188 MB
+[L6 s0] cos2 Pi +1.13809  geo 126 s  cpu 0.14 h  peak 1188 MB
+[L6 s0] sin2 Pi +1.23327  geo 122 s  cpu 0.18 h  peak 1197 MB
+[6, 0, 1] D +0.5043 cpu 0.18 h

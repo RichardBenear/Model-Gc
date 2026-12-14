@@ -41,6 +41,29 @@ def facet(C, y, d):
         return 0.0, l, np.zeros((0, 3), int)
 
 
+LOGMAP_CHUNK = int(os.environ.get('GC147_LOGMAP_CHUNK', 0))
+TRI_CHUNK = int(os.environ.get('GC147_TRI_CHUNK', 0))          # 0 = one block (original); >0 = triangles per block     # 0 = one call (original); >0 = pairs per call (lower peak memory)
+
+
+def _logmap_chunked(GT, A, Bp, ns):
+    if not LOGMAP_CHUNK or len(A) <= LOGMAP_CHUNK:
+        V, _, ok = N.logmap(GT, A, Bp, ns); return V, ok
+    Vs, oks = [], []
+    for a in range(0, len(A), LOGMAP_CHUNK):
+        V, _, ok = N.logmap(GT, A[a:a + LOGMAP_CHUNK], Bp[a:a + LOGMAP_CHUNK], ns); Vs.append(V); oks.append(ok)
+    return np.concatenate(Vs), np.concatenate(oks)
+
+
+def _logmap3(GT, A, Bp, ns):
+    """N.logmap in chunks of LOGMAP_CHUNK pairs (pairs are independent; identical results, lower peak memory)."""
+    if not LOGMAP_CHUNK or len(A) <= LOGMAP_CHUNK: return N.logmap(GT, A, Bp, ns)
+    Vs, rs, oks = [], [], []
+    for a in range(0, len(A), LOGMAP_CHUNK):
+        V, r, ok = N.logmap(GT, A[a:a + LOGMAP_CHUNK], Bp[a:a + LOGMAP_CHUNK], ns); Vs.append(V); oks.append(ok)
+        if ok.any(): rs.append(r)
+    return np.concatenate(Vs), (max(rs) if rs else np.inf), np.concatenate(oks)
+
+
 class Combi:
     def __init__(self, X, met, L, ns=24, spin=None):
         N_, d = X.shape; self.N, self.L, self.d, self.ns = N_, L, d, ns; self.spin = (-1,) * d if spin is None else spin
@@ -55,7 +78,7 @@ class Combi:
             dX = Xt[nb] - X[i]; y = (dX + 0.5 * np.einsum('lmn,km,kn->kl', Gi[i], dX, dX)) @ Es[i].T
             nb = nb[np.linalg.norm(y, axis=1) <= 3.4]; pi.append(np.full(len(nb), i)); pk.append(nb)
         pi = np.concatenate(pi); pk = np.concatenate(pk)
-        V, _, okp = N.logmap(GT, X[pi], Xt[pk], ns); pi, pk, V = pi[okp], pk[okp], V[okp]
+        V, okp = _logmap_chunked(GT, X[pi], Xt[pk], ns); pi, pk, V = pi[okp], pk[okp], V[okp]
         Y = np.einsum('nab,nb->na', Es[pi], V); starts = np.concatenate([[0], np.cumsum(np.bincount(pi, minlength=N_))])
         self.c_j, self.c_o, self.c_start = idx[pk], offs[pk], starts          # candidates (for risky rebuilds)
         self.nb_v, self.nb_c = [], []
@@ -72,17 +95,18 @@ class Combi:
                 for a in s:
                     if a != 0: Dm[r_, sel[a - 1]] = np.inf
             self.margin[i] = float(np.min(Dm)) if Dm.size else np.inf
-            gaps.extend(np.min(Dm, axis=1).tolist()); cc0.extend(cc.tolist())
+            gaps.append(np.min(Dm, axis=1) if len(S) else np.zeros(0)); cc0.append(np.asarray(cc, float).reshape(-1, d))
             rs, cs = np.where(Dm < GMAX)                    # near candidates of each simplex (candidate row a0 + sel?)
-            near_s.extend((soff + rs).tolist()); near_c.extend((a0 + cs).tolist())
+            near_s.append(soff + rs); near_c.append(a0 + cs)
             for a in used:
                 rows = np.where(np.any(S == a, axis=1))[0]; _, _, tri = facet(cc[rows], P[a], d)
                 fid = len(self.f_row); self.f_row.append(loc[int(a)]); self.f_v.append(i)
-                for t_ in tri: tris.append((fid, *(soff + rows[t_])))
-        self.nb_v = np.array(self.nb_v); self.nb_c = np.array(self.nb_c); self.simp = np.array(simp); self.simp_v = np.array(simp_v)
-        self.f_row = np.array(self.f_row); self.f_v = np.array(self.f_v); self.tri = np.array(tris, dtype=np.int64).reshape(-1, 4)
-        self.nb_j = self.c_j[self.nb_c]; self.nb_o = self.c_o[self.nb_c]; self.gap = np.array(gaps); self.cc0 = np.array(cc0)
-        self.Y0 = Y[self.nb_c]; self.near_s = np.array(near_s, dtype=np.int64); self.near_c = np.array(near_c, dtype=np.int64)
+                tri = np.asarray(tri, dtype=np.int64).reshape(-1, d - 1)
+                if len(tri): tris.append(np.column_stack([np.full(len(tri), fid), soff + rows[tri]]))
+        self.nb_v = np.array(self.nb_v); self.nb_c = np.array(self.nb_c); self.simp = np.array(simp, dtype=np.int32); self.simp_v = np.array(simp_v)
+        self.f_row = np.array(self.f_row); self.f_v = np.array(self.f_v); self.tri = (np.concatenate(tris) if tris else np.zeros((0, 4))).astype(np.int32).reshape(-1, 4)
+        self.nb_j = self.c_j[self.nb_c]; self.nb_o = self.c_o[self.nb_c]; self.gap = np.concatenate(gaps) if gaps else np.zeros(0); self.cc0 = np.concatenate(cc0) if cc0 else np.zeros((0, d))
+        self.Y0 = Y[self.nb_c]; self.near_s = np.concatenate(near_s).astype(np.int64) if near_s else np.zeros(0, np.int64); self.near_c = np.concatenate(near_c).astype(np.int64) if near_c else np.zeros(0, np.int64)
         self.Yc0 = Y; rowof = -np.ones(len(Y), np.int64); rowof[self.nb_c] = np.arange(len(self.nb_c)); self.near_row = rowof[self.near_c]
 
 
@@ -93,7 +117,7 @@ class Geo:
         rebuilds risky vertices exactly (risky may also be given)."""
         d, L, ns = cb.d, cb.L, cb.ns; GT = N.GammaTable(met, L); Es = met.E(X); self.N = cb.N; self.G = B.gam(d)
         if risky is None:
-            xa = X[cb.nb_v]; xb = X[cb.nb_j] + L * cb.nb_o; V, _, ok = N.logmap(GT, xa, xb, ns)
+            xa = X[cb.nb_v]; xb = X[cb.nb_j] + L * cb.nb_o; V, _, ok = _logmap3(GT, xa, xb, ns)
             if not ok.all(): raise RuntimeError('star geodesic did not converge')
             Y1 = np.einsum('nab,nb->na', Es[cb.nb_v], V); dY = np.linalg.norm(Y1 - cb.Y0, axis=1)
             dYv = np.zeros(cb.N); np.maximum.at(dYv, cb.nb_v, dY)
@@ -106,18 +130,19 @@ class Geo:
             bad = (dc + dr + slack) >= GMAX                   # sphere moved too far for the near list to be complete
             ns_, nr_ = cb.near_s, cb.near_row; star_m = nr_ >= 0
             uc = np.unique(cb.near_c[~star_m]); own = np.searchsorted(cb.c_start, uc, side='right') - 1
-            Vc, _, okc = N.logmap(GT, X[own], X[cb.c_j[uc]] + L * cb.c_o[uc], ns)
+            Vc, _, okc = _logmap3(GT, X[own], X[cb.c_j[uc]] + L * cb.c_o[uc], ns)
             Pc = np.full((len(cb.Yc0), d), np.inf); Pc[uc[okc]] = np.einsum('nab,nb->na', Es[own[okc]], Vc[okc])
             self.nnear = int(len(uc))
             p = np.where(star_m[:, None], Y1[np.maximum(nr_, 0)], Pc[cb.near_c])
             g = np.linalg.norm(p - cc1[ns_], axis=1) - np.linalg.norm(cc1[ns_], axis=1) - 1e-9
             bad[ns_[g <= 0]] = True
             risky = np.zeros(cb.N, bool); risky[cb.simp_v[bad]] = True
+            del xa, xb, V, Y1, dY, dYv, Sg, P, c0, Q, ar, Am, bb, cc1, dc, dr, slack, bad, Vc, Pc, p, g   # memory
         self.risky = risky; self.nrisky = int(risky.sum())
         safe_rows = ~risky[cb.nb_v]; res = 0.0
         Y = np.zeros((len(cb.nb_v), d))
         if safe_rows.any():
-            xa = X[cb.nb_v[safe_rows]]; xb = X[cb.nb_j[safe_rows]] + L * cb.nb_o[safe_rows]; V, res, ok = N.logmap(GT, xa, xb, ns)
+            xa = X[cb.nb_v[safe_rows]]; xb = X[cb.nb_j[safe_rows]] + L * cb.nb_o[safe_rows]; V, res, ok = _logmap3(GT, xa, xb, ns)
             if not ok.all(): raise RuntimeError('star geodesic did not converge')
             Y[safe_rows] = np.einsum('nab,nb->na', Es[cb.nb_v[safe_rows]], V)
         sides = {}
@@ -128,20 +153,21 @@ class Geo:
         fm = ~risky[cb.f_v]; fid = np.where(fm)[0]
         y = Y[cb.f_row[fid]]; l = np.linalg.norm(y, axis=1); t = y / l[:, None]
         Bp = np.zeros((len(cb.f_row), d, d - 1)); Bp[fid] = np.linalg.svd(np.eye(d)[None] - t[:, :, None] * t[:, None, :])[0][:, :, :d - 1]
-        T = cb.tri[fm[cb.tri[:, 0]]]
-        qf = np.einsum('nka,nab->nkb', cc[T[:, 1:]], Bp[T[:, 0]])
+        T = cb.tri[fm[cb.tri[:, 0]]]; CH_ = TRI_CHUNK or max(len(T), 1)
+        qfc = lambda a: np.einsum('nka,nab->nkb', cc[T[a:a + CH_, 1:]], Bp[T[a:a + CH_, 0]])
         cen = np.zeros((len(cb.f_row), d - 1)); cnt = np.zeros(len(cb.f_row))
-        np.add.at(cen, T[:, 0], qf.mean(1)); np.add.at(cnt, T[:, 0], 1.0); cen /= np.maximum(cnt, 1)[:, None]
-        vol = np.abs(np.linalg.det(qf - cen[T[:, 0]][:, None, :])) / 6.0
-        star_f = np.zeros(len(cb.f_row)); np.add.at(star_f, T[:, 0], vol)
+        for a in range(0, len(T), CH_): np.add.at(cen, T[a:a + CH_, 0], qfc(a).mean(1)); np.add.at(cnt, T[a:a + CH_, 0], 1.0)
+        cen /= np.maximum(cnt, 1)[:, None]; star_f = np.zeros(len(cb.f_row))
+        for a in range(0, len(T), CH_): np.add.at(star_f, T[a:a + CH_, 0], np.abs(np.linalg.det(qfc(a) - cen[T[a:a + CH_, 0]][:, None, :])) / 6.0)
         lf = np.zeros(len(cb.f_row)); lf[fid] = l
+        del T, Bp, cc, P, Q, Am, bb, Sg, y, t, Y                         # memory (only star_f, lf needed below)
         for f in fid:
             r = cb.f_row[f]; i = int(cb.nb_v[r]); j = int(cb.nb_j[r]); o = tuple(int(x) for x in cb.nb_o[r])
             key = (i, j, o) if i < j else (j, i, tuple(-x for x in o)); sides.setdefault(key, {})['lo' if i < j else 'hi'] = (star_f[f], lf[f])
         self.incomplete = 0
         for i in np.where(risky)[0]:
             a0, a1 = cb.c_start[i], cb.c_start[i + 1]; xb = X[cb.c_j[a0:a1]] + L * cb.c_o[a0:a1]
-            Vv, _, okk = N.logmap(GT, np.repeat(X[i:i + 1], a1 - a0, axis=0), xb, ns)
+            Vv, _, okk = _logmap3(GT, np.repeat(X[i:i + 1], a1 - a0, axis=0), xb, ns)
             Yi = np.einsum('ab,nb->na', Es[i], Vv[okk]); jj = cb.c_j[a0:a1][okk]; oo = cb.c_o[a0:a1][okk]
             sel, S, Pp, ccv, crv, ok2 = star_full(Yi, d); self.incomplete += (not ok2)
             for a in np.unique(S[S != 0]):
@@ -155,7 +181,7 @@ class Geo:
             v = sides[k]; star[e] = 0.5 * sum(v[s][0] for s in v); ell[e] = np.mean([v[s][1] for s in v]); self.onesided += (len(v) == 1)
         self.star, self.l = star, ell
         self.V = np.zeros(cb.N); np.add.at(self.V, self.i, ell * star / (2 * d)); np.add.at(self.V, self.j, ell * star / (2 * d))
-        xa = X[self.i]; xb = X[self.j] + L * self.off; ve, res2, oke = N.logmap(GT, xa, xb, ns)
+        xa = X[self.i]; xb = X[self.j] + L * self.off; ve, res2, oke = _logmap3(GT, xa, xb, ns)
         if not oke.all(): raise RuntimeError('edge geodesic did not converge')
         P0 = np.broadcast_to(np.eye(d), (E, d, d)).copy(); x1, v1, Pt = N.integrate(GT, xa, ve, ns, P0)
         Ei, Ej = Es[self.i], Es[self.j]

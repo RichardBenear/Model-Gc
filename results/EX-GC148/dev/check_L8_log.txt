@@ -1,0 +1,6 @@
+[L8 s0] N 4175 setup 293 s, y-solves 175 s, peak 2275 MB
+[L8 s0] cos1 Pi -0.83061  geo 399 s  cpu 0.28 h  peak 3199 MB
+[L8 s0] sin1 Pi -0.17755  geo 388 s  cpu 0.43 h  peak 3516 MB
+[L8 s0] cos2 Pi +0.01123  geo 407 s  cpu 0.59 h  peak 3516 MB
+[L8 s0] sin2 Pi -0.31098  geo 454 s  cpu 0.76 h  peak 3530 MB
+[8, 0, 777001] D +0.7084 cpu 0.76 h
