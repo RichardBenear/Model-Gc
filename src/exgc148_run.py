@@ -38,6 +38,51 @@ def seed(L, s):
     return int(np.random.SeedSequence([20261214, 148, L, s]).generate_state(1)[0])
 
 
+def hardcore(L, rmin, rng, n=None):
+    """n = L^d points (density 1) in the periodic box with all pair distances >= rmin, by random sequential addition
+    (candidates uniform; rejected if closer than rmin to an accepted point).  EX-GC149."""
+    n = L ** d if n is None else n; nc = max(1, int(L // rmin)); cs = L / nc; grid = {}; X = []; tries = 0
+    nbr = np.array(np.meshgrid(*[[-1, 0, 1]] * d, indexing='ij')).reshape(d, -1).T
+    while len(X) < n:
+        tries += 1
+        if tries > 2000 * n: raise RuntimeError('hard-core packing stalled')
+        x = rng.random(d) * L; c = tuple((x // cs).astype(int) % nc); ok = True
+        for o in nbr:
+            for j in grid.get(tuple((np.array(c) + o) % nc), ()):
+                dx = X[j] - x; dx -= L * np.round(dx / L)
+                if dx @ dx < rmin * rmin: ok = False; break
+            if not ok: break
+        if ok: grid.setdefault(c, []).append(len(X)); X.append(x)
+    return np.array(X), tries
+
+
+def points(L, s, tag):
+    """tag None: EX-GC148 Poisson points.  'P': Poisson, 'H060'/'H085': hard core rmin 0.60/0.85 (EX-GC149 seeds)."""
+    if tag is None:
+        rng = np.random.default_rng(seed(L, s)); return rng.random((rng.poisson(L ** d), d)) * L, {}
+    rng = np.random.default_rng(int(np.random.SeedSequence([20261215, 149, L, 0 if tag == 'P' else int(tag[1:]), s]).generate_state(1)[0]))
+    if tag == 'P': return rng.random((rng.poisson(L ** d), d)) * L, {}
+    X, tries = hardcore(L, int(tag[1:]) / 100, rng); return X, dict(rsa_tries=tries)
+
+
+def quality(cb):
+    """Shape quality of every recorded simplex: q = vol / R^4, normalised so a regular 4-simplex has q = 1 (R =
+    circumradius); slivers have q -> 0.  From the flat build (cos1 at eps 0)."""
+    P = np.where((cb.simp >= 0)[..., None], cb.Y0[np.maximum(cb.simp, 0)], 0.0)
+    vol = np.abs(np.linalg.det(P[:, 1:] - P[:, :1])) / 24.0; R = np.linalg.norm(cb.cc0, axis=1)
+    q = vol / R ** 4 / Q_REG
+    return dict(n_simp=int(len(q)), q_mean=float(q.mean()), q_p01=float(np.quantile(q, 0.01)), q_p10=float(np.quantile(q, 0.10)),
+                frac_q_lt_0p1=float(np.mean(q < 0.1)), frac_q_lt_0p03=float(np.mean(q < 0.03)), q_min=float(q.min()))
+
+
+def _qreg():                                                            # regular 4-simplex: vol / R^4
+    V = np.vstack([np.eye(5)]) - 0.2; B = np.linalg.svd(V - V.mean(0))[2][:4]; Y = V @ B.T; Y -= Y.mean(0)
+    return abs(np.linalg.det(Y[1:] - Y[0])) / 24.0 / np.linalg.norm(Y[0]) ** 4
+
+
+Q_REG = _qreg()
+
+
 def mets(L):
     import exgc137b as B, exgc147_dev4 as D4
     return {'cos1': lambda e: B.Metric('tt1', eps=e, n=1, L=L, d=d), 'sin1': lambda e: D4.Shifted(e, 1, L),
@@ -45,12 +90,12 @@ def mets(L):
 
 
 def job(args):
-    L, s, poff = args
+    L, s, poff = args[:3]; tag = args[3] if len(args) > 3 else None; nm = f'L{L}_s{s:03d}_p{poff}' if tag is None else f'L{L}_{tag}_s{s:03d}_p{poff}'
     import exgc147 as F, exgc147_dev2 as D2, exgc147_run as R
-    t0 = time.process_time(); part = OUT / 'partial' / f'L{L}_s{s:03d}_p{poff}.json'; part.parent.mkdir(parents=True, exist_ok=True)
+    t0 = time.process_time(); part = OUT / 'partial' / f'{nm}.json'; part.parent.mkdir(parents=True, exist_ok=True)
     done = json.loads(part.read_text()) if part.exists() else dict(ch={}, cpu_prev=0.0, t={})
     lim = JOB_MAX_H * 3600 - done['cpu_prev']
-    rng = np.random.default_rng(seed(L, s)); Y = rng.random((rng.poisson(L ** d), d)) * L; M = mets(L); DL = R.DL
+    Y, pinfo = points(L, s, tag); M = mets(L); DL = R.DL
     tc = time.process_time(); cb = F.Combi(Y, M['cos1'](0.0), L); g0 = F.Geo(cb, Y, M['cos1'](0.0), risky=np.zeros(cb.N, bool))
     col = D2.colours(g0, 1); nc = int(col.max() + 1); prng = np.random.default_rng(seed(L, s) + poff)
     Z = np.zeros((4 * cb.N, 4 * nc), complex); ph = np.exp(0.5j * np.pi * prng.integers(0, 4, cb.N))
@@ -60,6 +105,8 @@ def job(args):
     for sv in sol: sv.KH = None                                         # adjoint only needed for y (memory)
     del g0
     info = dict(L=L, s=s, poff=poff, N=int(len(Y)), incomplete=int(cb.incomplete), ncol=nc, t_setup=t_setup, t_y=time.process_time() - ty)
+    if tag is not None:
+        dmin = float(min(np.sqrt(((cb.Y0) ** 2).sum(1)).min(), 9e9)); info.update(tag=tag, quality=quality(cb), min_link=dmin, **pinfo)
     print(f'[L{L} s{s}] N {len(Y)} setup {t_setup:.0f} s, y-solves {info["t_y"]:.0f} s, peak {peak_mb():.0f} MB', flush=True)
     for ch in CH:
         if ch in done['ch']: continue
@@ -78,7 +125,7 @@ def job(args):
         print(f'[L{L} s{s}] {ch} Pi {done["ch"][ch]["Pi"]:+.5f}  geo {tgeo:.0f} s  cpu {cpu_now / 3600:.2f} h  peak {peak_mb():.0f} MB', flush=True)
     Pi = {ch: done['ch'][ch]['Pi'] for ch in CH}; D = Pi['cos2'] + Pi['sin2'] - Pi['cos1'] - Pi['sin1']
     cpu = done['cpu_prev'] + time.process_time() - t0
-    return dict(job=[L, s, poff], out=info | dict(ch=done['ch'], Pi=Pi, D=D, solves=int(sum(q.n for q in sol)), bicg_iters=int(sum(q.it for q in sol))),
+    return dict(job=list(args), out=info | dict(ch=done['ch'], Pi=Pi, D=D, solves=int(sum(q.n for q in sol)), bicg_iters=int(sum(q.it for q in sol))),
                 cpu_s=cpu, cpu_s_this_launch=time.process_time() - t0, peak_mb=peak_mb(), meta=R.META())
 
 
@@ -91,12 +138,13 @@ def safe_job(a):
 
 
 def finish(r):
-    L, s, poff = r['job']; part = OUT / 'partial' / f'L{L}_s{s:03d}_p{poff}.json'
+    L, s, poff = r['job'][:3]; tag = r['job'][3] if len(r['job']) > 3 else None
+    nm = f'L{L}_s{s:03d}_p{poff}' if tag is None else f'L{L}_{tag}_s{s:03d}_p{poff}'; part = OUT / 'partial' / f'{nm}.json'
     if r.get('error'):                                                  # keep the partial, carry the CPU used
         if part.exists():
             p = json.loads(part.read_text()); p['cpu_prev'] = p.get('cpu_now', p['cpu_prev']); part.write_text(json.dumps(p) + '\n')
     else:
-        (OUT / 'records').mkdir(parents=True, exist_ok=True); (OUT / 'records' / f'D_L{L}_{s:03d}_p{poff}.json').write_text(json.dumps(r) + '\n')
+        (OUT / 'records').mkdir(parents=True, exist_ok=True); (OUT / 'records' / (f'D_L{L}_{s:03d}_p{poff}.json' if tag is None else f'D_{nm}.json')).write_text(json.dumps(r) + '\n')
     with open(OUT / 'ledger.jsonl', 'a') as f:
         f.write(json.dumps(dict(job=r['job'], cpu_s=r.get('cpu_s_this_launch', r['cpu_s']), error=r.get('error', ''),
                                 peak_mb=r.get('peak_mb'), time=time.strftime('%Y-%m-%d %H:%M:%S'))) + '\n')
