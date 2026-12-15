@@ -34,3 +34,5 @@ not below it, so the "bending" branch does not apply.)
 ## Files
 `results/EX-GC148/records/D_L12_000-003_p1.json`, `scores.json`, `recompute.json`, `ledger.jsonl` (copied from the
 PI's PC, read-only access).
+
+**PI CLOSED 2026-12-15 18:16 UTC (Richard: "go ahead and close 148 and 149").**

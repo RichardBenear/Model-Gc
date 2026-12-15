@@ -40,3 +40,5 @@ Ledger 10.70 PC core-h (16 samples, 0.62-0.70 h each; peak memory 1.7-1.9 GB). P
 ## Files
 `results/EX-GC149/records/` (16), `scores.json`, `recompute.json`, `ledger.jsonl` (copied from the PI's PC,
 read-only access).
+
+**PI CLOSED 2026-12-15 18:16 UTC (Richard: "go ahead and close 148 and 149").**
