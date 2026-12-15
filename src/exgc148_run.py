@@ -27,7 +27,9 @@ def peak_mb():
                 'PeakWorkingSetSize', 'WorkingSetSize', 'QuotaPeakPagedPoolUsage', 'QuotaPagedPoolUsage',
                 'QuotaPeakNonPagedPoolUsage', 'QuotaNonPagedPoolUsage', 'PagefileUsage', 'PeakPagefileUsage')]
         c = PMC(); c.cb = ctypes.sizeof(PMC)
-        ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(), ctypes.byref(c), c.cb)
+        k32 = ctypes.WinDLL('kernel32'); ps = ctypes.WinDLL('psapi'); k32.GetCurrentProcess.restype = w.HANDLE
+        ps.GetProcessMemoryInfo.argtypes = [w.HANDLE, ctypes.POINTER(PMC), w.DWORD]; ps.GetProcessMemoryInfo.restype = w.BOOL
+        ps.GetProcessMemoryInfo(k32.GetCurrentProcess(), ctypes.byref(c), c.cb)   # (64-bit handle types: EX-GC148 PC run read 0)
         return c.PeakWorkingSetSize / 2 ** 20
 
 
