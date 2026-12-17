@@ -33,3 +33,5 @@ Recompute (`src/exgc150_recompute.py`): identical. No incomplete stars. Peak mem
 ## Budget
 Ledger 11.82 PC core-h of 20 (box 8: 0.50-0.68 h per sample; box 12: 2.0-2.1 h). Platform: Windows 11,
 Python 3.13.2, numpy 2.2.4, scipy 1.16.1.
+
+**PI CLOSED 2026-12-17 23:05 UTC (Richard: "close gc150 to 153").**

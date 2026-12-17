@@ -35,3 +35,5 @@ There was no in-run stop. Peak memory 1.6 GB. Platform Windows-11, Python 3.13.2
 
 ## Checks
 `src/exgc151_recompute.py` rebuilds uni and D from the per-flavour records: differences 0.0. Scores in `scores.json`.
+
+**PI CLOSED 2026-12-17 23:05 UTC (Richard: "close gc150 to 153").**

@@ -36,3 +36,5 @@ there: report."
 ## Checks
 Recompute (explicit index table) matches the scorer exactly. Platform Windows-11, Python 3.13.2, numpy 2.2.4,
 scipy 1.16.1. Peak 2.5-2.8 GB.
+
+**PI CLOSED 2026-12-17 23:05 UTC (Richard: "close gc150 to 153").**

@@ -39,3 +39,5 @@ proportional to s. M3: random points give the Einstein sign with the lightest fi
 ## Checks
 Recompute (explicit mass table) matches the scorer to 3e-16. Platform Windows-11, Python 3.13.2, numpy 2.2.4,
 scipy 1.16.1.
+
+**PI CLOSED 2026-12-17 23:05 UTC (Richard: "close gc150 to 153").**
