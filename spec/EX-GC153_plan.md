@@ -40,3 +40,12 @@ D_EH = -1.198 at box 8. With the odd term gone: (1) do random and spread points 
 Nine masses per sample, like EX-GC152 (0.62-0.83 PC core-h per sample) -> ~9 PC core-h for 12 samples; stop 40.
 Command: `$env:MODELG_WORKERS=4; python src/exgc153_run.py run`. Then `python src/exgc153_score.py`,
 `python src/exgc153_recompute.py`. Needs the EX-GC152 records (merged). Records `results/EX-GC153/`.
+
+## Amendment 1 (2026-12-17, before any data; solver only)
+The first PC launch failed on every sample before producing data: SciPy BiCGStab breaks down at box 8 for
+m = -0.9 and -1.2 (info -10, or no convergence in 5000 iterations), although K stays well conditioned (smallest
+singular value about 0.9-1.1 by inverse iteration with a direct factorisation). Negative masses now use conjugate
+gradients on the normal equations (K^H K x = K^H b), which converges in 50-70 iterations at box 8 with true residual
+~1e-11 (BiCGStab tolerance was 1e-8). Positive masses keep BiCGStab, so the +0.3 check is unchanged. Box 4: the new
+solver reproduces the BiCGStab values for -0.3, -0.6, -0.9, -1.2 to 5e-8 (of values ~50-150). Rules unchanged. The
+failed launch's CPU (~3 PC core-h) stays in the ledger and counts toward the stop.
