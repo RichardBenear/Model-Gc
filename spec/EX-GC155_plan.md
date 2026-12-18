@@ -32,7 +32,8 @@ A pure coordinate change (gauge mode) must give zero. Box 8, cutoff 6, grid 48, 
   (lattice boxes 8x4^3, 16x8^3, 32x16^3, lattice masses x a). One target (continuum is scale invariant with these
   weights): +0.0732 (cutoff 6 and 8 agree to 1e-5).
 - **W (wavelength sweep):** spacing 1, masses 0.3-1.2, transverse 8, ripple-direction length 8, 16, 32, 64.
-  Targets (cutoff 4): +0.352 (cubic, EX-GC154), +0.0987, +0.0043, -0.0065; cutoff 6 recorded before the run.
+  Targets (cutoff 6, used by the scorer): +0.352 (cubic, EX-GC154), +0.0984, +0.0043, -0.0070 (cutoff 4: +0.0987,
+  +0.0043, -0.0065; change <= 5e-4, i.e. <= 0.3% of D_EH).
 - Deviations are measured in units of the long-wave Einstein size of each box, D_EH = 6 Lt^3 (2 pi)^2 / L x C_EH,
   C_EH = -7.9e-5 (-1.198 cubic box 8; -0.150 for S; -0.599/-0.299/-0.150 for W16/32/64), because several targets are
   near zero.
