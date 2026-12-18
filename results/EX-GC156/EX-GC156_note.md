@@ -40,3 +40,5 @@ The ln det totals are ~1.5e6 and D is a second difference over eps = 0.01, so th
    three finest.
 
 Closure: PI only.
+
+**PI CLOSED 2026-12-18 21:29 UTC (Richard: "close what hasn't been closed").**

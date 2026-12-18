@@ -38,3 +38,5 @@ construction (not the randomness) misses the continuum."
    lattice; S4 cost 3.9 PC core-h, S8 ~20x that, roughly 60-80 PC core-h), or a cheaper check of the a-dependence at fixed physical box.
 
 Closure: PI only.
+
+**PI CLOSED 2026-12-18 21:29 UTC (Richard: "close what hasn't been closed").**

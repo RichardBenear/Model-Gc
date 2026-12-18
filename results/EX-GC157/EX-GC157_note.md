@@ -39,3 +39,5 @@ Frozen decision: "converges to the continuum, but not at a clean a^2 rate: repor
 4. Next milestone (Codex's point 4): the long-wave Einstein coefficient, which needs a << 1/m << wavelength at once.
 
 Closure: PI only.
+
+**PI CLOSED 2026-12-18 21:29 UTC (Richard: "close what hasn't been closed").**
