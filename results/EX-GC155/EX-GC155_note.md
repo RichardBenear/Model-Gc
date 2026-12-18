@@ -35,6 +35,6 @@ construction (not the randomness) misses the continuum."
    two points cannot show the limit is the continuum.
 4. So the wrong-sign gravity coefficient seen since EX-GC147 is a coarseness effect of masses near the cutoff (m a not
    small), not randomness. Whether the construction converges to the right coefficient needs a = 1/8 (S8: 64 x 32^3
-   lattice, ~8x the S4 cost, roughly 30-40 PC core-h), or a cheaper check of the a-dependence at fixed physical box.
+   lattice; S4 cost 3.9 PC core-h, S8 ~20x that, roughly 60-80 PC core-h), or a cheaper check of the a-dependence at fixed physical box.
 
 Closure: PI only.
