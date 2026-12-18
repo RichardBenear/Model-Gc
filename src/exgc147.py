@@ -64,10 +64,15 @@ def _logmap3(GT, A, Bp, ns):
     return np.concatenate(Vs), (max(rs) if rs else np.inf), np.concatenate(oks)
 
 
+def _lz(L):
+    """x2 period: L itself, or L[2] for a rectangular box given per direction (EX-GC155)."""
+    return float(L[2]) if np.ndim(L) else L
+
+
 class Combi:
     def __init__(self, X, met, L, ns=24, spin=None):
         N_, d = X.shape; self.N, self.L, self.d, self.ns = N_, L, d, ns; self.spin = (-1,) * d if spin is None else spin
-        GT = N.GammaTable(met, L); Es = met.E(X); smin = np.linalg.svd(Es, compute_uv=False).min(); Rc = 3.8 / smin
+        GT = N.GammaTable(met, _lz(L)); Es = met.E(X); smin = np.linalg.svd(Es, compute_uv=False).min(); Rc = 3.8 / smin
         sh = np.array(list(itertools.product((-1, 0, 1), repeat=d)))
         Xt = (X[None] + L * sh[:, None]).reshape(-1, d); idx = np.tile(np.arange(N_), len(sh)); offs = np.repeat(sh, N_, axis=0)
         keep = np.all((Xt > -Rc - 1e-9) & (Xt < L + Rc + 1e-9), axis=1); Xt, idx, offs = Xt[keep], idx[keep], offs[keep]
@@ -115,7 +120,7 @@ class Geo:
         """Pass 1: geometry of the recorded combinatorics everywhere.  A vertex is risky if any of its simplices could
         have lost the empty-sphere property: gap0 <= |d cc| + |d r| + safety * max |dY| (its star rows).  Pass 2
         rebuilds risky vertices exactly (risky may also be given)."""
-        d, L, ns = cb.d, cb.L, cb.ns; GT = N.GammaTable(met, L); Es = met.E(X); self.N = cb.N; self.G = B.gam(d)
+        d, L, ns = cb.d, cb.L, cb.ns; GT = N.GammaTable(met, _lz(L)); Es = met.E(X); self.N = cb.N; self.G = B.gam(d)
         if risky is None:
             xa = X[cb.nb_v]; xb = X[cb.nb_j] + L * cb.nb_o; V, _, ok = _logmap3(GT, xa, xb, ns)
             if not ok.all(): raise RuntimeError('star geodesic did not converge')
