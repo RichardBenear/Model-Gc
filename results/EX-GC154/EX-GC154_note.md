@@ -35,3 +35,5 @@ from that. So the sign of the lattice even part in EX-GC153 agrees with the cont
 - What box 8 can test is whether the lattice approaches the continuum (lattice/continuum -> 1) as k a and m a fall.
   A regular-grid version of the same construction would show how much of the 0.27-5.8x mismatch is ordinary lattice
   coarseness rather than randomness, and could reach much bigger boxes.
+
+**PI CLOSED 2026-12-18 21:29 UTC (Richard: "close what hasn't been closed").**
