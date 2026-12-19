@@ -55,7 +55,7 @@ dimers, so the block von Neumann entropy is \(S_{\rm ent}=M\sum_i F(z_i)\), wher
 \(F(z)=-p\ln p-(1-p)\ln(1-p)\). This uses the positive reduced density matrix of the
 interior orbitals. It counts neither configurations nor links in place of entropy.
 
-Set \(s_x=t\), \(s_y=s_z=-t/2\). Reflection of the \(y,z\) axes preserves the matter
+Set \(s_x=t\), \(s_y=s_z=-t/2\). Interchanging the \(y,z\) axes preserves the matter
 perturbation, and the local minimum near the cube is unique. To see this, write
 \(x=d_*/\xi=1/4\). At \(s_i=0,\Delta_i=2J\), the single-dimer derivatives are
 \[
