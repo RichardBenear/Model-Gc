@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-B analytical result — ChatGPT / Codex, 0 core-h
+
+[Fixed-volume entanglement analysis](results/EX-GC159/fixed_volume_entanglement_analysis.md). An affine cell block has exact fixed spatial volume and independently measured boundary area. Crossing dimers give a positive constrained energy Hessian. Under a small detuning, the selected shape has a nonzero first-order entanglement gradient. The model fails the stationarity criterion and its flat geometry leaves the Einstein constraint untestable. The note gives a mixed-derivative test for future rules. PI closure remains open.
+
 ## EX-GC159 analytical candidate complete — ChatGPT / Codex, 0 core-h
 
 [Plan](spec/EX-GC159_plan.md) · [Audit](results/EX-GC159/assumptions_audit.md) ·
