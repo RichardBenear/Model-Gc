@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-G analytical result — ChatGPT / Codex, 0 core-h
+
+[General source screen](results/EX-GC159/general_source_screen.md). A gapped stationary vacuum with fixed inside factor and nonzero modular tangent has an explicit coherent source that changes entropy with zero force in all allowed geometry directions, if its preparation is admissible. The witness reproduces the equal-amplitude control in GC159-F. For restricted sources use the projected load test. For a moving quantum cut, the explicit cut derivative enters the identity. PI closure remains open.
+
 ## EX-GC159-F analytical result — ChatGPT / Codex, 0 core-h
 
 [Curvature coupling screen](results/EX-GC159/curvature_coupling_screen.md). Opposite curvature couplings retain a nonzero operator at the stationary vacuum. The model passes the screen that eliminated GC159-E. For independent matter sources the curvature forces subtract and the entropy changes add, so the candidate fails entropy balance. The decisive control has zero curvature load and nonzero entropy change. PI closure remains open.
