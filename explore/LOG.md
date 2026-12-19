@@ -45,6 +45,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-F | Screen a connected fermion ring with opposite curvature couplings in two modes. Test vacuum stationarity, curvature force and entropy response for independently prepared sources. | ChatGPT / Codex | 0 core-h | PI approved the candidate screen | Nonzero force survives stationary vacuum. Independent sources fail entropy balance. [Note](../results/EX-GC159/curvature_coupling_screen.md) |
 
+## EX-GC159 general zero-force source screen
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-G | Derive the zero-force source screen for gapped quantum models with a fixed subsystem. Apply it to GC159-F and specify when it applies to restricted source spaces or moving cuts. | ChatGPT / Codex | 0 core-h | PI approved the next screen | Analytical study opened |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
