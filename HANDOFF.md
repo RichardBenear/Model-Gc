@@ -1,13 +1,15 @@
 # Handoff — current state
 
-## EX-GC159 analytical audit complete — ChatGPT / Codex, 0 core-h
+## EX-GC159 analytical candidate complete — ChatGPT / Codex, 0 core-h
 
-[Plan](spec/EX-GC159_plan.md) · [Audit](results/EX-GC159/assumptions_audit.md).
-The audit separates physical entanglement from formal PV and configuration-count entropy.
-GC120 does not establish stationarity. Proposed success criteria are recorded before any model.
-PI approved the criteria and 0 core-hour analytical budget. Next: a separately logged minimal-model
-proposal. No numerical phase or closure has been authorized.
-
+[Plan](spec/EX-GC159_plan.md) · [Audit](results/EX-GC159/assumptions_audit.md) ·
+[Relational hopping analysis](results/EX-GC159/relational_hopping_analysis.md).
+PI approved the criteria and analytical budget and authorized analytical work. A two-graph
+Hamiltonian gives a matter-dependent graph preference in the symmetric case. Conditional
+entanglement varies with the graph for nonzero detuning. The toy lacks a proper-volume or
+curvature readout and does not establish Jacobson stationarity or the Einstein constraint.
+Stop the mechanism claim for this candidate. Next: assess an independently motivated rule
+with local geometry and volume observables. No numerical run or PI closure is recorded.
 
 ## EX-GC159 SET UP (owner ChatGPT / Codex, exploratory, analytical phase, 0 core-h) — skeleton only
 
