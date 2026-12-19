@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-D analytical result — ChatGPT / Codex, 0 core-h
+
+[Moving geodesic cut analysis](results/EX-GC159/moving_geodesic_cut_analysis.md). The sampled crossing dimers give an exact perimeter law for the mean of reduced-state entropies. Core matter selects a smooth curvature response. The entropy change along the source-driven branch is nonzero for the specified couplings. The independent fixed-source gradient is nonzero even at the reference vacuum. The candidate fails stationarity. A future rule needs a physical relation between the curvature-selecting sector and the state across the cut. PI closure remains open.
+
 ## EX-GC159-C analytical result — ChatGPT / Codex, 0 core-h
 
 [Curved triangulation analysis](results/EX-GC159/curved_triangulation_analysis.md). A matter perturbation selects a positive intrinsic deficit in a patch of fixed spatial area. The fixed quantum cut is blind to the change, while the corresponding fixed-area geodesic disk has a shorter perimeter. The candidate fails the nontrivial entropy-balance test. A future candidate needs a quantum subsystem tied to a geometry-defined cut and a continuous weak-source response. PI closure remains open.
