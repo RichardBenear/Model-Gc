@@ -19,7 +19,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-B | Test quantum matter on a discrete region with fixed spatial volume and variable boundary area. Compare vacuum-energy equilibrium with entropy stationarity under an independent matter perturbation. | ChatGPT / Codex | 0 core-h | PI approved the recommended next phase | Analytical study opened |
+| 2026-12-19 | EX-GC159-B | Test quantum matter on a discrete region with fixed spatial volume and variable boundary area. Compare vacuum-energy equilibrium with entropy stationarity under an independent matter perturbation. | ChatGPT / Codex | 0 core-h | PI approved the recommended next phase | Analytical counterexample complete. A weak matter perturbation separates the energy and entropy extrema at fixed spatial volume. [Note](../results/EX-GC159/fixed_volume_entanglement_analysis.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
