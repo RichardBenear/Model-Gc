@@ -6,6 +6,8 @@ CVM, our construction. Owner for the analytical phase: ChatGPT / Codex. Closure:
 - Assumptions audit (stage 1): [`assumptions_audit.md`](assumptions_audit.md)
 - Log entry: [`explore/LOG.md`](../../explore/LOG.md)
 
-Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Next is a separately logged minimal-model proposal. No numerical run has been authorized.
+Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Two analytical candidates are complete. No numerical run has been authorized.
 
 [First analytical candidate](relational_hopping_analysis.md) is complete. It provides graph feedback in a symmetric toy case and fails to establish general stationarity. No numerical run was made.
+
+[Second analytical candidate](fixed_volume_entanglement_analysis.md) tests actual spatial volume and boundary area in a flat cell block. A matter perturbation separates energy equilibrium from entropy stationarity.
