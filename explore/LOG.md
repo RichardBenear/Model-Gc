@@ -55,7 +55,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-H | Compute the moving quantum cut response of one dimer Hamiltonian with an independent source preparation rule. Compare equal curvature loads at two source locations. | ChatGPT / Codex | 0 core-h | PI approved trying the moving-cut idea | Analytical study opened |
+| 2026-12-19 | EX-GC159-H | Compute the moving quantum cut response of one dimer Hamiltonian with an independent source preparation rule. Compare equal curvature loads at two source locations. | ChatGPT / Codex | 0 core-h | PI approved trying the moving-cut idea | Explicit cut response calculated. Equal curvature loads give different entropy slopes. [Note](../results/EX-GC159/moving_cut_source_comparison.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
