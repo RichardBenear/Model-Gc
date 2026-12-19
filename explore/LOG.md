@@ -3,6 +3,12 @@
 One entry per exploration, written before it runs (RESEARCH_PROTOCOL.md, exploratory track). Columns: date, id,
 question and method, who, cap, PI go-ahead, outcome.
 
+## EX-GC159 analytical phase
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159 | Audit Jacobson and GC119/120 assumptions; specify prospective criteria for a nonlocal rule | ChatGPT / Codex | 0 core-h | PI requested analytical work | Audit complete, proposed criteria in plan for PI confirmation. No model or numerical run. |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
