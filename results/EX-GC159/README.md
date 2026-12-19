@@ -6,10 +6,12 @@ CVM, our construction. Owner for the analytical phase: ChatGPT / Codex. Closure:
 - Assumptions audit (stage 1): [`assumptions_audit.md`](assumptions_audit.md)
 - Log entry: [`explore/LOG.md`](../../explore/LOG.md)
 
-Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Three analytical candidates are complete. No numerical run has been authorized.
+Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Four analytical candidates are complete. No numerical run has been authorized.
 
 [First analytical candidate](relational_hopping_analysis.md) is complete. It provides graph feedback in a symmetric toy case and fails to establish general stationarity. No numerical run was made.
 
 [Second analytical candidate](fixed_volume_entanglement_analysis.md) tests actual spatial volume and boundary area in a flat cell block. A matter perturbation separates energy equilibrium from entropy stationarity.
 
 [Third analytical candidate](curved_triangulation_analysis.md) shows that a matter-weighted flip creates intrinsic curvature at fixed spatial area. The boundary entropy misses the curvature response of a fixed-area geodesic disk.
+
+[Fourth analytical candidate](moving_geodesic_cut_analysis.md) computes the quantum entropy of a moving geodesic cut. A smooth matter-selected curvature response leaves a nonzero entropy gradient at fixed source.
