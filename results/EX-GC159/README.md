@@ -6,7 +6,7 @@ CVM, our construction. Owner for the analytical phase: ChatGPT / Codex. Closure:
 - Assumptions audit (stage 1): [`assumptions_audit.md`](assumptions_audit.md)
 - Log entry: [`explore/LOG.md`](../../explore/LOG.md)
 
-Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Six analytical candidates and a general source screen are complete. No numerical run has been authorized.
+Status 2026-12-19: analytical audit and proposed success criteria committed. PI approved the criteria and 0 core-hour analytical budget. Seven analytical candidates and a general source screen are complete. No numerical run has been authorized.
 
 [First analytical candidate](relational_hopping_analysis.md) is complete. It provides graph feedback in a symmetric toy case and fails to establish general stationarity. No numerical run was made.
 
@@ -21,3 +21,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Sixth analytical candidate](curvature_coupling_screen.md) passes the nonzero curvature-force screen. Its independent matter sources fail to give first-order entropy balance.
 
 [General source screen](general_source_screen.md) derives a zero-force source from vacuum entropy stationarity and identifies how a restricted source space or moving quantum cut changes the test.
+
+[Moving-cut source comparison](moving_cut_source_comparison.md) finds distinct entropy changes for equal curvature loads prepared at two radial locations.
