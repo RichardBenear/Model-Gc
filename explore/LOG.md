@@ -61,7 +61,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-I | Replace the single deficit with two radial curvature modes. Compare equal-strength sources across bands and on either side of the quantum cut within one band. | ChatGPT / Codex | 0 core-h | PI approved the radial response test | Analytical study opened |
+| 2026-12-19 | EX-GC159-I | Replace the single deficit with two radial curvature modes. Compare equal-strength sources across bands and on either side of the quantum cut within one band. | ChatGPT / Codex | 0 core-h | PI approved the radial response test | Radial modes distinguish bands. Equal curvature within the outer band still gives distinct entropies. [Note](../results/EX-GC159/spatial_curvature_response.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
