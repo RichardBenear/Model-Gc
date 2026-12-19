@@ -25,7 +25,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-C | Test a matter-weighted triangulation flip with intrinsic curvature, fixed spatial volume and quantum boundary entropy. Check the region readout against a geodesic disk. | ChatGPT / Codex | 0 core-h | PI approved the next analytical step | Analytical study opened |
+| 2026-12-19 | EX-GC159-C | Test a matter-weighted triangulation flip with intrinsic curvature, fixed spatial volume and quantum boundary entropy. Check the region readout against a geodesic disk. | ChatGPT / Codex | 0 core-h | PI approved the next analytical step | Analytical result complete. The flip selects intrinsic curvature, while the fixed cut misses the geodesic perimeter response. [Note](../results/EX-GC159/curved_triangulation_analysis.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
