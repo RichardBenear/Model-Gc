@@ -71,12 +71,47 @@ Every quantity in this study is labelled with which one it is. A result about on
 the other unless a derivation connecting them is written down and checked. (Protocol: "a graph cut or classical
 correlation is not automatically quantum entanglement.")
 
-## Success criteria (to be filled in by the PI and ChatGPT / Codex before any model is written)
+## Success criteria (analytical criteria specified before any model)
 
-Frozen status: **NOT YET FROZEN.**
+Status: criteria proposed by ChatGPT / Codex for PI confirmation. No model, numerical run or
+compute authorization is implied. The scientific criteria below are fixed for the first candidate;
+record any amendment and rationale before inspecting its outcomes.
 
-- What counts as "stationarity follows from the rule":
-- What counts as "stable":
-- What counts as "satisfies the appropriate Einstein constraint", and which constraint:
-- Controls / null rules (e.g. a local rule, a rule with stationarity inserted by hand):
-- What result would stop the study (clean negative):
+1. **Admissibility.** State the rule, state space, quantum evolution or state preparation, geometry
+   readout, physical subsystem and volume measure. Audit all inputs against the forbidden list.
+   Reject a candidate that encodes the target via a weight, initialization, boundary condition,
+   fitted normalization or output selection. Compute G and eta independently if accessible.
+2. **Stationarity from the rule.** Obtain a state/ensemble selected by the rule without optimizing
+   entanglement. Compare independent admissible first variations of physical S_ent at fixed
+   local spatial volume around that state. Require the linear residual to vanish analytically
+   or tend to zero under controlled refinement within independently estimated errors. Test both
+   signs of perturbations, multiple centers, radii and local timelike directions. Show the result
+   is nontrivial with nonzero geometric and matter contributions under controlled perturbations.
+   Report directions excluded by the dynamics and why. A zero gradient caused by a frozen
+   geometry, constant entropy, averaging unrelated states or postselection is insufficient.
+3. **Stability.** Report the constrained second variation on physical perturbations (negative
+   semidefinite for an entropy maximum, with gauge zero modes identified), and separately test
+   evolution of small perturbations. Bounded perturbations support linear stability; attraction
+   requires a specified relaxation/coarse-graining mechanism and measured decay. Unitary
+   recurrence or neutral modes do not establish attraction. Stationarity alone earns no stability pass.
+4. **Geometry response.** After evolution, compare the local energy constraint with the independently
+   read geometry: (G_ab + Lambda g_ab) u^a u^b = 8 pi G T_ab u^a u^b, in consistent units and
+   relative to a stated reference. Determine G from a separate response measurement of the same
+   rule; never fit it to this test. Handle Lambda by a separately stated reference/subtraction.
+   Check multiple source strengths, orientations and observers, with conservation and scale
+   separation. If G or the geometry is not independently measurable, mark this inconclusive.
+   This constraint alone does not establish full Einstein evolution.
+5. **Controls.** Compare a local or non-entangling rule and a nonlocal entangler without responsive
+   geometry. Test a relabelling and a zero-source reference. An imposed-equilibrium calculation
+   may be used only as a labelled scoring oracle, never as a candidate or evidence of emergence.
+   Compare S_count separately; no substitution for S_ent. Evaluate all controls with the same
+   readout and error estimates.
+6. **Stop / negative.** Stop the mechanism claim if a forbidden input is needed, if no positive
+   physical reduced state or local volume readout exists, if stationarity fails under admissible
+   perturbations, or if the geometry response has the wrong sign/scaling or depends on a preferred
+   frame. Report which test failed. A null or inconclusive result is acceptable. A successful toy
+   model remains exploratory and requires a separately approved confirmatory design.
+
+For any future numerical phase, preregister the perturbation set, volume tolerance, refinement
+window, error budget and quantitative thresholds before running. No numerical model is authorized
+by this analytical handoff. See the [audit](../results/EX-GC159/assumptions_audit.md).
