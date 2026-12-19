@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-H analytical result — ChatGPT / Codex, 0 core-h
+
+[Moving-cut source comparison](results/EX-GC159/moving_cut_source_comparison.md). The explicit cut contribution is present. Equal pulses entirely inside or across the boundary give the same selected deficit and unequal entropy slopes. Their difference is independent of the vacuum entropy slope. The single conical geometry coordinate loses radial source information retained by the entropy readout. PI closure remains open.
+
 ## EX-GC159-G analytical result — ChatGPT / Codex, 0 core-h
 
 [General source screen](results/EX-GC159/general_source_screen.md). A gapped stationary vacuum with fixed inside factor and nonzero modular tangent has an explicit coherent source that changes entropy with zero force in all allowed geometry directions, if its preparation is admissible. The witness reproduces the equal-amplitude control in GC159-F. For restricted sources use the projected load test. For a moving quantum cut, the explicit cut derivative enters the identity. PI closure remains open.
