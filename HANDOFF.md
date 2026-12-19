@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-C analytical result — ChatGPT / Codex, 0 core-h
+
+[Curved triangulation analysis](results/EX-GC159/curved_triangulation_analysis.md). A matter perturbation selects a positive intrinsic deficit in a patch of fixed spatial area. The fixed quantum cut is blind to the change, while the corresponding fixed-area geodesic disk has a shorter perimeter. The candidate fails the nontrivial entropy-balance test. A future candidate needs a quantum subsystem tied to a geometry-defined cut and a continuous weak-source response. PI closure remains open.
+
 ## EX-GC159-B analytical result — ChatGPT / Codex, 0 core-h
 
 [Fixed-volume entanglement analysis](results/EX-GC159/fixed_volume_entanglement_analysis.md). An affine cell block has exact fixed spatial volume and independently measured boundary area. Crossing dimers give a positive constrained energy Hessian. Under a small detuning, the selected shape has a nonzero first-order entanglement gradient. The model fails the stationarity criterion and its flat geometry leaves the Einstein constraint untestable. The note gives a mixed-derivative test for future rules. PI closure remains open.
