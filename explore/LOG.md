@@ -37,7 +37,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-E | Test vacuum stationarity and weak-source curvature and entropy responses with one connected fermion Hamiltonian. | ChatGPT / Codex | 0 core-h | PI approved the shared-matter step | Analytical study opened |
+| 2026-12-19 | EX-GC159-E | Test vacuum stationarity and weak-source curvature and entropy responses with one connected fermion Hamiltonian. | ChatGPT / Codex | 0 core-h | PI approved the shared-matter step | Joint vacuum stationarity eliminates the linear curvature force. [Note](../results/EX-GC159/shared_fermion_response_analysis.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
