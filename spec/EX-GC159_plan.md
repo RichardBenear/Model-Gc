@@ -1,6 +1,6 @@
 # EX-GC159 plan: can a nonlocal rule on discrete events produce fixed-volume entanglement stationarity? (EXPLORATORY)
 
-CVM, our construction. Status: **Analytical audit and first toy candidate complete. No numerical run.**
+CVM, our construction. Status: **Analytical audit and two toy candidates complete. No numerical run.**
 Set up 2026-12-19 at the PI's request (Richard, 14:55 UTC: "I would like to have it [ChatGPT/Codex] do some of the
 early analytical work"; 14:58 UTC: "Could you go ahead and create what is necessary?").
 
@@ -47,6 +47,7 @@ inserting Einstein's equation or an entropy-maximization condition into the rule
 2. **Success criteria** (PI + ChatGPT / Codex): fill in the section below and commit it **before any model is
    written**.
 3. **Minimal discrete model**: [relational hopping analysis](../results/EX-GC159/relational_hopping_analysis.md) completed analytically. It fails to establish stationarity or the Einstein constraint. No numerical run recommended for this candidate.
+   [Fixed-volume analysis](../results/EX-GC159/fixed_volume_entanglement_analysis.md) finds that energy equilibrium and entropy stationarity separate under a matter perturbation. The model has a spatial volume and area readout, with curvature outside its state space.
 4. **Numerics** (if any): handed to the assigned owner with a handoff note; PI go-ahead and cap first.
 
 ## Forbidden inputs (apply to every rule tested here)
