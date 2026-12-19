@@ -5,8 +5,8 @@
 [Plan](spec/EX-GC159_plan.md) · [Audit](results/EX-GC159/assumptions_audit.md).
 The audit separates physical entanglement from formal PV and configuration-count entropy.
 GC120 does not establish stationarity. Proposed success criteria are recorded before any model.
-Next: PI confirmation of criteria, then a separately logged minimal-model proposal. No numerical
-phase or closure has been authorized.
+PI approved the criteria and 0 core-hour analytical budget. Next: a separately logged minimal-model
+proposal. No numerical phase or closure has been authorized.
 
 
 ## EX-GC159 SET UP (owner ChatGPT / Codex, exploratory, analytical phase, 0 core-h) — skeleton only
