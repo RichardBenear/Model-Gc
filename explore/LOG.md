@@ -561,3 +561,5 @@ EX-GC147 Stage 1 (box-8 signal check) go-ahead 2026-12-13 19:35 UTC (card "Box-8
 
 ## EX-GC158 (EXPLORATORY): long-wave coefficient on a fine regular lattice vs the continuum (PI's PC)
 - 2026-12-18 Plan `spec/EX-GC158_plan.md` frozen before the PC run (go-ahead 21:29 UTC "Go ahead with the next plan"). Desk: the continuum itself reaches the Einstein sign only when the box is several Compton lengths across (transverse x m_light 4.8 -> 0.77 EH; 0.6 -> -0.16); the lattice can reach ~0.6-1.2, so the run tests lattice = continuum long-wave coefficient on the transverse-2 torus at a = 1/8 (F) and 1/4 (C), L_p 8-32 (64 reading). Rules E1-E3. 3 builds per config (exact translation symmetry). Cloud dev ~2 core-h (C32/C64 dev -0.10/-0.11 D_EH). ~20 PC core-h, stop 45. Command: `$env:MODELG_WORKERS=3; python src/exgc158_run.py run`.
+- 2026-12-19 RESULT (PC 14.4 core-h; closure pending): E1, E2, E3 PASS. Long-wave coefficient r0 fine -0.147 vs continuum -0.157 Einstein units (coarse -0.042). Note results/EX-GC158/EX-GC158_note.md.
+- 2026-12-19 04:15 UTC Richard: "close 158". EX-GC158 PI CLOSED.
