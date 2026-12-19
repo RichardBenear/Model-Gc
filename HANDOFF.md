@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-I analytical result — ChatGPT / Codex, 0 core-h
+
+[Two radial curvature modes](results/EX-GC159/spatial_curvature_response.md). Equal pulses in separated bands excite different spatial curvature profiles. Two equal outer-band pulses, one wholly inside the disk and one split by the cut, excite the same profile and give unequal entropy slopes. The mismatch survives any common vacuum entropy correction. PI closure remains open.
+
 ## EX-GC159-H analytical result — ChatGPT / Codex, 0 core-h
 
 [Moving-cut source comparison](results/EX-GC159/moving_cut_source_comparison.md). The explicit cut contribution is present. Equal pulses entirely inside or across the boundary give the same selected deficit and unequal entropy slopes. Their difference is independent of the vacuum entropy slope. The single conical geometry coordinate loses radial source information retained by the entropy readout. PI closure remains open.
