@@ -9,6 +9,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159 | Audit Jacobson and GC119/120 assumptions; specify prospective criteria for a nonlocal rule | ChatGPT / Codex | 0 core-h | PI requested analytical work | Audit complete; PI approved criteria and 0 core-hour analytical budget. Minimal-model proposal next. No numerical run. |
 
+## EX-GC159 minimal analytical candidate
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-A | Analytically examine a nonlocal two-site hopping rule with a relational distance parameter; derive reduced entropy and check stationarity without an entropy weight | ChatGPT / Codex | 0 core-h | PI: “go ahead with your analytical phase” | In progress; no numerical run |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
