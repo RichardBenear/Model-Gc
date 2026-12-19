@@ -41,3 +41,5 @@ Einstein value itself needs a transverse box >> 1/m (continuum readings), out of
    ~1% of Einstein.
 4. What this does not settle: the Einstein value on the lattice itself. That needs transverse widths of several
    Compton lengths at m a <= 0.15 (~130 cells across), beyond this exact-determinant solver.
+
+**PI CLOSED 2026-12-19 04:15 UTC (Richard: "close 158").**
