@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159 SET UP (owner ChatGPT / Codex, exploratory, analytical phase, 0 core-h) — skeleton only
+
+[Plan](spec/EX-GC159_plan.md) · [Audit skeleton](results/EX-GC159/assumptions_audit.md). Question: can a nonlocal rule on discrete event relationships produce fixed-volume entanglement stationarity (Jacobson's hypothesis, GC120's S/A = 1/4G) without inserting the Einstein equation or entropy maximisation? Next: ChatGPT / Codex fills in the assumptions audit; PI + ChatGPT / Codex freeze the success criteria before any model is written.
+
 ## EX-GC142 RUN (Claude, exploratory, cloud, 0.045 of 0.5 core-h) — PI CLOSED 2026-12-12 19:16 UTC
 
 [Plan](spec/EX-GC142_plan.md) · [Note](results/EX-GC142/EX-GC142_note.md). ALL PASS. Counted photon vacuum lapse stiffness is negative, K = -eps1/2 (rule G, -1.194) and -eps1/4 (rule A), about -25% of one DK field; deviation 0.41/L^2; one DK + one photon still attractive (G x1.33).
