@@ -1,6 +1,6 @@
 # EX-GC159 plan: can a nonlocal rule on discrete events produce fixed-volume entanglement stationarity? (EXPLORATORY)
 
-CVM, our construction. Status: **Analytical audit and eight toy candidates and a general source screen complete. No numerical run.**
+CVM, our construction. Status: **Analytical audit and eight toy candidates, a general source screen, and a matched-stress benchmark complete. No numerical run.**
 Set up 2026-12-19 at the PI's request (Richard, 14:55 UTC: "I would like to have it [ChatGPT/Codex] do some of the
 early analytical work"; 14:58 UTC: "Could you go ahead and create what is necessary?").
 
@@ -55,6 +55,7 @@ inserting Einstein's equation or an entropy-maximization condition into the rule
    [General source screen](../results/EX-GC159/general_source_screen.md) constructs a zero-force source with nonzero entropy response for a stationary gapped vacuum and fixed quantum subsystem, when the source is admissible.
    [Moving-cut source comparison](../results/EX-GC159/moving_cut_source_comparison.md) computes the explicit cut response and shows that equal curvature loads can produce unequal entropy responses within one Hamiltonian.
    [Two radial curvature modes](../results/EX-GC159/spatial_curvature_response.md) distinguishes sources across radial bands. Equal loads within the outer band still produce distinct cut entropies.
+   [Matched-stress benchmark](../results/EX-GC159/matched_stress_benchmark.md) gives equal first-order ball entropy for two smooth preparations with identical stress and a quadratic difference at fixed finite regulator.
 4. **Numerics** (if any): handed to the assigned owner with a handoff note; PI go-ahead and cap first.
 
 ## Forbidden inputs (apply to every rule tested here)
