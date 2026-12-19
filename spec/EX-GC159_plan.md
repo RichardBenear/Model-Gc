@@ -1,6 +1,6 @@
 # EX-GC159 plan: can a nonlocal rule on discrete events produce fixed-volume entanglement stationarity? (EXPLORATORY)
 
-CVM, our construction. Status: **Analytical audit and four toy candidates complete. No numerical run.**
+CVM, our construction. Status: **Analytical audit and five toy candidates complete. No numerical run.**
 Set up 2026-12-19 at the PI's request (Richard, 14:55 UTC: "I would like to have it [ChatGPT/Codex] do some of the
 early analytical work"; 14:58 UTC: "Could you go ahead and create what is necessary?").
 
@@ -50,6 +50,7 @@ inserting Einstein's equation or an entropy-maximization condition into the rule
    [Fixed-volume analysis](../results/EX-GC159/fixed_volume_entanglement_analysis.md) finds that energy equilibrium and entropy stationarity separate under a matter perturbation. The model has a spatial volume and area readout, with curvature outside its state space.
    [Curved triangulation analysis](../results/EX-GC159/curved_triangulation_analysis.md) finds matter-selected intrinsic curvature at fixed area. The fixed triangulation boundary misses the area response of a geodesic cut.
    [Moving geodesic cut analysis](../results/EX-GC159/moving_geodesic_cut_analysis.md) computes a perimeter law for quantum entropy and a smooth curvature response. The independently selected geometry fails entropy stationarity.
+   [Shared fermion response analysis](../results/EX-GC159/shared_fermion_response_analysis.md) shows that the two vacuum stationarity conditions turn off the first-order geometry force in the two-hopping family.
 4. **Numerics** (if any): handed to the assigned owner with a handoff note; PI go-ahead and cap first.
 
 ## Forbidden inputs (apply to every rule tested here)
