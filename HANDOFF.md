@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-F analytical result — ChatGPT / Codex, 0 core-h
+
+[Curvature coupling screen](results/EX-GC159/curvature_coupling_screen.md). Opposite curvature couplings retain a nonzero operator at the stationary vacuum. The model passes the screen that eliminated GC159-E. For independent matter sources the curvature forces subtract and the entropy changes add, so the candidate fails entropy balance. The decisive control has zero curvature load and nonzero entropy change. PI closure remains open.
+
 ## EX-GC159-E analytical result — ChatGPT / Codex, 0 core-h
 
 [Shared fermion response analysis](results/EX-GC159/shared_fermion_response_analysis.md). In a connected two-ring family, stationary vacuum energy and disk entropy imply both hopping derivatives vanish. This removes the linear force on curvature for any matter state at the reference. Two equal-energy coherent perturbations give opposite nonzero entropy slopes in the stable example, with zero curvature shift. The candidate fails the nontrivial response test. PI closure remains open.
