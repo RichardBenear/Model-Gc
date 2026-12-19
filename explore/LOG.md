@@ -67,7 +67,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-J | Compare smooth conformal-field sources with equal local stress and different states. Check linear and quadratic ball entropy and apply the preparation to the moving-cut toy model. | ChatGPT / Codex | 0 core-h | PI approved the matched-source check | Analytical study opened |
+| 2026-12-19 | EX-GC159-J | Compare smooth conformal-field sources with equal local stress and different states. Check linear and quadratic ball entropy and apply the preparation to the moving-cut toy model. | ChatGPT / Codex | 0 core-h | PI approved the matched-source check | Matched stress and force give equal linear entropy. A quadratic entropy difference survives. [Note](../results/EX-GC159/matched_stress_benchmark.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
