@@ -100,7 +100,7 @@ At each location apply the same number-conserving pulse
 \(e^{-i\epsilon Y}\) to exactly \(M\) dimers, with \(M\le \min(N_1,N_2)\).
 Choose the locations and counts before the deformation:
 1. The inner plateau, with the dimers wholly inside the disk.
-2. The outer plateau, with all selected dimers strictly on the inside of the split window.
+2. The outer plateau, with all selected dimers strictly inward of the split window and wholly inside the disk.
 3. The same outer plateau, with all selected dimers strictly in the split window.
 
 Small deformations leave the chosen strata in those classifications,
