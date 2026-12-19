@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-J analytical result — ChatGPT / Codex, 0 core-h
+
+[Matched-stress benchmark](results/EX-GC159/matched_stress_benchmark.md). Smooth preparations of two identical matter copies have the same stress tensor and equal first-order ball entropy. Their entropies differ at second order at fixed finite regulator. The moving-cut control gives a shared nonzero curvature response and the same separation between orders. No first-order balance mechanism is derived. PI closure remains open.
+
 ## EX-GC159-I analytical result — ChatGPT / Codex, 0 core-h
 
 [Two radial curvature modes](results/EX-GC159/spatial_curvature_response.md). Equal pulses in separated bands excite different spatial curvature profiles. Two equal outer-band pulses, one wholly inside the disk and one split by the cut, excite the same profile and give unequal entropy slopes. The mismatch survives any common vacuum entropy correction. PI closure remains open.
