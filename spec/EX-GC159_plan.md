@@ -1,6 +1,6 @@
 # EX-GC159 plan: can a nonlocal rule on discrete events produce fixed-volume entanglement stationarity? (EXPLORATORY)
 
-CVM, our construction. Status: **SKELETON, analytical phase only. No model, no code, no compute.**
+CVM, our construction. Status: **Analytical audit complete; PI approved criteria and analytical budget. No model or numerical run yet.**
 Set up 2026-12-19 at the PI's request (Richard, 14:55 UTC: "I would like to have it [ChatGPT/Codex] do some of the
 early analytical work"; 14:58 UTC: "Could you go ahead and create what is necessary?").
 
@@ -73,8 +73,8 @@ correlation is not automatically quantum entanglement.")
 
 ## Success criteria (analytical criteria specified before any model)
 
-Status: criteria proposed by ChatGPT / Codex for PI confirmation. No model, numerical run or
-compute authorization is implied. The scientific criteria below are fixed for the first candidate;
+Status: PI approved the criteria and analytical budget (2026-12-19: “the criteria and budget look good”).
+The scientific criteria below are fixed for the first candidate;
 record any amendment and rationale before inspecting its outcomes.
 
 1. **Admissibility.** State the rule, state space, quantum evolution or state preparation, geometry
@@ -114,4 +114,4 @@ record any amendment and rationale before inspecting its outcomes.
 
 For any future numerical phase, preregister the perturbation set, volume tolerance, refinement
 window, error budget and quantitative thresholds before running. No numerical model is authorized
-by this analytical handoff. See the [audit](../results/EX-GC159/assumptions_audit.md).
+by this analytical handoff or the PI's approval of the 0 core-hour analytical budget. See the [audit](../results/EX-GC159/assumptions_audit.md).
