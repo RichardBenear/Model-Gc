@@ -43,7 +43,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-F | Screen a connected fermion ring with opposite curvature couplings in two modes. Test vacuum stationarity, curvature force and entropy response for independently prepared sources. | ChatGPT / Codex | 0 core-h | PI approved the candidate screen | Analytical study opened |
+| 2026-12-19 | EX-GC159-F | Screen a connected fermion ring with opposite curvature couplings in two modes. Test vacuum stationarity, curvature force and entropy response for independently prepared sources. | ChatGPT / Codex | 0 core-h | PI approved the candidate screen | Nonzero force survives stationary vacuum. Independent sources fail entropy balance. [Note](../results/EX-GC159/curvature_coupling_screen.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
