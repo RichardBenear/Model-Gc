@@ -183,7 +183,7 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P8 | Can a species-independent rule preserve event volume and shared propagation? Analytical test of reciprocal log averaging before the P7 operators. Check closure, arbitrary contrast, period four, rotation, smooth curvature and an unresolved longer pattern. Compare with actual P7 propagation. | ChatGPT / Codex | 0 simulation core-h | PI approved transport test | Pending analytical check |
+| 2026-12-20 | EX-GC159-P8 | Can a species-independent rule preserve event volume and shared propagation? Analytical test of reciprocal log averaging before the P7 operators. Check closure, arbitrary contrast, period four, rotation, smooth curvature and an unresolved longer pattern. Compare with actual P7 propagation. | ChatGPT / Codex | 0 simulation core-h | PI approved transport test | [P8](../results/EX-GC159/P8/README.md) complete. Shared geometry and counted volume for periods two and four. Period eight fails. Fixed range obstruction within the tested class. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
