@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-M analytical result — ChatGPT / Codex, 0 simulation core-h
+
+[Discrete stress cancellation](results/EX-GC159/discrete_stress_cancellation.md). The static clock response includes the integrated stress trace exactly. GC96 relaxed excess falls from 6.34% to 1.83%. Applying the counted derivative to archived flat GC26E1/E2 arrays gives a binding-energy response 36.95% and 16.48% high at h = 0.20 and 0.15. The original force runs used a different coupling. Finer matched bound states, boundary dependence and full induced-field stresses remain open. PI closure remains open.
+
 ## EX-GC159-L analytical result — ChatGPT / Codex, 0 core-h
 
 [Counted gap response](results/EX-GC159/counted_gap_response.md). Unit fractional response follows for a fixed proper gap. Counted Dirac–Kähler modes at fixed lattice momentum have slopes from 1 to 2. Complete localized static systems can recover the unit response through total stress conservation with vanishing surface flux. The discrete stress identity and clock-to-curvature map remain open. PI closure remains open.
