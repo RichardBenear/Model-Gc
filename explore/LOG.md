@@ -149,6 +149,8 @@ P3 post hoc addition 2026-12-20. The two residuals still covary strongly. Inspec
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P4 | Corrected 150-step relaxation, same P2d seeds L4 0–5 and L5 0–2 if cap permits. Direct signed log determinants. One uniform shear u and two translated, disjoint half-period sin^6 slabs f,g. Measure self responses and four-sign mixed u,f and u,g and f,g at ±0.001. Check translation contrast uf−ug (finite homogeneous mean cancels) and compare (uf+ug)/2 to (5/32)uu. Validate L4 s0 at half strain and doubled RK steps, log/exp vs GC139, record geometry warnings. Report individual effects relative to numerical drift and across-set SE. No infinite-volume inference. | ChatGPT / Codex | 2 local core-h, up to 4 single-thread workers with CPU guard | PI approved next mixed tests | Started |
 
+P4 diagnostic amendment 2026-12-20. An initial missing platform import stopped launch before determinants (49.52 CPU s charged including reserves). Fixed and restarted under the same cap. Early curved builds show one-sided facets and ppm-level cell-volume drift. After primary jobs rerun L4 seed 0 with all stars rebuilt, then test omitting one-sided edges and normalizing the cell-volume sum separately. These are sensitivity checks, not replacements for the recorded readout. Retain the original per-case values.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
