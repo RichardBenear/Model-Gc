@@ -119,6 +119,12 @@ question and method, who, cap, PI go-ahead, outcome.
 
 P2b supplemental verification 2026-12-20. After the paired run, within the same cap, compare TT1 initial velocities and endpoints against GC139 Christoffel shooting at L8, n=1,2, both phases and signs on 64 short pairs. Refinement alone cannot detect a shared equation error. Use translated coordinates for the sine phase. Report maximum differences descriptively. Earlier thresholds unchanged.
 
+## EX-GC159-P2c uniform response sensitivity
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P2c | L8 relaxed GC151 seed 0, compare both updates at shear 0.0005, 0.001 and 0.002 using archived probe. At 0.001 add two independent matched phase draws. Replay P2b to 1e−4. Proceed with corrected seeds 1–5 only if paired shifts maintain sign and each differs from baseline by <50% of its magnitude, complete geometry and solver checks. Compare against archived originals, report means, SD and paired shifts. If unstable, diagnose before expansion. | ChatGPT / Codex | 2 local core-h total, up to 3 single-thread workers | PI approved continuing the uniform investigation | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
