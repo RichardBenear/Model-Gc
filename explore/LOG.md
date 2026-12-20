@@ -219,7 +219,7 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P14 | Do original event counts bound connection contrasts or penalize P13 concentration? Audit GC127/128 and the implementation, check exact volume and integer counts, then test local contrast constraints and costs on shrinking and smooth profiles at fixed weak stiffness. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical counting screen | Pending analytical check |
+| 2026-12-20 | EX-GC159-P14 | Do original event counts bound connection contrasts or penalize P13 concentration? Audit GC127/128 and the implementation, check exact volume and integer counts, then test local contrast constraints and costs on shrinking and smooth profiles at fixed weak stiffness. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical counting screen | [P14](../results/EX-GC159/P14/README.md) complete. Counts leave shape free. Bounded adjacent steps still permit shrinking ramps under P13 refinement. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
