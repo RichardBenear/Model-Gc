@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P11 matter feedback — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P11/README.md). Held scalar gradients source x/y shear through their difference. The P9-compatible local cost gives a flat exterior. A difference cost produces exterior variation but changes vacuum relaxation and has box dependence. Localized isotropic distributions give zero shear. Next check a spatially symmetric volume-preserving channel and physical state constraints before claiming any rest-mass coupling. Analytical only. PI closure open.
+
 ## EX-GC159-P10 local matter probes — ChatGPT / Codex, 2026-12-20
 
 [Report and arithmetic](results/EX-GC159/P10/README.md). At Gaussian width N the worst projected gap is 6.371% for 8/128, 6.357% on the smooth reference and 0.029% for 8/2048 on the full pattern. Gap equals normalized variance from projection. Local agreement is conditional on scale separation and P9 arrest. Next screen conservative matter feedback with zero summed source and shear symmetry. Analytical only. PI closure open.
