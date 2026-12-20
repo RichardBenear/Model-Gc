@@ -1,8 +1,8 @@
 # EX-GC159-P — Can event counting explain the uniform vacuum response?
 
-CVM · Exploratory · 2026-12-19 · Proposal only · ChatGPT / Codex
+CVM · Exploratory · 2026-12-19 · [P1 analytical result](../results/EX-GC159/uniform_response_audit.md) complete, P2 proposed only · ChatGPT / Codex
 
-Part of [GC159](EX-GC159_plan.md). No run authorized. Proposed first step is paper and archive work only, 0 simulation core-hours. Log before starting. Any numerical work requires a separate PI decision, named owner, costed cap and prospective scoring rules. Earlier verdicts stand.
+Part of [GC159](EX-GC159_plan.md). No run authorized. P1 used paper and archive work only, 0 simulation core-hours. Any numerical work requires a separate PI decision, named owner, costed cap and prospective scoring rules. Earlier verdicts stand.
 
 ## Decision this test should support
 
