@@ -161,6 +161,8 @@ P4 sensitivity extension 2026-12-20. L4 seed 0 global rescaling of mass-cell vol
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P5 | Corrected relaxation, P4 point family. Fixed 1.5-wide normalized sin^6 profiles every 0.5 (8 or 10 centers). Compare raw uniform coupling, centered spatial RMS and absolute RMS for cyclic averages over 1,2,4 and all sites. Full mean is constrained by partition of unity. Track local self response and uniform-orthogonal contrast, gapped pairs at separation 2 plus 2.5 on L5. Direct determinants, raw and rescaled volumes. L4 seeds 0–3, L5 0–1, then L5 2 if affordable. Check two centers and gap on L4 s0 with half strain and double resolution. Report incomplete work, no universal threshold. | ChatGPT / Codex | 2 local core-h, up to 4 single-thread workers, stop before cap | PI approved spatial averaging and separated bands | Started |
 
+P5 post hoc arithmetic. The scaled-volume sensitivity changed the sign of the spatial mean of the nonuniform quadratic response in both sizes. Use the observed mass-term sensitivity in uniform-plus-band records to predict the shift on separate band-only records to first order in the volume rescaling. Compare adjacent averaging to sampling positions without replacement. No new simulations, scoring changes or calibration.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
