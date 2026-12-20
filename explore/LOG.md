@@ -135,6 +135,12 @@ P2c diagnostic extension 2026-12-20. Strain checks passed but the third matched 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P2d | Does a bulk shape response survive? Corrected GC151 uniform ±0.001, 150 steps. Independent point sets L=4,5,6 (seeds 0–5 per size), L=8 (held-out 1–5). Three matched-mass random phase sets per geometry. Exclude pilot L8 s0 from primary. Compare raw totals and densities with GC137 continuum reference. Separate probe and realization variance, Student t intervals across realizations. Test common excess density using equal-size weights and Welch uncertainty, check leave-one-size-out and unadjusted trend. Diagnostic only, no zero claim. | ChatGPT / Codex | 2 local core-h, max four single-thread workers, CPU stop before cap. Log partial cohorts. | PI approved redesigned test | [P2d](../results/EX-GC159/P2d/README.md) 23 sets, 69 probes complete. Arrangement scatter dominates, bulk coefficient unresolved. 1.82 core-h. |
 
+## EX-GC159-P3 paired uniform and ripple archive analysis
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P3 | Analyze archived GC147 and GC151 matched same-geometry shear channels. Fixed unit difference, raw covariance, cross-probe and exact controls, leave-one-out and mismatched-point comparisons. Derive what a physical difference readout would require. Keep GC159 corrected and GC151 legacy results separate. | ChatGPT / Codex | 0 simulation core-h, archive arithmetic only | PI approved paired analysis | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
