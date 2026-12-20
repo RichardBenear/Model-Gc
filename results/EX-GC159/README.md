@@ -59,3 +59,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Equal-event construction](P7/README.md) gives a smooth curved example and an alternating-layer counterexample to a universal effective geometry.
 
 [Shared transport](P8/README.md) passes short periods and a rotated test. Longer slabs expose a fixed-range limitation.
+
+[Vacuum connection relaxation](P9/README.md) identifies a pause for some separated scales. Free exchange continues through it and eventually erases curvature.
