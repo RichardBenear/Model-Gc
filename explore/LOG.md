@@ -117,6 +117,8 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P2b | Numerical log / exp relaxation for GC141 and GC151 metrics. L4 seed 141004000, shift and longitudinal +0.30, clock +0.10, shear +0.001, 1 and 150 steps. Require max physical position and active distance error <1e−7, identical active pairs, refinement on nonlinear maps, curved tt1 +0.001 agreement <1e−7 on doubling steps. If passed, repeat GC151 L8 relaxed s0 uniform ±0.001 only, original and corrected, matching points, phases and masses. Require original Pi within 1e−4 of archive, report paired difference descriptively. No inference on ripple sign. | ChatGPT / Codex | 0.5 local core-h including checks, one thread | PI approved verification and small repeat | Started |
 
+P2b supplemental verification 2026-12-20. After the paired run, within the same cap, compare TT1 initial velocities and endpoints against GC139 Christoffel shooting at L8, n=1,2, both phases and signs on 64 short pairs. Refinement alone cannot detect a shared equation error. Use translated coordinates for the sine phase. Report maximum differences descriptively. Earlier thresholds unchanged.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
