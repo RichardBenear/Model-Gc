@@ -57,3 +57,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Volume-counting audit](P6/README.md) distinguishes event counts from integration weights and derives exact normalization checks for the signed vacuum response.
 
 [Equal-event construction](P7/README.md) gives a smooth curved example and an alternating-layer counterexample to a universal effective geometry.
+
+[Shared transport](P8/README.md) passes short periods and a rotated test. Longer slabs expose a fixed-range limitation.
