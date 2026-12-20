@@ -153,6 +153,8 @@ P4 diagnostic amendment 2026-12-20. An initial missing platform import stopped l
 
 P4 targeted robustness check 2026-12-20. L5 seed 1 has the largest absolute translated contrast in the primary cohort. Repeat that seed at half strain as a sensitivity check only. Same CPU cap and no extra independent samples.
 
+P4 sensitivity extension 2026-12-20. L4 seed 0 global rescaling of mass-cell volumes changed the small inter-band reading appreciably. Repeat the rescaled diagnostic on all nine main point sets, retain raw geometry, compare to original outputs and check the mixed contrast. Exploratory sensitivity only. A missing validation field at mesh summary time required rerunning that control (~278 CPU s charged for the incomplete attempt). Limit new batch to 3900 CPU s within original cap.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
