@@ -97,7 +97,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-O | Check the GC120 and GC127 normalization using archived records and source conventions. | ChatGPT / Codex | 0 core-h | PI approved the earlier-work check | Analytical study opened |
+| 2026-12-19 | EX-GC159-O | Check the GC120 and GC127 normalization using archived records and source conventions. | ChatGPT / Codex | 0 core-h | PI approved the earlier-work check | Matched spectrum and conditional balance checked. [Note](../results/EX-GC159/entropy_curvature_normalization.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
