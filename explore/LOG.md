@@ -81,6 +81,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-L | Derive fractional excitation-gap shifts from existing CVM weights. Compare fixed proper states and fixed lattice modes, including spatial strains and localized sources. | ChatGPT / Codex | 0 core-h | PI approved the counting-rule check | Conditional unit clock response and integrated-stress criterion derived. [Note](../results/EX-GC159/counted_gap_response.md) |
 
+## EX-GC159 discrete stress cancellation
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-M | Audit discrete clock weights, integrated stress and boundary terms analytically against archived relaxed, stressed and pair records. | ChatGPT / Codex | 0 core-h | PI approved the discrete cancellation check | Analytical study opened |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
