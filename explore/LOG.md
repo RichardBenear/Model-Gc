@@ -201,7 +201,7 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P11 | Does P7 scalar link energy drive stable conservative deformation? Derive the exchange force. Compare local and gradient vacuum costs, empty and isotropic controls, isolated and paired directional layers, exterior response, stability and source removal. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical feedback test | Pending analytical check |
+| 2026-12-20 | EX-GC159-P11 | Does P7 scalar link energy drive stable conservative deformation? Derive the exchange force. Compare local and gradient vacuum costs, empty and isotropic controls, isolated and paired directional layers, exterior response, stability and source removal. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical feedback test | [P11](../results/EX-GC159/P11/README.md) complete. Directional stress sustains shear. Exterior variation depends on vacuum cost. Isotropic control has zero shear. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
