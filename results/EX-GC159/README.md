@@ -67,3 +67,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Matter feedback](P11/README.md) gives stable shear from maintained directional stress. The exterior depends on the vacuum energy and isotropic sourcing remains open.
 
 [Rest response](P12/README.md) finds a nonzero massive transfer-gap derivative and a conditional instability. Microscopic concentration remains a competing explanation.
+
+[Finite size](P13/README.md) bounds microscopic concentration in the P12 scalar model and tests the smooth-action refinement limit.
