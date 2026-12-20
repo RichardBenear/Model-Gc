@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P6 volume audit — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P6/README.md). P5 uses variable cell volumes. Mass-only scaling changes relative masses. P4 sensitivity predicts both P5 mean shifts within 0.00001. Joint common rescaling cancels exactly in the signed log determinant. P2d uniform volumes close to roundoff. GC137's local tensor identity is too strong, only the trace is guaranteed. Next discriminator is a shared geometric partition for mass and links with second-variation convergence. No new simulation or changed verdict.
+
 ## EX-GC159-P5 spatial averaging and gaps — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P5/README.md). Seven sets, 62 locations, 471 configurations. Full translation averaging preserves U/M by construction. Gapped interactions show no resolved mean sign. Rescaling mass volumes alone flips the mean-free profile response in both sizes. Audit the joint mass and link measure before more runs. 1.38 of 2 local core-h. No prior scores changed.
