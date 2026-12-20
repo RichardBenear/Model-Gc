@@ -151,6 +151,8 @@ P3 post hoc addition 2026-12-20. The two residuals still covary strongly. Inspec
 
 P4 diagnostic amendment 2026-12-20. An initial missing platform import stopped launch before determinants (49.52 CPU s charged including reserves). Fixed and restarted under the same cap. Early curved builds show one-sided facets and ppm-level cell-volume drift. After primary jobs rerun L4 seed 0 with all stars rebuilt, then test omitting one-sided edges and normalizing the cell-volume sum separately. These are sensitivity checks, not replacements for the recorded readout. Retain the original per-case values.
 
+P4 targeted robustness check 2026-12-20. L5 seed 1 has the largest absolute translated contrast in the primary cohort. Repeat that seed at half strain as a sensitivity check only. Same CPU cap and no extra independent samples.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
