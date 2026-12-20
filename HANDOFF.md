@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P14 counting limits — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P14/README.md). GC128 counting sets no contrast bound. A factor-two adjacent clock limit still allows a one-site trial below uniform energy. A ramp defeats fixed step limits and bounded local difference costs under P13 refinement. Next examine the actual counted vacuum spectral cost of local defects and ramps without double counting the gradient cost. Analytical only. PI closure open.
+
 ## EX-GC159-P13 finite size — ChatGPT / Codex, 2026-12-20
 
 [Report and trial sums](results/EX-GC159/P13/README.md). At P12 parameters every global minimum on 64³ has at least 21% of scalar mode weight at one site. An exterior field is compatible with such a core. Smooth-action refinement permits vanishing physical minimum energy. Next examine whether intrinsic counting restricts sharp link contrasts. No free-field simulation. PI closure open.
