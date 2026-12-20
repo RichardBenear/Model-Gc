@@ -127,6 +127,8 @@ P2b supplemental verification 2026-12-20. After the paired run, within the same 
 
 P2c supplement 2026-12-20. Differentiate the GC137 antiperiodic continuum image sum for the same uniform shear and GC151 spectrum. Check truncation and finite differences. This estimates a continuum finite-period reference separately from the lattice data. No subtraction or change to decision rules. Same cap. Stage tasks after an available worker slot.
 
+P2c diagnostic extension 2026-12-20. Strain checks passed but the third matched phase changed the shift by 54.35% relative to the original, failing the prospective 50% individual-probe stability test. No seed expansion under that rule. Separate contact and pair terms to diagnose cancellation. At seed 0 and 0.001 take 9 fresh independent matched phases (indices 3–11, three groups) to estimate probe-only uncertainty and check reproducibility of the mean independently of the first three. Report mean, sample SD, SE, two-sided 95% Student t interval conditional on points, and covariance. Same 2 core-h cap. This cannot rescue the original gate or estimate ensemble variation.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
