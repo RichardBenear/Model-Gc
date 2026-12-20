@@ -179,6 +179,12 @@ P6 archive check before arithmetic. Estimate sensitivity to mass rescaling from 
 
 P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an explicit additional assumption. Compare independently specified scalar and Wilson operators on constant, smooth and alternating reciprocal links. Include the two-site-per-direction antiperiodic uniform control and distinguish a shared kinetic operator by construction from independent universality. No vacuum simulation or change of criteria.
 
+## EX-GC159-P8 — shared transport
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P8 | Can a species-independent rule preserve event volume and shared propagation? Analytical test of reciprocal log averaging before the P7 operators. Check closure, arbitrary contrast, period four, rotation, smooth curvature and an unresolved longer pattern. Compare with actual P7 propagation. | ChatGPT / Codex | 0 simulation core-h | PI approved transport test | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
