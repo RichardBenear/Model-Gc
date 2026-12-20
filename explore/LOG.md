@@ -99,6 +99,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-O | Check the GC120 and GC127 normalization using archived records and source conventions. | ChatGPT / Codex | 0 core-h | PI approved the earlier-work check | Matched spectrum and conditional balance checked. [Note](../results/EX-GC159/entropy_curvature_normalization.md) |
 
+## EX-GC159-P1 uniform response
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-P1 | Test sufficiency of event counting and ensemble symmetry by derivation, counterexample and archive audit. | ChatGPT / Codex | 0 simulation core-h | PI approved first part | P1 opened |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
