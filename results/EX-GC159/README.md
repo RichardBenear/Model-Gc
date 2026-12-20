@@ -63,3 +63,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Vacuum connection relaxation](P9/README.md) identifies a pause for some separated scales. Free exchange continues through it and eventually erases curvature.
 
 [Local matter probes](P10/README.md) approach common transverse coefficients with increasing scale separation. Finite projection errors persist even on smooth backgrounds.
+
+[Matter feedback](P11/README.md) gives stable shear from maintained directional stress. The exterior depends on the vacuum energy and isotropic sourcing remains open.
