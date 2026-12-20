@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P3 paired archive analysis — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P3/README.md). GC147 L8 uniform and first ripple correlation 0.9996, gain 17.88×, cross-probe slope 0.954. The two residuals fluctuate together with slope 3.68 but their means depart from quadratic scaling. The strong fixed-spacing control shows correlation alone cannot justify LNO. P2d has no matched corrected ripple. Consider the mixed response to uniform and localized shear before another broad run. No new simulation.
+
 ## EX-GC159-P2d multi-size uniform shear — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P2d/README.md). All 23 sets and 69 probes complete at sides 4, 5, 6, 8. Arrangement scatter dominates. Equal-size mean excess per volume +0.000535 (approximate 95% interval −0.000104 to +0.001175). Bulk term unresolved. Held-out L8 paired first-probe change −0.420 [−1.594, +0.755]. Prioritize paired raw ripple and uniform measurements before any subtraction. 1.82 of 2 local core-h. No earlier results rescored.
