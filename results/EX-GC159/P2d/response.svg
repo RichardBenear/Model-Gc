@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" font-family="Arial,sans-serif"><title>Raw total uniform shear response from twenty-three point sets</title><rect width="960" height="740" fill="white"/>
+<text x="38" y="43" font-size="27" fill="#182e50" text-anchor="start" font-weight="700">Uniform shear response by box size</text>
+<text x="38" y="73" font-size="17" fill="#273b52" text-anchor="start" font-weight="400">Each teal dot averages three probes on one point set. The earlier pilot is excluded.</text>
+<circle cx="46" cy="110" r="6" fill="#087a86"/>
+<text x="62" y="116" font-size="16" fill="#273b52" text-anchor="start" font-weight="400">Point set</text>
+<path d="M211 96 L211 122" stroke="#182e50" stroke-width="3"/>
+<path d="M203 96 L219 96" stroke="#182e50" stroke-width="3"/>
+<path d="M203 122 L219 122" stroke="#182e50" stroke-width="3"/>
+<rect x="205" y="103" width="12" height="12" fill="#182e50"/>
+<text x="230" y="116" font-size="16" fill="#273b52" text-anchor="start" font-weight="400">Mean and 95% interval</text>
+<path d="M493 101 l8 8 -8 8 -8 -8Z" fill="#ca580c"/>
+<text x="510" y="116" font-size="16" fill="#273b52" text-anchor="start" font-weight="400">Finite-box continuum</text>
+<path d="M80 671 L925 671" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="676" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-6</text>
+<path d="M80 619 L925 619" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="624" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-5</text>
+<path d="M80 567 L925 567" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="572" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-4</text>
+<path d="M80 515 L925 515" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="520" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-3</text>
+<path d="M80 463 L925 463" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="468" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-2</text>
+<path d="M80 411 L925 411" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="416" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">-1</text>
+<path d="M80 359 L925 359" stroke="#8192a5" stroke-width="2"/>
+<text x="60" y="364" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">0</text>
+<path d="M80 307 L925 307" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="312" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">1</text>
+<path d="M80 255 L925 255" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="260" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">2</text>
+<path d="M80 203 L925 203" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="208" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">3</text>
+<path d="M80 151 L925 151" stroke="#dfe6ec" stroke-width="1"/>
+<text x="60" y="156" font-size="16" fill="#40556b" text-anchor="end" font-weight="400">4</text>
+<circle cx="110" cy="322" r="6" fill="#087a86"/>
+<circle cx="124" cy="371" r="6" fill="#087a86"/>
+<circle cx="138" cy="331" r="6" fill="#087a86"/>
+<circle cx="152" cy="384" r="6" fill="#087a86"/>
+<circle cx="166" cy="388" r="6" fill="#087a86"/>
+<circle cx="180" cy="328" r="6" fill="#087a86"/>
+<path d="M214 386 L214 322" stroke="#182e50" stroke-width="3"/>
+<path d="M206 386 L222 386" stroke="#182e50" stroke-width="3"/>
+<path d="M206 322 L222 322" stroke="#182e50" stroke-width="3"/>
+<rect x="207" y="347" width="14" height="14" fill="#182e50"/>
+<path d="M245 355 l8 8 -8 8 -8 -8Z" fill="#ca580c"/>
+<text x="180" y="705" font-size="19" fill="#182e50" text-anchor="middle" font-weight="700">Box 4</text>
+<circle cx="320" cy="320" r="6" fill="#087a86"/>
+<circle cx="334" cy="388" r="6" fill="#087a86"/>
+<circle cx="348" cy="345" r="6" fill="#087a86"/>
+<circle cx="362" cy="318" r="6" fill="#087a86"/>
+<circle cx="376" cy="287" r="6" fill="#087a86"/>
+<circle cx="390" cy="368" r="6" fill="#087a86"/>
+<path d="M424 377 L424 299" stroke="#182e50" stroke-width="3"/>
+<path d="M416 377 L432 377" stroke="#182e50" stroke-width="3"/>
+<path d="M416 299 L432 299" stroke="#182e50" stroke-width="3"/>
+<rect x="417" y="331" width="14" height="14" fill="#182e50"/>
+<path d="M455 360 l8 8 -8 8 -8 -8Z" fill="#ca580c"/>
+<text x="390" y="705" font-size="19" fill="#182e50" text-anchor="middle" font-weight="700">Box 5</text>
+<circle cx="530" cy="243" r="6" fill="#087a86"/>
+<circle cx="544" cy="344" r="6" fill="#087a86"/>
+<circle cx="558" cy="413" r="6" fill="#087a86"/>
+<circle cx="572" cy="321" r="6" fill="#087a86"/>
+<circle cx="586" cy="340" r="6" fill="#087a86"/>
+<circle cx="600" cy="245" r="6" fill="#087a86"/>
+<path d="M634 386 L634 250" stroke="#182e50" stroke-width="3"/>
+<path d="M626 386 L642 386" stroke="#182e50" stroke-width="3"/>
+<path d="M626 250 L642 250" stroke="#182e50" stroke-width="3"/>
+<rect x="627" y="311" width="14" height="14" fill="#182e50"/>
+<path d="M665 366 l8 8 -8 8 -8 -8Z" fill="#ca580c"/>
+<text x="600" y="705" font-size="19" fill="#182e50" text-anchor="middle" font-weight="700">Box 6</text>
+<circle cx="740" cy="528" r="6" fill="#087a86"/>
+<circle cx="754" cy="556" r="6" fill="#087a86"/>
+<circle cx="768" cy="214" r="6" fill="#087a86"/>
+<circle cx="782" cy="593" r="6" fill="#087a86"/>
+<circle cx="796" cy="339" r="6" fill="#087a86"/>
+<path d="M844 648 L844 244" stroke="#182e50" stroke-width="3"/>
+<path d="M836 648 L852 648" stroke="#182e50" stroke-width="3"/>
+<path d="M836 244 L852 244" stroke="#182e50" stroke-width="3"/>
+<rect x="837" y="439" width="14" height="14" fill="#182e50"/>
+<path d="M875 374 l8 8 -8 8 -8 -8Z" fill="#ca580c"/>
+<text x="810" y="705" font-size="19" fill="#182e50" text-anchor="middle" font-weight="700">Box 8</text>
+</svg>
