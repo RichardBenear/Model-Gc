@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P8 shared transport — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P8/README.md). Averaging log link strengths before propagation preserves a common leading geometry and event volume for periods two and four, including rotated transverse frames. For AAAABBBB the inferred volumes are 0.86555 and 0.92838. Any fixed finite range fails on sufficiently thick slabs under these propagation laws. Next investigate whether relation dynamics select their own averaging scale while retaining slow curvature. Analytical only. PI closure open.
+
 ## EX-GC159-P7 equal-event construction — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P7/README.md). Equal weights and relational links give a shared leading metric on a smooth layered family. Alternating reciprocal links yield scalar minus spinor coefficient equal to link variance. In the 2 and 1/2 example inferred volumes are 8/17 and 16/25 per event. One common squared operator still leaves a volume mismatch. Next analytical target is a common coarse transport rule. No simulation, entropy claim or closure.
