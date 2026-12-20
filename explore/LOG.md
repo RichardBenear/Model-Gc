@@ -103,7 +103,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-P1 | Test sufficiency of event counting and ensemble symmetry by derivation, counterexample and archive audit. | ChatGPT / Codex | 0 simulation core-h | PI approved first part | P1 opened |
+| 2026-12-19 | EX-GC159-P1 | Test sufficiency of event counting and ensemble symmetry by derivation, counterexample and archive audit. | ChatGPT / Codex | 0 simulation core-h | PI approved first part | [Analytical audit](../results/EX-GC159/uniform_response_audit.md) complete. Counting insufficient, conditional ensemble identity, single-sample issue open. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
