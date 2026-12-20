@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 535" font-family="Arial,sans-serif"><title>Uniform coupling falls with averaging but keeps the box mean. Gapped coupling varies by arrangement.</title><rect width="1000" height="535" fill="white"/>
+<text x="32" y="38" fill="#17364a" text-anchor="start" font-size="26">Spatial averaging and separated bands</text>
+<text x="32" y="74" fill="#17364a" text-anchor="start" font-size="19">Typical uniform coupling (RMS)</text>
+<text x="540" y="74" fill="#17364a" text-anchor="start" font-size="19">Interaction across a gap</text>
+<path d="M88 403 L462 403" stroke="#dae5ea" stroke-width="1"/>
+<text x="76" y="408" fill="#17364a" text-anchor="end" font-size="15">0.0</text>
+<path d="M88 319 L462 319" stroke="#dae5ea" stroke-width="1"/>
+<text x="76" y="324" fill="#17364a" text-anchor="end" font-size="15">0.1</text>
+<path d="M88 235 L462 235" stroke="#dae5ea" stroke-width="1"/>
+<text x="76" y="240" fill="#17364a" text-anchor="end" font-size="15">0.2</text>
+<path d="M88 151 L462 151" stroke="#dae5ea" stroke-width="1"/>
+<text x="76" y="156" fill="#17364a" text-anchor="end" font-size="15">0.3</text>
+<circle cx="55" cy="109" r="5.5" fill="#05787a"/>
+<text x="69" y="114" fill="#17364a" text-anchor="start" font-size="15">Box 4</text>
+<polyline points="115,269.6230444111392 222,299.4452297012837 329,325.91649640050645 436,346.66752416231395" fill="none" stroke="#05787a" stroke-width="3"/>
+<circle cx="115" cy="269.6230444111392" r="5.5" fill="#05787a"/>
+<circle cx="222" cy="299.4452297012837" r="5.5" fill="#05787a"/>
+<circle cx="329" cy="325.91649640050645" r="5.5" fill="#05787a"/>
+<circle cx="436" cy="346.66752416231395" r="5.5" fill="#05787a"/>
+<circle cx="240" cy="109" r="5.5" fill="#c45714"/>
+<text x="254" y="114" fill="#17364a" text-anchor="start" font-size="15">Box 5</text>
+<polyline points="115,153.23617156431953 222,200.71961259204713 329,271.72379041869715 436,362.633870753057" fill="none" stroke="#c45714" stroke-width="3"/>
+<circle cx="115" cy="153.23617156431953" r="5.5" fill="#c45714"/>
+<circle cx="222" cy="200.71961259204713" r="5.5" fill="#c45714"/>
+<circle cx="329" cy="271.72379041869715" r="5.5" fill="#c45714"/>
+<circle cx="436" cy="362.633870753057" r="5.5" fill="#c45714"/>
+<text x="115" y="432" fill="#17364a" text-anchor="middle" font-size="16">1</text>
+<text x="222" y="432" fill="#17364a" text-anchor="middle" font-size="16">2</text>
+<text x="329" y="432" fill="#17364a" text-anchor="middle" font-size="16">4</text>
+<text x="436" y="432" fill="#17364a" text-anchor="middle" font-size="16">All</text>
+<text x="269" y="469" fill="#17364a" text-anchor="middle" font-size="16">Adjacent locations averaged</text>
+<path d="M610 387 L964 387" stroke="#dae5ea" stroke-width="1"/>
+<text x="599" y="391" fill="#17364a" text-anchor="end" font-size="14">-0.010</text>
+<path d="M610 331 L964 331" stroke="#dae5ea" stroke-width="1"/>
+<text x="599" y="335" fill="#17364a" text-anchor="end" font-size="14">-0.005</text>
+<path d="M610 275 L964 275" stroke="#738697" stroke-width="2"/>
+<text x="599" y="279" fill="#17364a" text-anchor="end" font-size="14">0.000</text>
+<path d="M610 219 L964 219" stroke="#dae5ea" stroke-width="1"/>
+<text x="599" y="223" fill="#17364a" text-anchor="end" font-size="14">0.005</text>
+<path d="M610 163 L964 163" stroke="#dae5ea" stroke-width="1"/>
+<text x="599" y="167" fill="#17364a" text-anchor="end" font-size="14">0.010</text>
+<circle cx="637.5" cy="173.5102138249203" r="5.5" fill="#05787a"/>
+<circle cx="654.5" cy="176.72891557449475" r="5.5" fill="#05787a"/>
+<circle cx="671.5" cy="290.39374352432765" r="5.5" fill="#05787a"/>
+<circle cx="688.5" cy="279.57985152024776" r="5.5" fill="#05787a"/>
+<text x="663" y="432" fill="#17364a" text-anchor="middle" font-size="16">Box 4</text>
+<text x="663" y="462" fill="#17364a" text-anchor="middle" font-size="15">Gap 0.5</text>
+<circle cx="768" cy="370.0816684053293" r="5.5" fill="#c45714"/>
+<circle cx="785" cy="232.32268871506676" r="5.5" fill="#c45714"/>
+<circle cx="802" cy="398.06918506510596" r="5.5" fill="#c45714"/>
+<text x="785" y="432" fill="#17364a" text-anchor="middle" font-size="16">Box 5</text>
+<text x="785" y="462" fill="#17364a" text-anchor="middle" font-size="15">Gap 0.5</text>
+<circle cx="890" cy="263.6087607592342" r="5.5" fill="#c45714"/>
+<circle cx="907" cy="263.64441295154387" r="5.5" fill="#c45714"/>
+<circle cx="924" cy="337.4479071120737" r="5.5" fill="#c45714"/>
+<text x="907" y="432" fill="#17364a" text-anchor="middle" font-size="16">Box 5</text>
+<text x="907" y="462" fill="#17364a" text-anchor="middle" font-size="15">Gap 1.0</text>
+<text x="542" y="114" fill="#17364a" text-anchor="start" font-size="15">Each dot is a point set.</text>
+<text x="32" y="510" fill="#17364a" text-anchor="start" font-size="16">All locations means 8 in box 4 and 10 in box 5. Gaps are in units of the mean event spacing.</text>
+</svg>
