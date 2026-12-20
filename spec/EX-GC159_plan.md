@@ -1,6 +1,6 @@
 # EX-GC159 plan: can a nonlocal rule on discrete events produce fixed-volume entanglement stationarity? (EXPLORATORY)
 
-CVM, our construction. Status: **Analytical audit and eight toy candidates, general source screen, matched-stress benchmark quadratic amplitude test counted gap analysis and discrete stress check complete. No numerical run.**
+CVM, our construction. Status: **Analytical work through GC159-N complete.**
 Set up 2026-12-19 at the PI's request (Richard, 14:55 UTC: "I would like to have it [ChatGPT/Codex] do some of the
 early analytical work"; 14:58 UTC: "Could you go ahead and create what is necessary?").
 
@@ -59,6 +59,7 @@ inserting Einstein's equation or an entropy-maximization condition into the rule
    [Quadratic amplitude test](../results/EX-GC159/quadratic_amplitude_test.md) finds a phase-dependent energy response with opposite signs in the two F modes.
    [Counted gap response](../results/EX-GC159/counted_gap_response.md) gives unit clock response for fixed proper gaps and derives the stress condition for complete rest systems.
    [Discrete stress cancellation](../results/EX-GC159/discrete_stress_cancellation.md) checks the static stencil, archived single knots, bound pair, binding difference and boundary terms.
+   [Stress and entanglement equilibrium](../results/EX-GC159/stress_entanglement_equilibrium.md) derives the fixed-volume area kernel and checks transverse stress response using GC127.
 4. **Numerics** (if any): handed to the assigned owner with a handoff note; PI go-ahead and cap first.
 
 ## Forbidden inputs (apply to every rule tested here)
