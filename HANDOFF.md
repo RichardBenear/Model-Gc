@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-K analytical result — ChatGPT / Codex, 0 core-h
+
+[Quadratic amplitude test](results/EX-GC159/quadratic_amplitude_test.md). In F the quadrature pulse gives a leading deficit proportional to injected energy with opposite signs for the two modes. Equal populations cancel the force. Both quadrature entropy changes are positive. The even deficit for real pulses in F and H comes from converting the odd perimeter shift to deficit. The note derives the logarithmic gap slope test for a common population response. PI closure remains open.
+
 ## EX-GC159-J analytical result — ChatGPT / Codex, 0 core-h
 
 [Matched-stress benchmark](results/EX-GC159/matched_stress_benchmark.md). Smooth preparations of two identical matter copies have the same stress tensor and equal first-order ball entropy. Their entropies differ at second order at fixed finite regulator. The moving-cut control gives a shared nonzero curvature response and the same separation between orders. No first-order balance mechanism is derived. PI closure remains open.
