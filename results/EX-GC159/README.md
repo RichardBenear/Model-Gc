@@ -27,3 +27,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Two radial curvature modes](spatial_curvature_response.md) distinguish sources in different bands, with an equal-curvature entropy mismatch within the outer band.
 
 [Matched-stress benchmark](matched_stress_benchmark.md) compares smooth conformal preparations and a moving-cut control. The entropy distinction begins at second order.
+
+[Quadratic amplitude test](quadratic_amplitude_test.md) compares coherent phases, energy and entropy in E, F and H. A pure quadratic channel survives in F with mode-dependent sign.
