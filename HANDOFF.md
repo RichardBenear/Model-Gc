@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P2d multi-size uniform shear — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P2d/README.md). All 23 sets and 69 probes complete at sides 4, 5, 6, 8. Arrangement scatter dominates. Equal-size mean excess per volume +0.000535 (approximate 95% interval −0.000104 to +0.001175). Bulk term unresolved. Held-out L8 paired first-probe change −0.420 [−1.594, +0.755]. Prioritize paired raw ripple and uniform measurements before any subtraction. 1.82 of 2 local core-h. No earlier results rescored.
+
 ## EX-GC159-P2c uniform response sensitivity — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/uniform_sensitivity.md). L8 relaxed seed 0 paired shift stable with strain, individual phase gate failed (54.35% deviation). Nine fresh matched probes give mean shift −2.082 ± 0.124 SE conditional on this one sample. GC137 continuum periodic shear comparison −0.4441 at L8. No expansion to other seeds. A multi-probe, multi-size test would require a new budget. About 1.47 of 2 local core-h.
