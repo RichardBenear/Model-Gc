@@ -61,6 +61,7 @@ inserting Einstein's equation or an entropy-maximization condition into the rule
    [Discrete stress cancellation](../results/EX-GC159/discrete_stress_cancellation.md) checks the static stencil, archived single knots, bound pair, binding difference and boundary terms.
    [Stress and entanglement equilibrium](../results/EX-GC159/stress_entanglement_equilibrium.md) derives the fixed-volume area kernel and checks transverse stress response using GC127.
    [Entropy and curvature normalization](../results/EX-GC159/entropy_curvature_normalization.md) compares the matched GC120 and GC127 spectrum, including raw and stress controls.
+   [GC159-P proposed investigation](EX-GC159P_plan.md) tests whether proper event density, the event distribution and intrinsic geometry explain the uniform response. Planning only. No run started.
 4. **Numerics** (if any): handed to the assigned owner with a handoff note; PI go-ahead and cap first.
 
 ## Forbidden inputs (apply to every rule tested here)
