@@ -29,3 +29,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Matched-stress benchmark](matched_stress_benchmark.md) compares smooth conformal preparations and a moving-cut control. The entropy distinction begins at second order.
 
 [Quadratic amplitude test](quadratic_amplitude_test.md) compares coherent phases, energy and entropy in E, F and H. A pure quadratic channel survives in F with mode-dependent sign.
+
+[Counted gap response](counted_gap_response.md) distinguishes changes of clock rate from spatial strain and gives a conditional integrated-stress cancellation for isolated bound systems.
