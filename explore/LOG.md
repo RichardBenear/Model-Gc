@@ -231,6 +231,14 @@ P15 scope detail. GC129 supplies the nonlinear spinor operator. Evaluate its exa
 
 P15 diagnostic extension. Two-step temporal sampling is too coarse to compare directly with a transfer gap. Check the infinite-time integral at depth 0.7 with mapped midpoint sums of 16, 32 and 64 nodes and compare both temporal boundary controls. Keep the same spatial matrices. No evolving fields.
 
+## EX-GC159-P16 — resolved planar vacuum and constrained stationarity
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P16 | Does the P15 sign persist with active spin connection? GC129 planar CI, Design A, raw and LNO, grid and box checks, then trace-free stationarity audit. | ChatGPT / Codex | 2 local core-h exploratory default, single worker | PI approved both recommended investigations | Pending checks |
+
+P16 criteria before runs. Recompute archived CI 0.05 costs from individual records (absolute agreement 1e-12 per site), check fresh engine against flat and direct reference. Test equal centre depth 0.7, one sheet and widening compensated profiles, spin on/off. Use at least two transverse grids and two periodic lengths. Call a sign robust within this screen only if the two finest grids and both lengths agree in sign and the final grid change is under 20% of the finer magnitude for both lengths. Otherwise unresolved. Report magnitudes, normalization and convergence separately. Test whether trace-free variations remove the negative direction in the GC127 and GC134 static kernels and whether counting selects a stationary branch. No earlier rescoring.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
