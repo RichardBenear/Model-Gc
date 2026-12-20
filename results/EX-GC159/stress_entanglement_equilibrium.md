@@ -72,7 +72,21 @@ $$
 
 The common kernel explains why these observables can balance across many radii. The required normalization remains a prediction to check. For example, assume purely as a diagnostic that a scalar solver returned curvature proportional to $\rho+\tau$, normalized to give balance on pressureless matter. Its residual would be $-(2\pi/\hbar)I_R[\tau]$. In contrast, for a traceless relativistic stress tensor in signature $(-+++)$ one has $\tau=\rho$, so the combined source doubles the energy contribution. This hypothetical solver is not a derivation of CVM's tensor response. Spatial stresses can affect other metric components even when the normal projection tracks energy alone.
 
-## 4. What to test in CVM
+## 4. Archived response check
+
+The [GC127 stored matrices](../EX-GC127/EX-GC127_results.json) and [scorer](../../src/exgc127_score.py) already allow a post hoc test of the linear response. This is algebra using the published matrix entries. It leaves the GC127 criteria and scores intact.
+
+Use the scorer's basis (clock, longitudinal, normalized transverse sum) and its trace-free projection with columns $v=(1,-1,0)^T$ and $w=(0,-\sqrt{2},1)^T$. Write $a=v^TKv$ and $b=v^TKw$ for the first row of the projected two-by-two kernel. The second row of its inverse is proportional to $(-b,a)$. Spatial curvature for the planar mode is proportional to the second output. A unit clock source projects to $(1,0)$, and a unit total transverse stress, shared equally by the two transverse axes, projects up to sign to $(0,1/\sqrt{2})$. For equal absolute source amplitudes the magnitude ratio is therefore $|a/(\sqrt{2}b)|$. Any common kernel normalization and common curvature derivative cancel. These are generalized metric sources, with no matter realization assumed.
+
+| GC127 matrix | a | b | Transverse stress response / energy response, magnitude |
+|---|---:|---:|---:|
+| Continuum control K_FP | 0 | −1.06447e−4 | 0 |
+| Uniform response subtracted K_LNO | 5.23147e−7 | −1.05804e−4 | 0.003496 |
+| Raw kernel | −8.57313e−7 | −6.08866e−7 | 0.99564 |
+
+At this single archived wave number and spectrum the subtracted response also gives a transverse energy-source amplitude 3330.015 versus 3321.416 in the tensor-normalized continuum control, a ratio of 1.00259. The latter uses $C=-2\,\mathrm{control\_phi}$ in the control, where $C$ is one transverse metric component. The raw and subtracted response magnitudes differ substantially. Each ratio in the table uses its own energy-source denominator. This check tests one projection of the response and leaves the physical origin of the subtraction and the quantum entropy normalization open.
+
+## 5. Follow-up checks
 
 Use the [GC127 free spatial metric construction](../EX-GC127/EX-GC127_note.md) as a starting point. For a static planar Fourier perturbation along z, linearized spatial curvature is $k^2(h_{xx}+h_{yy})$. It excludes the longitudinal spatial component at this order. This gives a direct check on the transverse response using a common Fourier convention. For a discrete derivative use the symbol of the actual stencil and verify its small-k limit.
 
