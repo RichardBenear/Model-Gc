@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P12 rest response — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P12/README.md). Massive Euclidean transfer gaps respond at rest. One adiabatically occupied scalar mode can destabilize flat links below a stiffness threshold. A two-plane solution is a saddle and a one-site trial lowers energy further. Check extended versus microscopic concentration, local volume compatibility and spinor closure before inferring gravity. Analytical only. PI closure open.
+
 ## EX-GC159-P11 matter feedback — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P11/README.md). Held scalar gradients source x/y shear through their difference. The P9-compatible local cost gives a flat exterior. A difference cost produces exterior variation but changes vacuum relaxation and has box dependence. Localized isotropic distributions give zero shear. Next check a spatially symmetric volume-preserving channel and physical state constraints before claiming any rest-mass coupling. Analytical only. PI closure open.
