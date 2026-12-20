@@ -87,6 +87,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-M | Audit discrete clock weights, integrated stress and boundary terms analytically against archived relaxed, stressed and pair records. | ChatGPT / Codex | 0 core-h | PI approved the discrete cancellation check | Exact trace weight, finite stress residual and amplified binding difference. [Note](../results/EX-GC159/discrete_stress_cancellation.md) |
 
+## EX-GC159 stress and entanglement equilibrium
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-N | Compare whole-body stress cancellation with the fixed-volume ball variation. Derive the weighted stress identity and test which geometric response enters the balance. | ChatGPT / Codex | 0 core-h | PI approved the stress and entanglement investigation | Analytical study opened |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
