@@ -105,6 +105,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-P1 | Test sufficiency of event counting and ensemble symmetry by derivation, counterexample and archive audit. | ChatGPT / Codex | 0 simulation core-h | PI approved first part | [Analytical audit](../results/EX-GC159/uniform_response_audit.md) complete. Counting insufficient, conditional ensemble identity, single-sample issue open. |
 
+## EX-GC159-P2a paired relaxation diagnostic
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P2a | GC141 coordinate test on GC151 relaxation. Compare original, raised-only and intrinsic updates with independent flat coordinates after 1 and 150 steps. L4 seeds 141004000–2, shift and longitudinal ±0.30, uniform clock ±0.10 and shear ±0.001 with transformed periods. Exact flat maps, original routine cross-check and common-frame operator spot check. Require corrected max position and distance error <1e-9, identical active pairs, relative operator error <1e-8, flat control and detectable original error >1e-6. No vacuum run. | ChatGPT / Codex | 0.10 local core-h including checks, single thread | PI approved targeted test | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
