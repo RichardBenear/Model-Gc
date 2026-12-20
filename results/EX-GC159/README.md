@@ -41,3 +41,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Uniform response audit](uniform_response_audit.md) separates counting, mean symmetry and sample fluctuations and identifies a coordinate-dependent relaxation step in GC151.
 
 [Paired relaxation test](paired_relaxation.md) uses GC141 coordinate changes to isolate the GC151 update error and test an intrinsic step on flat geometries.
+
+[Numerical geodesic check and matched pilot](numerical_geodesic_pilot.md) reproduces GC151 relaxed seed 0 and measures its corrected uniform response.
