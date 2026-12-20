@@ -35,3 +35,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Discrete stress cancellation](discrete_stress_cancellation.md) derives the exact static stress weight and evaluates the residual using archived single and bound-knot energies.
 
 [Stress and entanglement equilibrium](stress_entanglement_equilibrium.md) checks the weighted stress identity and the archived GC127 spatial curvature response.
+
+[Entropy and curvature normalization](entropy_curvature_normalization.md) reconstructs the GC127 spectrum from GC120 and checks the conditional fixed-volume balance.
