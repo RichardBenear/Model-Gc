@@ -55,3 +55,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Spatial averaging and gapped bands](P5/README.md) tests 62 locations, finite gaps and sensitivity of the nonuniform response to mass-cell volumes.
 
 [Volume-counting audit](P6/README.md) distinguishes event counts from integration weights and derives exact normalization checks for the signed vacuum response.
+
+[Equal-event construction](P7/README.md) gives a smooth curved example and an alternating-layer counterexample to a universal effective geometry.
