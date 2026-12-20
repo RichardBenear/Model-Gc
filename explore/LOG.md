@@ -189,7 +189,7 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P9 | Can conservative exchange of log strengths select its own stopping scale? Analytical diffusion, competing local restoration and a pause in change per logarithmic time. Check P8 layers, slow curvature, mixed and overlapping modes, conservation and independent probe volumes. | ChatGPT / Codex | 0 simulation core-h | PI approved vacuum connection check | Pending analytical check |
+| 2026-12-20 | EX-GC159-P9 | Can conservative exchange of log strengths select its own stopping scale? Analytical diffusion, competing local restoration and a pause in change per logarithmic time. Check P8 layers, slow curvature, mixed and overlapping modes, conservation and independent probe volumes. | ChatGPT / Codex | 0 simulation core-h | PI approved vacuum connection check | [P9](../results/EX-GC159/P9/README.md) complete. Separated scales can yield a pause. No spontaneous arrest or general common geometry. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
