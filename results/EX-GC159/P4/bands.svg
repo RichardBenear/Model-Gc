@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 615" font-family="Arial,sans-serif"><title>Response of two translated bands to uniform shear, and response between bands</title><rect width="1000" height="615" fill="white"/>
+<text x="34" y="38" fill="#17364a" text-anchor="start" font-size="25">How uniform shear changes the response at two locations</text>
+<text x="34" y="69" fill="#17364a" text-anchor="start" font-size="17">Each row is one event arrangement. The right panel uses a much finer scale.</text>
+<circle cx="170" cy="111" r="5.5" fill="#047677"/>
+<text x="185" y="117" fill="#17364a" text-anchor="start" font-size="15">First band</text>
+<circle cx="312" cy="111" r="5.5" fill="#c14a10"/>
+<text x="326" y="117" fill="#17364a" text-anchor="start" font-size="15">Opposite band</text>
+<circle cx="713" cy="111" r="5.5" fill="#543b99"/>
+<text x="726" y="117" fill="#17364a" text-anchor="start" font-size="15">Interaction between bands</text>
+<path d="M160 145 L160 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="160" y="564" fill="#17364a" text-anchor="middle" font-size="15">-0.4</text>
+<path d="M220 145 L220 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="220" y="564" fill="#17364a" text-anchor="middle" font-size="15">-0.2</text>
+<path d="M280 145 L280 540" stroke="#617887" stroke-width="1.7"/>
+<text x="280" y="564" fill="#17364a" text-anchor="middle" font-size="15">0</text>
+<path d="M340 145 L340 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="340" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.2</text>
+<path d="M400 145 L400 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="400" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.4</text>
+<path d="M460 145 L460 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="460" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.6</text>
+<path d="M520 145 L520 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="520" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.8</text>
+<path d="M580 145 L580 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="580" y="564" fill="#17364a" text-anchor="middle" font-size="15">1</text>
+<path d="M750 145 L750 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="750" y="564" fill="#17364a" text-anchor="middle" font-size="15">-0.01</text>
+<path d="M818 145 L818 540" stroke="#617887" stroke-width="1.7"/>
+<text x="818" y="564" fill="#17364a" text-anchor="middle" font-size="15">0</text>
+<path d="M886 145 L886 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="886" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.01</text>
+<path d="M954 145 L954 540" stroke="#dae5ea" stroke-width="1"/>
+<text x="954" y="564" fill="#17364a" text-anchor="middle" font-size="15">0.02</text>
+<text x="30" y="165" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 0</text>
+<path d="M233.78305795514154 160 L313.6101615110759 160" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="233.78305795514154" cy="160" r="5.5" fill="#047677"/>
+<circle cx="313.6101615110759" cy="160" r="5.5" fill="#c14a10"/>
+<circle cx="840.9590341405129" cy="160" r="5.5" fill="#543b99"/>
+<text x="30" y="209" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 1</text>
+<path d="M251.23277109624598 204 L262.7974339236139 204" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="251.23277109624598" cy="204" r="5.5" fill="#047677"/>
+<circle cx="262.7974339236139" cy="204" r="5.5" fill="#c14a10"/>
+<circle cx="886.4724552359387" cy="204" r="5.5" fill="#543b99"/>
+<text x="30" y="253" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 2</text>
+<path d="M376.9049973978795 248 L280.5627620274546 248" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="376.9049973978795" cy="248" r="5.5" fill="#047677"/>
+<circle cx="280.5627620274546" cy="248" r="5.5" fill="#c14a10"/>
+<circle cx="746.9390838644714" cy="248" r="5.5" fill="#543b99"/>
+<text x="30" y="297" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 3</text>
+<path d="M264.2084329364817 292 L302.7520347704873 292" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="264.2084329364817" cy="292" r="5.5" fill="#047677"/>
+<circle cx="302.7520347704873" cy="292" r="5.5" fill="#c14a10"/>
+<circle cx="817.6091024253732" cy="292" r="5.5" fill="#543b99"/>
+<text x="30" y="341" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 4</text>
+<path d="M256.5844782879346 336 L308.7316343669123 336" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="256.5844782879346" cy="336" r="5.5" fill="#047677"/>
+<circle cx="308.7316343669123" cy="336" r="5.5" fill="#c14a10"/>
+<circle cx="889.6578922167953" cy="336" r="5.5" fill="#543b99"/>
+<text x="30" y="385" fill="#17364a" text-anchor="start" font-size="15">L4  /  seed 5</text>
+<path d="M245.19523506321997 380 L339.57138081872233 380" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="245.19523506321997" cy="380" r="5.5" fill="#047677"/>
+<circle cx="339.57138081872233" cy="380" r="5.5" fill="#c14a10"/>
+<circle cx="949.4171803252468" cy="380" r="5.5" fill="#543b99"/>
+<text x="30" y="444" fill="#17364a" text-anchor="start" font-size="15">L5  /  seed 0</text>
+<path d="M163.7241004626507 439 L324.7244734199819 439" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="163.7241004626507" cy="439" r="5.5" fill="#047677"/>
+<circle cx="324.7244734199819" cy="439" r="5.5" fill="#c14a10"/>
+<circle cx="913.16166496074" cy="439" r="5.5" fill="#543b99"/>
+<text x="30" y="488" fill="#17364a" text-anchor="start" font-size="15">L5  /  seed 1</text>
+<path d="M577.7495747862649 483 L246.8916432580902 483" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="577.7495747862649" cy="483" r="5.5" fill="#047677"/>
+<circle cx="246.8916432580902" cy="483" r="5.5" fill="#c14a10"/>
+<circle cx="847.1051102457069" cy="483" r="5.5" fill="#543b99"/>
+<text x="30" y="532" fill="#17364a" text-anchor="start" font-size="15">L5  /  seed 2</text>
+<path d="M265.2778306116567 527 L367.84541673126785 527" stroke="#92a8b3" stroke-width="3"/>
+<circle cx="265.2778306116567" cy="527" r="5.5" fill="#047677"/>
+<circle cx="367.84541673126785" cy="527" r="5.5" fill="#c14a10"/>
+<circle cx="873.9819000045541" cy="527" r="5.5" fill="#543b99"/>
+<path d="M30 409 L968 409" stroke="#dae5ea" stroke-width="1"/>
+<text x="34" y="600" fill="#17364a" text-anchor="start" font-size="15">Values are signed mixed derivatives of the vacuum response in GC151 units.</text>
+</svg>
