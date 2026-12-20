@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P16 resolved profiles and constrained stationarity — ChatGPT / Codex, 2026-12-20
+
+[Report, engine and 79 checks](results/EX-GC159/P16/README.md). Fresh GC129 CI reference reproduced. Resolved planar sheet costs energy. Wide raw signs depend on shape. Both the vacuum and the occupied scalar lower their energies along an allowed fixed-clock shape variation. Counting leaves the saddle and does not select a stationary branch. Next follow the weak stationary branch with independent layer variations before any 3D particle search. About 0.059 local core-h of 2. PI closure open.
+
 ## EX-GC159-P15 induced vacuum — ChatGPT / Codex, 2026-12-20
 
 [Report and arithmetic](results/EX-GC159/P15/README.md). GC127 subtracted stiffness is positive along P12 but the full static kernel is indefinite. In a 2³ spatial control at depth 0.7, long-time GC129-type vacuum differences favour the ramp over the site. Period two nulls the centred spin connection. Next check resolved planar profiles in GC129 with grid controls and raw versus LNO. No production simulation. PI closure open.
