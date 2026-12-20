@@ -209,6 +209,12 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P12 | Can a rest excitation sustain spatially symmetric deformation? Analytical fixed-field controls, scalar and Wilson transfer gaps, matched energy, closure, local response and stability of the occupied scalar ground mode under P11 exchange. | ChatGPT / Codex | 0 simulation core-h | PI approved rest-state investigation | [P12](../results/EX-GC159/P12/README.md) complete. Nonzero rest response, conditional instability and concentration risk. No physical clock or universal coupling established. |
 
+## EX-GC159-P13 — finite size and exterior field
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P13 | Does P12 select a resolved finite size? Analytical weak-field size balance, finite-box Rayleigh sums for concentrated and extended profiles, exterior field, fixed-unit refinement bound, edge interpolation, local volume and closure controls. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical size screen | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
