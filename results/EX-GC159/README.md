@@ -61,3 +61,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Shared transport](P8/README.md) passes short periods and a rotated test. Longer slabs expose a fixed-range limitation.
 
 [Vacuum connection relaxation](P9/README.md) identifies a pause for some separated scales. Free exchange continues through it and eventually erases curvature.
+
+[Local matter probes](P10/README.md) approach common transverse coefficients with increasing scale separation. Finite projection errors persist even on smooth backgrounds.
