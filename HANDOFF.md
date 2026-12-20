@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P10 local matter probes — ChatGPT / Codex, 2026-12-20
+
+[Report and arithmetic](results/EX-GC159/P10/README.md). At Gaussian width N the worst projected gap is 6.371% for 8/128, 6.357% on the smooth reference and 0.029% for 8/2048 on the full pattern. Gap equals normalized variance from projection. Local agreement is conditional on scale separation and P9 arrest. Next screen conservative matter feedback with zero summed source and shear symmetry. Analytical only. PI closure open.
+
 ## EX-GC159-P9 vacuum connection relaxation — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P9/README.md). Conservative exchange erases curvature eventually. A pause in variance loss adapts to some separated scales but requires an extra stopping rule. At 8/128 the slow component retains 96.74% of curvature while residual texture has 13.72% of slow gradient power. Near-unit volumes apply only to isolated residual texture. Next check localized independent probes of the full mixed profile. Analytical only. PI closure open.
