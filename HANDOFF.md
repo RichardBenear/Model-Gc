@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P13 finite size — ChatGPT / Codex, 2026-12-20
+
+[Report and trial sums](results/EX-GC159/P13/README.md). At P12 parameters every global minimum on 64³ has at least 21% of scalar mode weight at one site. An exterior field is compatible with such a core. Smooth-action refinement permits vanishing physical minimum energy. Next examine whether intrinsic counting restricts sharp link contrasts. No free-field simulation. PI closure open.
+
 ## EX-GC159-P12 rest response — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P12/README.md). Massive Euclidean transfer gaps respond at rest. One adiabatically occupied scalar mode can destabilize flat links below a stiffness threshold. A two-plane solution is a saddle and a one-site trial lowers energy further. Check extended versus microscopic concentration, local volume compatibility and spinor closure before inferring gravity. Analytical only. PI closure open.
