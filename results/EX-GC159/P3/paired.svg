@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" font-family="Arial,sans-serif"><title>GC147 box 8 responses before and after removing the uniform contribution</title><rect width="1000" height="550" fill="white"/>
+<text x="34" y="36" fill="#17364a" text-anchor="start" font-size="24">GC147 • How eight point sets respond to shear</text>
+<text x="34" y="63" fill="#17364a" text-anchor="start" font-size="16">Each dot averages three probes on one point set. Orange lines show predictions with no fitted coefficient.</text>
+<text x="85" y="101" fill="#17364a" text-anchor="start" font-size="19">Before removing the uniform term</text>
+<text x="85" y="126" fill="#17364a" text-anchor="start" font-size="14">First ripple response</text>
+<path d="M85 140 L85 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="85" y="471" fill="#17364a" text-anchor="middle" font-size="14">-3</text>
+<path d="M175 140 L175 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="175" y="471" fill="#17364a" text-anchor="middle" font-size="14">-2</text>
+<path d="M265 140 L265 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="265" y="471" fill="#17364a" text-anchor="middle" font-size="14">-1</text>
+<path d="M355 140 L355 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="355" y="471" fill="#17364a" text-anchor="middle" font-size="14">0</text>
+<path d="M445 140 L445 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="445" y="471" fill="#17364a" text-anchor="middle" font-size="14">1</text>
+<path d="M85 450 L445 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="76" y="455" fill="#17364a" text-anchor="end" font-size="14">-3</text>
+<path d="M85 372.5 L445 372.5" stroke="#dfe7ec" stroke-width="1"/>
+<text x="76" y="377.5" fill="#17364a" text-anchor="end" font-size="14">-2</text>
+<path d="M85 295 L445 295" stroke="#dfe7ec" stroke-width="1"/>
+<text x="76" y="300" fill="#17364a" text-anchor="end" font-size="14">-1</text>
+<path d="M85 217.5 L445 217.5" stroke="#dfe7ec" stroke-width="1"/>
+<text x="76" y="222.5" fill="#17364a" text-anchor="end" font-size="14">0</text>
+<path d="M85 140 L445 140" stroke="#dfe7ec" stroke-width="1"/>
+<text x="76" y="145" fill="#17364a" text-anchor="end" font-size="14">1</text>
+<path d="M85 450 L445 140" stroke="#b34615" stroke-width="2.5"/>
+<circle cx="256.3113577146115" cy="294.89629368433134" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="115.81350632381191" cy="405.49601856895856" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="231.1184938224223" cy="315.0658557801739" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="401.15751823568297" cy="171.82520636924806" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="206.80017594069187" cy="333.45842606775193" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="374.3708562807419" cy="194.31243367331373" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="310.5997223698799" cy="245.3774602100036" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="202.1384892268188" cy="333.20633240432187" r="5.7" fill="#05797f" stroke="white"/>
+<text x="265" y="500" fill="#17364a" text-anchor="middle" font-size="16">Uniform response</text>
+<text x="265" y="530" fill="#17364a" text-anchor="middle" font-size="14">Line shows equal responses</text>
+<text x="575" y="101" fill="#17364a" text-anchor="start" font-size="19">After removing the uniform term</text>
+<text x="575" y="126" fill="#17364a" text-anchor="start" font-size="14">Second ripple residual</text>
+<path d="M575 140 L575 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="575" y="471" fill="#17364a" text-anchor="middle" font-size="14">0</text>
+<path d="M647 140 L647 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="647" y="471" fill="#17364a" text-anchor="middle" font-size="14">0.05</text>
+<path d="M719 140 L719 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="719" y="471" fill="#17364a" text-anchor="middle" font-size="14">0.1</text>
+<path d="M791 140 L791 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="791" y="471" fill="#17364a" text-anchor="middle" font-size="14">0.15</text>
+<path d="M863 140 L863 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="863" y="471" fill="#17364a" text-anchor="middle" font-size="14">0.2</text>
+<path d="M935 140 L935 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="935" y="471" fill="#17364a" text-anchor="middle" font-size="14">0.25</text>
+<path d="M575 450 L935 450" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="455" fill="#17364a" text-anchor="end" font-size="14">0</text>
+<path d="M575 388 L935 388" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="393" fill="#17364a" text-anchor="end" font-size="14">0.3</text>
+<path d="M575 326 L935 326" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="331" fill="#17364a" text-anchor="end" font-size="14">0.6</text>
+<path d="M575 264 L935 264" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="269" fill="#17364a" text-anchor="end" font-size="14">0.9</text>
+<path d="M575 202.00000000000003 L935 202.00000000000003" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="207.00000000000003" fill="#17364a" text-anchor="end" font-size="14">1.2</text>
+<path d="M575 140 L935 140" stroke="#dfe7ec" stroke-width="1"/>
+<text x="566" y="145" fill="#17364a" text-anchor="end" font-size="14">1.5</text>
+<path d="M575 450 L935 243.33333333333334" stroke="#b34615" stroke-width="2.5"/>
+<circle cx="715.9452068186401" cy="297.2842423575329" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="908.8965860538445" cy="189.21642577000932" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="744.267552732206" cy="275.3691666956111" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="685.1468414972376" cy="302.92504130312943" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="791.614816722313" cy="261.91270292811765" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="695.906241578171" cy="306.83850938500984" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="767.4232459218547" cy="260.65677947126005" r="5.7" fill="#05797f" stroke="white"/>
+<circle cx="870.885867051887" cy="210.5365268419166" r="5.7" fill="#05797f" stroke="white"/>
+<text x="755" y="500" fill="#17364a" text-anchor="middle" font-size="16">First ripple residual</text>
+<text x="755" y="530" fill="#17364a" text-anchor="middle" font-size="14">Line shows four times the first residual</text></svg>
