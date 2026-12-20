@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P9 vacuum connection relaxation — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P9/README.md). Conservative exchange erases curvature eventually. A pause in variance loss adapts to some separated scales but requires an extra stopping rule. At 8/128 the slow component retains 96.74% of curvature while residual texture has 13.72% of slow gradient power. Near-unit volumes apply only to isolated residual texture. Next check localized independent probes of the full mixed profile. Analytical only. PI closure open.
+
 ## EX-GC159-P8 shared transport — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P8/README.md). Averaging log link strengths before propagation preserves a common leading geometry and event volume for periods two and four, including rotated transverse frames. For AAAABBBB the inferred volumes are 0.86555 and 0.92838. Any fixed finite range fails on sufficiently thick slabs under these propagation laws. Next investigate whether relation dynamics select their own averaging scale while retaining slow curvature. Analytical only. PI closure open.
