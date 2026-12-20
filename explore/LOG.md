@@ -229,6 +229,8 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 
 P15 scope detail. GC129 supplies the nonlinear spinor operator. Evaluate its exact two-step spatial torus reduction by finite determinant arithmetic at design A scale 1, with two-step periodic and antiperiodic temporal controls. Compare a single defect and a three-step distance ramp at fixed centre depth, their flat and local shape references and P12 trial gap. A period-two stencil suppresses the centred connection. Treat this as a limiting control only. Use analytic bounds for arbitrary ramps. No production simulation.
 
+P15 diagnostic extension. Two-step temporal sampling is too coarse to compare directly with a transfer gap. Check the infinite-time integral at depth 0.7 with mapped midpoint sums of 16, 32 and 64 nodes and compare both temporal boundary controls. Keep the same spatial matrices. No evolving fields.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
