@@ -56,12 +56,36 @@ function mean(f,bc){if(typeof bc==='number')return sum(list(bc/2,i=>{
  return bc==='P'?(f(0)+f(sqrt(12)))/2:f(sqrt(3))}
 for(let v of [0,-.7,.4])for(let t of [0,sqrt(12),sqrt(3)])
  if(abs(block(Array(8).fill(v),t)-uniform(v,t))>1e-8)throw Error('uniform check')
-console.log('bc,shape,depth,raw,lno,trialGap,rawPlusTrial,lnoPlusTrial')
+
+function gap(v){
+ // positive ground state is permutation invariant. Symmetrize the four shells.
+ const c=list(3,i=>exp(v[i]+v[i+1]))
+ function below(x){
+   let p=0
+   for(let j=0;j<4;j++){
+     let a=1+2*j*(c[j-1]||0)+2*(3-j)*(c[j]||0)-x*exp(-6*v[j])
+     if(j)a-=4*j*(4-j)*c[j-1]**2/p
+     if(a<=0)return false
+     p=a
+   }
+   return true
+ }
+ let a=0,b=8
+ for(let i=0;i<64;i++){
+   const m=(a+b)/2
+   if(below(m))a=m
+   else b=m
+ }
+ return 2*asinh(sqrt(a)/2)
+}
+
+console.log('bc,shape,depth,raw,lno,trialGap,rawPlusTrial,lnoPlusTrial,gap,rawPlusGap,lnoPlusGap')
 for(let bc of ['P','AP',16,32,64])for(let shape of ['site','ramp'])for(let b of (typeof bc==='number'?[.7]:[0,.05,.3,.7,1,1.5])){
  const v=list(8,j=>shape==='site'?(j?b/7:-b):b*(2*pop(j)/3-1))
  const total=mean(t=>block(v,t),bc)
  const raw=total-mean(t=>uniform(0,t),bc)
  const lno=total-sum(v.map(x=>mean(t=>uniform(x,t),bc)))/8
  const trial=2*asinh(.5*sqrt((1+6*exp(v[0]+v[1]))*exp(6*v[0])))
- console.log([bc,shape,b,raw,lno,trial,raw+trial,lno+trial].join(','))
+ const E=gap([v[0],v[1],v[3],v[7]])
+ console.log([bc,shape,b,raw,lno,trial,raw+trial,lno+trial,E,raw+E,lno+E].join(','))
 }
