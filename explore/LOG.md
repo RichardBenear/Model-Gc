@@ -141,6 +141,8 @@ P2c diagnostic extension 2026-12-20. Strain checks passed but the third matched 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P3 | Analyze archived GC147 and GC151 matched same-geometry shear channels. Fixed unit difference, raw covariance, cross-probe and exact controls, leave-one-out and mismatched-point comparisons. Derive what a physical difference readout would require. Keep GC159 corrected and GC151 legacy results separate. | ChatGPT / Codex | 0 simulation core-h, archive arithmetic only | PI approved paired analysis | Started |
 
+P3 post hoc addition 2026-12-20. The two residuals still covary strongly. Inspect the fixed contrast (R2−U)−4(R1−U), separating departure of the means from the scatter of the paired contrast. Use all available paired L8 groups and cross-probe checks. No new simulations or decision thresholds.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
