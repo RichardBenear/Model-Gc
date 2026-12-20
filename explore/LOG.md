@@ -227,6 +227,8 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P15 | Does the earlier induced vacuum supply P12's stabilizing cost? Project GC127 raw and subtracted kernels, audit GC129/134 nonlinear operator and archived controls, derive local spectral bounds and compare defect, ramp and occupied-gap scaling. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical reconnection | Pending analytical check |
 
+P15 scope detail. GC129 supplies the nonlinear spinor operator. Evaluate its exact two-step spatial torus reduction by finite determinant arithmetic at design A scale 1, with two-step periodic and antiperiodic temporal controls. Compare a single defect and a three-step distance ramp at fixed centre depth, their flat and local shape references and P12 trial gap. A period-two stencil suppresses the centred connection. Treat this as a limiting control only. Use analytic bounds for arbitrary ramps. No production simulation.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
