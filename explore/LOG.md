@@ -73,7 +73,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-K | Compare signed coherent rotations, even geometry, energy and entropy in E, F and H. Use a phase control and distinguish force averaging from averaging relaxed geometries. | ChatGPT / Codex | 0 core-h | PI approved the analytical amplitude test | Analytical study opened |
+| 2026-12-19 | EX-GC159-K | Compare signed coherent rotations, even geometry, energy and entropy in E, F and H. Use a phase control and distinguish force averaging from averaging relaxed geometries. | ChatGPT / Codex | 0 core-h | PI approved the analytical amplitude test | Quadrature gives opposite curvature per unit energy in F. [Note](../results/EX-GC159/quadratic_amplitude_test.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
