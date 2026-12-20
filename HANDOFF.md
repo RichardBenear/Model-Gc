@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P15 induced vacuum — ChatGPT / Codex, 2026-12-20
+
+[Report and arithmetic](results/EX-GC159/P15/README.md). GC127 subtracted stiffness is positive along P12 but the full static kernel is indefinite. In a 2³ spatial control at depth 0.7, long-time GC129-type vacuum differences favour the ramp over the site. Period two nulls the centred spin connection. Next check resolved planar profiles in GC129 with grid controls and raw versus LNO. No production simulation. PI closure open.
+
 ## EX-GC159-P14 counting limits — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P14/README.md). GC128 counting sets no contrast bound. A factor-two adjacent clock limit still allows a one-site trial below uniform energy. A ramp defeats fixed step limits and bounded local difference costs under P13 refinement. Next examine the actual counted vacuum spectral cost of local defects and ramps without double counting the gradient cost. Analytical only. PI closure open.
