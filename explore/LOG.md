@@ -221,6 +221,12 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P14 | Do original event counts bound connection contrasts or penalize P13 concentration? Audit GC127/128 and the implementation, check exact volume and integer counts, then test local contrast constraints and costs on shrinking and smooth profiles at fixed weak stiffness. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical counting screen | [P14](../results/EX-GC159/P14/README.md) complete. Counts leave shape free. Bounded adjacent steps still permit shrinking ramps under P13 refinement. |
 
+## EX-GC159-P15 — induced vacuum reconnection
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P15 | Does the earlier induced vacuum supply P12's stabilizing cost? Project GC127 raw and subtracted kernels, audit GC129/134 nonlinear operator and archived controls, derive local spectral bounds and compare defect, ramp and occupied-gap scaling. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical reconnection | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
