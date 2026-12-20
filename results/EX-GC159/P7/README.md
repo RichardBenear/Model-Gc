@@ -99,7 +99,7 @@ This statement applies to the specified pair of operators and layered limit. For
 
 ## 5. A possible extra rule and its limit
 
-Require the scalar kinetic energy to be $\|K_0 f\|^2$ on a common multiplet, or more precisely $\|K_0\Psi\|^2$ for a four-component bosonic test field. This gives positive energy and the same squared spectrum by construction. It generates two-step terms and cross terms. It is **not** yet a one-component scalar rule on an arbitrary graph. It demonstrates what a common kinetic generator buys and what it leaves open. On the alternating example the shared inferred volume is still 0.64. Simply dividing Q by its determinant to force unit volume would change the physical propagation law unless the same operation arose from the dynamics. Do not count that as a solution.
+As a control, assign a four-component bosonic test field the kinetic energy $\|K_0\Psi\|^2$. This gives positive energy and the same squared spectrum by construction. It generates two-step terms and cross terms. It is **not** yet a one-component scalar rule on an arbitrary graph. It demonstrates what a common kinetic generator buys and what it leaves open. On the alternating example the shared inferred volume is still 0.64. Simply dividing Q by its determinant to force unit volume would change the physical propagation law unless the same operation arose from the dynamics. Do not count that as a solution.
 
 The more demanding hypothesis is that the microscopic relations admit a common coarse transport law whose volume agrees with the count at every resolved scale. This is a proposed additional principle to investigate, not a property established here.
 
