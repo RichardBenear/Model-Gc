@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "n": 1,
+      "eps": 0.001,
+      "phase": "cos",
+      "velocity": 2.082493806313415e-12,
+      "reference_endpoint": 2.0788628762076073e-12,
+      "new_endpoint": 2.0903542187287075e-12,
+      "shoot": 1.9451107391432743e-13
+    },
+    {
+      "n": 1,
+      "eps": 0.001,
+      "phase": "sin",
+      "velocity": 1.724778200578698e-12,
+      "reference_endpoint": 1.7009098005386698e-12,
+      "new_endpoint": 1.7260586921000783e-12,
+      "shoot": 1.4921397450962104e-13
+    },
+    {
+      "n": 1,
+      "eps": -0.001,
+      "phase": "cos",
+      "velocity": 1.8637721654159085e-12,
+      "reference_endpoint": 1.896633516995424e-12,
+      "new_endpoint": 1.8648668978577417e-12,
+      "shoot": 1.7319479184152442e-13
+    },
+    {
+      "n": 1,
+      "eps": -0.001,
+      "phase": "sin",
+      "velocity": 1.648027905455423e-12,
+      "reference_endpoint": 1.6479880087617295e-12,
+      "new_endpoint": 1.6477985158197854e-12,
+      "shoot": 2.708944180085382e-13
+    },
+    {
+      "n": 2,
+      "eps": 0.001,
+      "phase": "cos",
+      "velocity": 1.800699773656328e-11,
+      "reference_endpoint": 1.8020714777952756e-11,
+      "new_endpoint": 1.7937150319461984e-11,
+      "shoot": 2.070121851716067e-12
+    },
+    {
+      "n": 2,
+      "eps": 0.001,
+      "phase": "sin",
+      "velocity": 1.6048195922838878e-11,
+      "reference_endpoint": 1.678112833288566e-11,
+      "new_endpoint": 1.6026997520894644e-11,
+      "shoot": 4.955147403506999e-12
+    },
+    {
+      "n": 2,
+      "eps": -0.001,
+      "phase": "cos",
+      "velocity": 1.7793887393310793e-11,
+      "reference_endpoint": 1.784346852707544e-11,
+      "new_endpoint": 1.786364069739853e-11,
+      "shoot": 1.914246539058695e-12
+    },
+    {
+      "n": 2,
+      "eps": -0.001,
+      "phase": "sin",
+      "velocity": 1.6782573891942652e-11,
+      "reference_endpoint": 1.6701819076616167e-11,
+      "new_endpoint": 1.6756041203747375e-11,
+      "shoot": 4.737543690680468e-12
+    }
+  ],
+  "criterion": "All reference shots converged. Differences descriptive.",
+  "cpu_s": 2.390625,
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1",
+  "numba": "0.68.0"
+}
