@@ -241,6 +241,8 @@ P16 criteria before runs. Recompute archived CI 0.05 costs from individual recor
 
 P16 extension. The variation with 8 versus 12 layers warrants larger boxes. Use 16 and 24 layers at grids 16 and 20, include widths 4 and 6 for the falling response, then refine marginal signs and use the archived 64-layer CI profile as an engine cross-check. Same owner, cap and criteria.
 
+P16 companion checks. The triangular ramps have corners. Add smooth raised cosines at widths 4 and 6. Probe stationarity by changing log normal length versus equal transverse lengths at fixed clock and unit determinant, both signs at two step sizes. This tests if the restricted profile is stationary in one omitted direction. Same cap. Use direct archive recomputation and optimized 64-layer CI spin-on check.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
