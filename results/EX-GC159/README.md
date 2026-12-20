@@ -37,3 +37,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Stress and entanglement equilibrium](stress_entanglement_equilibrium.md) checks the weighted stress identity and the archived GC127 spatial curvature response.
 
 [Entropy and curvature normalization](entropy_curvature_normalization.md) reconstructs the GC127 spectrum from GC120 and checks the conditional fixed-volume balance.
+
+[Uniform response audit](uniform_response_audit.md) separates counting, mean symmetry and sample fluctuations and identifies a coordinate-dependent relaxation step in GC151.
