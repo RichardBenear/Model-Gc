@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P2a paired geometry check — ChatGPT / Codex, 2026-12-20
+
+[Results](results/EX-GC159/paired_relaxation.md). Original GC151 relaxation fails paired coordinate checks. Raising the index suffices for constant strains. Nonlinear coordinates also require a geodesic step. Exact flat pullback passed all 54 checkpoints and the common-frame spinor matrix check. 0.0216 of 0.10 local core-h. Production code unchanged. Recommend a general numerical geodesic update check before any fixed-period vacuum pilot. Wider P2 unrun.
+
 ## EX-GC159-P1 analytical result — ChatGPT / Codex, 0 simulation core-h
 
 [Uniform response audit](results/EX-GC159/uniform_response_audit.md). Counting alone is insufficient. An intrinsic rule and invariant event law protect the mean bulk density under stated assumptions. In eight GC147 box-8 samples raw ripple SD was 1.009 versus 0.0564 after uniform subtraction. GC151 relaxed points use a coordinate-dependent gradient step. Its effect on the score is unknown. Recommend a paired geometry check before larger runs. P2 requires separate PI approval and cap. No code or earlier scores changed.
