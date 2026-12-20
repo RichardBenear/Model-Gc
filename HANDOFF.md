@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P5 spatial averaging and gaps — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P5/README.md). Seven sets, 62 locations, 471 configurations. Full translation averaging preserves U/M by construction. Gapped interactions show no resolved mean sign. Rescaling mass volumes alone flips the mean-free profile response in both sizes. Audit the joint mass and link measure before more runs. 1.38 of 2 local core-h. No prior scores changed.
+
 ## EX-GC159-P4 mixed shear tests — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P4/README.md). Direct determinants, corrected relaxation, six L4 and three L5 sets. Uniform shear changes the local response differently at two locations. Location contrast RMS 0.231 and 0.735. Separated-band coupling smaller and volume sensitive. No resolved mean sign or bulk inference. Recommend fixed widths, translations, nonzero gap and volume audit. About 1.12 of 2 local core-h including retries and controls.
