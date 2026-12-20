@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-O analytical result — ChatGPT / Codex, 0 simulation core-h
+
+[Entropy and curvature normalization](results/EX-GC159/entropy_curvature_normalization.md). Matched design A gives a signed planar entropy / stiffness ratio of 1.18818 at mass unit 0.10 and 1.04890 at 0.05. At 0.05 the conditional geometric opposition ratio is 1.05162 for energy alone and 1.04794 for a static traceless probe with local normal ordering. Raw response has the wrong sign. A positive state, physical origin of subtraction and fixed-volume ball variation remain open. PI closure pending.
+
 ## EX-GC159-N analytical result — ChatGPT / Codex, 0 simulation core-h
 
 [Stress and entanglement equilibrium](results/EX-GC159/stress_entanglement_equilibrium.md). A conserved stress can integrate to zero while its ball-weighted trace survives. The fixed-volume area and conformal energy variations share a kernel. GC127 transverse stress leakage relative to energy is 0.35% with subtraction and 99.6% raw at one mode. PI closure remains open.
