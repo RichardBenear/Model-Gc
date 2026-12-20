@@ -129,6 +129,12 @@ P2c supplement 2026-12-20. Differentiate the GC137 antiperiodic continuum image 
 
 P2c diagnostic extension 2026-12-20. Strain checks passed but the third matched phase changed the shift by 54.35% relative to the original, failing the prospective 50% individual-probe stability test. No seed expansion under that rule. Separate contact and pair terms to diagnose cancellation. At seed 0 and 0.001 take 9 fresh independent matched phases (indices 3–11, three groups) to estimate probe-only uncertainty and check reproducibility of the mean independently of the first three. Report mean, sample SD, SE, two-sided 95% Student t interval conditional on points, and covariance. Same 2 core-h cap. This cannot rescue the original gate or estimate ensemble variation.
 
+## EX-GC159-P2d multi-size uniform response
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P2d | Does a bulk shape response survive? Corrected GC151 uniform ±0.001, 150 steps. Independent point sets L=4,5,6 (seeds 0–5 per size), L=8 (held-out 1–5). Three matched-mass random phase sets per geometry. Exclude pilot L8 s0 from primary. Compare raw totals and densities with GC137 continuum reference. Separate probe and realization variance, Student t intervals across realizations. Test common excess density using equal-size weights and Welch uncertainty, check leave-one-size-out and unadjusted trend. Diagnostic only, no zero claim. | ChatGPT / Codex | 2 local core-h, max four single-thread workers, CPU stop before cap. Log partial cohorts. | PI approved redesigned test | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
