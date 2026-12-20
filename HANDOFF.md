@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-N analytical result — ChatGPT / Codex, 0 simulation core-h
+
+[Stress and entanglement equilibrium](results/EX-GC159/stress_entanglement_equilibrium.md). A conserved stress can integrate to zero while its ball-weighted trace survives. The fixed-volume area and conformal energy variations share a kernel. GC127 transverse stress leakage relative to energy is 0.35% with subtraction and 99.6% raw at one mode. PI closure remains open.
+
 ## EX-GC159-M analytical result — ChatGPT / Codex, 0 simulation core-h
 
 [Discrete stress cancellation](results/EX-GC159/discrete_stress_cancellation.md). The static clock response includes the integrated stress trace exactly. GC96 relaxed excess falls from 6.34% to 1.83%. Applying the counted derivative to archived flat GC26E1/E2 arrays gives a binding-energy response 36.95% and 16.48% high at h = 0.20 and 0.15. The original force runs used a different coupling. Finer matched bound states, boundary dependence and full induced-field stresses remain open. PI closure remains open.
