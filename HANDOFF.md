@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P2b numerical geodesic pilot — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/numerical_geodesic_pilot.md). Numerical verification passed including a separate comparison with GC139. GC151 L8 relaxed seed 0 uniform replay exact at all masses. Corrected response −2.23527 vs −0.78558 original. One sample, one probe set, no ripple sign or ensemble inference. 0.164 of 0.50 local core-h. Recommend checking strain and probe sensitivity before other seeds. Original code and verdicts unchanged.
+
 ## EX-GC159-P2a paired geometry check — ChatGPT / Codex, 2026-12-20
 
 [Results](results/EX-GC159/paired_relaxation.md). Original GC151 relaxation fails paired coordinate checks. Raising the index suffices for constant strains. Nonlinear coordinates also require a geodesic step. Exact flat pullback passed all 54 checkpoints and the common-frame spinor matrix check. 0.0216 of 0.10 local core-h. Production code unchanged. Recommend a general numerical geodesic update check before any fixed-period vacuum pilot. Wider P2 unrun.
