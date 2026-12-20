@@ -8,6 +8,7 @@ def run():
     base=json.loads(Path('L4_s0.json').read_text())
     rng=np.random.default_rng(int(np.random.SeedSequence([20261220,159,4,L,0]).generate_state(1)[0]))
     X=rng.random((rng.poisson(L**4),4))*L
+    validation=P.verify(L,X)
     met=P.Slabs(L,(0.,0.,0.))
     Xf=P.relax(X,L,met,n)
     def logmap(G,a,b,ns):
@@ -26,7 +27,7 @@ def run():
             counts[(i,j,tuple(o)) if i<j else (j,i,tuple(-o))]+=1
         return ans
     F.star_full=track
-    out={tag:dict(L=4,seed=0,job=0,h=h,n=n,N=len(X),PV=PV,cases={}) for tag in ('full','fixed_volume','drop_single')}
+    out={tag:dict(L=4,seed=0,job=0,h=h,n=n,N=len(X),PV=PV,check=validation,cases={}) for tag in ('full','fixed_volume','drop_single')}
     for key in base['cases']:
         visits=[]; counts=Counter()
         met=P.Slabs(4,tuple({'+':h,'-':-h,'0':0.}[k] for k in key))
@@ -46,6 +47,7 @@ def run():
             vals=[A.logdet_dense(g.operator(m)) for m,_ in PV]
             out[tag]['cases'][key]=dict(log=vals,volume=float(g.V.sum()),one=int(g.onesided))
         if key in ('000','00-','--0','-0-','0--'): print(key,time.process_time()-P.start,flush=True)
+        Path('mesh_partial.json').write_text(json.dumps(out))
         if time.process_time()-P.start>1200: raise RuntimeError('control CPU stop')
     result=dict(primary=calc(base),results={k:calc(r) for k,r in out.items()},records=out,cpu_s=time.process_time()-P.start)
     Path('checks.json').write_text(json.dumps(result,indent=1))
