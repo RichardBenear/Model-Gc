@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P1 analytical result — ChatGPT / Codex, 0 simulation core-h
+
+[Uniform response audit](results/EX-GC159/uniform_response_audit.md). Counting alone is insufficient. An intrinsic rule and invariant event law protect the mean bulk density under stated assumptions. In eight GC147 box-8 samples raw ripple SD was 1.009 versus 0.0564 after uniform subtraction. GC151 relaxed points use a coordinate-dependent gradient step. Its effect on the score is unknown. Recommend a paired geometry check before larger runs. P2 requires separate PI approval and cap. No code or earlier scores changed.
+
 ## EX-GC159-O analytical result — ChatGPT / Codex, 0 simulation core-h
 
 [Entropy and curvature normalization](results/EX-GC159/entropy_curvature_normalization.md). Matched design A gives a signed planar entropy / stiffness ratio of 1.18818 at mass unit 0.10 and 1.04890 at 0.05. At 0.05 the conditional geometric opposition ratio is 1.05162 for energy alone and 1.04794 for a static traceless probe with local normal ordering. Raw response has the wrong sign. A positive state, physical origin of subtraction and fixed-volume ball variation remain open. PI closure pending.
