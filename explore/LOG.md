@@ -111,6 +111,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P2a | GC141 coordinate test on GC151 relaxation. Compare original, raised-only and intrinsic updates with independent flat coordinates after 1 and 150 steps. L4 seeds 141004000–2, shift and longitudinal ±0.30, uniform clock ±0.10 and shear ±0.001 with transformed periods. Exact flat maps, original routine cross-check and common-frame operator spot check. Require corrected max position and distance error <1e-9, identical active pairs, relative operator error <1e-8, flat control and detectable original error >1e-6. No vacuum run. | ChatGPT / Codex | 0.10 local core-h including checks, single thread | PI approved targeted test | [Paired test](../results/EX-GC159/paired_relaxation.md) intrinsic update passed. 0.0216 core-h. No vacuum run. |
 
+## EX-GC159-P2b numerical geodesic verification and matched pilot
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P2b | Numerical log / exp relaxation for GC141 and GC151 metrics. L4 seed 141004000, shift and longitudinal +0.30, clock +0.10, shear +0.001, 1 and 150 steps. Require max physical position and active distance error <1e−7, identical active pairs, refinement on nonlinear maps, curved tt1 +0.001 agreement <1e−7 on doubling steps. If passed, repeat GC151 L8 relaxed s0 uniform ±0.001 only, original and corrected, matching points, phases and masses. Require original Pi within 1e−4 of archive, report paired difference descriptively. No inference on ripple sign. | ChatGPT / Codex | 0.5 local core-h including checks, one thread | PI approved verification and small repeat | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
