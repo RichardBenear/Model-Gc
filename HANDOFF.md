@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P2c uniform response sensitivity — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/uniform_sensitivity.md). L8 relaxed seed 0 paired shift stable with strain, individual phase gate failed (54.35% deviation). Nine fresh matched probes give mean shift −2.082 ± 0.124 SE conditional on this one sample. GC137 continuum periodic shear comparison −0.4441 at L8. No expansion to other seeds. A multi-probe, multi-size test would require a new budget. About 1.47 of 2 local core-h.
+
 ## EX-GC159-P2b numerical geodesic pilot — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/numerical_geodesic_pilot.md). Numerical verification passed including a separate comparison with GC139. GC151 L8 relaxed seed 0 uniform replay exact at all masses. Corrected response −2.23527 vs −0.78558 original. One sample, one probe set, no ripple sign or ensemble inference. 0.164 of 0.50 local core-h. Recommend checking strain and probe sensitivity before other seeds. Original code and verdicts unchanged.
