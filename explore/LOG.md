@@ -197,6 +197,12 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P10 | Do independent local probes agree on the P9 mixed profile? Evaluate exact projected transverse coefficients with Gaussian intensity widths N/2, N, 2N and a flat patch control across all centres. Compare slow-only, centre metric, volume and species gaps for N/P = 8/128, 32/512, 8/32 and wider separations. Test the limiting window analytically. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical probe check | [P10](../results/EX-GC159/P10/README.md) complete. Projected gap approaches zero with growing separation. Finite gap includes packet projection loss. |
 
+## EX-GC159-P11 — matter feedback
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P11 | Does P7 scalar link energy drive stable conservative deformation? Derive the exchange force. Compare local and gradient vacuum costs, empty and isotropic controls, isolated and paired directional layers, exterior response, stability and source removal. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical feedback test | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
