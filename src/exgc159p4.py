@@ -6,7 +6,7 @@ from pathlib import Path
 for k in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS','NUMBA_NUM_THREADS'):
     os.environ[k]='1'
 jobs=[(4,0),(4,1),(4,2),(4,3),(4,4),(4,5),(4,6),(4,7),(5,0),(5,1),(5,2)]
-# 4,6 and 4,7 repeat seed 0 at half strain or double integration resolution.
+# 4,6 and 4,7 repeat seed 0. Separate command 5 8 repeats seed 1 at half strain.
 def run():
     import psutil,subprocess
     root=Path(__file__).resolve()
@@ -149,8 +149,8 @@ def verify(L,X):
     return check
 
 def worker(L,job):
-    s=job if job<6 else 0
-    h=.0005 if job==6 else .001
+    s=1 if job==8 else job if job<6 else 0
+    h=.0005 if job in (6,8) else .001
     n=16 if job==7 else 8
     rng=np.random.default_rng(int(np.random.SeedSequence([20261220,159,4,L,s]).generate_state(1)[0]))
     X=rng.random((rng.poisson(L**4),4))*L
