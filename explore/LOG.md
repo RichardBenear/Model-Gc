@@ -169,6 +169,8 @@ P5 post hoc arithmetic. The scaled-volume sensitivity changed the sign of the sp
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P6 | Trace proper event counting through volume and link measures. Derive consistency tests and check whether the uniform response can follow from volume drift. Use archived P4/P5 records and operator algebra only. | ChatGPT / Codex | 0 simulation core-h | PI approved volume-counting investigation | Started |
 
+P6 archive check before arithmetic. Estimate sensitivity to mass rescaling from P4 mixed records on each matching seed. Use only P5 volume sums for the predictor of the change in the mean-free self response, with the uniform configurations left untouched as implemented. Compare with P5 scaled minus raw determinants. Also check P2d uniform volume sums and the GC137 tensor comment with an explicit Voronoi counterexample. No fitting to response signs.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
