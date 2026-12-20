@@ -2,7 +2,7 @@
 
 CVM · Exploratory · 2026-12-19 · [P1 analytical result](../results/EX-GC159/uniform_response_audit.md) complete, [P2a paired check](../results/EX-GC159/paired_relaxation.md) complete · ChatGPT / Codex
 
-Part of [GC159](EX-GC159_plan.md). The PI approved the paired geometry diagnostic and [P2b numerical verification and one-sample pilot](../results/EX-GC159/numerical_geodesic_pilot.md), both complete. The wider response study remains proposed. P1 used paper and archive work only, 0 simulation core-hours. Any numerical work requires a separate PI decision, named owner, costed cap and prospective scoring rules. Earlier verdicts stand.
+Part of [GC159](EX-GC159_plan.md). The PI approved the paired geometry diagnostic and [P2b numerical verification and one-sample pilot](../results/EX-GC159/numerical_geodesic_pilot.md), both complete. [P2c](../results/EX-GC159/uniform_sensitivity.md) checked sensitivity. Single-probe gate failed. The wider response study remains proposed. P1 used paper and archive work only, 0 simulation core-hours. Any numerical work requires a separate PI decision, named owner, costed cap and prospective scoring rules. Earlier verdicts stand.
 
 ## Decision this test should support
 
