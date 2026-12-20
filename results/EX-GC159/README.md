@@ -47,3 +47,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Uniform response sensitivity](uniform_sensitivity.md) separates strain, probe and finite-period effects for GC151 relaxed seed 0.
 
 [Multi-size uniform shear](P2d/README.md) separates probe noise from variability among 23 independent point sets and reports the finite-period comparison.
+
+[Paired uniform and ripple archive analysis](P3/README.md) checks covariance, cross-probe controls and the wavelength dependence of the residual.
