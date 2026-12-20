@@ -85,7 +85,7 @@ question and method, who, cap, PI go-ahead, outcome.
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | EX-GC159-M | Audit discrete clock weights, integrated stress and boundary terms analytically against archived relaxed, stressed and pair records. | ChatGPT / Codex | 0 core-h | PI approved the discrete cancellation check | Analytical study opened |
+| 2026-12-19 | EX-GC159-M | Audit discrete clock weights, integrated stress and boundary terms analytically against archived relaxed, stressed and pair records. | ChatGPT / Codex | 0 core-h | PI approved the discrete cancellation check | Exact trace weight, finite stress residual and amplified binding difference. [Note](../results/EX-GC159/discrete_stress_cancellation.md) |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
