@@ -43,3 +43,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Paired relaxation test](paired_relaxation.md) uses GC141 coordinate changes to isolate the GC151 update error and test an intrinsic step on flat geometries.
 
 [Numerical geodesic check and matched pilot](numerical_geodesic_pilot.md) reproduces GC151 relaxed seed 0 and measures its corrected uniform response.
+
+[Uniform response sensitivity](uniform_sensitivity.md) separates strain, probe and finite-period effects for GC151 relaxed seed 0.
