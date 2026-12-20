@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P7 equal-event construction — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P7/README.md). Equal weights and relational links give a shared leading metric on a smooth layered family. Alternating reciprocal links yield scalar minus spinor coefficient equal to link variance. In the 2 and 1/2 example inferred volumes are 8/17 and 16/25 per event. One common squared operator still leaves a volume mismatch. Next analytical target is a common coarse transport rule. No simulation, entropy claim or closure.
+
 ## EX-GC159-P6 volume audit — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P6/README.md). P5 uses variable cell volumes. Mass-only scaling changes relative masses. P4 sensitivity predicts both P5 mean shifts within 0.00001. Joint common rescaling cancels exactly in the signed log determinant. P2d uniform volumes close to roundoff. GC137's local tensor identity is too strong, only the trace is guaranteed. Next discriminator is a shared geometric partition for mass and links with second-variation convergence. No new simulation or changed verdict.
