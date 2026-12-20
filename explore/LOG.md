@@ -163,6 +163,12 @@ P4 sensitivity extension 2026-12-20. L4 seed 0 global rescaling of mass-cell vol
 
 P5 post hoc arithmetic. The scaled-volume sensitivity changed the sign of the spatial mean of the nonuniform quadratic response in both sizes. Use the observed mass-term sensitivity in uniform-plus-band records to predict the shift on separate band-only records to first order in the volume rescaling. Compare adjacent averaging to sampling positions without replacement. No new simulations, scoring changes or calibration.
 
+## EX-GC159-P6 volume-counting audit
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P6 | Trace proper event counting through volume and link measures. Derive consistency tests and check whether the uniform response can follow from volume drift. Use archived P4/P5 records and operator algebra only. | ChatGPT / Codex | 0 simulation core-h | PI approved volume-counting investigation | Started |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
