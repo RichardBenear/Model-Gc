@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P4 mixed shear tests — ChatGPT / Codex, 2026-12-20
+
+[Report](results/EX-GC159/P4/README.md). Direct determinants, corrected relaxation, six L4 and three L5 sets. Uniform shear changes the local response differently at two locations. Location contrast RMS 0.231 and 0.735. Separated-band coupling smaller and volume sensitive. No resolved mean sign or bulk inference. Recommend fixed widths, translations, nonzero gap and volume audit. About 1.12 of 2 local core-h including retries and controls.
+
 ## EX-GC159-P3 paired archive analysis — ChatGPT / Codex, 2026-12-20
 
 [Report](results/EX-GC159/P3/README.md). GC147 L8 uniform and first ripple correlation 0.9996, gain 17.88×, cross-probe slope 0.954. The two residuals fluctuate together with slope 3.68 but their means depart from quadratic scaling. The strong fixed-spacing control shows correlation alone cannot justify LNO. P2d has no matched corrected ripple. Consider the mixed response to uniform and localized shear before another broad run. No new simulation.
