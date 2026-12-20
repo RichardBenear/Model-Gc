@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-L analytical result — ChatGPT / Codex, 0 core-h
+
+[Counted gap response](results/EX-GC159/counted_gap_response.md). Unit fractional response follows for a fixed proper gap. Counted Dirac–Kähler modes at fixed lattice momentum have slopes from 1 to 2. Complete localized static systems can recover the unit response through total stress conservation with vanishing surface flux. The discrete stress identity and clock-to-curvature map remain open. PI closure remains open.
+
 ## EX-GC159-K analytical result — ChatGPT / Codex, 0 core-h
 
 [Quadratic amplitude test](results/EX-GC159/quadratic_amplitude_test.md). In F the quadrature pulse gives a leading deficit proportional to injected energy with opposite signs for the two modes. Equal populations cancel the force. Both quadrature entropy changes are positive. The even deficit for real pulses in F and H comes from converting the odd perimeter shift to deficit. The note derives the logarithmic gap slope test for a common population response. PI closure remains open.
