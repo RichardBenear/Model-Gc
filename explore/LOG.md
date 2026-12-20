@@ -93,6 +93,12 @@ question and method, who, cap, PI go-ahead, outcome.
 |---|---|---|---|---|---|---|
 | 2026-12-19 | EX-GC159-N | Compare whole-body stress cancellation with the fixed-volume ball variation. Derive the weighted stress identity and test which geometric response enters the balance. | ChatGPT / Codex | 0 core-h | PI approved the stress and entanglement investigation | Weighted stress identity and archived response check complete. [Note](../results/EX-GC159/stress_entanglement_equilibrium.md) |
 
+## EX-GC159 entropy and curvature normalization
+
+| Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | EX-GC159-O | Check the GC120 and GC127 normalization using archived records and source conventions. | ChatGPT / Codex | 0 core-h | PI approved the earlier-work check | Analytical study opened |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
