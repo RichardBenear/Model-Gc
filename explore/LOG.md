@@ -239,6 +239,8 @@ P15 diagnostic extension. Two-step temporal sampling is too coarse to compare di
 
 P16 criteria before runs. Recompute archived CI 0.05 costs from individual records (absolute agreement 1e-12 per site), check fresh engine against flat and direct reference. Test equal centre depth 0.7, one sheet and widening compensated profiles, spin on/off. Use at least two transverse grids and two periodic lengths. Call a sign robust within this screen only if the two finest grids and both lengths agree in sign and the final grid change is under 20% of the finer magnitude for both lengths. Otherwise unresolved. Report magnitudes, normalization and convergence separately. Test whether trace-free variations remove the negative direction in the GC127 and GC134 static kernels and whether counting selects a stationary branch. No earlier rescoring.
 
+P16 extension. The variation with 8 versus 12 layers warrants larger boxes. Use 16 and 24 layers at grids 16 and 20, include widths 4 and 6 for the falling response, then refine marginal signs and use the archived 64-layer CI profile as an engine cross-check. Same owner, cap and criteria.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
