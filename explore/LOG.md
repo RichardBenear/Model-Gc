@@ -177,6 +177,8 @@ P6 archive check before arithmetic. Estimate sensitivity to mass rescaling from 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P7 | Can fixed event volume, relational interactions and collective geometry determine a matter operator without cell volumes? Paper construction, counterexamples, normalization, propagation and symmetry checks. | ChatGPT / Codex | 0 simulation core-h | PI approved analytic investigation of three principles | Started |
 
+P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an explicit additional assumption. Compare independently specified scalar and Wilson operators on constant, smooth and alternating reciprocal links. Include the two-site-per-direction antiperiodic uniform control and distinguish a shared kinetic operator by construction from independent universality. No vacuum simulation or change of criteria.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
