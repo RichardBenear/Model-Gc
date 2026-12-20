@@ -215,6 +215,12 @@ P7 scope detail 2026-12-20. Test a four-direction weighted relation graph as an 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P13 | Does P12 select a resolved finite size? Analytical weak-field size balance, finite-box Rayleigh sums for concentrated and extended profiles, exterior field, fixed-unit refinement bound, edge interpolation, local volume and closure controls. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical size screen | [P13](../results/EX-GC159/P13/README.md) complete. Concentration bound at P12 parameters and vanishing minimum energy under smooth-action refinement. |
 
+## EX-GC159-P14 — limits from counting
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P14 | Do original event counts bound connection contrasts or penalize P13 concentration? Audit GC127/128 and the implementation, check exact volume and integer counts, then test local contrast constraints and costs on shrinking and smooth profiles at fixed weak stiffness. | ChatGPT / Codex | 0 simulation core-h | PI approved analytical counting screen | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
