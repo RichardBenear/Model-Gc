@@ -243,6 +243,8 @@ P16 extension. The variation with 8 versus 12 layers warrants larger boxes. Use 
 
 P16 companion checks. The triangular ramps have corners. Add smooth raised cosines at widths 4 and 6. Probe stationarity by changing log normal length versus equal transverse lengths at fixed clock and unit determinant, both signs at two step sizes. This tests if the restricted profile is stationary in one omitted direction. Same cap. Use direct archive recomputation and optimized 64-layer CI spin-on check.
 
+P16 diagnostic follow-up. Raw raised-cosine width 6 changed by more than 20% at grid 20. Apply the planned refinement to grids 24 and 28. The fixed-clock derivative at width 3 was nonzero. Scan the omitted coordinate for a turnover on 12 layers, and include the P12 scalar gap derivative per positive sheet occupation as a sign check. No new fitted constants.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
