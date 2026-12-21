@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P18 matter stress balance — ChatGPT / Codex, 2026-12-20
+
+[Analysis and checks](results/EX-GC159/P18/README.md). A nonnegative clock load with cosine amplitude J has mean at least J/2. P17 needs at most 0.00655 J. A stress-supported sheet and a stationary scalar give the opposite normal reaction. Next derive uniform balance for a physical reference state before considering a signed redistribution. Analytical and archive checks only. PI closure open.
+
 ## EX-GC159-P17 static continuation — ChatGPT / Codex, 2026-12-20
 
 [Report, code and profiles](results/EX-GC159/P17/README.md). 64-layer nonlinear solutions through clock harmonic 0.5 pass nonuniform stationarity. Holding average shape fixed requires a normal reaction of 1.14 to 11.68% of source amplitude. Counting alone allows that variation. Next test the uniform stresses of a complete matter system and the boundary condition. About 0.12 local core-h of 2. PI closure open.
