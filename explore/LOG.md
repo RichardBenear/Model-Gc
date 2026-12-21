@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P20 | Can a discrete chiral four-fermion attraction generate mass on the flat GC129 lattice and affect geometric response? Large-flavor saddle and determinant diagnostics. | ChatGPT / Codex | 0.10 local core-h within exploratory default, one worker | PI approved dynamical mass investigation | Pending checks |
+| 2026-12-20 | EX-GC159-P20 | Can a discrete chiral four-fermion attraction generate mass on the flat GC129 lattice and affect geometric response? Large-flavor saddle and determinant diagnostics. | ChatGPT / Codex | 0.10 local core-h within exploratory default, one worker | PI approved dynamical mass investigation | [P20](../results/EX-GC159/P20/README.md) complete. Gap for added attraction above 0.716916 in unsigned Whitney model. No gap with P19 common signed scaling. 15.49 process seconds. |
 
 Require a zero bare mass, lower homogeneous potential and positive fluctuation kernel above threshold. Compare quadrature refinements (relative threshold shift below 1e-5), nearest-neighbor cutoff and P19 signed control. Compare low pole, inertia and clock derivative, including collective binding if available. Check fixed-gap ripple cost under refinement, report unresolved signs. Separate inserted interactions, regulator effects and P18 balance. No prior rescoring.
 
