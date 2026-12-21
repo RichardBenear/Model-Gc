@@ -4,7 +4,7 @@
 
 **Decision.** Keep the original link-derived weights as the reproducible baseline. Keep the P5 mass-only rescaling as a sensitivity check. It changes the masses relative to the links. A common rescaling of the two parts preserves the signed determinant response exactly. Neither intervention establishes the physical measure. The uniform shear response survives when the total reconstructed volume is already conserved to roundoff.
 
-[Arithmetic](../../../src/exgc159p6.py) · [Audit results](audit.json) · [Per-set comparison](by_seed.csv) · [Log](../../../explore/LOG.md)
+[Arithmetic](../../../src/exgc159p6.py) · [Audit results](audit.json) · [Per-set comparison](by_seed.csv) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. The rule and the implementation
 

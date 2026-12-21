@@ -4,7 +4,7 @@
 
 **Result.** Counting fixes how an assumed contact responds to clock and volume changes. It does not fix its strength. P20's uniform calculation cannot distinguish a local proper-density contact from a naive site rule. The signed common scaling tested in P19–20 still gives no gap. A different, explicitly specified signed regulator extension admits a stable mass-generating phase in a flat comparison model. The interaction and the regulator prescription are supplied. We have not derived a mass for the intrinsic CVM vacuum.
 
-[Baseline](../../../CVM_research_status.md) · [Claude review §7](../../../review/CVM_research_status_claude_review.md) · [P20](../P20/README.md) · [P21](../P21/README.md) · [Log](../../../explore/LOG.md)
+[Baseline](../../../CVM_research_status.md) · [Claude review §7](../../../review/CVM_research_status_claude_review.md) · [P20](../P20/README.md) · [P21](../P21/README.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. Count a density twice, integrate the cell once
 

@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P7 scalar energy](../P7/README.md) · [P9 exchange](../P9/README.md) · [P10 probes](../P10/README.md) · [Log](../../../explore/LOG.md)
+[P7 scalar energy](../P7/README.md) · [P9 exchange](../P9/README.md) · [P10 probes](../P10/README.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Verdict.** A maintained directional scalar gradient can sustain stable shear through conservative exchange. A localized isotropic distribution gives exactly zero shear from the flat state. The simplest exchange that reproduces P9 leaves the exterior flat. A cost for differences between neighbouring connections allows an exterior deformation, but changes the vacuum dynamics. Neither test demonstrates gravity from a localized mass.
 

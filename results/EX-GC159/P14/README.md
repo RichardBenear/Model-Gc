@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P13](../P13/README.md) · [GC128 counting plan](../../../spec/EX-GC128_plan.md) · [Log](../../../explore/LOG.md)
+[P13](../P13/README.md) · [GC128 counting plan](../../../spec/EX-GC128_plan.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** No bound on connection contrast follows from the audited counting rules. Even adding a fixed ratio limit between neighbours leaves a shrinking low-energy family in P13's refinement test. The distinction is between a limit on each step and a limit on the total deformation that many steps can accumulate. This is a result for the P12 scalar model and specified vacuum costs. The full counted vacuum determinant has not been evaluated here.
 

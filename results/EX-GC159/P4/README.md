@@ -1,6 +1,6 @@
 # EX-GC159-P4 — Does uniform shear change a local response?
 
-2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [P3 motivation](../P3/README.md) · [Exploration log](../../../explore/LOG.md)
+2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [P3 motivation](../P3/README.md) · [Exploration log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Yes for the tested finite realizations.** The mixed response depends on where the local deformation sits. Two translated profiles gave different responses on each of nine point sets, well above the observed numerical drift in the two tested examples. This defeats exact sample-by-sample cancellation in this finite implementation. It leaves open a statistical or large-volume symmetry. The interaction between separated bands was smaller and its mean sign was unresolved.
 

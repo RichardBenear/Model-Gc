@@ -4,7 +4,7 @@
 
 **Exploration history, version 0.8 (formerly titled the Model Gc white paper; renamed 2026-12-06 at the PI's request), draft revised after Codex's review (2026-12-06). Results through EX-GC121, plus the EX-GC122 design and the Stage 1a engine benchmark.**
 
-Principal investigator: Richard Benear. This edition adds Section 12 (Claude): the counted vacuum as the source of gravity's dynamics, EX-GC84–121, and the EX-GC122 design. Sections 1–11 are unchanged from v0.7 (Codex synthesis through GC83, source revision `33d2077`) except where noted in Appendix C. Section 12 rests on the notes in `results/EX-GC84` to `results/EX-GC121` at the v0.8 source cutoff. [Previous edition](Model_Gc_white_paper_v0.7.md)
+Principal investigator: Richard Benear. This edition adds Section 12 (Claude): the counted vacuum as the source of gravity's dynamics, EX-GC84–121, and the EX-GC122 design. Sections 1–11 are unchanged from v0.7 (Codex synthesis through GC83, source revision `33d2077`) except where noted in Appendix C. Section 12 rests on the notes in `results/EX-GC84` to `results/EX-GC121` at the v0.8 source cutoff. [Previous edition](../archive/paper/Exploration_History_v0.7.md)
 
 Every result below except MG195 is EXPLORATORY under `RESEARCH_PROTOCOL.md` and supports no claim on its own. Model
 Gc, its variants, the lattice rules, the counting rules, the couplings and the Counted-Vacuum Model (CVM) are our construction. Each statement

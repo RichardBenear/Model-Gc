@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P8](../P8/README.md) · [Plan](../../../spec/EX-GC159P_plan.md) · [Log](../../../explore/LOG.md)
+[P8](../P8/README.md) · [Plan](../../../spec/EX-GC159P_plan.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** Conservative local exchange can reveal a pause between two scales. The connections keep changing through the pause. Detecting it requires an extra collective rule, and a single smooth wave has no pause at all. Keep the diagnostic for scale separation. Reject this mechanism as a sufficient law for stable geometry.
 

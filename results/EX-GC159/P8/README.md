@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P7 construction](../P7/README.md) · [Plan](../../../spec/EX-GC159P_plan.md) · [Prior entry](../../../explore/LOG.md)
+[P7 construction](../P7/README.md) · [Plan](../../../spec/EX-GC159P_plan.md) · [Prior entry](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** Keep reciprocal averaging as a candidate when two length scales are well separated. Reject a fixed four-step average as a universal solution. Two independently defined fields recover the same leading geometry and the counted volume on the two- and four-layer tests, including unequal populations and rotated transverse axes. Eight layers suffice to defeat the same rule. The obstruction extends to any fixed finite averaging range within the class below.
 

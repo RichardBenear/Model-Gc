@@ -8,7 +8,7 @@
 
 ## Design
 
-[Prospective log](../../../explore/LOG.md) · [Prior sensitivity checks](../uniform_sensitivity.md) · [Plan](../../../spec/EX-GC159P_plan.md)
+[Prospective log](../../../archive/explore_LOG_to_2026-12-21.md) · [Prior sensitivity checks](../uniform_sensitivity.md) · [Plan](../../../spec/EX-GC159P_plan.md)
 
 Use the corrected GC151 relaxation, 150 updates, fixed coordinate periods, constant volume-preserving shear ±0.001, antiperiodic spinors and the same signed mass combination as P2b. The metric stays flat and the physical periods change. Results are total second derivatives of log absolute determinant. No uniform term is subtracted from the measured response.
 

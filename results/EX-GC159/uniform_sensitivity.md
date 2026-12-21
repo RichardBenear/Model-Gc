@@ -1,6 +1,6 @@
 # EX-GC159-P2c — Separating shear, probe noise and finite-box shape
 
-2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [Log](../../explore/LOG.md) · [Pilot](numerical_geodesic_pilot.md)
+2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [Log](../../archive/explore_LOG_to_2026-12-21.md) · [Pilot](numerical_geodesic_pilot.md)
 
 **Decision.** The corrected relaxation makes the response more negative on the first GC151 relaxed point set. Shear refinement is stable. Single-probe stability failed, so the other five point sets were held out. A separate nine-probe diagnostic resolved the shift on this sample. Whether the corrected ensemble retains a bulk shape cost remains open.
 

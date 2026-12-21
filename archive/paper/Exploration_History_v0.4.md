@@ -92,7 +92,7 @@ rules out a net deficit for stationary particles of the original model.
 source or loss (so nothing screens it) and a net sink inside the particle. That is Model Gc. This is not the only route
 to a 1/r field: EX-GC25 (Section 7) points to a lossless field disturbed by the particle, with no consumption.
 
-![Figure 1](figures/ModelG_vs_Gc_particles.png)
+![Figure 1](../../paper/figures/ModelG_vs_Gc_particles.png)
 
 **Figure 1.** Model G versus Model Gc particles (steady 3D radial solves, EX002 and EX008). Left: in Model G the far G
 field oscillates and decays exponentially (screened). Right: in Model Gc the far field follows S/(4π D_G r) out to the
@@ -137,7 +137,7 @@ constants. Gc2 adds a conserved signed carrier C and two core types that make or
 the local G gradient. MG195 therefore establishes v ∝ 1/d², the spatial law of the interaction. It does not establish
 a ∝ 1/d², which would need particles with inertia (Section 6).
 
-![Figure 2](figures/MG195_inverse_square.png)
+![Figure 2](../../paper/figures/MG195_inverse_square.png)
 
 **Figure 2.** MG195: pair approach speed against the 1/d² prediction (left) and the ratio (right; band = registered
 5%, scored at d ≥ 22). P1 and P2 lie at 0.98–0.99. P3 (k = 0.05) lies below the registered null floor (dotted line, left)
@@ -197,7 +197,7 @@ tuned ingredient.
   around a core), so swapping particles changes nothing. A field version of spin–statistics needs the particle itself to
   be a topological soliton.
 
-![Figure 3a](figures/EX-GC08_belt_trick.png)
+![Figure 3a](../../paper/figures/EX-GC08_belt_trick.png)
 
 **Figure 3a.** EX-GC08: discrete belt trick. With the three-node rule, a one-turn twist stays tangled and two turns
 anneal to zero (left); pairwise rules fail (right).
@@ -216,13 +216,13 @@ anneal to zero (left); pairwise rules fail (right).
   drifts at −4.998×10⁻⁴, identical to a plain Gc particle to four digits and within 2% of the continuum value. Without
   the pull (λ = 0) the knot shrinks and the particle dies.
 
-![Figure 3b](figures/wp_loop_classes.png)
+![Figure 3b](../../paper/figures/wp_loop_classes.png)
 
 **Figure 3b.** EX-GC13: topological class of each loop, for three independent regular values (1 = non-contractible,
 0 = contractible). The swap of two knots falls in the same class as a 360° turn of one knot. Made by
 `src/whitepaper_figures.py` from the EX-GC13 records.
 
-![Figure 4](figures/ModelGc_topological_particle.png)
+![Figure 4](../../paper/figures/ModelGc_topological_particle.png)
 
 **Figure 4.** Conceptual illustration (not simulation data) of the topological particle. (A) The degree-1 frame
 texture. (B) The coupled Gc particle: a W-rich reaction core inside the texture, consuming G, with the G depletion field
@@ -289,7 +289,7 @@ This is a **conditional negative**: it holds under the assumed absorption-drag l
 not rule out every possible form of field-generated inertia. Records: `results/EX-GC24/`,
 `review/EX-GC24A_claude_review.md`.
 
-![Figure 5](figures/wp_coasting_times.png)
+![Figure 5](../../paper/figures/wp_coasting_times.png)
 
 **Figure 5.** (a) Characteristic coasting times in Model Gc, from two different measures. Blue: EX-GC23, inferred from
 measured speed retention with imposed inertia and no head-on drag (time = −20/ln(speed retained over 20 units)).
@@ -425,7 +425,7 @@ On the finer grid every readout is 3.4–5.5% below the no-binding value. *Demon
 the bound pair, binding energy included, falls with the single knot. The method does detect a built-in violation: the
 control coupling gives one. The binding energy is only 4% of the pair's mass, so this is a weak-field, few-percent test.
 
-![Figure 6](figures/exgc26e2_fall.png)
+![Figure 6](../../paper/figures/exgc26e2_fall.png)
 
 **Figure 6.** EX-GC26E2 (h = 0.15): fall of the single knot and the bound pair under the energy coupling and the control
 coupling.
@@ -442,7 +442,7 @@ coupling.
   no binding would give 2. So binding energy is a weaker source, as 26E found it is a weaker falling mass.
 - **Stable.** Total energy (knot plus field) is conserved to 3e-12. The knot keeps its degree and does not move.
 
-![Figure 7](figures/exgc26c_field.png)
+![Figure 7](../../paper/figures/exgc26c_field.png)
 
 **Figure 7.** EX-GC26C: r·Φ normalised to the knot's source (1 = exact 1/r), and the energy exchange between knot and
 field.
@@ -463,7 +463,7 @@ run is compared with a no-field control.
 
 The rest-frame obstruction of Section 7.1 is absent, as the design intended.
 
-![Figure 8](figures/exgc26d_drag.png)
+![Figure 8](../../paper/figures/exgc26d_drag.png)
 
 **Figure 8.** EX-GC26D: centroid speed of the coupled knot and its no-field control (left), and the fore/aft field ratio
 for the PC setup and for the exact far field (right).
@@ -489,7 +489,7 @@ separation difference.
   which the control cannot remove. That force is larger at d = 6, where the deficit is also larger.
 - **Energy** conserved to 2e-10; momentum to 1e-8 of E.
 
-![Figure 9](figures/exgc26f_attraction.png)
+![Figure 9](../../paper/figures/exgc26f_attraction.png)
 
 **Figure 9.** EX-GC26F: gravitational change in separation (coupled minus control) against the Newtonian prediction
 (left), and the raw separations including the direct Skyrme push (right).

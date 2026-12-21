@@ -1,6 +1,6 @@
 # EX-GC159-P5 — Spatial averaging and separated shear bands
 
-2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [Prospective log](../../../explore/LOG.md) · [P4](../P4/README.md)
+2026-12-20 · CVM · Exploratory · ChatGPT / Codex · [Prospective log](../../../archive/explore_LOG_to_2026-12-21.md) · [P4](../P4/README.md)
 
 **Averaging smooths position dependence and preserves each finite box's uniform component.** The response to a nonuniform deformation is sensitive to how the reconstructed volumes enter the mass term. Interactions across a positive gap vary in sign. No conclusion about bulk cancellation, a gravity coefficient or a universal range law follows.
 

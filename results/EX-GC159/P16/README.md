@@ -4,7 +4,7 @@
 
 **A sharp sheet costs vacuum energy on all four resolved boxes.** P15's negative result on two spatial steps does not generalize to this planar test. Wider deformations are cheaper, with the raw sign sensitive to shape. The positive cost on the restricted path does not establish stability. At precisely fixed event volume and clock, a change of spatial shape lowers both the vacuum and the scalar gap in the tested example. Counting leaves this variation available. No stable particle size or microscopic stationarity rule follows.
 
-[P15](../P15/README.md) · [Results](results.csv) · [Engine](check.py) · [Scalar](sheet.js) · [Archive check](archive.py) · [Log](../../../explore/LOG.md)
+[P15](../P15/README.md) · [Results](results.csv) · [Engine](check.py) · [Scalar](sheet.js) · [Archive check](archive.py) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. Reconnect and verify
 

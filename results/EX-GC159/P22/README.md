@@ -4,7 +4,7 @@
 
 **No. At the longest period the photon contribution reduces both responses by about 45% while retaining opposite signs.** More importantly, a positive minimum in both static directions conflicts with the earlier clock and spatial response in this sector. Whether the negative direction becomes a constraint in real time remains unresolved.
 
-[P21](../P21/README.md) · [P17](../P17/README.md) · [GC129](../../../spec/EX-GC129_plan.md) · [Code](vacuum.py) · [Results](results.json) · [Log](../../../explore/LOG.md)
+[P21](../P21/README.md) · [P17](../P17/README.md) · [GC129](../../../spec/EX-GC129_plan.md) · [Code](vacuum.py) · [Results](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## A. Which directions are free?
 

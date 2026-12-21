@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · Exploratory · ChatGPT / Codex · Local single-thread diagnostic · **PASS for the corrected flat cases**
 
-[Question and P1 audit](uniform_response_audit.md) · [Driver](../../src/exgc159p2a.py) · [Full records](paired_relaxation.json) · [Prospective log](../../explore/LOG.md)
+[Question and P1 audit](uniform_response_audit.md) · [Driver](../../src/exgc159p2a.py) · [Full records](paired_relaxation.json) · [Prospective log](../../archive/explore_LOG_to_2026-12-21.md)
 
 The [GC151 relaxation](../../src/exgc151.py) can produce different physical point sets for two coordinate descriptions of the same geometry. Raising the force index fixes constant metrics. For nonlinear coordinates, the finite displacement must follow a geodesic as well. [GC141](../EX-GC141/EX-GC141_note.md) supplied the coordinate test. Its original spinor result stands.
 

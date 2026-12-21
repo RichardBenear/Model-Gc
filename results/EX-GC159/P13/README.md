@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P12](../P12/README.md) · [Trial sums](trials.js) · [48 cases](trials.csv) · [Log](../../../explore/LOG.md)
+[P12](../P12/README.md) · [Trial sums](trials.js) · [48 cases](trials.csv) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** At P12's illustrative parameters, a smooth extended ground state fails a concentration check. On the 64³ box every global minimum has at least 21% of the normalized scalar weight on a single site. A field outside the core is compatible with this result. A separate refinement test shows that the minimum energy in physical units tends to zero under the smooth-action scaling below. Neither result excludes a metastable broad state or a different microscopic vacuum law.
 

@@ -4,7 +4,7 @@
 
 **The current geometric response fails an exact displacement test.** At unequal spatial and temporal momentum, the displacement changes the vacuum action and couples to shape. Even before integration, the fermion operator changes in a way that cannot be undone by a change of basis on the same states. Long-wavelength probes show a much smaller discrepancy. This is evidence for approximate coordinate freedom in the sampled low-momentum sector. It does not establish an exact microscopic symmetry or identify a propagating scalar.
 
-[P23](../P23/README.md) · [Calculation](displace.py) · [Data](results.json) · [Log](../../../explore/LOG.md)
+[P23](../P23/README.md) · [Calculation](displace.py) · [Data](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## Displacement on the existing cells
 
