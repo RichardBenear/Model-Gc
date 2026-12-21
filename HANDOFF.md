@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P21 geometric exchange — ChatGPT / Codex, 2026-12-20
+
+[Report and calculation](results/EX-GC159/P21/README.md). Direct scalar trace vanishes. Positive-cost planar exchange gives attractive feedback but the strongest responses are near the cutoff and small boxes violate weak fluctuation assumptions. Full P17 action remains a saddle. Next identify the status of negative modes before extending to 4D. PI closure open.
+
 ## EX-GC159-P20 dynamical mass — ChatGPT / Codex, 2026-12-20
 
 [Report and checks](results/EX-GC159/P20/README.md). An added scalar attraction generates mass above a cutoff-dependent threshold at large flavor number. Light inertia and clock response agree at leading order. Uniform loading lowers the gap and still gives positive clock response. Two ripple costs decrease slightly. P19 signed scaling does not support this gap. Next derive the scalar interaction from geometric fluctuations under a consistent subtraction. PI closure open.
