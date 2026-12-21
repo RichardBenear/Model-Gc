@@ -85,3 +85,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Dynamical mass](P20/README.md) tests a symmetry-preserving fermion attraction, collective readjustment and fixed-gap ripple costs.
 
 [Geometric exchange](P21/README.md) tests whether the P17 planar fluctuations can generate the P20 scalar gap.
+
+[Vacuum composition and stability](P22/README.md) compares the fermion and Maxwell determinants and tests the static saddle against clock and wave response.
