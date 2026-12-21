@@ -1,0 +1,61 @@
+{
+  "cube_rotations": 24,
+  "allowed_states": 15,
+  "undirected_edges": 62,
+  "spectra": [
+    {
+      "t_over_J": 0,
+      "ground_over_J": 0,
+      "gaps_over_J": [
+        6
+      ],
+      "multiplicities": [
+        14
+      ]
+    },
+    {
+      "t_over_J": 0.01,
+      "ground_over_J": -0.0002360221,
+      "gaps_over_J": [
+        5.9304673,
+        5.9746205,
+        6.0002408,
+        6.010236,
+        6.0158516,
+        6.020236,
+        6.030236
+      ],
+      "multiplicities": [
+        1,
+        3,
+        1,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "t_over_J": 0.1,
+      "ground_over_J": -0.0262227331,
+      "gaps_over_J": [
+        5.3519533,
+        5.7700675,
+        6.0267149,
+        6.1262227,
+        6.182378,
+        6.2262227,
+        6.3262227
+      ],
+      "multiplicities": [
+        1,
+        3,
+        1,
+        3,
+        3,
+        2,
+        1
+      ]
+    }
+  ]
+}
