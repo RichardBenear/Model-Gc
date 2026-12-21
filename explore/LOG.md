@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P22 — vacuum composition and stability A–E
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P22 | Classify P21 modes, build one Whitney Maxwell field, compare separate and combined responses, check gravity diagnostics and whether counting implies EM. | ChatGPT / Codex | 0.35 local core-h, single worker | PI approved P22A–E | Pending P22 checks |
+
+Test curvature and constraints before identifying physical modes. Require nilpotency, gauge cancellation and flat two-polarization counting. Primary photon regulator cancels moments through fourth order at design A partner scales 0.4,0.5,0.6. Compare the lattice cutoff alone. Use P17 local shape subtraction, no fitted weights. Test eigenvalue signs, transverse traceless cost, clock response and shape ratio against fermions alone under grid and period changes. A saddle precludes a positive real Gaussian on that space. Static checks cannot prove real-time instability. No prior rescoring.
+
 ## EX-GC159-P21 — geometric exchange and the scalar gap
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
