@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P21 | Can GC129 geometry mediate P20 mass formation? Project the P17 metric vertices onto scalar direct and exchange channels, test stability and linearized gap strength. | ChatGPT / Codex | 0.10 local core-h, one worker | PI approved geometric interaction test | Pending P21 checks |
+| 2026-12-20 | EX-GC159-P21 | Can GC129 geometry mediate P20 mass formation? Project the P17 metric vertices onto scalar direct and exchange channels, test stability and linearized gap strength. | ChatGPT / Codex | 0.10 local core-h, one worker | PI approved geometric interaction test | [P21](../results/EX-GC159/P21/README.md) complete. Positive-sector exchange attractive but cutoff dominated. Saddle unresolved. Final sweep 22.36 CPU seconds. |
 
 Require positive physical stiffness for a real Gaussian fluctuation interpretation. Check the planar Hessian with design A and local shape subtraction under refinement. Compare the scalar exchange eigenvalue to one with explicit transverse volume normalization. Keep any restricted or saddle inverses conditional. No fitted interaction, no prior rescoring.
 
