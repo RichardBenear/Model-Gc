@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P24 | Does a volume-preserving cell displacement leave the vacuum unchanged? Test cochain transport, the fermion vertex and unequal space/time Ward row for P23 with Maxwell. | ChatGPT / Codex | 0.40 local core-h, one worker | PI approved coordinate freedom investigation | Pending P24 checks |
+| 2026-12-20 | EX-GC159-P24 | Does a volume-preserving cell displacement leave the vacuum unchanged? Test cochain transport, the fermion vertex and unequal space/time Ward row for P23 with Maxwell. | ChatGPT / Codex | 0.40 local core-h, one worker | PI approved coordinate freedom investigation | [P24](../results/EX-GC159/P24/README.md) complete. Nonzero displacement row and equal-eigenvalue obstruction. Approximate suppression for scaled momenta. Main sweep 202.55 CPU seconds. |
 
 Use spatial to temporal momentum 2:1, compare quadratures and wavelengths. Require the full displacement row to vanish for an exact quadratic identity. Contrast metric transport with an exact change of basis and test for a commutator obstruction at equal free eigenvalues. Separate fermion Hodge and spin terms and Maxwell. Keep constraint and real-time conclusions conditional. No prior rescoring.
 
