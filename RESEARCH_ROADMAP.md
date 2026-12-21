@@ -53,8 +53,8 @@ microscopic rule that fixes the geometry rather than assuming one.
 4. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule (GC120, GC159).
 
 ## Active and pending
+- GC163A-E PI CLOSED 2026-12-21 23:51 UTC; GC163F deferred (see below).
 - **Pause (2026-12-21):** no new physics runs until this reorganization is merged and Codex has audited the catalog.
-- GC163A-E (Codex): results in; Codex recommends closing GC163. Awaiting PI closure.
 - GC159 analytical programme (Codex): PI closure open.
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
