@@ -79,3 +79,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Static continuation](P17/README.md) follows a 64-layer branch at fixed mean shape and identifies a remaining uniform reaction.
 
 [Matter stress balance](P18/README.md) checks the clock and spatial forces required to replace the signed P17 source and boundary reactions.
+
+[Mass and geometry](P19/README.md) compares a generated fermion gap, inertia and clock response, with 16 field relaxation checks on P17 backgrounds.
