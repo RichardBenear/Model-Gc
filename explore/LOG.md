@@ -253,6 +253,8 @@ P16 diagnostic follow-up. Raw raised-cosine width 6 changed by more than 20% at 
 
 P17 prospective checks. Hold spatial averages of clock and normal log metric fixed to flat for the primary test, report unconstrained mean forces too. Use amplitude continuation with the source solved, a weak linear seed and increasing clock harmonic up to order one if regular. Check the determinant against direct GC129, a directional derivative by differences and require projected residual below 1e-5 of source or 1e-10 absolute. Use multiple transverse grids, check another length, test alternate starts near small eigenvalues. Label near-zero modes, change of inertia or disagreement across grids as warnings, not proof of dynamical instability or uniqueness. Report failed solves. No fits, no rescoring.
 
+P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive harmonic. Screen longer wavelengths, check perturbed starts and stop nonlinear iterations at the original residual tolerance.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
