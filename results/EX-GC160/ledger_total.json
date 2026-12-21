@@ -1,1 +1,1 @@
-{"cpu_h": 0.304, "note": "production ledger incl. gates; plus recompute 2 x ~3.9 min (0.13 core-h) -> total ~0.44"}
+{"cpu_h": 0.304, "note": "production ledger incl. gates; plus recompute 2 x ~3.9 min (0.13 core-h) -> ~0.44; corner check addendum 0.26 (corner/corner.json cpu_s) -> total ~0.70 of 1"}

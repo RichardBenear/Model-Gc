@@ -92,3 +92,52 @@ propagating field.
 `EX-GC160_recompute.json`, `ledger.json`, `ledger_total.json`, `run.log`.
 Command: `MODELG_WORKERS=3 python src/exgc160.py run 0.9`, then `python src/exgc160_score.py score` and
 `python src/exgc160_recompute.py`.
+
+## Addendum 1 (2026-12-21, after Codex's review): corner check and corrected mass wording
+
+Exploratory, run at the PI's request ("go ahead and run the corner check") within the EX-GC160 cap. Pre-run LOG entry
+and amendment in `explore/LOG.md`. Frozen GC160 scores and records unchanged.
+
+**Corner: the negative value is real, and it shrinks toward the continuum.** `src/exgc160_corner.py` computes the exact
+change of the signed ln det for b(c) = B e cos(q·c) with no second-order formula: momenta are grouped into orbits
+{k + jq}, and at the corner (cos = (−1)^Σc) each pair (k, k + π·1) is counted once. Both signs, B = 0.04 to 0.005,
+Richardson in B², per flavour. Record `results/EX-GC160/corner/corner.json`.
+
+| check | direct (combined K) | second-order / record | agreement |
+|---|---:|---:|---|
+| X1 uniform, L16 (cost K B²/2) | 0.0248378 | K0 0.0248378 | 1e-6 rel |
+| X2 positive control n = 6, L16 (cost K B²/4) | +4.23559e-5 | +4.23559e-5 | per flavour 7e-10 |
+| X3 corner L16, L and T | −3.85772e-6 / −3.85772e-6 | −3.85772e-6 | per flavour 5e-11 |
+| X3 corner L24, L | −3.77764e-6 | −3.77764e-6 | per flavour 5e-11 |
+
+Odd parts vanish (|W(B) − W(−B)| ≤ 1e-20). So at design A, s = 1, the flat vacuum is not a local minimum along the
+alternating axial pattern, by −1.5e-4 K0 (box 8, 12, 16, 24: −1.22, −1.53, −1.55, −1.52 × 1e-4 of K0 = 0.02484; converged by box 12).
+Per flavour the corner value is large and almost mass-independent (−0.0183 to −0.0189), a lattice-scale (doubler-type)
+term that the PV sums cancel down to 2e-4 of itself.
+
+Smaller masses in lattice units (s = 1/2: masses halved, same weights) at matched physical volume:
+
+| physical box | s = 1 (L) | s = 1/2 (2L) | ratio |
+|---|---:|---:|---:|
+| 8 | −3.040e-6 (L8) | −3.229e-7 (L16) | 0.106 |
+| 12 | −3.803e-6 (L12) | −3.980e-7 (L24) | 0.105 |
+
+The continuum stiffness scales as s² (factor 1/4), so relative to K0 the corner term falls by about 2.4× per halving of
+the spacing (≈ s^1.25): in continuum-scaled K0 units −1.5e-4 at s = 1, about −0.6e-4 at s = 1/2 (s = 1/2 is not yet
+box-converged at L24, +23% from L16). Reading: a discretization artefact of construction A at finite spacing that goes
+away in the continuum limit, not a physical instability. Whether the alternating pattern is an admissible independent
+variable (it is a lattice-scale contorsion mode, like a doubler) is open; if it is, construction A at finite spacing has a
+very weak staggered torsion instability, which matters for any Gaussian treatment but implies no condensate. Cost
+0.26 core-h (EX-GC160 total ≈ 0.70 of 1).
+
+**Mass wording corrected (Codex's point accepted).** The 0.26 above came from summing nearly equal signed propagators,
+which adds a spurious tail; with the exact product R the four-transverse value is 0.2425 (y = 1e-6), and with three
+transverse + one longitudinal term 0.2252 (y = 1e-6) / 0.2107 (y = 0.09). I reproduced Codex's table independently to all
+digits (`src/exgc160_feedback_mp.py`). More importantly, none of these numbers is the onset eigenvalue: they evaluate a
+constant trial mass at zero external momentum, while with transfer-dependent exchange the onset needs the largest
+eigenvalue (or a valid bound) of the full linearised gap equation. The 0.37 sensitivity number was not reproduced.
+So the sentence "torsion exchange still cannot generate mass at leading order, though the margin is about 3×" is
+withdrawn. The supported statement is: no sign of mass generation from torsion exchange; not excluded. Torsion is paused
+as the primary mass candidate. The "no light torsion mode" reading (F3) stands; Codex's refits give 1.12–1.14 at κ 0.19.
+
+**Status.** 2026-12-21 17:18 UTC Richard: "close GC160". EX-GC160 PI CLOSED (with addendum 1).
