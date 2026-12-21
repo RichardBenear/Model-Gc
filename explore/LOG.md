@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P19 — common origin of mass and geometric response
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P19 | Can one Higgs-like order parameter give the P7 fermion a gap, inertia and clock response, and also balance the P18 reactions? Derive uniform and varying-field tests, then solve a static scalar plus one occupied fermion on archived P17 backgrounds. | ChatGPT / Codex | 0.10 local core-h within exploratory default, one worker | PI approved Higgs-like construction | Pending checks |
+
+P19 exploratory checks. Real quartic scalar, no bare fermion mass, positive branch, mid-link spatial weights, fourth step as transfer direction. Test constant offset independence, kinetic versus clock mass in the small-gap limit, field and pole residuals below 1e-7, forces against finite differences, and signs and required means on all four P17 profiles without a fitted gravity coefficient. Vary field stiffness and compare with the frozen scalar. A failed necessary force test rejects that equilibrium without a free relaxation run. Distinguish a probe extension from changing the regulated vacuum spectrum. No prior rescoring.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
