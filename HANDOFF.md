@@ -2,7 +2,7 @@
 
 ## EX-GC160 axial torsion stiffness across momentum — Claude, 2026-12-21
 
-[Note](results/EX-GC160/EX-GC160_note.md). All gates and forecasts pass (0.44 core-h). Torsion has no light propagating mode and stays short-range; its stiffness falls to 1/8 of K(0) at q ≈ 1.23, so P26's constant-K bound is not decisive, but the momentum-weighted feedback (0.26, sensitivity ~0.37) is still below 1. Tiny negative stiffness at the lattice corner (reported). Codex review and PI closure open.
+[Note](results/EX-GC160/EX-GC160_note.md). All gates and forecasts pass (0.44 core-h). Torsion has no light propagating mode and stays short-range; its stiffness falls to 1/8 of K(0) at q ≈ 1.23, so P26's constant-K bound is not decisive, but the momentum-weighted feedback (0.26, sensitivity ~0.37) is still below 1. Codex review (review/EX-GC160_codex_review.md) accepted. Addendum 1: corner negative stiffness confirmed by direct ln det (−1.5e-4 K0), shrinks ~2.4x relative to K0 per halving of the spacing → lattice artefact; mass wording corrected (feedback 0.242 is not the onset eigenvalue; mass generation not excluded, torsion paused as mass route). ~0.70 core-h total. PI closure open.
 
 ## EX-GC159-P26 torsion — ChatGPT / Codex, 2026-12-21
 
