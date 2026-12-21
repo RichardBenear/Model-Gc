@@ -139,3 +139,5 @@ eigenvalue (or a valid bound) of the full linearised gap equation. The 0.37 sens
 So the sentence "torsion exchange still cannot generate mass at leading order, though the margin is about 3×" is
 withdrawn. The supported statement is: no sign of mass generation from torsion exchange; not excluded. Torsion is paused
 as the primary mass candidate. The "no light torsion mode" reading (F3) stands; Codex's refits give 1.12–1.14 at κ 0.19.
+
+**Status.** 2026-12-21 17:18 UTC Richard: "close GC160". EX-GC160 PI CLOSED (with addendum 1).
