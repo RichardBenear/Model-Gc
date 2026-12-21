@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P23 clock and geometry — ChatGPT / Codex, 2026-12-20
+
+[Report and checks](results/EX-GC159/P23/README.md). Mixed Euclidean frequency and space show a dominant shift coupling and positive tensor cost. Coordinate costs remain at the percent level, sensitive to quadrature. No exact scalar constraint or physical energy proof. Next check the discrete displacement identity at unequal components. PI closure open.
+
 ## EX-GC159-P22 vacuum composition — ChatGPT / Codex, 2026-12-20
 
 [Report and checks](results/EX-GC159/P22/README.md). One regulated Maxwell field reduces both stiffness magnitudes about 45% at period 64. The static saddle survives, with gamma near one. Positive cost in both directions would contradict that ratio in this planar reduction. The clock constraint and electromagnetic emergence are unproven. Test time-dependent scalar constraints next. PI closure open.
