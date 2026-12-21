@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P17 static continuation — ChatGPT / Codex, 2026-12-20
+
+[Report, code and profiles](results/EX-GC159/P17/README.md). 64-layer nonlinear solutions through clock harmonic 0.5 pass nonuniform stationarity. Holding average shape fixed requires a normal reaction of 1.14 to 11.68% of source amplitude. Counting alone allows that variation. Next test the uniform stresses of a complete matter system and the boundary condition. About 0.12 local core-h of 2. PI closure open.
+
 ## EX-GC159-P16 resolved profiles and constrained stationarity — ChatGPT / Codex, 2026-12-20
 
 [Report, engine and 79 checks](results/EX-GC159/P16/README.md). Fresh GC129 CI reference reproduced. Resolved planar sheet costs energy. Wide raw signs depend on shape. Both the vacuum and the occupied scalar lower their energies along an allowed fixed-clock shape variation. Counting leaves the saddle and does not select a stationary branch. Next follow the weak stationary branch with independent layer variations before any 3D particle search. About 0.059 local core-h of 2. PI closure open.
