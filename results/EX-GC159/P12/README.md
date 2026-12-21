@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P7 operators](../P7/README.md) · [P11 feedback](../P11/README.md) · [Earlier counted gaps](../counted_gap_response.md) · [Log](../../../explore/LOG.md)
+[P7 operators](../P7/README.md) · [P11 feedback](../P11/README.md) · [Earlier counted gaps](../counted_gap_response.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** A massive scalar with zero spatial momentum has a nonzero response through its fourth-direction correlation length. With an occupied mode allowed to readjust, there is a finite-volume regime where flat geometry is unstable and a lower-energy nonuniform equilibrium must exist. Concentration on one site is energetically competitive. There is no demonstration of an extended gravitational field, a physical time direction or a universal coupling.
 

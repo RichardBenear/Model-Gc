@@ -4,7 +4,7 @@
 
 **Yes for an added interaction in a finite-cutoff model. The existing counting prescription has yet to supply that interaction or select the scale.** Starting with zero bare mass, the fermions favor a nonzero collective field above a calculable threshold. A light excitation resists acceleration and responds to a change of clock rate by nearly the same amount. Allowing the field to adjust lowers the cost of adding matter. Geometric ripples already cost action in the massless case. Generating mass reduces that cost slightly in the two examples checked.
 
-[P19](../P19/README.md) · [P16 engine](../P16/check.py) · [Code](gap.py) · [Results](results.json) · [Log](../../../explore/LOG.md)
+[P19](../P19/README.md) · [P16 engine](../P16/check.py) · [Code](gap.py) · [Results](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## What was supplied
 

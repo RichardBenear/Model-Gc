@@ -55,4 +55,4 @@ python src/exgc159p2b_pilot.py
 python src/exgc159p2b_verify.py
 ```
 
-Python 3.13.2, NumPy 2.2.4, SciPy 1.16.1, Numba 0.68.0. Driver CPU 38.70 + 548.17 + 2.39 seconds, 0.164 core-h of 0.50. [Exploration log](../../explore/LOG.md). Original code and verdicts unchanged. No wider P2 run.
+Python 3.13.2, NumPy 2.2.4, SciPy 1.16.1, Numba 0.68.0. Driver CPU 38.70 + 548.17 + 2.39 seconds, 0.164 core-h of 0.50. [Exploration log](../../archive/explore_LOG_to_2026-12-21.md). Original code and verdicts unchanged. No wider P2 run.

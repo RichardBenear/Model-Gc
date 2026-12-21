@@ -2,16 +2,9 @@
 
 ### From reaction–diffusion particles to relativistic topological field configurations and a shared lattice geometry
 
-**Version 0.6, draft (2026-11-28). Research record through EX-GC69.**
-PI: Richard Benear. Drafted by Claude (Anthropic) from the records in this repository; a review by ChatGPT / Codex is
-planned before the PI decides whether to freeze it. v0.5 (through EX-GC35O) was frozen on 2026-11-24 at revision 7.
-This v0.6 adds a short account of the ChatGPT hypergraph explorations EX-GC35P–X (Section 10.9) and a new Section 11
-on gravity as event counting (EX-GC36–68): a light-bending ratio near 2 from two-site coincidences, relativistic
-matter, the link shift and its strength, and a coincidence-rate weight that reduces a depth-dependent boost error. It updates the
-abstract, findings, evolution diagram, status and direction sections, and the appendices. The changes are listed in
-Appendix C. Earlier versions are kept unchanged (`paper/Model_Gc_white_paper_draft_v0.1.md`,
-`paper/Model_Gc_white_paper_draft_v0.2.md`, `paper/Model_Gc_white_paper_v0.3.md`,
-`paper/Model_Gc_white_paper_v0.4.md`, `paper/Model_Gc_white_paper_v0.5.md`).
+**Version 0.7, draft (2026-12-02). Results through EX-GC83. GC84 Stage A is in progress.**
+
+Principal investigator: Richard Benear. This edition extends Claude’s v0.6 manuscript with a synthesis by Codex of GC70–83 and the approved GC84 design. The source cutoff is repository revision `33d2077`. Sections 11.8–11.10 follow the change from fitting forces on free packets to measuring forces and internal stress in reference Skyrme knots. Appendix A links the experiment records. [Previous edition](Exploration_History_v0.6.md)
 
 Every result below except MG195 is EXPLORATORY under `RESEARCH_PROTOCOL.md` and supports no claim on its own. Model
 Gc, its variants, the lattice rules, the counting rules and the couplings are our construction, not Paul
@@ -28,9 +21,7 @@ N = 1 + n is the lapse (local clock rate), β the shift, γ_ij the spatial metri
 γ (unsubscripted) the PPN light-bending parameter (GR: 1).
 In Section 11, N is again the lapse, read as a local event (firing) rate; β = g₀ᵢ is the shift, carried on links;
 P = Im ψ_x†ψ_{x+a} is the link momentum of the lattice Dirac field; the shift obeys ∇²β = λκ j with λ = 4 put in by
-hand (GR's value); and R = F₁(V)/F₁(0)/√(1 − V²) is the co-moving pair ratio, the transverse force between two packets
-moving side by side at speed V, divided by its rest value and the relativistic factor. Lorentz invariance requires
-R = 1.
+hand (GR's value); and R = F₁(V)/[F₁(0)√(1 − V²)] is a normalized moving-to-rest transverse force ratio. Some packet runs use measured energy-center speed in place of nominal V. Unity is the point-body benchmark; the preparation, stress, boundary conditions and force estimator matter for extended bodies. λ is an input and λ* denotes the inferred crossing R(λ*) = 1. For the instantaneous knot measurement we write R₀. In Sections 11.8–11.10, G is the gravitational coupling strength (κ = 4πG in the knot runs); the earlier reaction–diffusion carrier also used the symbol G.
 
 ---
 
@@ -62,8 +53,9 @@ construction, and all but one are exploratory.
   rate reduced a depth trend in that ratio 4.5- to 37-fold, depending on the fit window. A compensating multiplier
   near 4.26 is a calibration of this finite-lattice experiment, and it depends on speed and on the packet
   normalisation.
-- **Open.** Deriving the coupling, its normalisation (the 4) and a reciprocal, energy-conserving dynamics from the
-  underlying event or entanglement model; strong fields; quantum spin; and a link back to Model Gc's carrier.
+- **Moving bound matter.** Two reference Skyrme knots give an attractive field-induced force after subtraction of the direct matter interaction. A held-out force-ratio prediction of 1.004659 gave 1.004740. At imposed λ = 4 the extrapolation over four spacings and three field strengths gives 1.00166, within the exploratory band 1 ± 0.003 for this instantaneous transverse observable.
+- **Internal stress.** Compressed and stretched knots prepared with the same rest energy differ in initial lapse charge by about 21% of that energy under the supplied coupling. After release their mean core charges approach one another over one window. A momentum balance measured across lattice faces accounts for the early drift of the dilation identity. Long-time cancellation of the excess stress remains under test.
+- **Open mechanism.** Why a microscopic substrate should supply the universal clock and spatial-hop weights, the variational source and the shift strength remains open. The knot studies employ reference matter; connecting these results to the original carrier remains a separate task.
 
 ---
 
@@ -85,6 +77,8 @@ construction, and all but one are exploratory.
 | One declared model (Dirac matter, coincidence-carried slowness, light): effective G equal to the input to 3e-5; field and light arrival slopes equal to 0.1%; absolute field speed 1.078 (FAIL); probe accelerations 0.77–0.86 of the comparator (FAIL); β ≈ 1.06 as registered, 1.00 after post hoc charge normalisation | Exploratory, separate observables | EX-GC48–51 |
 | A momentum-sourced link shift (λ = 4 imposed) brought the co-moving pair ratio from 1.115 to near unity at one speed and depth. As local events, in a one-way pre-reflection test on axis, a prescribed spinning source precessed a probe at 1.0012 (spin) and 1.0072 (total J) of the weak-field rate; timing slopes 0.89/0.83 and an off-axis J prediction (41% off) failed | Exploratory | EX-GC52–61 |
 | Weighting the shift's momentum source by the two-site coincidence rate N_xN_{x+a} reduced the depth trend of the pair ratio 37-fold (full fit) or 4.5-fold (t ≥ 2); values cluster near 1.008, not 1. A compensating multiplier near 4.26 predicts a held-out depth at V = 0.2 and is stable under one refinement, but depends on speed and packet normalisation. The reciprocal version overshoots | Exploratory | EX-GC65–68 |
+| A single-knot baseline and a separation scan isolate an attractive field contribution between reference knots. At rest its fitted exponent is −1.997 over three distances. At imposed λ = 4 the weak-field continuum extrapolation of the moving/rest ratio is 1.00166 | Exploratory; specified preparations, transverse motion, u = 0.2 | GC78–81, Section 11.9 |
+| An equal-energy deformation changes the static lapse source by about 21%. Core averages approach the relaxed reference during release. Face flux and a finite-grid residual account for the early dilation drift | Static charge conditional on the source rule; long-time cancellation and radiation weight unresolved | GC82–83, Section 11.10 |
 | The original shift kinetic action has an exponentially growing vacuum mode (the re-slicing direction, off the lattice axes), so the linear dynamics is not stable GR | Found by ChatGPT's review, confirmed post hoc; growth rate ≈ 1.4–2.1 k, not shrinking with spacing | EX-GC34E (post hoc) |
 
 ---
@@ -112,7 +106,7 @@ rules out a net deficit for stationary particles of the original model.
 source or loss (so nothing screens it) and a net sink inside the particle. That is Model Gc. This is not the only route
 to a 1/r field: EX-GC25 (Section 7) points to a lossless field disturbed by the particle, with no consumption.
 
-![Figure 1](figures/ModelG_vs_Gc_particles.png)
+![Figure 1](../../paper/figures/ModelG_vs_Gc_particles.png)
 
 **Figure 1.** Model G versus Model Gc particles (steady 3D radial solves, EX002 and EX008). Left: in Model G the far G
 field oscillates and decays exponentially (screened). Right: in Model Gc the far field follows S/(4π D_G r) out to the
@@ -157,7 +151,7 @@ constants. Gc2 adds a conserved signed carrier C and two core types that make or
 the local G gradient. MG195 therefore establishes v ∝ 1/d², the spatial law of the interaction. It does not establish
 a ∝ 1/d², which would need particles with inertia (Section 6).
 
-![Figure 2](figures/MG195_inverse_square.png)
+![Figure 2](../../paper/figures/MG195_inverse_square.png)
 
 **Figure 2.** MG195: pair approach speed against the 1/d² prediction (left) and the ratio (right; band = registered
 5%, scored at d ≥ 22). P1 and P2 lie at 0.98–0.99. P3 (k = 0.05) lies below the registered null floor (dotted line, left)
@@ -217,7 +211,7 @@ tuned ingredient.
   around a core), so swapping particles changes nothing. A field version of spin–statistics needs the particle itself to
   be a topological soliton.
 
-![Figure 3a](figures/EX-GC08_belt_trick.png)
+![Figure 3a](../../paper/figures/EX-GC08_belt_trick.png)
 
 **Figure 3a.** EX-GC08: discrete belt trick. With the three-node rule, a one-turn twist stays tangled and two turns
 anneal to zero (left); pairwise rules fail (right).
@@ -236,13 +230,13 @@ anneal to zero (left); pairwise rules fail (right).
   drifts at −4.998×10⁻⁴, identical to a plain Gc particle to four digits and within 2% of the continuum value. Without
   the pull (λ = 0) the knot shrinks and the particle dies.
 
-![Figure 3b](figures/wp_loop_classes.png)
+![Figure 3b](../../paper/figures/wp_loop_classes.png)
 
 **Figure 3b.** EX-GC13: topological class of each loop, for three independent regular values (1 = non-contractible,
 0 = contractible). The swap of two knots falls in the same class as a 360° turn of one knot. Made by
 `src/whitepaper_figures.py` from the EX-GC13 records.
 
-![Figure 4](figures/ModelGc_topological_particle.png)
+![Figure 4](../../paper/figures/ModelGc_topological_particle.png)
 
 **Figure 4.** Conceptual illustration (not simulation data) of the topological particle. (A) The degree-1 frame
 texture. (B) The coupled Gc particle: a W-rich reaction core inside the texture, consuming G, with the G depletion field
@@ -309,7 +303,7 @@ This is a **conditional negative**: it holds under the assumed absorption-drag l
 not rule out every possible form of field-generated inertia. Records: `results/EX-GC24/`,
 `review/EX-GC24A_claude_review.md`.
 
-![Figure 5](figures/wp_coasting_times.png)
+![Figure 5](../../paper/figures/wp_coasting_times.png)
 
 **Figure 5.** (a) Characteristic coasting times in Model Gc, from two different measures. Blue: EX-GC23, inferred from
 measured speed retention with imposed inertia and no head-on drag (time = −20/ln(speed retained over 20 units)).
@@ -445,7 +439,7 @@ On the finer grid every readout is 3.4–5.5% below the no-binding value. *Demon
 the bound pair, binding energy included, falls with the single knot. The method does detect a built-in violation: the
 control coupling gives one. The binding energy is only 4% of the pair's mass, so this is a weak-field, few-percent test.
 
-![Figure 6](figures/exgc26e2_fall.png)
+![Figure 6](../../paper/figures/exgc26e2_fall.png)
 
 **Figure 6.** EX-GC26E2 (h = 0.15): fall of the single knot and the bound pair under the energy coupling and the control
 coupling.
@@ -464,7 +458,7 @@ coupling.
   no binding would give 2. So binding energy is a weaker source, as 26E found it is a weaker falling mass.
 - **Stable.** Total energy (knot plus field) is conserved to 3e-12. The knot keeps its degree and does not move.
 
-![Figure 7](figures/exgc26c_field.png)
+![Figure 7](../../paper/figures/exgc26c_field.png)
 
 **Figure 7.** EX-GC26C: r·Φ normalised to the knot's source (1 = exact 1/r), and the energy exchange between knot and
 field.
@@ -485,7 +479,7 @@ run is compared with a no-field control.
 
 The rest-frame obstruction of Section 7.1 is absent, as the design intended.
 
-![Figure 8](figures/exgc26d_drag.png)
+![Figure 8](../../paper/figures/exgc26d_drag.png)
 
 **Figure 8.** EX-GC26D: centroid speed of the coupled knot and its no-field control (left), and the fore/aft field ratio
 for the PC setup and for the exact far field (right).
@@ -511,7 +505,7 @@ separation difference.
   which the control cannot remove. That force is larger at d = 6, where the deficit is also larger.
 - **Energy** conserved to 2e-10; momentum to 1e-8 of E.
 
-![Figure 9](figures/exgc26f_attraction.png)
+![Figure 9](../../paper/figures/exgc26f_attraction.png)
 
 **Figure 9.** EX-GC26F: gravitational change in separation (coupled minus control) against the Newtonian prediction
 (left), and the raw separations including the direct Skyrme push (right).
@@ -694,7 +688,7 @@ The numerical ray check reuses the solved spectra, so it checks the deflection r
   because its matrix pencil is singular where the lattice keeps the re-slicing symmetry exactly and nearly singular
   elsewhere.
 
-![Figure 10](figures/wp_gc34_bending_waves.png)
+![Figure 10](../../paper/figures/wp_gc34_bending_waves.png)
 
 **Figure 10.** (a) Light deflection divided by the lapse-only deflection for a massless packet (blue) and the ray
 prediction (orange) on the shared lattice: prescribed Nordström, lapse-only and GR-like fields (34A-r), and the
@@ -718,13 +712,13 @@ speed of a massless matter field on the same structure. (c) Growth rate Im ω/k 
 
 The PI accepted staggered Y1 as the current approximate reference and ended the search for exact nonlinear corrections in this series. Its exact constraints apply to the linear discretization. At next order the residual, its dependence on spacing and time, and the treatment of the homogeneous mode are part of the result. This distinction matters for interpreting any curvature response as evidence for gravity emerging from microscopic rules.
 
-See [the GC34 equation record](EX-GC34_equations.md), [the independent Q–Z synthesis](../review/EX-GC34Q-Z_claude_review.md), and [the symmetry and formulation note](../docs/EX-GC34_symmetry_and_direction.md).
+See [the GC34 equation record](../../paper/EX-GC34_equations.md), [the independent Q–Z synthesis](../../review/EX-GC34Q-Z_claude_review.md), and [the symmetry and formulation note](../../docs/EX-GC34_symmetry_and_direction.md).
 
 ### 10.8 Reciprocal scalar, knot sources and event scheduling (35A–O)
 
 - **35A and 35C, reciprocal scalar.** The first perturbation to the scalar feeds the second-order metric, closing one perturbative feedback loop. On the compensated periodic packet, the short run passed its registered checks. The subsequent fine run crossed the constraint limit at t=5.75 and reached 0.368 at t=20. Refinement reduced the error at fixed time, and the linear vacuum analysis found no matching exponentially growing mode. The sourced defect still limits the free evolution. The periodic compensator is specific to the benchmark and the homogeneous metric is omitted.
 - **35B and 35D, static Skyrme sources.** A finer follow-up recovered both knot profiles. The energy-only source included the degree-two binding deficit in a monopole normalization check and gave leading feedback at rest. The full stress source remained incompatible with static Y1. Tight relaxation and larger boxes made little difference at h=.2. At h=.15 the full residuals fell to 0.867% and 0.698% for B1 and B2, above the 0.1% gate.
-- **35E and 35G, projected evolution.** A tensor-weighted affine projection brings the next-order sourced constraints to roundoff at each accepted time and preserves the transverse-traceless components. It applies finite corrections to an imperfect source. At h=.25 the full reconstructed metric contribution to the tidal tensor was 8.94% from its continuum comparator at t=20. At h=.125, the t=20 error was 2.25% and the sampled peak was 2.29%, above the original 2% gate. The [benchmark recipe](../docs/EX-GC35_projected_Y1_recipe.md) records correction norms, the unprojected comparison, and the curvature convention.
+- **35E and 35G, projected evolution.** A tensor-weighted affine projection brings the next-order sourced constraints to roundoff at each accepted time and preserves the transverse-traceless components. It applies finite corrections to an imperfect source. At h=.25 the full reconstructed metric contribution to the tidal tensor was 8.94% from its continuum comparator at t=20. At h=.125, the t=20 error was 2.25% and the sampled peak was 2.29%, above the original 2% gate. The [benchmark recipe](../../docs/EX-GC35_projected_Y1_recipe.md) records correction norms, the unprojected comparison, and the curvature convention.
 - **35F, local schedules.** A one-way linear Y1 scalar-and-metric stencil was implemented as a versioned local dependency graph. All 48 tested legal schedules produced bitwise-identical fields with no barrier between depths. A stale-read control was schedule-dependent. The common-slice constraint error decreased at second order in the two timestep tests. The graph has prescribed dependencies, immutable inputs and a single writer per version. The result applies to that scheduling construction.
 - **35H, native Skyrme stress.** Staggered placement reduced the h=.2 full-source residual to 0.962% and 0.679%. The free-scalar Ward identity leaves a reaction term when applied to a hard unit-vector constraint. A periodic rank-one static counterexample isolates that term. The knot test did not meet the exact compatibility gate.
 - **35I, prescribed local clock rates.** A lapse step generated a 1.5 ratio in event counts over equal coordinate intervals. At h=.1 the proper-frequency ratio was 0.6671 and the transmitted wave-normal angle was 32.85°, against continuum predictions of 0.6667 and 32.79°. All 18 tested schedules matched their fixed-version reference. The lapse was prescribed and the test used one transverse wave sector.
@@ -753,7 +747,7 @@ order-independent.
 Causal invariance under contested inputs therefore remains open. Section 11 took the event picture in a different
 direction: fixed local events whose *rates* carry the geometry.
 
-## 11. Gravity as event counting (EX-GC36–69)
+## 11. Gravity as event counting, pair forces and internal stress (EX-GC36–83)
 
 From EX-GC36 the programme turned from building a geometry to looking for a *mechanism*: a rule on a discrete substrate from which the weak-field metric follows, rather than one that is assumed. The working hypothesis was one that 35I/35O had suggested. Clocks are events, the lapse N is an event rate, and propagation is carried by coincidences of events. Each step below asks what that hypothesis gives and where it fails. All results are exploratory.
 
@@ -824,7 +818,7 @@ The matter model was the problem.
 
 ### 11.6 Moving matter needs a shift, and the shift can be local events (52–61)
 
-- **52.** The 51 model has a preferred frame for moving matter. Two bodies moving side by side at V = 0.2 attract 11.5% more than relativity allows: R_dyn = 1.115, where R = 1 is Lorentz-invariant, and α₁ ≈ −8 in PPN terms. A single scalar cannot carry gravity's "magnetic" part, g₀ᵢ.
+- **52.** The 51 model has a preferred frame for moving matter. Two bodies moving side by side at V = 0.2 give R_dyn = 1.115, 11.5% above the co-moving point-body comparator, and α₁ ≈ −8 in PPN terms. A single scalar cannot carry gravity's "magnetic" part, g₀ᵢ.
 - **53.** A signed timing offset on each link (the shift β = g₀ᵢ), sourced by matter momentum P with ∇²β = λκ j and *imposed* λ = 4, brings the ratio to R = 0.9975 at V = 0.2 and one depth (65 later found a depth dependence). Linear interpolation through λ = 0, 2 and 4 put the Lorentz-invariant value at λ* ≈ 3.91 at that depth.
 - **54.** "Doppler-squared" counting (a two-site count shifted at both endpoints by (1 ∓ v), giving 2 × 2 = 4) supplies the strength without a fit. With the energy current as the counted operator, R = 1.019. The shortfall was traced to the clock-rate weights inside the operator. 54A showed that a directed offset built from the N history alone is a gradient, so the source must read matter directly.
 - **55, 56.** Of the rules tested, only the momentum rule P, used both to source and to feel the shift, gives one energy-conserving interaction with R near 1 (0.9986 at one speed and depth). −β·P is exactly a real directed amplitude transfer and carries every Dirac packet with the same drift as light. A clock reads the shift exactly once its pulse is prepared in the locally synchronised frame.
@@ -833,7 +827,7 @@ The matter model was the problem.
   - **59.** A resting polarised packet's PS source, solved statically with a zero boundary, precessed a second packet's spin at 0.977–0.987 of the free-space weak-field rate on axis. The equatorial result failed (0.775).
   - **60.** The equatorial miss was a readout convention: the raw spin Σ read at equal coordinate time responds to the shear of β (coefficient 0.093), while total J is nearly shear-blind (0.002). The frozen calibration predicted a new site to 0.02%.
 
-![Figure 11. The EX-GC59 source packet: a resting, spin-polarised lattice Dirac packet, its link momentum P and the PS source that feeds the shift.](figures/GC59-source-packet-annotated.png)
+![Figure 11. The EX-GC59 source packet: a resting, spin-polarised lattice Dirac packet, its link momentum P and the PS source that feeds the shift.](../../paper/figures/GC59-source-packet-annotated.png)
 - **61.** The static Poisson solve was replaced by a local, order-free event rule: half-drift, a two-link coincidence kick, half-drift.
   - It matches the wave law to 8 × 10⁻⁵, settles to the free-space field and is causal. The flat-weight wave law and the spin coupling are supplied; order independence holds within a drift or kick class, and the classes follow a prescribed sequence.
   - This is a one-way experiment: a prescribed spinning source feeds the shift, and the source neither recoils nor exchanges spin with the probe. Before reflections arrive, at 16 sites on axis, the probe's spin precession rate was 1.0012 times the source-based free-space weak-field prediction, and total J gave 1.0072.
@@ -872,9 +866,54 @@ In Codex's wording: at a held-out well depth and speed 0.2, the endpoint-weighte
 
 **68: the calibration on the finer lattice, and its speed dependence.** At half reference depth and nominal speed 0.2, the endpoint-weighted source with multiplier 4.26 gave normalized pair forces of 1.00050 and 1.00156 on two matched lattices, with the same λ-slope to 0.1%. The inferred multiplier depends on packet normalization (the packets move 13% slower than nominal; normalising by their energy ratio moves the root from 4.28 to 4.14) and on speed (4.36, 4.28 and 4.22 at V = 0.1, 0.2 and 0.3), and the two highest-speed scaling predictions failed. With the shift off, the high-speed departure from V² scaling is +0.029; turning it on at λ = 4 brings it to −0.002, a large cancellation. One frozen multiplier, 4.26, gives R = 1.00067, 1.00050 and 0.99691 at the three speeds, a largest error of 0.31%. The pair measurement therefore calibrates this setup without fixing a universal shift coupling.
 
-**69: where the compensating multiplier comes from.** A static number computed at t = 0, the shift charge over the lapse charge of the same packet (scaled by the continuum q = E(1 + v²)), predicts the pair's λ* across speed: 4.34, 4.28 and 4.21 against 4.36, 4.28 and 4.22. It is less exact on the finer lattice and for a boosted packet (within 0.06). The reason is that the lapse charge q = ∂H/∂N exceeds the energy even at rest (1.135 E), because the coincidence weights count hopping energy twice, while the momentum source is close to energy × velocity. GR's λ = 4 presupposes that the two sources are the same body's energy and momentum. So the compensating multiplier measures a mismatch between two separately chosen source rules, not a deficit of the frame-dragging coupling. The registered force-normalisation predictions all failed: an approximate boosted preparation gave R = 1.0107, and the pair ratio depends on packet width (λ* = 4.48, 4.28 and 4.10 at σ = 4, 5 and 6.5).
+**69: where the compensating multiplier comes from.** A static number computed at t = 0, the shift charge over the lapse charge of the same packet (scaled by the continuum q = E(1 + v²)), predicts the pair's λ* across speed: 4.34, 4.28 and 4.21 against 4.36, 4.28 and 4.22. It is less exact on the finer lattice and for a boosted packet (within 0.06). The reason is that the lapse charge q = ∂H/∂N exceeds the energy even at rest (1.135 E), because the coincidence weights count hopping energy twice, while the momentum source is close to energy × velocity. GR's λ = 4 presupposes that the two sources are the same body's energy and momentum. The static correlation motivated a direct calculation of the extended-pair observable (Section 11.8). The registered force-normalisation predictions all failed: an approximate boosted preparation gave R = 1.0107, and the pair ratio depends on packet width (λ* = 4.48, 4.28 and 4.10 at σ = 4, 5 and 6.5).
 
-### 11.8 What this line has and has not shown
+### 11.8 Free packets and the meaning of a fitted coupling (GC70–74)
+
+A Dirac packet at rest has zero mean momentum but a spread of Fourier momenta. Its internal stress, spreading rate and energy-center speed can all affect the transverse force measured over a finite time. In the packet studies F₁ is the linear coefficient in a quadratic fit to transverse momentum after subtracting the single-packet control. The crossing λ* is inferred from two or more force measurements. [Annotated packet and measurement definitions](../../paper/figures/GC59-source-packet-annotated.pdf)
+
+GC70 put the shift interaction into one reciprocal energy term. In a nonuniform well the energy drift was 21 times smaller than for the nonreciprocal coincidence-weighted source. The reciprocal variant still missed its depth and crossing predictions (λ* = 4.32). At fixed initial width, GC71 found nominal crossings of 4.646, 4.055 and 3.945 as the rest-mass parameter increased from 0.45 to 0.8 and 1.0. Two of four predictions passed. GC72 bracketed the previously extrapolated nominal crossings and tested a lower-stress preparation with its measured speed. At mass 1.2 the force ratio crossed unity at 3.816, against 3.81 ± 0.06; all four gates passed. The 3.77 zero-stress intercept required an extrapolation and an interpolated slope for the intermediate fine-grid mass. [GC70](../../results/EX-GC70) · [GC71](../../results/EX-GC71) · [GC72](../../results/EX-GC72)
+
+GC73 compared the trajectories with two linear, quasi-static calculations of the extended-pair force. The continuum version gave 0.99327 at λ = 4 for the low-stress packet, compared with the measured 0.99225 using each preparation’s energy-center speed. The lattice version missed its validation tolerance (0.00180 against 0.0015 on the nominal ratio). Its rest and moving forces were each about 9% high; their common error largely cancelled in the ratio. GC74’s four registered predictions failed. In a subsequent box-size check, the weak-field rest-force discrepancy against free space fell from 6.6% to 1.6% as the grid grew from 49 to 97 sites per side. The packet series gives a reason to retain λ = 4 as a reference. An independent general-relativistic force prediction for the same extended source and probe remains open. [GC73](../../results/EX-GC73) · [GC73 review](../../review/EX-GC73_codex_review.md) · [GC74](../../results/EX-GC74)
+
+### 11.9 Moving reference knots and the two limits (GC75–81)
+
+GC75 replaced free packets with individually bound Skyrme knots in the counting model’s lapse and shift. For an isolated resting knot, Q/E was 1.0640 and 1.0362 at spacings 0.20 and 0.15. A source-balance estimate suggested a crossing near 4 on refinement. Actual pair forces required a control because the two knot fields also interact directly. GC76’s full-window estimator followed breathing in the newly prepared wells and failed every prediction. In GC77 the field-on and field-off pairs relaxed separately, leaving different matter configurations at subtraction. The coarse-grid force ratio was 0.750; the fine-grid value of 0.992 could not validate the subtraction. [GC75](../../results/EX-GC75) · [GC76](../../results/EX-GC76) · [GC77](../../results/EX-GC77)
+
+GC78 evaluated the initial derivative of the lower half-box momentum twice on identical matter and velocity arrays. Subtracting the flat-field derivative isolates the change produced by switching on the fields. In all six preparations the total initial force still pointed outward; the fields reduced the repulsion. GC79 then fixed the center spacing and midplane convention across four resolutions. A single-body control was at most 0.00039 of the pair signal. At rest the companion-induced contribution fell as distance to the power −1.997 over separations 8.0–11.2, with amplitude about 94% of the Newtonian reference on that scan. The near-unity value at h = 0.15 in GC78 proved to be a crossing as spacing decreased. [GC78](../../results/EX-GC78) · [GC79](../../results/EX-GC79)
+
+For speed u = 0.2 transverse to the separation, let F denote that instantaneous field-induced force. The measured quantity is R₀ = F(moving)/[F(rest)√(1−u²)]. GC79 extrapolated R₀(4) to 0.99439 at fixed G = 0.01. GC80 tightened the isolated knots and obtained 0.99498. Increasing the field-box size changed the ratio by −0.00008 in the tested case. Halving G instead raised it by 0.00329 at h = 0.15, well beyond the 0.0005 tolerance. Thus removing a spatial discretization and weakening the fields answer different questions. [GC79 review](../../review/EX-GC79_codex_review.md) · [GC80](../../results/EX-GC80)
+
+GC81 froze a prediction at a third, weaker field before running it and crossed field strength with resolution. The table gives the measured R₀(4) for the tightened knots at separation 9.6.
+
+| Spacing h | G = 0.010 | G = 0.005 | G = 0.0025 |
+|---:|---:|---:|---:|
+| 0.20 | 1.00365 | 1.00693 | 1.00866 |
+| 0.15 | 0.99972 | 1.00301 | 1.00474 |
+| 0.12 | 0.99808 | 1.00137 | 1.00310 |
+| 0.10 | 0.99721 | 1.00051 | 1.00223 |
+
+The frozen forecast at h = 0.15 in the matched forecast box was 1.004659 ± 0.0005; the measurement was 1.004740. Fitting R₀ = R₀₀ + a h² + b G + c G h² gives R₀₀(4) = 1.001656. The corresponding λ*₀₀ = 4.039 is a short extrapolation from λ = 3 and 4. All six registered predictions passed. The fitted b ≈ −0.668 accounts for the earlier fixed-G shortfall. Dropping either end of the spacing series or allowing curvature leaves the intercept inside the registered ±0.003 band. This tests one instantaneous observable, at one speed and orientation, in reference matter. The model supplies λ. Separating the scalar field, rest normalization and shift contributions to the G slope would require an independent measurement. [GC81 records](../../results/EX-GC81) · [Independent scoring and fit sensitivities](../../review/EX-GC81_codex_review.md)
+
+### 11.10 How stress enters the source and how a knot moves it (GC82–83)
+
+The counting prescription assigns a local tick rate N and a spatial slowness 1/N. The variational rule takes the lapse source to be q = ∂H/∂N at fixed canonical momentum. At flat lapse and zero shift the resulting kernel gives q = 4k₂ + 2k₄ + 2e₄, where k and e denote local kinetic and gradient energy terms and the subscripts denote their derivative order. At rest, integration gives **E = E₂ + E₄**, **Q = 2E₄**, and hence **Q − E = E₄ − E₂**. In the continuum a uniform change of size by a factor s changes the static energy to sE₂ + E₄/s. At a stationary size the two terms balance. The total energy remains positive even when the integrated stress vanishes. This source uses a different lapse coupling from the Nordström construction in Section 8.4. [Kernel and weights](../../src/exgc75_stencil.cpp) · [GC82 assumptions and derivation](../../spec/EX-GC82_plan.md)
+
+GC82 prepared one compressed and one stretched knot with matched energy. At h = 0.2 their Q/E values were 1.16286 and 0.95259. The energy difference was less than one part in 100 million. The charge contrast of 21% verifies the implementation of the prescribed source response. After release, the matter evolved in flat space. Over t = 4–12 the mean core-charge contrast was −0.081 of the initial whole-knot contrast. This is a signed average over roughly one breathing cycle. The dilation-identity gate failed, and static tails contaminated the radiation readout. The uncorrected exterior charge also missed its gate; a subsequent point-source calibration reproduced the effect of the fixed walls. Neither long-time cancellation nor a radiative charge-to-energy ratio of two was established. [GC82 results](../../results/EX-GC82) · [GC82 review](../../review/EX-GC82_codex_review.md)
+
+![Measured knot-pair force ratios versus squared lattice spacing at three field strengths, and core charge divided by core energy versus time for three single-knot preparations.](../../paper/figures/wp_gc81_gc82_knot_observables.png)
+
+**Figure 12.** Left: GC81 at λ = 4; points are finite-spacing measurements and lines connect runs at fixed G. The dashed line marks the point-body benchmark. Right: GC82 at h = 0.2. The core is the fixed sphere r < 4 in lattice units. Shading marks the registered averaging window. Both stressed cores oscillate around the relaxed control, whose charge itself exceeds its energy on this grid. [GC81 force grid](../../results/EX-GC81/summary.json) · [GC82 trajectories](../../results/EX-GC82)
+
+GC83 directly summed momentum transfer across lattice faces bounding the core. For a fixed region V the discrete accounting is
+
+$$
+Q_V-E_V = \dot{D}_V + B_V-K_V-F_V.
+$$
+
+Here D is the spatial moment of momentum, B the outward face contribution, K the face-to-site trace correction and F the moment of the residual between the measured momentum derivative and the divergence of the chosen stress tensor. Over the first two time units of the stretched run, the change in the GC82 residual was +0.026291E. The change in −F supplied +0.020697E and the effective boundary term supplied +0.005722E. Wall-site conventions and numerical differentiation account for the remaining difference. The relaxed control failed its stationarity gate after transfer to the run box. The residual decreased at finer spacing for the two stressed states; two spacings do not determine its limiting power. Closure after including F checks the numerical accounting because F itself contains the measured momentum derivative. The unresolved physical test is whether the **raw** excess mean core stress tends toward the relaxed value across later windows. [Corrected GC83 result](../../results/EX-GC83/EX-GC83_note.md) · [Matched-aperture calculation](../../review/EX-GC83_codex_review.md)
+
+### 11.11 Scope of the original event-counting benchmarks
 
 *Demonstrated (exploratory, on the lattice):*
 - With a supplied lapse, one counting rule (one-site clocks at rate N, two-site signals at rate N_xN_y) gives a bending ratio of 2.04 relative to a one-site signal; the absolute angle was 9.6% high (37B). The 1/N² transport rule gives β = 1 analytically (49). With Dirac matter, the static field recovers its input G and field and light share relative arrival slopes; the absolute field speed and probe fall failed (51).
@@ -889,7 +928,7 @@ In Codex's wording: at a held-out well depth and speed 0.2, the endpoint-weighte
 
 *Not shown:*
 - why coincidences, or why the multiplier is 4;
-- a single conserving interaction with the coincidence-rate weight;
+- a reciprocal interaction that passes both the energy and depth benchmarks (GC70);
 - any of this at strong field;
 - a discrete event-level tally that produces the weights;
 - the dimension dependence (D > 2, D ≠ 3) predicted in 62;
@@ -927,7 +966,10 @@ flowchart TD
   W --> X["Dirac matter + coincidence-carried slowness:<br/>Newton, factor 2, β = 1 (48–51)"]
   X --> Y["Preferred frame (52) → momentum-sourced shift,<br/>local events, GR frame dragging and spin (53–61)"]
   Y --> Z["What λ = 4 counts (62–68): coincidence-rate weight<br/>reduces the depth trend; λ* 4.26 a calibration (67)"]
-  Z --> M["Open: why coincidences, why 4, one conserving interaction,<br/>strong fields, an event-level tally, link back to Gc"]
+  Z --> AA["Free packets: stress and box affect the calibration (70–74)"]
+  AA --> AB["Bound reference knots: weak-field force ratio near unity (75–81)"]
+  AB --> AC["Equal-energy knots: stress sources the lapse; core flux measured (82–83)"]
+  AC --> M["Open: why coincidences, why 4, one conserving interaction,<br/>strong fields, an event-level tally, link back to Gc"]
   U --> M
 ```
 
@@ -941,9 +983,10 @@ combines all of these properties.
 | Skyrme–Nordström reference (Section 8) | 3D Skyrme soliton | Nordström scalar coupled to energy (imposed) | inertia = rest energy, binding gravitates, 1/r self-field, ~1/d² attraction |
 | Shared lattice geometry, Y1 (Section 10) | test scalar and wave packets | lapse, shift, Regge or Y1 actions (imposed) | GR's static field, light bending, gravitomagnetism (linear) |
 | Event counting (Section 11) | lattice Dirac packets (spin supplied by the Dirac field) | counting rule, slowness and shift field laws, λ = 4 (imposed) | bending ratio 2.04, input G, near-unity pair ratio, axial spin precession |
+| Counting with reference Skyrme knots (Sections 11.9–11.10) | Topological matter with competing gradient energies | Weighted matter Hamiltonian, variational lapse source, prescribed shift coupling | Near-unity extrapolated pair ratio; equal-energy charge contrast; finite-volume stress balance |
 
 The knot's classical 360°/720° topology and the Dirac packet's supplied spin are separate; neither is shown to be the
-origin of the other. The knot's scalar source is 2E₂ (Section 8.4), not its rest energy E₂ + E₄.
+origin of the other. The Nordström scalar source in Section 8.4 is 2E₂. The resting knot in the counting construction of Section 11.10 instead has Q = 2E₄.
 
 The gravity, topology and inertia lines developed separately and pointed to the same candidate: a conservative,
 localized, relativistic field configuration with topological stability, rest energy equal to inertial mass, and
@@ -991,12 +1034,11 @@ rate reduces its depth trend. The strength of the shift is still put in by hand.
   (53, 55); axial spin precession within about 1% of the weak-field rate in a one-way pre-reflection test (61); and a
   4.5- to 37-fold smaller depth trend once the shift's source is weighted by the two-site coincidence rate (66).
 
-**Not shown:**
-- Why signals are two-site coincidences, or why the shift multiplier is 4 (EX-GC62 relates 4 = 2(1 + γ) to the
-  absence of a preferred frame, but the counting rule does not yet derive it). The residual offset equivalent to
-  λ ≈ 4.26 is a calibration of one finite-lattice experiment; its continuum value and its speed dependence are
-  unmeasured (EX-GC67).
-- One energy-conserving interaction that includes the coincidence-rate weight: the reciprocal form overshoots (66).
+- In the counting construction with reference knots, the held-out moving-pair force forecast passed. The weak-field continuum extrapolation is consistent with unity for that observable. For a single knot, internal stress changes the active source at matched energy, and the early-time core balance includes measurable surface transfer and a lattice residual (Sections 11.9–11.10).
+
+**Open questions:**
+- Derivation of universal tick and hop weights, the variational source and λ = 4 from microscopic dynamics. Packet crossings depend on preparation; the knot benchmark retains the input value of 4.
+- A reciprocal interaction that simultaneously retains the successful depth and conservation benchmarks (GC70).
 - Lorentz covariance of the link dynamics itself, which the λ = 4 target (62) presupposes.
 - A discrete tally of events that produces these weights, rather than operators with the weights written in.
 - Inertia or gravity that arises in Model Gc itself without being imposed. In the reference model, inertia follows
@@ -1020,19 +1062,13 @@ a relative light-deflection factor near two and axial spin precession near the w
 constrain how matter must couple to a lattice field. Deriving the coupling, its normalisation, and a reciprocal
 dynamics from the underlying event or entanglement model remains open.
 
-**Current line (event counting, Section 11).** In order:
-1. Derive the lapse and shift sources from one coincidence-weighted Hamiltonian (reciprocity), since EX-GC69 traced the
-   compensating multiplier to a mismatch between the two separately chosen source rules.
-2. Make the coincidence-rate weight part of one interaction, and measure its energy balance in an evolving well,
-   including the work done through the weight's dependence on N (Codex 66 review, priority 2).
-3. Replace the operator weights by a token-level tally of directed coincidences, and add the spin term the same way.
-4. Test the dimension dependence that EX-GC62 predicts (λ = 2(D − 1)/(D − 2), D > 2).
-5. Move toward strong fields, and connect the event rate N to Model Gc's consumed carrier beyond 37B's Gauss-law
-   source.
+**Current priority.** GC84 Stage A asks whether stressed knots return toward the relaxed control’s *mean core stress*. Its revised design uses a knot optimized on the evolution box and an outgoing pulse to test the absorbing layer. At h = 0.2 the primary window is t = 8–16; the raw mean excess Q − E inside r < 6 is compared with the relaxed control and normalized by the initial contrast. The tolerance is 20%, with r < 4 as an aperture check. Interpretation depends on stationarity, reflected-energy and numerical-balance gates. Stage A has approval and code; its scientific outcome is pending at this edition’s cutoff. A finer-spacing stage requires a separate decision. [Revised GC84 plan](../../spec/EX-GC84_plan.md)
 
-**Earlier lines.** Projected Y1 is the reciprocal scalar reference within the measured regime. Section 10.8 records the native and soft Skyrme tests, the static and reciprocal clock results, and the competing-event counterexamples. The continuum knot and static lens campaigns pause at this boundary. Carrier graph equivalence is the next open programme question. Moving knots require a compatible full source. The non-local projector is a solver for the reciprocal reference problem. A [competing-event design note](../docs/EX-GC35_competing_event_causal_invariance.md) specifies a graph equivalence test beyond fixed-version scheduling.
+**Beyond this benchmark.** The basic mechanism question is what microscopic dynamics generate the tick and hop weights and the common variational coupling. A clean outgoing pulse would also separate the gravitational source of radiation from a static knot tail. Extending the tested force law to other speeds, orientations and matter preparations remains a separate test of universality.
 
-Causal invariance concerns update-order equivalence. Coordinate symmetry concerns redundant descriptions of one geometry and the identities relating its equations. A first-order tetrad and connection formulation would change the variables and action, with additional connection, gluing and constraint work. It remains a paper-level option. [Formulation note](../docs/EX-GC34_symmetry_and_direction.md)
+**Earlier lines.** Projected Y1 is the reciprocal scalar reference within the measured regime. Section 10.8 records the native and soft Skyrme tests, the static and reciprocal clock results, and the competing-event counterexamples. The continuum knot and static lens campaigns pause at this boundary. Carrier graph equivalence is the next open programme question. Moving knots require a compatible full source. The non-local projector is a solver for the reciprocal reference problem. A [competing-event design note](../../docs/EX-GC35_competing_event_causal_invariance.md) specifies a graph equivalence test beyond fixed-version scheduling.
+
+Causal invariance concerns update-order equivalence. Coordinate symmetry concerns redundant descriptions of one geometry and the identities relating its equations. A first-order tetrad and connection formulation would change the variables and action, with additional connection, gluing and constraint work. It remains a paper-level option. [Formulation note](../../docs/EX-GC34_symmetry_and_direction.md)
 
 The origin of the universal energy coupling, its relationship to the reaction–diffusion carrier, and collective-coordinate quantisation remain open.
 
@@ -1040,7 +1076,7 @@ The origin of the universal energy coupling, its relationship to the reaction–
 
 ## Appendix A. Study index
 
-| ID | Topic | Outcome in one line | Who |
+| ID | Topic | Outcome in one line | Attribution or status |
 |---|---|---|---|
 | EX002–EX007 ([records](https://github.com/RichardBenear/Model-Gc/tree/main/docs/lineage)) | Model G gravity (parent repo) | Bulk reactions screen G (and net G is zero); only screened wells | Claude |
 | EX008–EX010 ([records](https://github.com/RichardBenear/Model-Gc/tree/main/results)) | Model Gc design, pair interaction, charge | 1/r field, 1/d² drift, mirror charges | Claude |
@@ -1069,48 +1105,62 @@ The origin of the universal energy coupling, its relationship to the reaction–
 | [EX-GC34C](https://github.com/RichardBenear/Model-Gc/tree/main/results/EX-GC34C) | What selects γ | Clock rule + covariance → γ = 1; neither alone | Claude, PI closed |
 | [EX-GC34D](https://github.com/RichardBenear/Model-Gc/tree/main/results/EX-GC34D) | Regge × lapse | Exact linear GR static field; P5 FAIL on the ray ratio (packet inside), likely coordinate readout; shift needed | Claude, PI closed |
 | [EX-GC34E](https://github.com/RichardBenear/Model-Gc/tree/main/results/EX-GC34E) | Shift link + DeWitt kinetic | Gravitomagnetism to 4e-4; two light-speed waves plus a growing re-slicing mode (post hoc); mode-count method FAIL | Claude, PI closed |
-| F–H ([34F](../results/EX-GC34F), [34G](../results/EX-GC34G), [34H](../results/EX-GC34H)) | Shared lattice geometry | Original-action stability and kinetic fits | PI closed |
-| I–L ([34I](../results/EX-GC34I), [34J](../results/EX-GC34J), [34K](../results/EX-GC34K), [34L](../results/EX-GC34L)) | Shared lattice geometry | Linear re-slicing and moving-source error | PI closed |
-| M–O ([34M](../results/EX-GC34M), [34N](../results/EX-GC34N), [34O](../results/EX-GC34O)) | Shared lattice geometry | Staggered Y1 and scalar conservation identities | PI closed |
-| P–R ([34P](../results/EX-GC34P), [34Q](../results/EX-GC34Q), [34R](../results/EX-GC34R)) | Shared lattice geometry | Weak scalar curvature, kinetic and leading feedback tests | PI closed |
-| S–U ([34S](../results/EX-GC34S), [34T](../results/EX-GC34T), [34U](../results/EX-GC34U)) | Shared lattice geometry | Next-order compatibility, homogeneous mode and isolated benchmark | PI closed |
-| V–Z ([34V](../results/EX-GC34V), [34W](../results/EX-GC34W), [34X](../results/EX-GC34X), [34Y](../results/EX-GC34Y), [34Z](../results/EX-GC34Z)) | Shared lattice geometry | Nonlinear symmetry candidates and their limits | PI closed |
-| [35A](../results/EX-GC35A), [35C](../results/EX-GC35C), [35E](../results/EX-GC35E), [35G](../results/EX-GC35G) | Reciprocal scalar | Short-window checks, long-time drift, projected refinement | PI closed |
-| [35B](../results/EX-GC35B), [35D](../results/EX-GC35D) | Static Skyrme source | Energy-only control and full-stress compatibility gap | PI closed |
-| [35F](../results/EX-GC35F) | Local fixed event graph | Schedule equality and a stale-read control | PI closed |
-| [35H](../results/EX-GC35H) | Native Skyrme stress | Smaller residual and a unit-vector reaction counterexample | PI closed |
-| [35I](../results/EX-GC35I) | Prescribed local clocks | Event counts, redshift, and wave-normal rotation across a lapse step | PI closed |
-| [35J](../results/EX-GC35J) | Soft Skyrme constraint | Link chain-rule counterexample | PI closed |
-| [35K](../results/EX-GC35K) | Matter-sourced event clocks | Near-doubling of bend with remaining absolute error | PI closed |
-| [35L](../results/EX-GC35L), [35O](../results/EX-GC35O) | Carrier histories and reciprocal clocks | Ledger agreement with inequivalent competing-event graphs | Exploratory, PI CLOSED 2026-11-24 |
-| [35M](../results/EX-GC35M) | Local constraint damping | Residual reduction with failed accuracy gates | Exploratory, PI CLOSED 2026-11-24 |
-| [35N](../results/EX-GC35N) | Lens refinement | Stable bend ratio and a remaining absolute difference | Exploratory, PI CLOSED 2026-11-24 |
-
-| [35P–X](../results/EX-GC35P) | Contested events on hypergraphs | Only independent hops and non-overlapping exclusion pass graph equivalence; anchored joins not found | ChatGPT, PI closed |
-| [36A–C](../results/EX-GC36A) | CRR rule catalogue, causal invariance | No order-free, persistent particle with rejoining branches; catalogue exhausted | Claude, PI closed |
-| [37A](../results/EX-GC37A) | Induced gravity on Y1 | Right-sign spin-2 stiffness; c_g ≈ 0.6–0.8 and a mass term; Pauli–Villars restores c_g = 1 | Claude, PI closed |
-| [37B](../results/EX-GC37B) | Gravity as event counting | Two-site coincidences give light's factor 2 (bend 2.04, Shapiro 2.00–2.08); P2 FAIL as registered (stencil dispersion) | Claude, PI closed |
-| [37C](../results/EX-GC37C), [37D](../results/EX-GC37D) | Moving source; stochastic coincidences | Diffusing carrier has a preferred frame, a wave field does not; per-event randomness pumps energy | Claude, PI closed |
-| [38A](../results/EX-GC38A), [38B](../results/EX-GC38B), [39A](../results/EX-GC39A) | Entanglement and the coupling | Area law partly matches 1/4G; Bisognano–Wichmann holds; Tolman response ~60%; G not in Jacobson's form | Claude, PI closed |
-| [39B](../results/EX-GC39B), [39C](../results/EX-GC39C) | What the lapse acts on; free-field radiation | Only light-like matter responds correctly; a free lapse radiates 1/6 of GR | Claude, PI closed |
-| [40A](../results/EX-GC40A), [40B](../results/EX-GC40B), [40C](../results/EX-GC40C), [41](../results/EX-GC41) | Counting on networks | Area fixed but not G; counting works without a lattice (delays robust, bending noisy); hub is a defect | Claude, PI closed |
-| [42](../results/EX-GC42)–[46](../results/EX-GC46) | Pair networks with an energy-sourced lapse | 1/r only after vacuum subtraction; mass not universal; clock/space split fixes EP; binding does not gravitate | Claude, PI closed |
-| [47](../results/EX-GC47), [47R](../results/EX-GC47R) | Two bound heavy pairs | Predicted coefficient, but ~1.2e-4 of Newtonian acceleration (inertia not tied to energy) | Claude, PI closed |
-| [48](../results/EX-GC48) | Wilson–Dirac fermion | Relativistic dust; contact-bound composites are not relativistic | Claude, PI closed |
-| [49](../results/EX-GC49), [50](../results/EX-GC50) | Coincidence-carried rate field; vacuum subtraction | Slowness transport gives β = 1 (N transport gives −½); clock-side subtraction natural | Claude, PI closed |
-| [51](../results/EX-GC51) | One declared model end to end | G_eff = 1 to 3e-5, one cone, momentum balance 1.4%; β separation as coded, field speed (1.08), probe fall (P3) and the b = 8 Shapiro clause (2.076) failed as registered | Claude, PI closed |
-| [52](../results/EX-GC52), [53](../results/EX-GC53) | Preferred frame; link shift | R = 1.115 without shift; shift with λ = 4 gives 0.9975 (λ* 3.91 at one depth) | Claude, PI closed |
-| [54](../results/EX-GC54), [55](../results/EX-GC55), [56](../results/EX-GC56) | Source rules; one interaction; substrate drift | Doppler-squared count R = 1.019; P/P conserving, R = 0.9986; −β·P is a real directed transfer | Claude, PI closed |
-| [57](../results/EX-GC57), [58](../results/EX-GC58) | Frame dragging three ways; shift as events | Agree to 0.5%; plaquette events add the spin term; order-free to (β dt)² | Claude, PI closed |
-| [59](../results/EX-GC59), [60](../results/EX-GC60) | Spin source to spin probe; detector response | On-axis 0.977–0.987 of GR; in-plane misses are a readout effect | Claude, PI closed |
-| [61](../results/EX-GC61) | Shift as a travelling event field | Wave law to 8e-5; probe reads free-space GR (J 1.007); switch-on radiation | Claude, PI closed |
-| 62 ([note](../docs/EX-GC62_lambda4_counting.md)) | What λ = 4 counts (paper only) | λ = 2(1 + γ) = 2(D − 1)/(D − 2) is the α₁ = 0 condition | Claude, PI closed |
-| [63](../results/EX-GC63), [64](../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, PI closed |
-| [65](../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, PI closed |
-| [66](../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, PI closed |
-| [69](../results/EX-GC69) | Field generation; boosted preparation; width scan | Static shift/lapse charge ratio predicts pair λ*(V) to 0.02; boost and width predictions FAIL; λ* 4.48/4.28/4.10 vs width | Claude, closure pending |
-| [68](../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, PI closed |
-| [67](../results/EX-GC67) | Held-out 4.26; spacing reduced to two-thirds; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, PI closed |
+| F–H ([34F](../../results/EX-GC34F), [34G](../../results/EX-GC34G), [34H](../../results/EX-GC34H)) | Shared lattice geometry | Original-action stability and kinetic fits | PI closed |
+| I–L ([34I](../../results/EX-GC34I), [34J](../../results/EX-GC34J), [34K](../../results/EX-GC34K), [34L](../../results/EX-GC34L)) | Shared lattice geometry | Linear re-slicing and moving-source error | PI closed |
+| M–O ([34M](../../results/EX-GC34M), [34N](../../results/EX-GC34N), [34O](../../results/EX-GC34O)) | Shared lattice geometry | Staggered Y1 and scalar conservation identities | PI closed |
+| P–R ([34P](../../results/EX-GC34P), [34Q](../../results/EX-GC34Q), [34R](../../results/EX-GC34R)) | Shared lattice geometry | Weak scalar curvature, kinetic and leading feedback tests | PI closed |
+| S–U ([34S](../../results/EX-GC34S), [34T](../../results/EX-GC34T), [34U](../../results/EX-GC34U)) | Shared lattice geometry | Next-order compatibility, homogeneous mode and isolated benchmark | PI closed |
+| V–Z ([34V](../../results/EX-GC34V), [34W](../../results/EX-GC34W), [34X](../../results/EX-GC34X), [34Y](../../results/EX-GC34Y), [34Z](../../results/EX-GC34Z)) | Shared lattice geometry | Nonlinear symmetry candidates and their limits | PI closed |
+| [35A](../../results/EX-GC35A), [35C](../../results/EX-GC35C), [35E](../../results/EX-GC35E), [35G](../../results/EX-GC35G) | Reciprocal scalar | Short-window checks, long-time drift, projected refinement | PI closed |
+| [35B](../../results/EX-GC35B), [35D](../../results/EX-GC35D) | Static Skyrme source | Energy-only control and full-stress compatibility gap | PI closed |
+| [35F](../../results/EX-GC35F) | Local fixed event graph | Schedule equality and a stale-read control | PI closed |
+| [35H](../../results/EX-GC35H) | Native Skyrme stress | Smaller residual and a unit-vector reaction counterexample | PI closed |
+| [35I](../../results/EX-GC35I) | Prescribed local clocks | Event counts, redshift, and wave-normal rotation across a lapse step | PI closed |
+| [35J](../../results/EX-GC35J) | Soft Skyrme constraint | Link chain-rule counterexample | PI closed |
+| [35K](../../results/EX-GC35K) | Matter-sourced event clocks | Near-doubling of bend with remaining absolute error | PI closed |
+| [35L](../../results/EX-GC35L), [35O](../../results/EX-GC35O) | Carrier histories and reciprocal clocks | Ledger agreement with inequivalent competing-event graphs | Exploratory, PI CLOSED 2026-11-24 |
+| [35M](../../results/EX-GC35M) | Local constraint damping | Residual reduction with failed accuracy gates | Exploratory, PI CLOSED 2026-11-24 |
+| [35N](../../results/EX-GC35N) | Lens refinement | Stable bend ratio and a remaining absolute difference | Exploratory, PI CLOSED 2026-11-24 |
+| [35P–X](../../results/EX-GC35P) | Contested events on hypergraphs | Only independent hops and non-overlapping exclusion pass graph equivalence; anchored joins not found | ChatGPT, PI closed |
+| [36A–C](../../results/EX-GC36A) | CRR rule catalogue, causal invariance | No order-free, persistent particle with rejoining branches; catalogue exhausted | Claude, PI closed |
+| [37A](../../results/EX-GC37A) | Induced gravity on Y1 | Right-sign spin-2 stiffness; c_g ≈ 0.6–0.8 and a mass term; Pauli–Villars restores c_g = 1 | Claude, PI closed |
+| [37B](../../results/EX-GC37B) | Gravity as event counting | Two-site coincidences give light's factor 2 (bend 2.04, Shapiro 2.00–2.08); P2 FAIL as registered (stencil dispersion) | Claude, PI closed |
+| [37C](../../results/EX-GC37C), [37D](../../results/EX-GC37D) | Moving source; stochastic coincidences | Diffusing carrier has a preferred frame, a wave field does not; per-event randomness pumps energy | Claude, PI closed |
+| [38A](../../results/EX-GC38A), [38B](../../results/EX-GC38B), [39A](../../results/EX-GC39A) | Entanglement and the coupling | Area law partly matches 1/4G; Bisognano–Wichmann holds; Tolman response ~60%; G not in Jacobson's form | Claude, PI closed |
+| [39B](../../results/EX-GC39B), [39C](../../results/EX-GC39C) | What the lapse acts on; free-field radiation | Only light-like matter responds correctly; a free lapse radiates 1/6 of GR | Claude, PI closed |
+| [40A](../../results/EX-GC40A), [40B](../../results/EX-GC40B), [40C](../../results/EX-GC40C), [41](../../results/EX-GC41) | Counting on networks | Area fixed but not G; counting works without a lattice (delays robust, bending noisy); hub is a defect | Claude, PI closed |
+| [42](../../results/EX-GC42)–[46](../../results/EX-GC46) | Pair networks with an energy-sourced lapse | 1/r only after vacuum subtraction; mass not universal; clock/space split fixes EP; binding does not gravitate | Claude, PI closed |
+| [47](../../results/EX-GC47), [47R](../../results/EX-GC47R) | Two bound heavy pairs | Predicted coefficient, but ~1.2e-4 of Newtonian acceleration (inertia not tied to energy) | Claude, PI closed |
+| [48](../../results/EX-GC48) | Wilson–Dirac fermion | Relativistic dust; contact-bound composites are not relativistic | Claude, PI closed |
+| [49](../../results/EX-GC49), [50](../../results/EX-GC50) | Coincidence-carried rate field; vacuum subtraction | Slowness transport gives β = 1 (N transport gives −½); clock-side subtraction natural | Claude, PI closed |
+| [51](../../results/EX-GC51) | One declared model end to end | G_eff = 1 to 3e-5, one cone, momentum balance 1.4%; β separation as coded, field speed (1.08), probe fall (P3) and the b = 8 Shapiro clause (2.076) failed as registered | Claude, PI closed |
+| [52](../../results/EX-GC52), [53](../../results/EX-GC53) | Preferred frame; link shift | R = 1.115 without shift; shift with λ = 4 gives 0.9975 (λ* 3.91 at one depth) | Claude, PI closed |
+| [54](../../results/EX-GC54), [55](../../results/EX-GC55), [56](../../results/EX-GC56) | Source rules; one interaction; substrate drift | Doppler-squared count R = 1.019; P/P conserving, R = 0.9986; −β·P is a real directed transfer | Claude, PI closed |
+| [57](../../results/EX-GC57), [58](../../results/EX-GC58) | Frame dragging three ways; shift as events | Agree to 0.5%; plaquette events add the spin term; order-free to (β dt)² | Claude, PI closed |
+| [59](../../results/EX-GC59), [60](../../results/EX-GC60) | Spin source to spin probe; detector response | On-axis 0.977–0.987 of GR; in-plane misses are a readout effect | Claude, PI closed |
+| [61](../../results/EX-GC61) | Shift as a travelling event field | Wave law to 8e-5; probe reads free-space GR (J 1.007); switch-on radiation | Claude, PI closed |
+| 62 ([note](../../docs/EX-GC62_lambda4_counting.md)) | What λ = 4 counts (paper only) | λ = 2(1 + γ) = 2(D − 1)/(D − 2) is the α₁ = 0 condition | Claude, PI closed |
+| [63](../../results/EX-GC63), [64](../../results/EX-GC64) | Count per local tick; transfer; reciprocity; hybrid spin | R = 1.0028 untuned; offset transfers; no spin term; reciprocal R 1.0093; plane spin 0.9857 | Claude, PI closed |
+| [65](../../results/EX-GC65) | Plane spin miss; depth vs box | Near-field shape, predicted to 3e-4; R(P) depth slope is physics (box changes it 1.8%) | Claude, PI closed |
+| [66](../../results/EX-GC66) | λ at linear order; coincidence-rate weight | λ*(κ → 0) ≈ 4.26; PN2 depth-flat; P3 FAIL (strength formula); reciprocal overshoots | Claude, PI closed |
+| [67](../../results/EX-GC67) | Held-out 4.26; spacing reduced to two-thirds; scalar control | κ₀/3 predicted (P1–P3 PASS); refinement changes λ = 4 and λ = 0 alike; weighted rule not run fine; V = 0.3 P row FAIL | Claude, PI closed |
+| [68](../../results/EX-GC68) | Weighted calibration on a finer lattice; speed dependence | λ*(κ₀/2) 4.28 → 4.32 (stable); γ_E normalisation 4.14; λ*(V) 4.36/4.28/4.22; P4, P5 FAIL at V = 0.3 | Claude, PI closed |
+| [69](../../results/EX-GC69) | Field generation; boosted preparation; width scan | Static shift/lapse charge ratio predicts pair λ*(V) to 0.02; boost and width predictions FAIL; λ* 4.48/4.28/4.10 vs width | Claude, PI closed |
+| [70](../../results/EX-GC70) | Reciprocity and energy drift | Improved energy balance; depth and crossing gates missed | Exploratory |
+| [71](../../results/EX-GC71) | Fixed-width packet mass scan | Two of four predictions passed | Exploratory |
+| [72](../../results/EX-GC72) | Low-stress packet crossings | Four predictions passed; zero-stress intercept extrapolated | Exploratory |
+| [73](../../results/EX-GC73) | Extended-pair linear force | Validation gate missed | Exploratory |
+| [74](../../results/EX-GC74) | Box dependence of absolute forces | Four predictions missed; larger-box explanation post hoc | Exploratory |
+| [75](../../results/EX-GC75) | Reference knot stress and source | Rest charge matches weighted energies | Exploratory |
+| [76](../../results/EX-GC76) | Evolved knot-pair estimator | Full-window force predictions failed | Exploratory |
+| [77](../../results/EX-GC77) | Relaxation and mismatched controls | Control drift prevents gravitational inference | Exploratory |
+| [78](../../results/EX-GC78) | Identical-state field subtraction | Rest pull and shift slope passed; three predictions missed | Exploratory |
+| [79](../../results/EX-GC79) | Controlled spacing series and separation law | Seven of nine passed; fixed-G intercept below unity | Exploratory |
+| [80](../../results/EX-GC80) | Knot tightening and field strength | Five of six passed; field-strength prediction missed | Exploratory |
+| [81](../../results/EX-GC81) | Joint weak-field and spacing limit | Six predictions passed for the tested preparation | Exploratory |
+| [82](../../results/EX-GC82) | Equal-energy stressed knots | Static stress contrast; cancellation and radiation unresolved | Exploratory |
+| [83](../../results/EX-GC83) | Finite-volume dilation balance | Face term resolves early drift; stationary control failed | Exploratory |
+| [84](../../spec/EX-GC84_plan.md) | Multi-window binding test | Stage A approved; no published verdict at cutoff | In progress |
 
 Each study's note is in `results/<ID>/` (EX002–EX007 in `docs/lineage/`); plans in `explore/LOG.md` and `spec/`;
 figures in `paper/figures/`.
@@ -1152,9 +1202,13 @@ EX-GC36–67 deviations, all recorded in the log and the study notes:
 - 69: P1–P4 failed (boosted preparation and width scan); C2 (approximate boost) and C3 (width scan changed the depth) failed.
 - 68: P4 and P5 failed at V = 0.3 (λ-slope and scalar-only growth 2.53 and 2.49 against 2.25).
 
+GC70–83 remain exploratory. GC73 failed its validation gate. GC74’s box-size attribution followed its registered misses. GC76–77 retained the failed evolved-force scores. GC82 dynamics were reduced to one spacing with PI approval after the timing pilot. GC83 revised its stress-trace comparison before evolution; the dimensionally inconsistent clause of R2 was unscored. Independent analyses of archived records share the original kernel and trajectories.
+
 The post hoc analyses are labelled as such, and none re-scores a registered result.
 
 ## Appendix C. Revision record
+
+**v0.6 → v0.7 (Codex, draft 2026-12-02).** Adds Sections 11.8–11.10 and Figure 12, extends the study index through GC83, and updates the abstract, notation, findings, construction map, evidence limits and research direction. Distinguishes free-packet crossings from the moving-knot weak-field extrapolation, the two reference-knot source laws, and finite-window stress averaging from established long-time cancellation. Records the approved GC84 design separately from completed measurements.
 
 **v0.5 → v0.6 (Claude; draft 2026-11-28, review pending):**
 - New Section 10.9 on the ChatGPT hypergraph explorations EX-GC35P–X.

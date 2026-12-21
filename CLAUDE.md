@@ -1,6 +1,10 @@
 # Model Gc — standing instructions for Claude
 
-Read automatically at the start of every Claude Code session here. Current state and next steps are in `HANDOFF.md`.
+Read automatically at the start of every Claude Code session here. **First read [`AGENTS.md`](AGENTS.md)**, the rule
+set shared with Codex/ChatGPT (start-of-session reading, the required prior-work check before proposing any run, and
+the after-study catalog update). Current state and next steps are in `RESEARCH_ROADMAP.md`; the searchable index of
+every study is `RESEARCH_CATALOG.csv` (`python tools/build_catalog.py --search <terms>`). `HANDOFF.md` and the old
+`explore/LOG.md` are frozen in `archive/` (through EX-GC163); do not append to them.
 
 ## What the project is
 A research programme on **Model Gc**, our conserved-G reaction–diffusion model (`spec/MODEL_Gc.md`). It branched on
@@ -14,8 +18,8 @@ Model Gc is our own construction: always say so, and never present it as LaViole
 - **AI collaborators:** Claude and ChatGPT / Codex take any role the PI assigns. AIs never sign off closures or
   approve compute.
 - Follow `RESEARCH_PROTOCOL.md` (version 2, adopted from ModelG).
-  - **Exploratory track:** the PI's go-ahead in words, an `explore/LOG.md` entry before running, a 2 core-hour cap,
-    and the label EXPLORATORY.
+  - **Exploratory track:** the PI's go-ahead in words, an `explore/LOG.md` row before running (with the prior-work
+    check from `AGENTS.md`), a 2 core-hour cap, and the label EXPLORATORY.
   - **Confirmatory track:** a frozen spec plus a GATES entry committed before production, a separate recomputation
     path, and PI closure.
 - Study numbers: GC001, GC002, … for registered stages; EX-GC01, EX-GC02, … for explorations. Inherited ModelG labels
@@ -49,4 +53,8 @@ Model Gc is our own construction: always say so, and never present it as LaViole
   G medium), `exgc23_transport.py` (+ C++ kernel; ChatGPT), `exgc24_impedance.py` (ChatGPT), `exgc25_framefree.py`, `exgc26e1.py` (+ `exgc26e1_stencil.cpp`: Nordström-weighted 26B2 stencil, B = 2 rational map, baryon centroid), `exgc26c.py` (knot + dynamical Nordström field on a larger box, common action), `exgc26d.py` (boosted knot with its own field), `exgc26f.py` (two knots attracting through their own field).
 - `whitepaper_figures.py`: exploration-history figures computed from committed records only.
 - Exploration history (called the white paper until 2026-12-06; all editions renamed): `paper/Exploration_History_v0.8.md` is current; v0.3–v0.5 frozen. A CVM paper is planned in a separate repo, `cvm-induced-gravity`.
+- Later families (exgc27 to exgc163) follow the same pattern; find a study's code from its catalog row (`code` column).
+- `tools/build_catalog.py`: builds and checks `RESEARCH_CATALOG.csv` from the notes, `catalog/vocabulary.csv` (tags)
+  and `catalog/annotations.csv` (hand-written status, question, limitations, keywords, extra rows).
 - Test: `python tests/test_regression.py` (seconds; add `--pair` for the 2D pair regression, about 1 minute).
+  Catalog: `python tools/build_catalog.py --check`.

@@ -4,7 +4,7 @@
 
 **There is a route to attraction by exchanging a geometric ripple. The current planar vacuum does not establish spontaneous mass generation.** The simplest direct coupling to a scalar mass vanishes exactly. A second route, exchange, has the attractive sign for positive-cost ripples. Its largest apparent effects occur in small boxes where the weak-fluctuation approximation fails. The complete P17 quadratic action also contains negative directions.
 
-[P20 question](../P20/README.md) · [P17 background](../P17/README.md) · [Calculation](exchange.py) · [Raw data](results.json) · [Log](../../../explore/LOG.md)
+[P20 question](../P20/README.md) · [P17 background](../P17/README.md) · [Calculation](exchange.py) · [Raw data](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## Two distinct ways of obtaining a scalar response
 

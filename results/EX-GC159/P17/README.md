@@ -4,7 +4,7 @@
 
 **Yes, conditional on fixing the average box shape.** On 64 layers the nonlinear solver followed four increasing source levels. All nonuniform force checks passed. The force trying to change the average shape rose from 1.14% to 11.68% of the applied source amplitude. Volume counting alone does not forbid this change. The result supports a constrained family of static solutions. A physical reason for the extra constraint remains missing.
 
-[P16](../P16/README.md) · [Profiles, residuals and failed attempts](results.json) · [Check script](verify17.py) · [Log](../../../explore/LOG.md)
+[P16](../P16/README.md) · [Profiles, residuals and failed attempts](results.json) · [Check script](verify17.py) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. What was allowed to move
 

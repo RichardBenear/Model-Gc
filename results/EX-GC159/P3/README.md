@@ -8,7 +8,7 @@
 
 ## Data and fixed comparison
 
-[Driver](../../../src/exgc159p3.py) · [Raw channels](paired_channels.csv) · [Statistics](paired_summary.json) · [Log](../../../explore/LOG.md)
+[Driver](../../../src/exgc159p3.py) · [Raw channels](paired_channels.csv) · [Statistics](paired_summary.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 Use $U$ for the uniform shear response and $R_n$ for the **sum** of the raw cosine and sine responses at wavenumber $2\pi n/L$. The phases together have unit squared amplitude. No fit enters $P_n=R_n-U$. Gain below is the sample SD of $R_n$ divided by the SD of $P_n$. The slope is covariance divided by the variance of U with an intercept, for diagnosis only. Average repeated probes before comparing point sets.
 

@@ -4,7 +4,7 @@
 
 **No for the tested matter and P17 background.** An internally supported sheet and a stationary scalar mode both push the mean spatial shape the wrong way. A stronger obstruction comes from the clock. The old source was a signed contrast. Replacing it with ordinary positive matter adds a mean clock response far larger than the vacuum can cancel on those profiles. A contrast relative to a physical background is still possible, but the background must satisfy its own equations. This is a necessary-condition test on archived solutions, not a new coupled evolution.
 
-[P17](../P17/README.md) · [Earlier stress audit](../discrete_stress_cancellation.md) · [Arithmetic](stress.py) · [Results](results.json) · [Log](../../../explore/LOG.md)
+[P17](../P17/README.md) · [Earlier stress audit](../discrete_stress_cancellation.md) · [Arithmetic](stress.py) · [Results](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. Which forces are missing?
 

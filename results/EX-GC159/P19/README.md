@@ -4,7 +4,7 @@
 
 **A common mass parameter works, but its origin remains open.** A Higgs-like field gives a fermion with zero bare mass a rest gap, a kinetic mass and a response to clock changes. They agree to leading order at small mass in step units. In all 16 static checks the field adjusted around the excitation, reducing the total energy. It could not supply the forces needed to free P17's average geometry. The field's nonzero vacuum value and its coupling were supplied. Scaling the entire existing regulated mass spectrum with that field does not generate a nonzero minimum by itself.
 
-[P7 operator](../P7/README.md) · [P12 gap](../P12/README.md) · [P18 balance](../P18/README.md) · [Code](coupled.py) · [Full results](results.json) · [Log](../../../explore/LOG.md)
+[P7 operator](../P7/README.md) · [P12 gap](../P12/README.md) · [P18 balance](../P18/README.md) · [Code](coupled.py) · [Full results](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## 1. What was added
 

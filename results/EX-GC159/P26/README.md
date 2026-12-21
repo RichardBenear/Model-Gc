@@ -4,7 +4,7 @@
 
 **Attractive, but too weak in the matched local comparison.** At leading exchange order the scalar feedback is 1/8 of threshold for the four-taste continuum convention of GC130. It stays 1/8 when the stiffness follows the trial mass in the same approximation. A single four-component Dirac species gives 1/2 in a corresponding continuum control. Neither number is a measurement of the intrinsic Wilson operator. That operator has no independent torsion variable in its current implementation.
 
-[Claude's proposal §4](../../../review/CVM_status_v0.2_and_P25_claude_review.md) · [P25](../P25/README.md) · [GC130 plan](../../../spec/EX-GC130_plan.md) · [GC130 results](../../EX-GC130/EX-GC130_note.md) · [Log](../../../explore/LOG.md)
+[Claude's proposal §4](../../../review/CVM_status_v0.2_and_P25_claude_review.md) · [P25](../P25/README.md) · [GC130 plan](../../../spec/EX-GC130_plan.md) · [GC130 results](../../EX-GC130/EX-GC130_note.md) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## A. Identify the microscopic input
 

@@ -62,7 +62,7 @@ The [exploration history](paper/Exploration_History_v0.8.md), especially §§3�
 
 - **GC136–141.** Several random constructions showed no extensive uniform shape term within precision. [GC137A](results/EX-GC137/EX-GC137_note.md) measured a central estimate 0.4% of the labelled-grid term, consistent with zero. GC138 failed its common-action test. Exact geodesics improved the coordinate control in GC139. [GC140](results/EX-GC140/EX-GC140_note.md) supported a common action in 2+1 dimensions and passed all three forecasts while failing both construction-quality gates. GC141's four-dimensional result concerns coordinate equivalence. The [GC141 plan](spec/EX-GC141_plan.md) explicitly distinguishes this from computing dynamics or Newton's constant.
 - **GC142–143.** The photon had already been included in a lapse-stiffness calculation. GC142's rule G gave a photon contribution about −24.6% of the Dirac–Kähler value. P22's roughly 45% reduction involved different matter, regulators and geometric channels. GC143 tested dispersion and anisotropy on random events, with a narrow F5 miss.
-- **GC144–146.** At fixed event count a constant per-event action drops out of variations. Arrangement-dependent fluctuations remain. The observed square-root scaling did not solve the amplitude problem. The tested four-dimensional amplitude was roughly two orders of magnitude above the paper's cosmological target. GC145 missed its box check. GC146 was aborted before production. See [paper §§7–8](https://github.com/RichardBenear/cvm-induced-gravity/blob/main/paper/main.tex#L524-L600) and the [exploratory log](explore/LOG.md).
+- **GC144–146.** At fixed event count a constant per-event action drops out of variations. Arrangement-dependent fluctuations remain. The observed square-root scaling did not solve the amplitude problem. The tested four-dimensional amplitude was roughly two orders of magnitude above the paper's cosmological target. GC145 missed its box check. GC146 was aborted before production. See [paper §§7–8](https://github.com/RichardBenear/cvm-induced-gravity/blob/main/paper/main.tex#L524-L600) and the [exploratory log](archive/explore_LOG_to_2026-12-21.md).
 
 ### Scale and convergence · GC147–158
 
@@ -79,7 +79,7 @@ Use the individual notes for [GC147 Stage 1](results/EX-GC147/EX-GC147_stage1_no
 
 ### What GC159 added
 
-The [GC159 index](results/EX-GC159/README.md) links the analytical screens and numerical follow-ups. Its opening authorization note describes the initial analytical phase. The [log](explore/LOG.md) records later budgets separately.
+The [GC159 index](results/EX-GC159/README.md) links the analytical screens and numerical follow-ups. Its opening authorization note describes the initial analytical phase. The [log](archive/explore_LOG_to_2026-12-21.md) records later budgets separately.
 
 | Work | Contribution and boundary |
 |---|---|
@@ -113,4 +113,4 @@ The [paper's assumptions](https://github.com/RichardBenear/cvm-induced-gravity/b
 
 ### Source boundary
 
-This is a question-level map, not an independent replication or a row-by-row verdict ledger. It combines the [history through GC121 and early GC122](paper/Exploration_History_v0.8.md), [paper v3.4](https://github.com/RichardBenear/cvm-induced-gravity), later research notes, [handoff](HANDOFF.md) and exploratory log through GC159-P26. [Paper v3.4](https://doi.org/10.5281/zenodo.24909221) does not cover GC147–159. Its flat four-dimensional comparison concerns GC137A. When summaries disagree, retain the original scored outcome and record any later correction separately.
+This is a question-level map, not an independent replication or a row-by-row verdict ledger. It combines the [history through GC121 and early GC122](paper/Exploration_History_v0.8.md), [paper v3.4](https://github.com/RichardBenear/cvm-induced-gravity), later research notes, [handoff](archive/HANDOFF_to_2026-12-21.md) and exploratory log through GC159-P26. [Paper v3.4](https://doi.org/10.5281/zenodo.24909221) does not cover GC147–159. Its flat four-dimensional comparison concerns GC137A. When summaries disagree, retain the original scored outcome and record any later correction separately.

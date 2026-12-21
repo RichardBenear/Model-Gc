@@ -1,0 +1,74 @@
+# Research roadmap
+
+**Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
+run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
+Last updated 2026-12-21 (Claude, repo reorganization). Update this page whenever a priority, an active study or a
+deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
+
+## The goal
+Find the **mechanism** of gravity (Richard, 2026-11-25): what discrete rules for spacetime and the fields that make
+particles cause matter to "curve spacetime", or show that curvature is a summary of something more basic. Model G,
+Model Gc and the Counted-Vacuum Model (CVM) are steps toward that. All are our construction. Flag work that drifts
+from this goal.
+
+## Where we are, in one paragraph
+Conserved sourcing gives 1/r fields and inverse-square pull (MG195). Counting events gives the weak-field metric and
+light bending (GC37B). With no gravity action put in, the vacuum of counted lattice matter (the CVM) induces an
+attractive, Einstein-like response: one Newton constant for static and tensor parts, light-speed tensor waves, no
+ghost below the regulator threshold, and knot-knot forces forecast in advance (GC90-GC135). On a random
+Poisson-Delaunay substrate built intrinsically, the lattice's spurious graviton-mass (uniform shape) term disappears
+and the vacuum does not care how points are labelled (GC133D/E, GC137, GC140, GC141). What is **not** shown: where
+matter and its mass come from, why the geometry must respond to matter (sourcing with stable dynamics), and a
+microscopic rule that fixes the geometry rather than assuming one.
+
+## Settled enough to build on (do not re-test without a new reason)
+| Finding | Main evidence | Strength |
+|---|---|---|
+| Random Poisson-Delaunay geometry has no extensive graviton-mass / uniform-shear term | GC133D (2+1D), GC133E (4D Hodge), **GC137 (4D spinors, 0.4% of grid, consistent with 0)**, GC151 (spacing reintroduces it) | Strong |
+| The intrinsic random spinor vacuum is invariant under coordinate relabelling (tested cases) | GC141, GC139 | Demonstrated in tested cases |
+| Counted vacuum gives one G and EH-form derivative terms on the labelled lattice | GC112, GC118-119, GC127, GC134 | Strong on labelled lattice |
+| Ghost-free spin-2 below the regulator threshold (spinor + PV partners) | GC118, GC124-126 | Accepted by PI 2026-12-08 |
+| Tensor waves at light speed carrying the static G | GC132, GC135 | Supported (labelled, Euclidean continued) |
+| Equivalence principle for knots (active = passive = inertial, ~h^2) | GC95-96, GC123 | Strong (couplings assumed) |
+| Construction converges to the continuum when fields are resolved; earlier wrong-sign responses were coarse fields + odd-in-mass artefacts | GC152-158 | Strong |
+| Paired (+m/-m) regulators are required in Wilson-spinor response tests | GC152-153, GC163B | Strong |
+
+## Ruled out or abandoned (and why)
+- Model G as written: stationary particles have zero net G, so no long-range gravity (EX002-EX007).
+- Absorption/drag as inertia; net-absorption gravity defines a rest frame (GC17-25).
+- Scalar (Nordstrom) gravity: no light bending (GC26). Rule catalogue CRR: no order-free persistent particle rule (GC36).
+- CDT as the route to local rates: fixed-time ensemble does not impose the constraint; stopped by PI 2026-12-08 (GC122).
+- Hodge (Dirac-Kahler) fermions as the vacuum: negative-norm spin-2 (GC114-115); spinors replace them.
+- Torsion as a mass mechanism: feedback 1/8 of what is needed, no light mode; paused, not proven impossible (GC160, P26).
+- Everpresent Lambda in 4D: amplitude ~100x too large; 4D run aborted (GC144-146).
+
+## Open questions, in priority order
+1. **Origin of mass.** Can one set of microscopic rules give a localized massive excitation, its inertia and its
+   gravitational response? P20 and P25 give criteria only with an added attraction; no spontaneous gap in the signed
+   CVM vacuum (GC159 P19-P21, P25, GC160).
+2. **Sourcing and dynamics.** Why must geometry respond to matter? Test whether the same constraints support the
+   exterior response and remove the growing constraint modes (GC132, GC135, GC127, P17).
+3. **The microscopic rule for geometry.** What fixes the point process and connectivity, rather than assuming
+   Poisson-Delaunay? (GC161-162 screens; GC128 number = volume.)
+4. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule (GC120, GC159).
+
+## Active and pending
+- **Pause (2026-12-21):** no new physics runs until this reorganization is merged and Codex has audited the catalog.
+- GC163A-E (Codex): results in; Codex recommends closing GC163. Awaiting PI closure.
+- GC159 analytical programme (Codex): PI closure open.
+- Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
+
+## Deferred (with the reason, so it is not re-proposed by accident)
+| Item | Deferred | Why | What would reopen it |
+|---|---|---|---|
+| GC163F, 4D paired-regulator Poisson spinor shear at boxes 8/12 | 2026-12-21 | Duplicates GC137's main question; only a refinement | A result contradicting GC137, or a paper that needs the tighter bound |
+| GC137 Stage B2, 4D curved one-G | 2026-12-11 | Not affordable or meaningful at L4-6 | A cheaper 4D curved engine |
+| Einstein-sign test in wide 4D boxes (~130 cells) | not attempted (GC158, 2026-12-19) | Beyond the current solver | A new solver |
+| GC29B | 2026-11-22 | PI: "we will defer 29B" (archived handoff); the common-metric question moved to GC30 | A reason to revisit GC29A |
+
+## Where things are
+- `RESEARCH_CATALOG.csv`: one row per study record (generated, `python tools/build_catalog.py`).
+- `CVM_research_status.md`: findings by question, with evidence classes (Codex maintains).
+- `GATES.md`: confirmatory registrations. `explore/LOG.md`: pre-run entries for explorations (from 2026-12-22).
+- `results/`, `spec/`, `src/`, `review/`: study records, plans, code, reviews. `paper/`: current exploration history.
+- `archive/`: the old handoff, exploratory log through GC163, stage log and superseded drafts. Read-only.

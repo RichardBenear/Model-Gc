@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P9 profiles](../P9/README.md) · [P7 operators](../P7/README.md) · [Arithmetic](probes.js) · [All 20 cases](probes.csv) · [Log](../../../explore/LOG.md)
+[P9 profiles](../P9/README.md) · [P7 operators](../P7/README.md) · [Arithmetic](probes.js) · [All 20 cases](probes.csv) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Conditional agreement.** At the P9 pause, a localized transverse measurement on the full pattern approaches a common metric as scale separation grows. At the original 16-to-1 separation the finite probe discrepancy is substantial. Almost all of it is present on the smooth reference alone. The discrepancy has an exact interpretation as signal outside the selected spinor packet. This screen measures projected responses. It cannot establish identical propagation of freely evolving packets.
 

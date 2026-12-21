@@ -4,7 +4,7 @@
 
 **The shift couples strongly to spatial shape while its own squared coefficient is small.** The static clock behaves similarly. This supports an approximate constraint interpretation at the two sampled scales. The coordinate identity does not close numerically. Positive tensor stiffness is encouraging, but the physical spectrum is unresolved.
 
-[P22](../P22/README.md) · [GC127](../../../spec/EX-GC127_plan.md) · [Code](clock.py) · [Measurements](results.json) · [Log](../../../explore/LOG.md)
+[P22](../P22/README.md) · [GC127](../../../spec/EX-GC127_plan.md) · [Code](clock.py) · [Measurements](results.json) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 ## What varies
 

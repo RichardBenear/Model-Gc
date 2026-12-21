@@ -1,0 +1,40 @@
+tag,pattern
+graviton-mass / uniform shape term,graviton mass|graviton-mass|uniform (tensor|shape|shear)|extensive (shape|term|coefficient)|shape (cost|memory|stiffness|term)|Pi\(0\)|volume-proportional
+uniform shear,uniform (01 )?shear|volume-preserving (uniform )?(deformation|shear|strain)|torus shape|shear response
+random substrate (Poisson/Delaunay),Poisson|Delaunay|Voronoi|random (points|substrate|events|geometry|lattice|spinor)
+regular lattice control,labelled (lattice|grid)|regular (grid|lattice|points)|hypercubic
+hard-core / spaced points,hard-core|minimum (point )?(distance|spacing)|spaced-out|spacing out the points
+coordinate invariance,coordinate (independence|invariance|relabel|equivalence|freedom)|relabell?ing|diffeomorphism|wavy coordinates
+Wilson-Dirac / spinors,Wilson[- ]Dirac|spinor|staggered Dirac|fermion
+Dirac-Kahler / Hodge,Dirac[- ]K(a|ä)hler|Hodge|Whitney|cochain
+Pauli-Villars regulators,Pauli[- ]Villars|\bPV\b|regulator
+tensor sector / gravitational waves,tensor|\bTT\b|graviton|gravitational wave|radiative
+lapse / clock,\blapse\b|clock rate|event rate|time dilation|redshift
+shift / gravitomagnetism,\bshift\b|gravitomagnet|frame dragging|g0i
+light bending,light bending|bending|photon (deflection|path)
+photon / gauge field,photon|Maxwell|gauge field|plaquette|Yee
+equivalence principle,equivalence principle|universal (fall|free fall)|E(ö|o)tv(ö|o)s|Nordtvedt|passive|free fall
+inertia / mass,inertia|inertial mass|rest energy|Laue|dynamical mass|mass generation
+induced gravity / Sakharov,Sakharov|induced (gravity|stiffness)|vacuum stiffness|counted vacuum|\bCVM\b
+Newton coupling G,Newton('s)? (constant|coupling)|\bG_?eff\b|one G|common (action|coupling)|Einstein coefficient
+inverse square / 1/r,inverse[- ]square|1/r|1/d\^?2|1/d²|monopole
+two-body attraction,two (knots|particles|bodies|bound)|pair (force|attraction)|attract
+Skyrme knot / soliton,Skyrm|knot|soliton|degree-1|baryon
+topology / spin-like,belt trick|720|spin-like|loop class|exchange sign|Pontryagin
+Model Gc reaction-diffusion,Brusselator|(?<![-A-Za-z])Gc[12]\b|reaction[- ]diffusion|G feeds (X|Y)
+tokens / stochastic,token|stochastic|tau-leap
+drag / rest frame,\bdrag\b|rest frame|preferred frame|frame-free
+event counting,event counting|counting rule|counted|coincidence
+causal invariance / hypergraph,causal invarian|hypergraph|rewriting|multiway|\bCRR\b|rule catalogue
+CDT / triangulations,causal dynamical triangulation|\bCDT\b|triangulation|Regge
+entanglement / area law,entanglement|area law|entropy
+cosmological constant,cosmological constant|\bLambda\b|everpresent|vacuum energy|tadpole
+constraint / instability modes,constraint|growing (mode|root)|instability|ghost|negative stiffness
+dispersion / speed of gravity,dispersion|wave speed|speed of (light|gravity)|light cone|superluminal
+torsion,torsion|contorsion|axial (vertex|mode|current|coupling)
+finite-size / convergence,finite[- ](size|box|volume)|convergence|extrapolat|continuum limit|spacing sweep
+continuum benchmark,continuum (reference|target|prediction|value|calculation)
+stress / pressure sources,stress|pressure|rho ?\+ ?3p
+real-time dynamics,real[- ]time|real frequency|time evolution|leapfrog
+binding energy,binding energy|bound (pair|state)
+local normal ordering,normal ordering|\bLNO\b

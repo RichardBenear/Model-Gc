@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · Exploratory analytical construction · ChatGPT / Codex · 0 simulation core-hours
 
-[Volume audit](../P6/README.md) · [GC159 plan](../../../spec/EX-GC159_plan.md) · [Assumptions audit](../assumptions_audit.md) · [Exploration log](../../../explore/LOG.md)
+[Volume audit](../P6/README.md) · [GC159 plan](../../../spec/EX-GC159_plan.md) · [Assumptions audit](../assumptions_audit.md) · [Exploration log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Answer.** Yes, equal event weights and relational couplings can support a matter operator with a nontrivial long-distance metric. The three principles alone do not determine that operator, guarantee a single metric for all matter, or select how the relations respond to matter. The most useful test is whether the volume inferred from propagation agrees with the number of events after averaging over microscopic structure.
 

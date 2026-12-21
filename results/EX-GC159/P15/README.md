@@ -2,7 +2,7 @@
 
 2026-12-20 · CVM · EXPLORATORY · ChatGPT / Codex · 0 simulation core-hours
 
-[P14 question](../P14/README.md) · [Arithmetic](determinant.js) · [Controls](controls.csv) · [Log](../../../explore/LOG.md)
+[P14 question](../P14/README.md) · [Arithmetic](determinant.js) · [Controls](controls.csv) · [Log](../../../archive/explore_LOG_to_2026-12-21.md)
 
 **Decision.** The earlier vacuum gives positive long-wave stiffness in the restricted P12 channel after the prescribed shape subtraction. The full static kernel has a saddle. In a minimal spatial control the nonlinear vacuum **lowers** the energy of a sharp defect and a short ramp at depth 0.7 in the long-time limit. This removes the basis for assuming a stabilizing positive cost at every scale. It does not establish collapse or rule out a finite core in the full model.
 
