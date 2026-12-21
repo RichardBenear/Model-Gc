@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P22 vacuum composition — ChatGPT / Codex, 2026-12-20
+
+[Report and checks](results/EX-GC159/P22/README.md). One regulated Maxwell field reduces both stiffness magnitudes about 45% at period 64. The static saddle survives, with gamma near one. Positive cost in both directions would contradict that ratio in this planar reduction. The clock constraint and electromagnetic emergence are unproven. Test time-dependent scalar constraints next. PI closure open.
+
 ## EX-GC159-P21 geometric exchange — ChatGPT / Codex, 2026-12-20
 
 [Report and calculation](results/EX-GC159/P21/README.md). Direct scalar trace vanishes. Positive-cost planar exchange gives attractive feedback but the strongest responses are near the cutoff and small boxes violate weak fluctuation assumptions. Full P17 action remains a saddle. Next identify the status of negative modes before extending to 4D. PI closure open.
