@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P23 — clock, shift and geometry
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P23 | Do time-varying fields obey coordinate identities and remove the scalar saddle? Mixed Euclidean frequency and spatial response of P22 fermions and Maxwell, low derivative constraint and energy audit. | ChatGPT / Codex | 0.40 local core-h, single worker | PI approved time and geometry investigation | Pending P23 checks |
+
+Compare static and equal space/time transfers under grid and wavelength changes. Check pure coordinate cost relative to tensor response, scalar/shift mixing, clock constraint residual and tensor sign. Compare fermion and combined sectors. Require vanishing identities for an exact constraint. Separate any leading-order continuation from a real-time spectrum. No prior rescoring.
+
 ## EX-GC159-P22 — vacuum composition and stability A–E
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
