@@ -269,6 +269,8 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 Compare static and equal space/time transfers under grid and wavelength changes. Check pure coordinate cost relative to tensor response, scalar/shift mixing, clock constraint residual and tensor sign. Compare fermion and combined sectors. Require vanishing identities for an exact constraint. Separate any leading-order continuation from a real-time spectrum. No prior rescoring.
 
+P23 verification note. The independent GC129 check caught an order error in the second-order fermion matrix product. Discarded the initial sweep, corrected the formula and restarted quadrature at 12 and 16 nodes per half-axis to check convergence efficiently. Same observables and sign criteria.
+
 ## EX-GC159-P22 — vacuum composition and stability A–E
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
