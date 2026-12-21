@@ -24,7 +24,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 ## Settled enough to build on (do not re-test without a new reason)
 | Finding | Main evidence | Strength |
 |---|---|---|
-| Random Poisson-Delaunay geometry has no extensive graviton-mass / uniform-shear term | GC133D (2+1D), GC133E (4D Hodge), **GC137 (4D spinors, 0.4% of grid, consistent with 0)**, GC151 (spacing reintroduces it) | Strong |
+| Random Poisson-Delaunay geometry shows no extensive graviton-mass / uniform-shear term, within tested precision (a bound for the tested constructions and regulators, not proof of exactly zero) | GC133D (2+1D), GC133E (4D Hodge), **GC137 (4D spinors, 0.4% of grid, consistent with 0)**, GC151 (spacing reintroduces it) | Strong |
 | The intrinsic random spinor vacuum is invariant under coordinate relabelling (tested cases) | GC141, GC139 | Demonstrated in tested cases |
 | Counted vacuum gives one G and EH-form derivative terms on the labelled lattice | GC112, GC118-119, GC127, GC134 | Strong on labelled lattice |
 | Ghost-free spin-2 below the regulator threshold (spinor + PV partners) | GC118, GC124-126 | Accepted by PI 2026-12-08 |

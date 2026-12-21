@@ -81,7 +81,7 @@ PI's PC.
 - `spec/`: model definition, study plans and frozen specifications. `GATES.md`: registered criteria and outcomes.
 - `RESEARCH_ROADMAP.md`: current state and priorities. `RESEARCH_CATALOG.csv` (built by `tools/build_catalog.py` from
   the notes plus `catalog/`): the searchable study index. `explore/LOG.md`: pre-run entries from 2026-12-22.
-- `archive/`: frozen records kept for history: the handoff and exploratory log through EX-GC163, the stage log
+- `archive/`: frozen records kept for history: the handoff and exploratory log up to 2026-12-21 (no GC161-163 log rows), the stage log
   (through GC26), the 2026-11-19 status summary and superseded exploration-history drafts.
 - `src/`: solvers and study scripts. `tests/`: regression tests. `results/`: committed records and a
   note per study. `review/`: reviews by the other AI (studies and white-paper editions).

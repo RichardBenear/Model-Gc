@@ -4,7 +4,7 @@ Read automatically at the start of every Claude Code session here. **First read 
 set shared with Codex/ChatGPT (start-of-session reading, the required prior-work check before proposing any run, and
 the after-study catalog update). Current state and next steps are in `RESEARCH_ROADMAP.md`; the searchable index of
 every study is `RESEARCH_CATALOG.csv` (`python tools/build_catalog.py --search <terms>`). `HANDOFF.md` and the old
-`explore/LOG.md` are frozen in `archive/` (through EX-GC163); do not append to them.
+`explore/LOG.md` are frozen in `archive/` (up to 2026-12-21; the old log has no GC161-163 rows); do not append to them.
 
 ## What the project is
 A research programme on **Model Gc**, our conserved-G reaction–diffusion model (`spec/MODEL_Gc.md`). It branched on
@@ -57,4 +57,4 @@ Model Gc is our own construction: always say so, and never present it as LaViole
 - `tools/build_catalog.py`: builds and checks `RESEARCH_CATALOG.csv` from the notes, `catalog/vocabulary.csv` (tags)
   and `catalog/annotations.csv` (hand-written status, question, limitations, keywords, extra rows).
 - Test: `python tests/test_regression.py` (seconds; add `--pair` for the 2D pair regression, about 1 minute).
-  Catalog: `python tools/build_catalog.py --check`.
+  Catalog: `python tools/build_catalog.py --check` and `python tests/test_catalog_retrieval.py`.

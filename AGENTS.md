@@ -27,6 +27,11 @@ Prior-work check
 - Recommendation: run / defer / drop
 ```
 
+If the catalog finds nothing for a term you expected, that is not evidence of novelty: also search the report bodies
+(`grep -ril <term> results docs spec`) and `archive/`, including failed and deferred work, and add the missing
+synonym to `catalog/annotations.csv`. The catalog is a structural aid; still compare the proposal by hand with the
+closest original reports.
+
 Classes: **discovery** answers an open question; **extension** takes a known result into an untested regime;
 **confirmation** independently re-checks an important result; **refinement** improves precision; **duplicate** repeats
 work without enough new information. Confirmation and refinement are allowed but must be chosen on purpose. Do not
@@ -37,7 +42,9 @@ propose a duplicate. Search synonyms: e.g. "graviton mass", "uniform shear", "sh
 2. If the note's header lacks a clear status, or the study has no note, add or correct a row in
    `catalog/annotations.csv` (status, question, limitations, keywords, related). Never edit the generated CSV by hand.
 3. Run `python tools/build_catalog.py` and commit `RESEARCH_CATALOG.csv`. `python tools/build_catalog.py --check`
-   must pass (it fails when a results folder has no row, an id repeats, a link is broken or the CSV is stale).
+   must pass (it fails when a results folder or an EX-GC number has no row, an id repeats, a link is broken or the
+   CSV is stale), and so must `python tests/test_catalog_retrieval.py` (searches that must find known studies; add a
+   case when a search misses something it should find). Paper-only work needs an index entry too.
 4. Update `CVM_research_status.md` only if a conclusion changed, and `RESEARCH_ROADMAP.md` if a priority, active study
    or deferral changed.
 5. When a study is deferred or abandoned without a note, add an annotations row saying so and why.

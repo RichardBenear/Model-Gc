@@ -1,0 +1,28 @@
+"""Catalog retrieval tests (Codex audit, 2026-12-21): searches that must find known studies.
+Run from anywhere: python tests/test_catalog_retrieval.py"""
+import subprocess, sys, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+cases = {
+    'graviton Poisson': ['137','133D','133E','151'],
+    'uniform shear': ['137'],
+    'shape cost': ['137'],
+    'extensive': ['137'],
+    'lift rule': ['08','161'],
+    'mass generation': ['159-P19','159-P20','159-P21','159-P25','159-P26','160'],
+    'origin of mass': ['159-P19','159-P20','159-P25'],
+    'relabeling': ['141'],
+    'relabelling': ['141'],
+    'GC62': ['62'],
+    'exchange sign': ['13'],
+}
+failed = []
+for terms, expected in cases.items():
+    s = subprocess.check_output([sys.executable, 'tools/build_catalog.py', '--search', *terms.split()],
+                                env=dict(os.environ, PYTHONUTF8='1'), encoding='utf-8', cwd=ROOT)
+    got = {line.split()[0] for line in s.splitlines() if line.startswith('EX-GC')}
+    missing = {'EX-GC'+k for k in expected} - got
+    print(terms, 'missing', sorted(missing))
+    if missing:
+        failed.append(terms)
+if failed:
+    sys.exit('Failed: ' + str(failed))

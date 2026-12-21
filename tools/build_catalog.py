@@ -88,6 +88,8 @@ def area_of(series):
 
 def record_id(path):
     p = Path(path)
+    if path.startswith("docs/EX-GC"):
+        return series_of(path)
     parts = p.parts  # results/<top>/...
     if path.startswith("docs/lineage/"):
         return p.stem.replace("_note", "")
@@ -292,7 +294,7 @@ def links_for(series, rid, all_spec, all_src, all_review):
             exact = [p for p in plan if re.match(rf"^spec/EX-GC{sub}(?![0-9A-Za-z])", p)]
             if exact:
                 plan = exact
-        cpat = re.compile(rf"^src/exgc{num}(?![0-9])[a-z0-9_]*\.(py|cpp|js|sh)$", re.I)
+        cpat = re.compile(rf"^src/exgc0*{num}(?![0-9])[a-z0-9_]*\.(py|cpp|js|sh)$", re.I)
         code = [p for p in all_src if cpat.match(p)]
         if sub and sub != str(num):
             exact = [p for p in code if re.match(rf"^src/exgc{sub.lower()}(?![0-9a-z])", p)]
@@ -329,6 +331,8 @@ def build():
     files = [p for p in git_files("results") if p.endswith(".md") and Path(p).name not in SKIP_NAMES
              and "/dev" not in p]
     files += [p for p in git_files("docs/lineage") if p.endswith("_note.md")]
+    files.append("docs/EX-GC62_lambda4_counting.md")
+    result_files = set(git_files("results"))
     all_spec = git_files("spec")
     all_src = git_files("src")
     all_review = [p for p in git_files("review") if p.endswith(".md")]
@@ -342,6 +346,17 @@ def build():
         series = series_of(path)
         title, finding = find_title(text), find_finding(text)
         plan, code, reviews = links_for(series, rid, all_spec, all_src, all_review)
+        folder = Path(path).parent.as_posix()
+        local_plan = folder + "/PLAN.md"
+        if local_plan in result_files:
+            plan = [local_plan]
+        if series == "EX-GC159":
+            stage = re.search(r"GC159-(P[0-9]+[a-d]?)\b", title)
+            prefix = "src/exgc159" + stage[1].lower() if stage else ""
+            code = [x for x in all_src if prefix and re.fullmatch(prefix + r"(?:_\w+)?\.py", x)]
+        if path.startswith("results/"):
+            local = sorted(x for x in result_files if x.endswith((".py", ".js", ".cpp", ".sh")) and x.rsplit("/", 1)[0] == folder)
+            code = local + [x for x in code if x not in local]
         rows[rid] = {
             "id": rid, "series": series, "area": area_of(series), "date": find_date(text),
             "owner": find_owner(text), "status": find_status(text), "title": title,
@@ -390,13 +405,18 @@ def check(text, ordered):
         s = series_of("results/" + t + "/x")
         if t not in covered and s not in covered:
             problems.append(f"results/{t} has no catalog row (add a note, or a row in catalog/annotations.csv)")
+    nums = {series_number(r["series"]) for r in ordered}
+    for n in range(1, max(nums) + 1):
+        if n not in nums:
+            problems.append(f"EX-GC{n:02d} has no catalog row (paper-only work needs an index entry too)")
     ids = [r["id"] for r in ordered]
     for d in sorted({i for i in ids if ids.count(i) > 1}):
         problems.append(f"duplicate id {d}")
+    tracked = set(git_files("."))
     for r in ordered:
-        for col in ("report", "plan"):
+        for col in ("report", "plan", "code", "reviews"):
             for p in filter(None, (x.strip() for x in r[col].split(";"))):
-                if not (ROOT / p).exists():
+                if p.removesuffix(" ...") not in tracked:
                     problems.append(f"{r['id']}: {col} link missing: {p}")
         if not r["finding"]:
             problems.append(f"{r['id']}: no finding (add one in catalog/annotations.csv)")
@@ -406,11 +426,13 @@ def check(text, ordered):
 def search(terms):
     with open(OUT, newline="", encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
-    rx = [re.compile(r"\b" + re.escape(t), re.I) for t in terms]  # word start: "torsion" not "distortion"
+    def normalize(s):
+        return re.sub("relabel(l?)ing", "relabelling", s.casefold()).replace("-", " ")
+    rx = [re.compile(r"\b" + re.escape(normalize(t)), re.I) for t in terms]  # word start: "torsion" not "distortion"
     for r in rows:
-        blob = " ".join(r.values())
+        blob = normalize(" ".join(r.values()))
         if all(x.search(blob) for x in rx):
-            print(f"{r['id']:<22} {r['status'][:22]:<22} {r['title'][:90]}")
+            print(f"{r['id']:<22} {r['status'][:22]:<22} {(r['title'] or r['question'] or r['finding'])[:90]}")
             print(f"{'':<22} {r['report']}")
 
 
