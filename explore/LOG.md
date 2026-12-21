@@ -269,6 +269,8 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 P19 exploratory checks. Real quartic scalar, no bare fermion mass, positive branch, mid-link spatial weights, fourth step as transfer direction. Test constant offset independence, kinetic versus clock mass in the small-gap limit, field and pole residuals below 1e-7, forces against finite differences, and signs and required means on all four P17 profiles without a fitted gravity coefficient. Vary field stiffness and compare with the frozen scalar. A failed necessary force test rejects that equilibrium without a free relaxation run. Distinguish a probe extension from changing the regulated vacuum spectrum. No prior rescoring.
 
+P19 analytical follow-up. The occupied probe obtains mass only after choosing the scalar minimum. Test whether P15's regulated spectrum can select a nonzero uniform field without inserting that minimum. Keep moment cancellations for a common mass rescaling and distinguish a fixed-regulator alternative. Compare the finite-range scalar force to the clock response.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
