@@ -269,6 +269,8 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 Require positive physical stiffness for a real Gaussian fluctuation interpretation. Check the planar Hessian with design A and local shape subtraction under refinement. Compare the scalar exchange eigenvalue to one with explicit transverse volume normalization. Keep any restricted or saddle inverses conditional. No fitted interaction, no prior rescoring.
 
+P21 implementation note. The initial assertion of one positive direction per nonzero mode failed on the 8-layer fundamental, where both were negative. Keep that box and project only strictly positive eigenvalues, giving zero contribution where none survive. Preserve the signed inverse as a separate saddle diagnostic. No threshold change.
+
 ## EX-GC159-P20 — dynamical fermion gap
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
