@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P24 — displacement identity and scalar constraints
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P24 | Does a volume-preserving cell displacement leave the vacuum unchanged? Test cochain transport, the fermion vertex and unequal space/time Ward row for P23 with Maxwell. | ChatGPT / Codex | 0.40 local core-h, one worker | PI approved coordinate freedom investigation | Pending P24 checks |
+
+Use spatial to temporal momentum 2:1, compare quadratures and wavelengths. Require the full displacement row to vanish for an exact quadratic identity. Contrast metric transport with an exact change of basis and test for a commutator obstruction at equal free eigenvalues. Separate fermion Hodge and spin terms and Maxwell. Keep constraint and real-time conclusions conditional. No prior rescoring.
+
 ## EX-GC159-P23 — clock, shift and geometry
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
