@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P26 — torsion and mass generation A–E
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | EX-GC159-P26 | Derive axial exchange, scalar sign and normalization, compare with the P25 gap condition at a common spectrum, check feedback and transfer to intrinsic spinors. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved P26A–E | Pending P26 audit |
+
+Use GC130 field conventions. Keep direct and exchange contractions separate. Require attractive sign and unit scalar feedback for continuous onset, explicit positive-field solutions for a nonzero gap and a defined independent connection for transfer. Label any continuum, contact, regulator or mean-field assumptions. No fitted coupling, new simulations or prior rescoring.
+
 ## EX-GC159-P25 — contact counting and signed mass generation
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
