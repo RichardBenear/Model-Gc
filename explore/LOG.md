@@ -259,7 +259,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | Pending analytical check |
+| 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
