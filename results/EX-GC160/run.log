@@ -1,0 +1,5 @@
+axis_L128_Lt12.json cpu 37 s, ledger 0.018 core-h
+axis_L64_Lt12.json cpu 17 s, ledger 0.023 core-h
+axis_L128_Lt14.json cpu 60 s, ledger 0.040 core-h
+diag_L16_Lt0.json cpu 94 s, ledger 0.066 core-h
+diag_L24_Lt0.json cpu 859 s, ledger 0.304 core-h
