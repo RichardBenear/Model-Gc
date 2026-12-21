@@ -1,0 +1,10 @@
+# EX-GC163A | Prospective geometry-only control
+21 December 2026. Local protocol before implementation and measurements. Exploratory. No vacuum determinant or dynamics. One thread. Stop at 300 production CPU seconds, check after each geometry. Hold GC163B.
+
+Reuse GC159 P2d L4 seeds 0 through 5. Hold IDs and coordinate periods fixed for physical shear (GC151 01 block, off-diagonal e, diagonals sqrt(1+e^2)). Use unrelaxed draws and 150 intrinsic steps separately from each draw at e = 0 and +/-0.001. Check half step on seed 0. Rebuild periodic Euclidean 4D Voronoi cells in physical coordinates without freezing adjacency. Record signed periodic image indices relative to continuous unwrapped trajectories. Report force pairs inside 1.15 separately from true Voronoi facets.
+
+Controls before interpreting physical signals:
+- Analytic rectangular cell volume and central tensor (relative Frobenius error below 1e-9). Per-geometry relative total volume error below 1e-8, reciprocal neighbours and complete image halo.
+- Seed 0 flat, fixed and relaxed, GC141 shift and longitudinal pullbacks at +0.30. Compare in physical axes, including a rotated basis. Require maximum absolute S error and relative volume error below 1e-8 with identical adjacency. Check per-cell spectra and periodic image handling.
+- S = Q/tr(Q) - I/4 using central volume second moment Q. Primary is per-seed RMS Frobenius norm of [S(+e)-S(-e)]/(2e), all cells and cells with unchanged incident neighbour sets across all three geometries. Changed cells reported separately. Estimate mean and two-sided 95% Student intervals across seeds, including paired relaxed minus fixed. Track signed 01 response, local neighbour mismatch, changed fractions, eigenvalue gaps. No selection by gap.
+- Call a static response resolved only if both all-cell and stable-cell RMS exceed 100 times the worst control S error divided by e on every seed, and seed 0 all-cell RMS shifts under 5% on halving e. Otherwise report sensitivity. A failed gate requires explicit disclosure and diagnosis. No claim of a time law, topology, bulk limit, or vacuum coupling.
