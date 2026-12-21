@@ -83,3 +83,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Mass and geometry](P19/README.md) compares a generated fermion gap, inertia and clock response, with 16 field relaxation checks on P17 backgrounds.
 
 [Dynamical mass](P20/README.md) tests a symmetry-preserving fermion attraction, collective readjustment and fixed-gap ripple costs.
+
+[Geometric exchange](P21/README.md) tests whether the P17 planar fluctuations can generate the P20 scalar gap.
