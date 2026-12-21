@@ -1,7 +1,13 @@
 # CVM research status and open questions
 
-**Version 0.2.1 · 21 December 2026 · [initial review](review/CVM_research_status_claude_review.md) · [second review](review/CVM_status_v0.2_and_P25_claude_review.md)**  
-Prepared by ChatGPT / Codex. This question-level baseline covers GC01–GC159 through P26. The new mass analysis is exploratory. No simulation, change to an earlier score, PI closure or run authorization accompanies this revision.
+**Version 0.3 · 21 December 2026 · [initial review](review/CVM_research_status_claude_review.md) · [second review](review/CVM_status_v0.2_and_P25_claude_review.md)**  
+Prepared by ChatGPT / Codex. Covers GC01–GC163E, including GC159 through P26 and the GC160 addendum. This revision records existing results and PI decisions. It changes no scores and authorizes no runs.
+
+**Current assessment.** CVM reproduces several features of gravity in controlled settings. The central open problem is to derive a localized particle’s mass, inertia and gravitational field from the same microscopic rules. Random geometry has strong support as a way to suppress an artificial preference for a particular shape. That leaves open why matter changes geometry.
+
+**Study status.** The PI closed GC160 with its addendum and [GC163A–E](https://github.com/RichardBenear/Model-Gc/pull/219). GC163F was deferred before any run. GC159 remains open. Reports exist for GC161 and GC162, with PI closure unverified.
+
+Use the [roadmap](RESEARCH_ROADMAP.md) for priorities and the [catalog](RESEARCH_CATALOG.csv) for study records. Before proposing work, follow the [prior-work check](AGENTS.md). Search reports and archives when a catalog search returns few matches.
 
 ## The decision this history supports
 
@@ -10,7 +16,7 @@ Prepared by ChatGPT / Codex. This question-level baseline covers GC01–GC159 th
 | Reference | Definition | Evidence and limit |
 |---|---|---|
 | A · labelled lattice | Dirac–Kähler / Whitney cells, spinor vertex where specified, signed Pauli–Villars (PV) spectrum and local normal ordering by shape in the main metric tests | [GC129](src/exgc129.py) and GC132/135 supply nonlinear static and continued dynamics. Compare smaller mass scales when studying residuals. The full-scale constraint defect is measurable. |
-| B · intrinsic spinor geometry | [GC139](src/exgc139.py) and [GC147](src/exgc147.py) use geodesic cells, Voronoi weights, spin transport and a Wilson term. [GC155](src/exgc155.py) places this operator on regular points. | Reference for coordinate freedom. For response comparisons use [GC153 pairing](src/exgc153_run.py) and test resolution against GC157. The small errors near maximum mass times spacing ≤ 0.15 are specific to the tested regime. Random points and regular points can both implement B. No demonstrated real-time dynamics on random events. |
+| B · intrinsic spinor geometry | [GC139](src/exgc139.py) and [GC147](src/exgc147.py) use geodesic cells, Voronoi weights, spin transport and a Wilson term. [GC155](src/exgc155.py) places this operator on regular points. | Reference for coordinate freedom. For response comparisons use [GC153 pairing](src/exgc153_run.py) and test resolution against GC157. GC157’s accuracy at maximum mass times spacing ≤ 0.15 depends on the observable. In GC163E the two uniform-shear errors at 0.15 were 5.2% and 7.5%. Random points and regular points can both implement B. No demonstrated real-time dynamics on random events. |
 | C · continuum | Matched continuum calculations for the same masses, periods and wavelengths | A benchmark for B. The long-wavelength Einstein estimate is a further limit. |
 
 Record operator, point distribution, regulator signs and weights, mass scale, subtraction and observable with every comparison. Regulator signs in a determinant sum and averaging opposite masses are different operations.
@@ -21,6 +27,9 @@ Record operator, point distribution, regulator signs and weights, mass scale, su
 
 | If the proposal is to… | Read first | What would add information? |
 |---|---|---|
+| Test whether randomness removes a graviton-mass-like term | [GC133E](results/EX-GC133/stageE/EX-GC133E_note.md), [GC137](results/EX-GC137/EX-GC137_note.md), [GC151](results/EX-GC151/EX-GC151_note.md), [GC163E](results/EX-GC163E/README.md) | GC137 already tested four-dimensional spinors. Reopen GC163F only for conflicting evidence or a specific need for a tighter bound. |
+| Introduce microscopic frames or moving cells | [GC08](results/EX-GC08/EX-GC08_note.md), [GC161](results/EX-GC161/README.md), [GC162](results/EX-GC162/README.md), [GC163D](results/EX-GC163D/README.md) | Identify a measurable property independent of axis conventions and a physical rule for its evolution. |
+| Generate mass by torsion exchange | [P26](results/EX-GC159/P26/README.md), [GC160 and addendum](results/EX-GC160/EX-GC160_note.md) | A conclusion about onset requires the leading eigenvalue of the full linearized gap equation or a valid bound. |
 | Let cell shapes and clocks adjust | [GC127](spec/EX-GC127_plan.md), [GC134](results/EX-GC134/EX-GC134_note.md), [P17](results/EX-GC159/P17/README.md) | Derive the missing mean-shape condition or support a localized source without external balancing forces. |
 | Move points while preserving the same physical geometry | [GC141 driver](src/exgc141_run.py), [paired relaxation](results/EX-GC159/paired_relaxation.md) | Test a genuinely new update or a curved background with an independently checked physical observable. |
 | Add the photon vacuum | [GC142](results/EX-GC142/EX-GC142_note.md), [P22](results/EX-GC159/P22/README.md) | Establish a common field content, regulator and observable before comparing magnitudes. |
@@ -84,13 +93,33 @@ The [GC159 index](results/EX-GC159/README.md) links the analytical screens and n
 | Work | Contribution and boundary |
 |---|---|
 | Entanglement and stress screens | Matched-stress preparations and moving cuts test what geometry can detect. The [normalization comparison](results/EX-GC159/entropy_curvature_normalization.md) is conditional on the source and shared mode. Entanglement entropy and configuration counts remain separate. No microscopic rule forces their balance. |
-| P1–P6 | Identified the coordinate-dependent relaxation update and a large common response to uniform and nonuniform shear. [P2d](results/EX-GC159/P2d/README.md) used 23 point sets and could not resolve a persistent bulk term. P2d–P5 used positive masses with signed weights. GC153 motivates a paired control. Whether the same artifact affects uniform shear is unknown. Cancellation in a difference does not explain why the model selects it. |
+| P1–P6 | Identified the coordinate-dependent relaxation update and a large common response to uniform and nonuniform shear. [P2d](results/EX-GC159/P2d/README.md) used 23 point sets and could not resolve a persistent bulk term. P2d–P5 used positive masses with signed weights. [GC163B](results/EX-GC163B/README.md) confirmed that the odd-in-mass term dominated the relaxed sample spread for uniform shear at L4. Larger boxes and ripple comparisons require their own controls. Cancellation in a difference does not explain why the model selects it. |
 | P7–P14 | Separate toy models tested equal-event matter operators, transport, connection relaxation and feedback. Smooth examples coexist with counterexamples. No universal effective metric or intrinsic lower bound on concentration was established. |
 | P15–P18 | Primarily construction A. Reconnected the construction to the earlier vacuum. The static branch required fixed mean shape and a signed external source. [P18](results/EX-GC159/P18/README.md) found that the tested internal stresses could not replace the missing support. |
 | P19–P21 | **No spontaneous gap was shown in the signed CVM vacuum.** P19 supplied a potential and Wilson probe. P20 used an added attraction and an unsigned flat, spin-free Whitney determinant for its 0.716916 threshold. P21 found attractive exchange in a restricted positive sector of A. The full saddle does not define that fluctuation measure. |
 | P22–P24 | Overlaps GC142 in part and GC132/135 substantially. The later metric tests use full-scale A with a photon extension. P24's operator probe is distinct from an integrated residual. Added a combined determinant, unequal space/time tests and an [equal-eigenvalue fermion diagnostic](results/EX-GC159/P24/README.md). In the latter the residual fell rapidly when internal and external momenta decreased together. It persisted for fixed internal momenta. This is a regular-grid result. |
 | P25 | A proper-density contact can be local. The signed common scaling fails. A flat comparison with fixed squared offsets permits a gap, but its critical coupling is about 36.5 in P20 units (lower bound 34.36, [independent estimate](review/EX-GC159-P25_claude_check.py)). The Wilson operator requires a separate test. |
 | [P26](results/EX-GC159/P26/README.md) | The GC130 axial vertex gives attractive scalar exchange. In the local matched continuum test the feedback is 1/8 for four tastes and 1/2 in a one-species control. B has no independent torsion integration. Neither ratio measures its Wilson response. |
+
+### Mass and microscopic geometry · GC160–162
+
+- **[GC160 and addendum 1](results/EX-GC160/EX-GC160_note.md) · Torsion remains a paused candidate.** All four registered forecasts passed. Construction A showed no light propagating torsion mode below the tested threshold. Stiffness varied enough with momentum that P26’s constant-stiffness estimate alone cannot settle mass generation. The corrected feedback of 0.2425 for four transverse terms tests a constant trial mass at zero external momentum. It does not measure the onset of spontaneous mass. The original exclusion was withdrawn. The small negative stiffness at the lattice corner shrank with refinement, consistent with a discretization artifact.
+- **[GC161](results/EX-GC161/README.md) · A single frame cannot fix Newton’s constant.** The GC08 lift rule supplies a candidate microscopic degree of freedom. Ordinary bosonic fluctuations fail the first supertrace cancellation needed in the proposed continuum construction. A physical cutoff is a separate possibility. The single-site spectrum leaves the collective statistics and coupling to slow deformation undetermined.
+- **[GC162](results/EX-GC162/README.md) · Reuse the existing geometry.** The Delaunay–Voronoi construction already permits point displacement, changes in neighbours and spin transport. A shape tensor measures deformation. Assigning axes to it can introduce apparent rotation. Counting events and numerically relaxing points supply no physical law of motion.
+
+### What the grain tests resolved · GC163A–E
+
+Three measurements answer different questions. [GC141](results/EX-GC141/EX-GC141_note.md) changed coordinates while preserving physical geometry. [GC137](results/EX-GC137/EX-GC137_note.md) changed the shape of a flat periodic box and estimated how much of the response grew with volume. GC163 measured cell deformation and the vacuum response to small uniform shear. A finite box can respond to a change in shape even in the continuum.
+
+| Evidence | What it establishes | Limit |
+|---|---|---|
+| [GC137](results/EX-GC137/EX-GC137_note.md) · four-dimensional random spinors | The fitted volume coefficient was (3.2 ± 7.5) × 10⁻⁵, consistent with zero. Its central value was 0.4% of the labelled grid’s coefficient. | The fit used L4 and L5, finite strain ±0.3 and an earlier regulator spectrum. It supports suppression within precision. Exact cancellation in the paired large-box limit remains unproved. |
+| [GC163A](results/EX-GC163A/README.md) and [GC163D](results/EX-GC163D/README.md) · cell shape | Individual cells changed shape. The mean signed shear response was consistent with zero for fixed Poisson and readjusted points. Points relaxed once and then frozen retained a response near +0.037 at both L4 and L6. | Persistent shape memory did not predict the sign of the change in vacuum response. |
+| [GC163B](results/EX-GC163B/README.md) · regulator control | Averaging opposite mass signs reduced the standard deviation across six relaxed L4 samples by 97.1%. | This measures variation between samples. It does not quantify stochastic probe error or establish that all lattice artifacts cancel. |
+| [GC163C](results/EX-GC163C/README.md), [addendum](results/EX-GC163C/ADDENDUM.md) and [GC163D](results/EX-GC163D/README.md) · preparation | Readjustment lowered the paired response at both sizes. The difference between frozen pre-relaxed points and fixed Poisson points reversed sign. | Two sizes cannot establish whether either difference survives per unit volume in a large box. |
+| [GC163E](results/EX-GC163E/README.md) · regular controls | A regular grid reproduced the L4 to L6 sign reversal in excess over the continuum. At coarse spacing the two regular grids approached different excess densities, about −1.21 and −1.41 × 10⁻⁴. At fixed physical box size both came within 4% of the continuum on the finest grid tested. | The reversal requires no randomness. The regular-grid plateaus cannot be assigned to the random substrate. Uniform shear alone cannot determine Newton’s constant. |
+
+**Decision.** Retain intrinsic Poisson–Delaunay geometry as a supported construction. The evidence does not establish that cell motion generates gravity. GC163F would refine GC137 using paired masses, small strains and L8/L12 boxes. Its [deferral](RESEARCH_ROADMAP.md) preserves that distinction.
 
 ## Assumptions to carry forward
 
@@ -106,11 +135,12 @@ The [paper's assumptions](https://github.com/RichardBenear/cvm-induced-gravity/b
 
 1. **Origin of mass.** [P25](results/EX-GC159/P25/README.md) gives a criterion for B, including the distinction between the paired Wilson determinant and its positive squared-operator control. Identify a microscopic symmetry and source of attraction before treating that criterion as a physical mechanism. No archived result reviewed here combines B with the P20–P21 mechanism.
 2. **Sourcing and dynamics.** Test whether the same constraints support the exterior response and remove growing modes. GC122, GC127 and P17 identify related issues in different settings. A half-scale GC135 continuation tests a finite-spacing hypothesis in A. B needs a feasibility study for time evolution. Neither test alone proves both outcomes.
-3. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule and the original criteria. Keep configuration counts separate from entanglement entropy.
+3. **Microscopic rule for geometry.** What determines the point distribution and connectivity? [GC128](results/EX-GC128/EX-GC128_note.md) relates event counts to proper volume. GC161–163 leave the microscopic selection rule open.
+4. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule and the original criteria. Keep configuration counts separate from entanglement entropy.
 
-**Follow-ups awaiting a separate decision.** For P2d compare ±m on the same small samples before interpreting the large scatter. This can diagnose regulator sensitivity but cannot settle a bulk limit at sizes 4–5. If P23/P24 are used quantitatively, align their observables with GC132 before a half-scale repeat. Plan a separate paper update for the post-GC145 work. None of these runs is started here.
+**Other deferred work.** Quantitative comparisons of P23/P24 with GC132 require matched observables and scales. The post-GC145 work also remains outside paper v3.4.
 
 
 ### Source boundary
 
-This is a question-level map, not an independent replication or a row-by-row verdict ledger. It combines the [history through GC121 and early GC122](paper/Exploration_History_v0.8.md), [paper v3.4](https://github.com/RichardBenear/cvm-induced-gravity), later research notes, [handoff](archive/HANDOFF_to_2026-12-21.md) and exploratory log through GC159-P26. [Paper v3.4](https://doi.org/10.5281/zenodo.24909221) does not cover GC147–159. Its flat four-dimensional comparison concerns GC137A. When summaries disagree, retain the original scored outcome and record any later correction separately.
+This is a question-level map, not an independent replication or a row-by-row verdict ledger. It combines the [history through GC121 and early GC122](paper/Exploration_History_v0.8.md), [paper v3.4](https://github.com/RichardBenear/cvm-induced-gravity), later research notes, [handoff](archive/HANDOFF_to_2026-12-21.md) and [archived log](archive/explore_LOG_to_2026-12-21.md). For GC161–163 use the linked reports and catalog directly. [Paper v3.4](https://doi.org/10.5281/zenodo.24909221) does not cover GC147–163. Its flat four-dimensional comparison concerns GC137A. When summaries disagree, retain the original scored outcome and record any later correction separately.
