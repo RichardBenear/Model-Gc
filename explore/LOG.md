@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P25 — contact counting and signed mass generation
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | EX-GC159-P25 | Audit the P20 contact against GC97–101 and GC128. Derive homogeneous gap conditions for signed spectra and distinguish existing prescriptions from extensions. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved steps 1–3 after review | Pending P25 audit |
+
+Check lapse and volume factors with a stated field normalization. Require a dynamical variable, no imposed physical gap, symmetry, stable lower potential and consistent regulator and subtraction before claiming mass generation. Treat a necessary condition as such. No new simulation or prior rescoring.
+
 ## EX-GC159-P24 — displacement identity and scalar constraints
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
