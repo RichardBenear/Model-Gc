@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P22 | Classify P21 modes, build one Whitney Maxwell field, compare separate and combined responses, check gravity diagnostics and whether counting implies EM. | ChatGPT / Codex | 0.35 local core-h, single worker | PI approved P22A–E | Pending P22 checks |
+| 2026-12-20 | EX-GC159-P22 | Classify P21 modes, build one Whitney Maxwell field, compare separate and combined responses, check gravity diagnostics and whether counting implies EM. | ChatGPT / Codex | 0.35 local core-h, single worker | PI approved P22A–E | [P22](../results/EX-GC159/P22/README.md) complete. Saddle retained at 64. Dense validation caught phase and axis-order errors. Corrected and reran all comparisons in 69.70 CPU seconds. |
 
 Test curvature and constraints before identifying physical modes. Require nilpotency, gauge cancellation and flat two-polarization counting. Primary photon regulator cancels moments through fourth order at design A partner scales 0.4,0.5,0.6. Compare the lattice cutoff alone. Use P17 local shape subtraction, no fitted weights. Test eigenvalue signs, transverse traceless cost, clock response and shape ratio against fermions alone under grid and period changes. A saddle precludes a positive real Gaussian on that space. Static checks cannot prove real-time instability. No prior rescoring.
 
