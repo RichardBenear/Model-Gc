@@ -245,6 +245,14 @@ P16 companion checks. The triangular ramps have corners. Add smooth raised cosin
 
 P16 diagnostic follow-up. Raw raised-cosine width 6 changed by more than 20% at grid 20. Apply the planned refinement to grids 24 and 28. The fixed-clock derivative at width 3 was nonzero. Scan the omitted coordinate for a turnover on 12 layers, and include the P12 scalar gap derivative per positive sheet occupation as a sign check. No new fitted constants.
 
+## EX-GC159-P17 — static branch continuation
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P17 | Does the GC127 clock-source stationary branch continue with all planar layer shapes free? Nonlinear GC129 with pointwise unit determinant, continue a static cosine clock source from zero, monitor full residual, source turns and Hessian inertia, compare grids and raw control. | ChatGPT / Codex | 2 local core-h default, one worker | PI approved continuation | Pending checks |
+
+P17 prospective checks. Hold spatial averages of clock and normal log metric fixed to flat for the primary test, report unconstrained mean forces too. Use amplitude continuation with the source solved, a weak linear seed and increasing clock harmonic up to order one if regular. Check the determinant against direct GC129, a directional derivative by differences and require projected residual below 1e-5 of source or 1e-10 absolute. Use multiple transverse grids, check another length, test alternate starts near small eigenvalues. Label near-zero modes, change of inertia or disagreement across grids as warnings, not proof of dynamical instability or uniqueness. Report failed solves. No fits, no rescoring.
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
