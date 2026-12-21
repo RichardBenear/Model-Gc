@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P23 | Do time-varying fields obey coordinate identities and remove the scalar saddle? Mixed Euclidean frequency and spatial response of P22 fermions and Maxwell, low derivative constraint and energy audit. | ChatGPT / Codex | 0.40 local core-h, single worker | PI approved time and geometry investigation | Pending P23 checks |
+| 2026-12-20 | EX-GC159-P23 | Do time-varying fields obey coordinate identities and remove the scalar saddle? Mixed Euclidean frequency and spatial response of P22 fermions and Maxwell, low derivative constraint and energy audit. | ChatGPT / Codex | 0.40 local core-h, single worker | PI approved time and geometry investigation | [P23](../results/EX-GC159/P23/README.md) complete. Strong shift mixing, small coordinate residuals, positive tensor cost. No exact constraint or spectrum proof. Final sweep 132.30 CPU seconds. |
 
 Compare static and equal space/time transfers under grid and wavelength changes. Check pure coordinate cost relative to tensor response, scalar/shift mixing, clock constraint residual and tensor sign. Compare fermion and combined sectors. Require vanishing identities for an exact constraint. Separate any leading-order continuation from a real-time spectrum. No prior rescoring.
 
