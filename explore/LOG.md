@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | EX-GC159-P25 | Audit the P20 contact against GC97–101 and GC128. Derive homogeneous gap conditions for signed spectra and distinguish existing prescriptions from extensions. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved steps 1–3 after review | Pending P25 audit |
+| 2026-12-21 | EX-GC159-P25 | Audit the P20 contact against GC97–101 and GC128. Derive homogeneous gap conditions for signed spectra and distinguish existing prescriptions from extensions. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved steps 1–3 after review | [P25](../results/EX-GC159/P25/README.md) complete. Proper-density weighting, signed comparison bound and separate Wilson criterion. No intrinsic gap demonstrated. |
 
 Check lapse and volume factors with a stated field normalization. Require a dynamical variable, no imposed physical gap, symmetry, stable lower potential and consistent regulator and subtraction before claiming mass generation. Treat a necessary condition as such. No new simulation or prior rescoring.
 
