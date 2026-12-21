@@ -91,3 +91,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Clock and shift](P23/README.md) compares mixed time-space and static perturbations and audits the scalar constraint interpretation.
 
 [Displacement identity](P24/README.md) tests coordinate coupling and equal-eigenvalue transport at unequal spatial and time momentum.
+
+[P25 contact counting and signed mass audit](P25/README.md) separates density weighting, an analytical threshold bound in a comparison model and the intrinsic Wilson criterion. See the [research baseline](../../CVM_research_status.md).
