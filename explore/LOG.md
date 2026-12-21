@@ -255,6 +255,12 @@ P17 prospective checks. Hold spatial averages of clock and normal log metric fix
 
 P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive harmonic. Screen longer wavelengths, check perturbed starts and stop nonlinear iterations at the original residual tolerance.
 
+## EX-GC159-P18 — matter stress balance
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | Pending analytical check |
+
 ## Inherited from ModelG `explore/LOG.md` (verbatim, source commit edab7d47)
 
 | Date | ID | Question and method | Who | Cap | PI go-ahead | Outcome |
