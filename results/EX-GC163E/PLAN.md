@@ -1,0 +1,13 @@
+# EX-GC163E | Regular lattices, uniform shear and mass scale
+
+21 December 2026 · Exploratory. Frozen locally before calculating lattice responses. No new random point runs. Local single numerical thread. Stop starting cases at 1200 CPU seconds.
+
+Keep GC155 density-one rank-1 lattice P=4, z=(1,122,159,240). It cannot tile a cubic L6. Also use P=2, z=(1,2,4,7) as a separate matched L4/L6 control. Selected by geometry only, before measuring responses. Among generators (1,a,b,c) with 1≤a≤b≤c≤8 screened for a positive fifth-neighbour squared-distance margin >1e-6 at each Voronoi corner, this maximized nearest separation (1.045825). Neither lattice represents a random ensemble.
+
+E1. Validate the regular uniform 01 shear sum at L8 P4 s=1 against GC155's paired result −1.1663936311374528 with its step 0.01, tolerance 1e−4. Require unit volume within 1e−9, fixed facet neighbours over the differentiation stencil and no unbounded halo. Cross-check the second derivative against direct finite differences at 0.001 and 0.0005 on the smallest full-scale boxes (absolute agreement within 0.001). Verify P2 L6 against the conventional operator or an independent finite-cell Bloch determinant at strain 0 and ±0.001 (even total within 1e−4 of the same-step Fourier result). Verify scaled continuum at Ls=4,6,8 against the P2c winding sum within 1e−7.
+
+E2. At s=1 compute paired total log absolute determinant second derivatives U for cubic antiperiodic L4,8,12,16,24,32 and 64. Include L6 for P2. Compare signed excess U minus continuum and its density (divide by L⁴). Count an L4→L6 sign match only for the same P2 lattice with positive then negative excess. Check L4→L8 separately for P4. Do not interpolate a P4 L6 value.
+
+E3. Repeat at mass factors 1/2, 1/4, 1/8 and 1/16 for base absolute masses (0.3,0.6,0.9,1.2) and weights (1,−2,9/7,−2/7) averaged over signs. Give special weight to the matched series (L,s)=(4,1),(8,1/2),(16,1/4),(32,1/8),(64,1/16) with identical continuum torus response. Report total errors and errors relative to the absolute continuum total. Use 5% as a descriptive accuracy marker on this matched path. Require a derivative-stencil check at both ends within 1e−5 in U. No blanket accuracy claim from small absolute errors at fixed L.
+
+E4. Compare with archived GC163D means and intervals, separating P2 and P4. A repeated reversal on a regular grid would show randomness is unnecessary for that pattern. A mismatch would not isolate its cause. A finite periodic lattice can have its own bulk shear cost. No subtraction of that cost, fit to random values, identification of G or claim of a continuum limit from two sizes.
