@@ -261,6 +261,14 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 |---|---|---|---|---|---|---|
 | 2026-12-20 | EX-GC159-P18 | Can internally balanced matter replace the P17 source and uniform reactions? Derive both stress projections, apply conservation and positivity, compare exact 64-layer residuals, periodic occupied P12 scalar and hydrostatic and boundary controls. Check first and second orders without fitted subtractions. | ChatGPT / Codex | 0 simulation core-h | PI approved matter stress investigation | [P18](../results/EX-GC159/P18/README.md) complete. Positive clock-load bound fails on P17 profiles. Sheet and scalar stresses oppose required sign. |
 
+## EX-GC159-P21 — geometric exchange and the scalar gap
+
+| Date | Study | Question and method | Owner | Cap | Authority | Outcome |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | EX-GC159-P21 | Can GC129 geometry mediate P20 mass formation? Project the P17 metric vertices onto scalar direct and exchange channels, test stability and linearized gap strength. | ChatGPT / Codex | 0.10 local core-h, one worker | PI approved geometric interaction test | Pending P21 checks |
+
+Require positive physical stiffness for a real Gaussian fluctuation interpretation. Check the planar Hessian with design A and local shape subtraction under refinement. Compare the scalar exchange eigenvalue to one with explicit transverse volume normalization. Keep any restricted or saddle inverses conditional. No fitted interaction, no prior rescoring.
+
 ## EX-GC159-P20 — dynamical fermion gap
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
