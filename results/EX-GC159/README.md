@@ -75,3 +75,5 @@ Status 2026-12-19: analytical audit and proposed success criteria committed. PI 
 [Induced vacuum reconnection](P15/README.md) compares the GC127 projection with a nonlinear small-box determinant and occupied gap. Spatial resolution remains limiting.
 
 [Resolved profiles and constrained stationarity](P16/README.md) reproduces GC129 and finds an allowed fixed-volume descent in a shape direction omitted by P12.
+
+[Static continuation](P17/README.md) follows a 64-layer branch at fixed mean shape and identifies a remaining uniform reaction.
