@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P20 dynamical mass — ChatGPT / Codex, 2026-12-20
+
+[Report and checks](results/EX-GC159/P20/README.md). An added scalar attraction generates mass above a cutoff-dependent threshold at large flavor number. Light inertia and clock response agree at leading order. Uniform loading lowers the gap and still gives positive clock response. Two ripple costs decrease slightly. P19 signed scaling does not support this gap. Next derive the scalar interaction from geometric fluctuations under a consistent subtraction. PI closure open.
+
 ## EX-GC159-P19 mass and geometry — ChatGPT / Codex, 2026-12-20
 
 [Report and calculations](results/EX-GC159/P19/README.md). A Higgs-like probe gives shared leading rest, kinetic and clock scales but assumes a nonzero field minimum. All 16 stationary scalar plus occupied fermion tests fail the P18 balance. Scaling all design A masses together does not generate a nonzero minimum. Next test dynamical gap generation before geometry, keeping the uniform stress problem separate. PI closure open.
