@@ -3,6 +3,15 @@
 **PI:** Richard Benear. **AI collaborators:** Claude, ChatGPT / Codex (roles per `RESEARCH_PROTOCOL.md`).
 Branched on 2026-11-18 from the Model G hypergraph study ([RichardBenear/ModelG](https://github.com/RichardBenear/ModelG)).
 
+## Start here
+1. [`RESEARCH_ROADMAP.md`](RESEARCH_ROADMAP.md): one page on the goal, what is settled, what is ruled out, what is
+   open and what was deferred.
+2. [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv): one row per study record (EX-GC01 to the latest), with question,
+   finding, status, tags and links. Search it with `python tools/build_catalog.py --search <terms>`, or open it in
+   Excel. It is generated from the notes; corrections go in `catalog/annotations.csv`.
+3. [`CVM_research_status.md`](CVM_research_status.md): findings organised by scientific question.
+4. [`AGENTS.md`](AGENTS.md): the rules every AI follows here, including the prior-work check before proposing a run.
+
 ## Why this programme exists
 Paul LaViolette's Model G (Subquantum Kinetics) forms stable particle-like dissipative structures. But in the ModelG
 study we found that, as written, a stationary Model G particle has **zero net G**: the ether makes and destroys G
@@ -26,13 +35,13 @@ A = 140/9, B = 29, G∞ = 1. (c_x, c_y) = (1, 0) is "G feeds X"; (0, 1) is "G fe
 (the same autocatalytic X–Y loop as Model G), and W marks the particle core. **Gc2** adds a conserved signed charge C
 (EX010). The full definition is in `spec/MODEL_Gc.md`.
 
-## Where the programme stands (2026-12-06)
+## Programme overview (lines of work)
 The full account is the exploration history **[`paper/Exploration_History_v0.8.md`](paper/Exploration_History_v0.8.md)**
 (draft through EX-GC121 plus the EX-GC122 design and Stage 1a, revised after Codex's
-[review](review/Model_Gc_white_paper_v0.8_codex_review.md)). Earlier editions are kept in `paper/`: v0.5 (frozen
+[review](review/Model_Gc_white_paper_v0.8_codex_review.md)). Earlier editions are kept in `archive/paper/`: v0.5 (frozen
 2026-11-24, through EX-GC35O), v0.4 (frozen, through EX-GC26) and v0.3 (frozen, through EX-GC25); v0.6 and v0.7 are
-drafts through GC69 and GC83. Everything except MG195 is EXPLORATORY and supports no claim on its own. Current state
-and next steps are in `HANDOFF.md`.
+drafts through GC69 and GC83. Everything except MG195 is EXPLORATORY and supports no claim on its own. Current state and next
+steps are in `RESEARCH_ROADMAP.md`.
 
 The exploration history was called the "white paper" up to 2026-12-06. All editions were renamed from
 `paper/Model_Gc_white_paper_v0.x.md` to `paper/Exploration_History_v0.x.md`; review files in `review/` keep their
@@ -54,22 +63,27 @@ vacuum of counted lattice matter. All of these are our construction.
 | Gravity as event counting | EX-GC36–83 | Clocks as one-site events and signals as two-site coincidences give light bending ×2.04; a declared Dirac-matter model recovers its input G; a momentum-sourced shift (λ = 4 imposed) gives near-GR moving-pair forces and spin precession within ~1%. |
 | Counted vacuum (CVM) | EX-GC84–121 | With no gravity action put in, the vacuum of counted lattice matter gives an attractive lapse stiffness and kernel-forecast forces (two knots 1/d²). With spinor Pauli–Villars matter the two-derivative tensor coefficients are close to linearised GR (one G 0.245–0.250, derivative speeds 0.98–1.00), but a lattice uniform tensor term still dominates the raw response at small q. The induced 1/G matches the PV-weighted entanglement per area; the covariant Λ sits in the volume direction. The metric is still a prescribed field on a labelled lattice. |
 | Rates from cell counts | EX-GC122 | Design: a local rate cannot be a free count (screened), so it must come from sums over unlabelled cell complexes; test in 2+1 D causal triangulations (mass = missing cells, deficit 8πGM). Stage 1a: the CDT engine passes its validity gates but does not yet reproduce the published benchmarks; a re-benchmark at the published settings comes next. |
+| CVM tensor sector, constraints, dynamics | EX-GC123–135 | Ghost-free spin-2 below the regulator threshold; one G; light-speed waves at real frequency; growing constraint modes at finite spacing. |
+| Random (Poisson–Delaunay) substrate | EX-GC133, 136–146 | No extensive graviton-mass term (GC133D/E, GC137), coordinate relabelling invariance (GC141), continuum one-loop response in 2+1D (GC140); everpresent Λ amplitude ~100× too large. |
+| Scale and convergence | EX-GC147–158 | Earlier wrong-sign 4D responses were coarse fields plus an odd-in-mass artefact; resolved fields converge to the continuum. |
+| Analytical programme and refinements | EX-GC159–163 | Mass, stress and entanglement screens (GC159, Codex); torsion shows no route to mass, paused (GC160); uniform-shear refinements (GC163). |
 
-**Next (PI decision):** see Section 15 of the white paper: the GC122 sequence (re-benchmark the 2+1 engine, then a
-propagator-coupled source, then the matter-only induced test), with a focused 4D check of the uniform tensor term
-alongside.
+What comes next is in [`RESEARCH_ROADMAP.md`](RESEARCH_ROADMAP.md).
 
 Studies EX008–EX010 and MG195 were run in the ModelG repository and copied here with their code and records (see
-`PROVENANCE.md`). Several studies were designed and run by ChatGPT / Codex and reviewed by Claude (for example
+`docs/PROVENANCE.md`). Several studies were designed and run by ChatGPT / Codex and reviewed by Claude (for example
 EX-GC22–24A, parts of EX-GC26, 34 and 35); the rest by Claude. Codex reviews are in `review/`. Some long runs used the
 PI's PC.
 
 ## Layout
-- `paper/`: the white paper (current draft v0.8; earlier editions v0.1–v0.7 kept, v0.3–v0.5 frozen).
-  `paper/figures/`: all PNG figures.
+- `paper/`: the exploration history (current draft v0.8; earlier editions v0.1–v0.7 are in `archive/paper/`, v0.3–v0.5
+  frozen). `paper/figures/`: all PNG figures.
 - `spec/`: model definition, study plans and frozen specifications. `GATES.md`: registered criteria and outcomes.
-- `STAGE_LOG.md`, `explore/LOG.md`: stage history and exploratory log. `HANDOFF.md`: current state.
+- `RESEARCH_ROADMAP.md`: current state and priorities. `RESEARCH_CATALOG.csv` (built by `tools/build_catalog.py` from
+  the notes plus `catalog/`): the searchable study index. `explore/LOG.md`: pre-run entries from 2026-12-22.
+- `archive/`: frozen records kept for history: the handoff and exploratory log through EX-GC163, the stage log
+  (through GC26), the 2026-11-19 status summary and superseded exploration-history drafts.
 - `src/`: solvers and study scripts. `tests/`: regression tests. `results/`: committed records and a
   note per study. `review/`: reviews by the other AI (studies and white-paper editions).
-- `docs/`: physics mapping, design notes (route 3, soliton particle), the 2026-11-19 status summary (superseded by
-  the white paper), and `docs/lineage/`, notes from the ModelG studies that motivated Gc.
+- `docs/`: physics mapping, design notes (route 3, soliton particle, GC34–36 designs), `PROVENANCE.md` (what was
+  copied from ModelG, with SHA-256), and `docs/lineage/`, notes from the ModelG studies that motivated Gc.
