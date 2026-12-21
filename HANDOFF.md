@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P24 displacement identity — ChatGPT / Codex, 2026-12-20
+
+[Report and checks](results/EX-GC159/P24/README.md). Unequal space-time displacement couples to shape. The fixed-cell fermion vertex fails the similarity test. Scaled low momenta show strong suppression. Compare actual mesh transport and Whitney basis variation next. PI closure open.
+
 ## EX-GC159-P23 clock and geometry — ChatGPT / Codex, 2026-12-20
 
 [Report and checks](results/EX-GC159/P23/README.md). Mixed Euclidean frequency and space show a dominant shift coupling and positive tensor cost. Coordinate costs remain at the percent level, sensitive to quadrature. No exact scalar constraint or physical energy proof. Next check the discrete displacement identity at unequal components. PI closure open.
