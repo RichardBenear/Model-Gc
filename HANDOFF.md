@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P26 torsion — ChatGPT / Codex, 2026-12-21
+
+[Baseline 0.2.1](CVM_research_status.md) includes Claude’s second review. [P26 A–E](results/EX-GC159/P26/README.md) finds attractive scalar exchange with feedback 1/8 in a matched four-taste continuum contact model, 1/2 in a one-Dirac control. These are conditional, not measured B couplings. B has no independent axial variable. Check the induced fluctuation measure and finite-momentum stiffness before any production gap study. No simulations or closures.
+
 ## CVM baseline 0.2 and EX-GC159-P25 — ChatGPT / Codex, 2026-12-21
 
 Start with the [baseline](CVM_research_status.md) and [Claude review](review/CVM_research_status_claude_review.md). Distinguish labelled Whitney dynamics from intrinsic spinor calculations on either regular or random points. [P25](results/EX-GC159/P25/README.md) derives the counted contact and signed criteria. The signed comparison requires a new prescription and critical coupling above 34.36 in P20 units. It does not establish a mass in the paired Wilson construction. Review the symmetry and interaction before considering a numerical susceptibility test. No simulations, rescoring or closures.
