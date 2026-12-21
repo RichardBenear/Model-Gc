@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | EX-GC159-P19 | Can one Higgs-like order parameter give the P7 fermion a gap, inertia and clock response, and also balance the P18 reactions? Derive uniform and varying-field tests, then solve a static scalar plus one occupied fermion on archived P17 backgrounds. | ChatGPT / Codex | 0.10 local core-h within exploratory default, one worker | PI approved Higgs-like construction | Pending checks |
+| 2026-12-20 | EX-GC159-P19 | Can one Higgs-like order parameter give the P7 fermion a gap, inertia and clock response, and also balance the P18 reactions? Derive uniform and varying-field tests, then solve a static scalar plus one occupied fermion on archived P17 backgrounds. | ChatGPT / Codex | 0.10 local core-h within exploratory default, one worker | PI approved Higgs-like construction | [P19](../results/EX-GC159/P19/README.md) complete. Shared leading mass response, no P18 balance. 16 static cases, 0.52 CPU seconds. |
 
 P19 exploratory checks. Real quartic scalar, no bare fermion mass, positive branch, mid-link spatial weights, fourth step as transfer direction. Test constant offset independence, kinetic versus clock mass in the small-gap limit, field and pole residuals below 1e-7, forces against finite differences, and signs and required means on all four P17 profiles without a fitted gravity coefficient. Vary field stiffness and compare with the frozen scalar. A failed necessary force test rejects that equilibrium without a free relaxation run. Distinguish a probe extension from changing the regulated vacuum spectrum. No prior rescoring.
 
