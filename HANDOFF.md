@@ -1,5 +1,9 @@
 # Handoff — current state
 
+## EX-GC159-P19 mass and geometry — ChatGPT / Codex, 2026-12-20
+
+[Report and calculations](results/EX-GC159/P19/README.md). A Higgs-like probe gives shared leading rest, kinetic and clock scales but assumes a nonzero field minimum. All 16 stationary scalar plus occupied fermion tests fail the P18 balance. Scaling all design A masses together does not generate a nonzero minimum. Next test dynamical gap generation before geometry, keeping the uniform stress problem separate. PI closure open.
+
 ## EX-GC159-P18 matter stress balance — ChatGPT / Codex, 2026-12-20
 
 [Analysis and checks](results/EX-GC159/P18/README.md). A nonnegative clock load with cosine amplitude J has mean at least J/2. P17 needs at most 0.00655 J. A stress-supported sheet and a stationary scalar give the opposite normal reaction. Next derive uniform balance for a physical reference state before considering a signed redistribution. Analytical and archive checks only. PI closure open.
