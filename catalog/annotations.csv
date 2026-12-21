@@ -55,3 +55,60 @@ EX006,EX006,Inherited from ModelG (exploratory),,,,,
 EX007,EX007,Inherited from ModelG (exploratory),,,,,
 EX-GC39A,,,Does entanglement equilibrium on the lattice let matter set the geometry (Jacobson)?,"Not as Jacobson's argument needs. Block entanglement responds to curvature and matter and the first law holds, but both responses scale with the block surface (l^2) not l^4, the sign of G depends on how fixed volume is defined (+230..300 vs about -9), neither matches 1/(4 eta) or the induced G, and coherent matter has no entanglement signature.",,Jacobson; entanglement equilibrium; first law,EX-GC38A; EX-GC120; EX-GC159
 EX-GC159,,Open (PI closure not given),Can a nonlocal discrete rule make fixed-volume entanglement stationary (Jacobson-style gravity)?,"Index of the GC159 analytical programme (Codex): entanglement stationarity candidates, stress and source screens, and P1-P26 follow-ups. No microscopic rule forcing entropy-stationarity was found; see each piece's row.",,Jacobson; entanglement stationarity; analytical,
+EX-GC103,,"Completed, closure pending (archived handoff)",,,,,
+EX-GC159-P10,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P11,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P12,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P13,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P14,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P15,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P16,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P17,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P18,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P19,,"Open (GC159 programme, PI closure pending)","Can one field give rest mass, inertia and gravitational response?",,Added Higgs-like field,Higgs; mass generation; origin of mass; inertia; clock,EX-GC159-P20; EX-GC159-P25
+EX-GC159-P20,,"Open (GC159 programme, PI closure pending)",Can counted fermions generate mass?,,Attraction supplied independently,mass generation; origin of mass; spontaneous gap; fermion condensate,EX-GC159-P19; EX-GC159-P21; EX-GC159-P25
+EX-GC159-P21,,"Open (GC159 programme, PI closure pending)",Can geometry supply the attraction for a gap?,Positive-cost ripples can mediate attraction. The strongest apparent effects occur outside the weak-fluctuation regime. Spontaneous mass remains unestablished.,Indefinite quadratic action and limited perturbative regime,mass generation; origin of mass; geometric exchange; spontaneous gap,EX-GC159-P20; EX-GC159-P25
+EX-GC159-P22,,"Open (GC159 programme, PI closure pending)",Does the electromagnetic vacuum stabilize flat geometry?,,Tested static sector,EM vacuum; photon; saddle; vacuum stability,EX-GC159-P23
+EX-GC159-P23,,"Open (GC159 programme, PI closure pending)",Do clock and shift act as constraints?,Clock and shift behave approximately like constraints at the sampled scales. The coordinate identity fails to close numerically.,"Two scales, unresolved physical spectrum",time; lapse; shift; constraint; coordinate invariance,EX-GC159-P22; EX-GC159-P24
+EX-GC159-P24,,"Open (GC159 programme, PI closure pending)",Is moving cells a coordinate change?,The exact displacement test fails. The violation is smaller at long wavelengths. Moving cells can change the action and couple to shape.,Displacement on the tested construction differs from a matched coordinate relabelling,coordinate relabelling; moving cells; gauge identity; diffeomorphism,EX-GC141; EX-GC159-P23
+EX-GC159-P25,,"Open (GC159 programme, PI closure pending)",Does counting predict the strength of a gravitating contact?,,Contact strength remains an input,mass generation; origin of mass; proper density; contact interaction,EX-GC159-P20; EX-GC159-P26
+EX-GC159-P26,,"Open (GC159 programme, PI closure pending)",Can axial torsion supply the attraction needed for mass generation?,,Matched local approximation,origin of mass; torsion; spontaneous gap; fermion condensate,EX-GC159-P25; EX-GC160
+EX-GC159-P2d,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P3,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P4,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P5,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P6,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P7,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P8,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-P9,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-assumptions_audit,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-counted_gap_response,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-curvature_coupling_screen,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-curved_triangulation_analysis,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-discrete_stress_cancellation,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-entropy_curvature_normalization,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-fixed_volume_entanglement_analysis,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-general_source_screen,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-matched_stress_benchmark,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-moving_cut_source_comparison,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-moving_geodesic_cut_analysis,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-numerical_geodesic_pilot,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-paired_relaxation,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-quadratic_amplitude_test,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-relational_hopping_analysis,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-shared_fermion_response_analysis,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-spatial_curvature_response,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-stress_entanglement_equilibrium,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-uniform_response_audit,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC159-uniform_sensitivity,,"Open (GC159 programme, PI closure pending)",,,,,
+EX-GC161,,"Report available, PI closure unverified",Can GC08 frame elements provide the vacuum?,,One-site spectrum cannot fix collective statistics or G,lift rule; frame field; physical cutoff; supertrace; sub-elements,EX-GC08; EX-GC13; EX-GC162
+EX-GC162,,"Report available, PI closure unverified",Does the existing geometry already provide moving frames?,,Point updates supply no physical law of motion,Delaunay; Voronoi; frame; cell shape; motion,EX-GC161; EX-GC163A
+EX-GC62,,PI CLOSED 2026-11-29 (archived log),What determines the shift coefficient lambda = 4?,"With no preferred frame, the PPN condition fixes lambda = 2(1 + gamma), giving 4 for gamma = 1.",Paper analysis. Does not supply a microscopic mechanism.,shift strength; preferred frame; PPN; lambda; entanglement,EX-GC52; EX-GC53
+EX-GC01,,,Do unequal particles obey action and reaction?,,Model Gc particle test,unequal particles; action reaction; far field,EX-GC02
+EX-GC02,,,Can a slow core produce inertia?,,Core response time supplied,inertial mass; slow core; origin of inertia,EX-GC01
+EX-GC08,,,Can a local graph implement a belt trick?,,"Fixed outer boundary, no quantum sign derived",lift rule; frame field; belt trick; 720 degrees; topology,EX-GC10; EX-GC13; EX-GC161
+EX-GC10,,,Can the particle carry the frame tether?,,Deterministic chemistry result,lift rule; tether; frame field; spin,EX-GC08; EX-GC11
+EX-GC11,,,Can exchanging the tethered cores give a sign?,,Specific tether construction,exchange sign; fermion statistics; topology,EX-GC10; EX-GC13
+EX-GC13,,,Is exchange in the same class as a full rotation?,,Topological class alone does not select a quantum phase,exchange sign; fermion statistics; spin; topology; Finkelstein Rubinstein,EX-GC08; EX-GC11; EX-GC161
+EX-GC14,,,Can a knot source gravity?,,Coupling to the core assumed,knot; soliton; active gravitational mass; sourcing,EX-GC13; EX-GC15
+EX-GC15,,,Does the knot respond to gravity?,,Finite lattice test,knot; soliton; passive gravitational mass; free fall,EX-GC14
