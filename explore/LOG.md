@@ -265,7 +265,7 @@ P17 follow-up. Eight layers gave opposite sign to GC127 and a grid-sensitive har
 
 | Date | Study | Question and method | Owner | Cap | Authority | Outcome |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | EX-GC159-P26 | Derive axial exchange, scalar sign and normalization, compare with the P25 gap condition at a common spectrum, check feedback and transfer to intrinsic spinors. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved P26A–E | Pending P26 audit |
+| 2026-12-21 | EX-GC159-P26 | Derive axial exchange, scalar sign and normalization, compare with the P25 gap condition at a common spectrum, check feedback and transfer to intrinsic spinors. | ChatGPT / Codex | Analytical only, 0 simulation core-hours | PI approved P26A–E | [P26](../results/EX-GC159/P26/README.md) complete. Local continuum axial feedback 1/8 for four tastes. No direct B transfer. Analytical only. |
 
 Use GC130 field conventions. Keep direct and exchange contractions separate. Require attractive sign and unit scalar feedback for continuous onset, explicit positive-field solutions for a nonzero gap and a defined independent connection for transfer. Label any continuum, contact, regulator or mean-field assumptions. No fitted coupling, new simulations or prior rescoring.
 
