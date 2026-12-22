@@ -59,6 +59,8 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC164** (2026-12-22, closure pending): on a supplied internal ring, the paired signed vacuum picks the twist that
   gives fermions a mass (~pi t/n), with no added attraction; universal fall needs ring hops weighted by one tick. Ring size
   and hop are inputs. A candidate route for open question 1 (origin of mass).
+- **EX-GC165** (2026-12-22, closure pending): fermions trapped where that twist is reversed form a self-held bag
+  (8 fermions, 3.8% binding, 16-site ring only); fragile (stiffness sign fails on small rings, gradient expansion poor).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
