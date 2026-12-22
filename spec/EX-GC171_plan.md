@@ -151,3 +151,24 @@ Vacuum energy per 4D cell per ring site V = -(1/2n) <ln det D^dag D>_p on an L^4
 - Gates: G1 t = 0, w = 0 reproduces the flat Wilson-Dirac spectrum (closed form, every ring site) to 1e-12 at 20
   random p; G2 A4 differences V(w) - V(0) at L = 12 vs L = 16 for n = 8 within 2% (otherwise "unresolved"); G3 is
   A3-F3 itself (matrix path vs closed form) plus the A5 pole from the matrix path vs closed form to 1e-8.
+
+## Stage A2 (re-run with the consistent reading) frozen pre-run specification (2026-12-22, before any A2 record)
+Go-ahead: Richard, 2026-12-22 22:06 UTC, "yes, go ahead with the re-run" (to "a short frozen re-run with the
+corrected rule and a finer grid for the winding-2 margin, under 0.1 core-hours"). **Cap 0.1 cloud core-h.** This
+registers reading (ii'), which was found post hoc in Stage A, so R1 and R3 are confirmations of already seen
+numbers, chosen on purpose. R2 and R4 are new.
+
+Reading (ii'): at ring site j the 4D gammas are S_j^-1 g_mu S_j; everything else as in the Stage A frozen section.
+For w = 0 and 2 this is gauge-equal to the scalar ring with theta = 0 and pi, whose 4D Wilson-Dirac vacuum has the
+closed form V(theta) = const - (2/n) < ln(1 - 2 q cos theta + q^2) >_p, with q = rho^n,
+rho = (A - sqrt(A^2 - B^2))/B, A = sum sin^2 p + (W + t)^2 + t^2, B = 2t(W + t), W = r sum (1 - cos p). The average
+uses Gauss-Legendre in each of the 4 directions with the p = pi u^2 map (EX-GC164's), orders 32 and 48.
+Code `src/exgc171_a2.py`, record `results/EX-GC171/exgc171_A2.json`.
+- R1 (confirmation): w = 2 dispersion equals the closed form to 1e-10 at Stage A's 16 momenta, n 4/8/12/16/24;
+  in-plane and out-of-plane c^2 equal to 1e-6.
+- R2 (main): V(pi) - V(0) from the closed form is negative for n = 4, 8, 12, 16, 24 and r = +1, -1, with orders 32
+  and 48 agreeing within 1% (gate GA; otherwise "unresolved").
+- R3 (confirmation): matrix path, L = 12: V(1) = V(3) (to 1e-10) and both > V(0), n 4/8/12, r = +1.
+- R4: the matrix midpoint values of V(2) - V(0) at L = 12, 16, 20 (n 4, 8, 12, r = +1) move monotonically toward the
+  closed-form value, and the L = 20 value is within 50% of it.
+- Reported: V(1) - V(0) at L = 12/16/20 (convergence), and how V(pi) - V(0) scales with n.
