@@ -88,3 +88,27 @@ be worth recording.
 
 What fixes n and t; localized particles; the alternating ring's fermionic link (no geometric meaning yet); the
 massless boson's long-range force (moot if F1 holds).
+
+## 6. Stage A frozen pre-run specification (2026-12-22, PI go-ahead "run the stage A", 23:03 UTC)
+
+Cap 1.0 cloud core-h (as requested in section 4); own stop 0.8. Driver `src/exgc172.py`, scorer `src/exgc172_score.py`.
+
+- Masses (t = 0.5): fermion m_j = |sin((2j+1) pi/2n)|, boson m_j = |sin(j pi/n)|, j = 0..n-1, n = 4, 6, 8. Weight +1 per
+  fermion mode and -1 per boson mode (GC108 convention W_B = -W_F at equal mass). 13 distinct masses including 0.
+- Per-flavour lapse stiffness D(m, L) = (Pi_x(q) - Pi_uni) / q^2, with q = 0.02 along x, the GC108 LAPSE tensor,
+  rule W, mapped grid a = 0.9 (exactly as exgc110). K_N(paired, n, L) = sum of weight x D. Bare tower = fermion modes only.
+- Massless flavour: the single grid point where Ehat2 + m^2 = 0 (p = 0, and p + t = 0 for zero transfers) is dropped
+  (weight 0), i.e. the zero mode of a massless field in a periodic box is excluded. Fixed before the run.
+- Grids L = 16, 20, 24 for all masses; also L = 28 for m = 0.
+- G1: the driver reproduces `results/EX-GC110/records/m0.100000_L20_a0.9_q0.02.json` (Pi_x and Pi_uni) to 1e-10 relative.
+- G2 (per n): |K_N(paired, L24) - K_N(paired, L20)| <= 0.03 |K_N(paired, L24)|. If it fails, that n is unresolved
+  and F1/F2 are not scored for it.
+- G3: |D(0, L28) - D(0, L24)| <= 0.03 |K_N(paired, n = 8, L24)|. If it fails, all n are unresolved.
+- F1: K_N(paired, L24) < 0 at n = 6 and 8 (and n = 4 if resolved).
+- F2: K_N(paired, L24) / (0.0179 STr m^2 ln m^2) in [0.8, 1.2] at n = 6 and 8 (forecast values -1.075e-3, -5.97e-4);
+  n = 4 sign only (forecast -2.50e-3).
+- F3: |sum of weight x Pi_uni (paired)| <= 1e-3 |sum of Pi_uni (bare fermion tower)|, at L = 24, every n.
+- F4: bare fermion tower at L = 24: K_N > 0 and |sum Pi_uni| > K_N, every n.
+- Recomputation path: `src/exgc172_recompute.py` evaluates the same per-flavour responses by direct summation over the
+  unmapped (a = 0) grid at L = 24 for the n = 4 masses only, as a shared-engine consistency check (not independent of
+  the GC106 engine; the shared dependency is stated in the note).
