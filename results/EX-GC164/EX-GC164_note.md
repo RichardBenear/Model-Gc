@@ -1,7 +1,7 @@
 # EX-GC164 — Does the counted vacuum give fermions a mass through a twist on an internal ring? (EXPLORATORY)
 
 2026-12-22 · Claude · cap 0.5 cloud core-h, used about 0.03 · [plan](../../spec/EX-GC164_plan.md) · status: done,
-PI closure pending · Our construction. Origin: Heim theory review (mass as an internal cyclic process; extra
+PI CLOSED 2026-12-22 (02:56 UTC, "close 164, 165, 166") · Our construction. Origin: Heim theory review (mass as an internal cyclic process; extra
 coordinates that are not yardsticks). Heim's equations are not used.
 
 ## Answer

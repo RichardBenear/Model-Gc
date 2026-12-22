@@ -80,3 +80,5 @@ the ring modes, and on an expansion that is poor at the wall. To trust it: (1) c
 ring mode, so the stiffness sign is not an artefact; (2) replace the gradient expansion by the exact nonlocal kernel
 (or an exact planar 1D calculation of the full determinant with trapped fermions); (3) extend Z and V below
 theta = pi/16. Only then ask about inertia and gravitational response.
+
+**Closure:** PI CLOSED 2026-12-22 (02:56 UTC, "close 164, 165, 166").

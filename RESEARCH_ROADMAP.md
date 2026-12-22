@@ -56,12 +56,12 @@ microscopic rule that fixes the geometry rather than assuming one.
 - GC163A-E PI CLOSED 2026-12-21 23:51 UTC; GC163F deferred (see below).
 - **Pause (2026-12-21):** no new physics runs until this reorganization is merged and Codex has audited the catalog.
 - GC159 analytical programme (Codex): PI closure open.
-- **EX-GC164** (2026-12-22, closure pending): on a supplied internal ring, the paired signed vacuum picks the twist that
+- **EX-GC164** (2026-12-22, PI CLOSED): on a supplied internal ring, the paired signed vacuum picks the twist that
   gives fermions a mass (~pi t/n), with no added attraction; universal fall needs ring hops weighted by one tick. Ring size
   and hop are inputs. A candidate route for open question 1 (origin of mass).
-- **EX-GC165** (2026-12-22, closure pending): fermions trapped where that twist is reversed form a self-held bag
+- **EX-GC165** (2026-12-22, PI CLOSED): fermions trapped where that twist is reversed form a self-held bag
   (8 fermions, 3.8% binding, 16-site ring only); fragile (stiffness sign fails on small rings, gradient expansion poor).
-- **EX-GC166** (2026-12-22, closure pending): the EX-GC165 bag survives exact (determinant) walls and regulators heavier than the ring modes on the 16-site ring (8 fermions bind 3.8%); on 4- and 8-site rings heavy regulators flip the vacuum to the massless twist, so the mass mechanism needs rings long compared with the regulator length. Next if wanted: wider walls, inertia and gravity of the bag.
+- **EX-GC166** (2026-12-22, PI CLOSED): the EX-GC165 bag survives exact (determinant) walls and regulators heavier than the ring modes on the 16-site ring (8 fermions bind 3.8%); on 4- and 8-site rings heavy regulators flip the vacuum to the massless twist, so the mass mechanism needs rings long compared with the regulator length. Next if wanted: wider walls, inertia and gravity of the bag.
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)

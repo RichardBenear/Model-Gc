@@ -1,7 +1,7 @@
 # EX-GC166 — the trapped-fermion bag with heavier regulators and exact walls (EXPLORATORY)
 
 2026-12-22 · Claude · plan `spec/EX-GC166_plan.md` (+ pre-run addendum) · ~0.45 cloud core-h of 1 · Our construction.
-Follow-up of EX-GC165. Closure: pending (PI).
+Follow-up of EX-GC165. PI CLOSED 2026-12-22 (02:56 UTC, "close 164, 165, 166").
 
 ## Result in one paragraph
 The 16-site ring keeps its bag: eight fermions trapped in a region of reversed twist bind by **3.8%** below eight free
