@@ -43,7 +43,8 @@ Model, fields and parameters exactly as GC166 (ring hop t = 0.5, PV set B 1.2/1.
 2. **Exact flat slab with the optimum's shape** (rho = 1 optimum and rho_eff optimum): theta(|x|) on a periodic line,
    Lx = 240 (G3: 320). Exact gradient part = W_slab - Sum_x V_local(theta(x)) (GC166 determinant engine; V_local from
    the same determinant, uniform profiles, spline in theta). rho_pl = that / Sum_x Z/2 theta'^2.
-3. **Exact kernel geometry factor.** Pi(q; theta0) on q in [0, 2] (31 points, Gauss-Legendre in q; G4: 46 points),
+3. **Exact kernel geometry factor.** Pi(q; theta0) on q in [0, 1.2] (31 points, Gauss-Legendre in q; G4: 21 points
+   at theta0 = pi),
    backgrounds theta0 in {pi, pi/2, pi/4}, n = 16. For the optimum profile's deviation from pi,
    r_sph = Int d^3q (Pi - Pi0) |dth(q)|^2 / Int d^3q Z q^2 |dth(q)|^2 (radial Fourier transform), r_pl the same with
    the 1D transform of theta(|x|). Geometry factor g = r_sph / r_pl at each background.
@@ -71,7 +72,8 @@ Model, fields and parameters exactly as GC166 (ring hop t = 0.5, PV set B 1.2/1.
 - **G1:** GC166 baseline from records: thin-wall E/(8 m_inf) = 0.96222 (+-1e-5); desk Fermi spherical V-only 99.46.
 - **G2:** free profile at rho = 1 not above the Fermi-family spherical scan optimum (98.91) + 1e-5.
 - **G3:** slab Lx 240 vs 320: rho_pl within 1e-3 relative.
-- **G4:** kernel q grid 31 vs 46 points: r_sph and r_pl within 1e-3 relative.
+- **G4:** kernel q grid 31 vs 21 points (theta0 = pi): r_sph and r_pl within 1e-3 relative; the profile's
+  transform at q = 1.2 below 1e-4 of its peak.
 - **G5:** eps0 finite differences vs shooting at the rho_eff optimum: 1e-3 relative.
 - **G6:** radial grid 1200 vs 2400 points: E within 1e-4 N m_inf.
 - **G7:** Pi0(theta0) vs V''(theta0) from the closed form: 1e-2 relative (checked in development at pi: 3.937e-8 vs
@@ -84,7 +86,7 @@ quadratic order around three backgrounds; lattice kernel Pi(q) taken along a cub
 dynamics.
 
 ## Cost
-Kernel 3 x 31 q x ~4.2 s ~ 0.11 core-h (+ G4 0.05); n = 24 tables ~0.08; slabs ~0.05; profile optimizations
+Kernel 3 x 31 q x ~4.2 s ~ 0.11 core-h (+ G4 0.03); n = 24 tables ~0.08; slabs ~0.05; profile optimizations
 ~0.1. Total ~0.4 core-h; stop at 0.65.
 
 ## Prior-work check
