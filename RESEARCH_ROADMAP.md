@@ -73,7 +73,8 @@ microscopic rule that fixes the geometry rather than assuming one.
   (circulation + deformation). D0 PI CLOSED 2026-12-22: without regulators the twist is still picked and stable,
   but 20-28x stiffer, and no bag forms on rings 4-20 (the 165-169 bag came from the regulators). Desk checks (closure pending):
   half-turn twist from rotation needs true spinors; shape cycles of winding 2 give it topologically; deformation modes
-  cannot replace the regulators (STr 1 = -11). [Plan](spec/EX-GC170_plan.md).
+  cannot replace the regulators (STr 1 = -11). Options 2/4 (closure pending): hinge rings give spread lattice-scale
+  masses; no balance point for ring size. Surviving route: spinor following a winding-2 shape cycle per tick. [Plan](spec/EX-GC170_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
