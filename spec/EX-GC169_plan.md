@@ -53,8 +53,14 @@ rho = 1. Band = rings with a bag (bound by > 1e-3).
 - **G1:** at N = 1 the new V_N, Z_N reproduce the GC166/168 tables: V to 1e-6 relative over theta, Z(pi) to 1e-3.
 - **G2:** free reference: eps_N for uniform mass equals N m_inf to 1e-6 relative (level solver scaling).
 - **G3:** W from delta 0.01 vs 0.02 within 1e-3.
-- **G4:** time-node order 24 vs 32 in Z_N at N = 1.02: 1e-4 relative (theta = pi/2, n = 12).
+- **G4:** time-node order 20 vs 32 in Z_N at N = 1.02: 1e-4 relative (theta = pi/2, n = 12).
 - **G5:** GC168 B for n = 12, 14 reproduced at N = 1 through the new energy (1e-4 absolute in B).
+
+## Pre-run amendment (before any production run)
+First timing: Z_N with 2D order 32 x time order 32 took ~50 s per theta under load (1.5 core-h for the planned
+tables). Changed: 2D order 24, time order 20 (G4 compares time order 32); N = 1 uses the GC168 tables, the new code
+recomputed at N = 1 only at theta = pi, pi/2 (G1); tables at N = 0.98 / 1.02 only for n = 12 (G3 on n = 12); the
+re-optimized W (A2) uses N = 0.99 / 1.01. n = 10 with set B already failed the vacuum check in Part C's first job.
 
 ## Cost
 A: Z_N tables, 2 rings x 5 N values x 11 theta x 4 q: ~0.3 core-h. C: up to 13 rings x (tables ~2 min + 2 searches
