@@ -69,6 +69,9 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC169** (2026-12-22, PI closure pending): the bag's vacuum-made mass, binding included, weighs its energy under the
   counting rules to ~0.3% (von Laue). But the bag disappears when the regulator masses are scaled by 0.8 or 1.25 (only
   ring 8 at 0.18% survives): a tuned window next to a vacuum instability.
+- **EX-GC170** (2026-12-22, PLANNED, not run): replace the ring/twist model's regulators with a coupling in the vacuum's
+  geometry (circulation + deformation). First step D0: the ring vacuum with no regulators (cap 0.3 requested); then desk
+  algebra for five options. [Plan](spec/EX-GC170_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
