@@ -119,3 +119,35 @@ Prior-work check
   A3-F3 would mean the gauge argument is wrong (a bug or a flaw in the rule); a failure of A4 leaves the winding an input.
 - Class: discovery (screen). Recommendation: run Stage A.
 ```
+
+## Stage A frozen pre-run specification (2026-12-22, before any record)
+Go-ahead: Richard, 2026-12-22 21:55 UTC, "go ahead and cap at 0.4 ch". **Cap 0.4 cloud core-h**, own stop 0.35.
+Claude runs all roles. Code `src/exgc171.py`; records `results/EX-GC171/`. Where this section differs from the drafts
+above, this section governs.
+
+**Operator at 4D momentum p (labelled lattice, Euclidean), ring sites j = 0..n-1, 4 spinor components.**
+D4(p) = sum_mu i g_mu sin p_mu + r sum_mu (1 - cos p_mu) (Hermitian Euclidean gammas, g5 = g1 g2 g3 g4).
+Reading (ii) uses g_mu -> S_j g_mu S_j^-1 at site j, S_j = exp(-(w pi j / 2n) g1 g2); reading (i) uses g_mu everywhere.
+Ring term (M psi)_j = t psi_j - t P_R U psi_{j+1} - t P_L U^-1 psi_{j-1}, U = exp(-(w pi / 2n) g1 g2) on every link
+including the wrap link (holonomy U^n), P_R,L = (1 +- g5)/2. For a scalar U this is EX-GC164's chiral mass
+mu P_R + mu* P_L, mu = t(1 - e^{i kappa}). D = D4 + M (size 4n). t = 0.5; r = +1 main, r = -1 diagnostic.
+Vacuum energy per 4D cell per ring site V = -(1/2n) <ln det D^dag D>_p on an L^4 midpoint grid (no Pauli-Villars).
+
+**Steps and frozen forecasts.**
+- A1-F1: U^n = +1, -g1 g2 (eigenvalues +-i), -1, +g1 g2 for w = 0, 1, 2, 3, to 1e-12, n = 3 ... 24.
+- A2-F2: w = 2, both readings, both r: smallest singular value of D(0) = 2t sin(pi/2n) to 1e-10, n = 3 ... 24.
+- A3-F3: reading (ii), w = 2, n = 4, 8, 12, 16, 24: smallest singular value of D(p) equals the closed form
+  min_j sqrt( sum sin^2 p + (W(p) + Re mu_j)^2 + (Im mu_j)^2 ), kappa_j = (2 pi j + pi)/n, to 1e-10, at p = s d for
+  s = 0.01, 0.02, 0.04, 0.08 and d in {(1,0,0,0) in the shear plane, (0,0,1,0) out of it, (1,1,0,0)/sqrt2, (0,0,0,1)}.
+  Small-p slope c^2 = (sigma(s)^2 - sigma(0)^2)/s^2 by Richardson from s = 0.01, 0.02: in-plane and out-of-plane
+  equal to 1e-6 (lattice baseline c^2 = 1 + r Re mu_0, the known O(m) Wilson correction, GC48).
+- A3-F3b (low confidence): reading (i), w = 2: anisotropy |c^2_in - c^2_out| / c^2_out > 1% for n = 4, 8 and < 1% for
+  n = 16, 24.
+- A4-F4: r = +1, both readings, n = 4, 8, 12, grid L = 12: V(w=2) < V(w=1) and V(w=3) < V(w=0). Also reported:
+  V(w=1) vs V(w=3), and r = -1 (not scored).
+- A5-F5: reading (ii), w = 2, r = +1, n = 12 and 24: rest energy E(N) from the pole of D at p = (0,0,0, iE) with mass
+  and ring terms weighted N (time hop unweighted); d ln E / d ln N = 1 within 1% (central difference, N = 1 +- 0.01).
+  Diagnostic (not scored): ring hop weighted N^2 instead.
+- Gates: G1 t = 0, w = 0 reproduces the flat Wilson-Dirac spectrum (closed form, every ring site) to 1e-12 at 20
+  random p; G2 A4 differences V(w) - V(0) at L = 12 vs L = 16 for n = 8 within 2% (otherwise "unresolved"); G3 is
+  A3-F3 itself (matrix path vs closed form) plus the A5 pole from the matrix path vs closed form to 1e-8.
