@@ -84,3 +84,52 @@ Linux cloud container, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. CPU about 125 
 the scorer is a separate loop over the raw record, and the closed-form comparisons are the independent path.
 Deviation: the frozen reading (ii) had the turning sense reversed relative to the transport. Recorded as is, not
 re-scored; the corrected reading is post hoc only.
+
+---
+
+# Stage A2 — re-run with the consistent frame reading (EXPLORATORY)
+
+2026-12-22 · go-ahead Richard 22:06 UTC ("yes, go ahead with the re-run") · frozen section "Stage A2" of the plan
+(commit 302fd56, before any A2 record) · cap 0.1, **used 0.031 cloud core-h** · status: done, PI closure pending.
+Code `src/exgc171_a2.py`, `src/exgc171_a2_score.py`; records `exgc171_A2.json`, `exgc171_A2_score.json`.
+
+## Result in one paragraph
+**The corrected rule holds up when registered, and the vacuum's preference for winding 2 over winding 0 is now
+pinned down: real, but tiny.** The frame turned consistently with the transport gives the half-turn ring exactly.
+The fermion's dispersion matches the closed form to 3e-16 and is the same in every direction to 6e-13. The converged
+margin by which winding 2 beats winding 0 is 4.9e-4 (n 4), 1.8e-6 (8), 1.8e-7 (12), 3.9e-8 (16) and 5.0e-9 (24) per
+ring site per cell. It falls roughly like n^-5.4, and both regulator signs give the same picture. Winding 1 or 3 costs
+about 3,000 times more than that margin at n = 12 (5.1e-4). So the vacuum picks winding 2 among 0-3, but it holds
+winding 2 against unwinding to the massless state only very weakly, and more weakly the longer the ring. One
+registered forecast missed: the midpoint grids converge too slowly on long rings (R4, n = 12).
+
+## Scores (frozen, not re-scored)
+| item | forecast | result | score |
+|---|---|---|---|
+| R1 (confirmation) | dispersion = closed form 1e-10, isotropic 1e-6 | 2.8e-16, 6.5e-13 | pass |
+| GA (gate) | closed form orders 32 vs 48 within 1% | 3.5e-8 | pass |
+| R2 (main) | V(pi) - V(0) < 0, n 4-24, r = +-1 | negative in all 10 cases | pass |
+| R3 (confirmation) | V(1) = V(3) > V(0), n 4/8/12 | equal to round-off; +1.3e-3, +7.7e-4, +5.1e-4 | pass |
+| R4 | midpoint grids L 12/16/20 move monotonically toward the closed form, L 20 within 50% | monotone everywhere; L 20 off by 0.3% (n 4), 24% (n 8), **68% (n 12)** | **fail** |
+
+## Numbers (closed form, order 48, per ring site per 4D cell)
+| n | V(pi) - V(0), r = +1 | r = -1 | V(w=1) - V(0), matrix L = 20 |
+|---:|---:|---:|---:|
+| 4 | -4.94e-4 | -7.58e-4 | +1.30e-3 |
+| 8 | -1.83e-6 | -1.47e-6 | +7.74e-4 |
+| 12 | -1.78e-7 | -1.44e-7 | +5.16e-4 |
+| 16 | -3.93e-8 | -3.49e-8 | - |
+| 24 | -4.96e-9 | -4.70e-9 | - |
+Fit of the r = +1 margin over n = 8-24: slope -5.37 in log-log.
+
+## What it means
+- **The rule.** A true spinor that turns with its cell's shape axes, consistently with how the ring carries it, is
+  exactly the GC164 half-turn ring. Mass 2t sin(pi/2n), the same speed in every direction, and correct fall (Stage A,
+  A5). No regulator is involved.
+- **The winding.** The vacuum chooses winding 2 over 1 and 3 decisively and over 0 only barely. A winding-2 vacuum
+  could unwind to the massless winding-0 state for an energy cost of order 1e-7 per site per cell on a 12-site ring.
+  Anything in the shape cycle's own dynamics that cost more than that would decide the winding instead of the vacuum.
+- **Stage B.** A winding-1 region costs about 5e-4 per site per cell, around 3,000 times the winding-2 margin and far
+  more than trapped fermions gained in the old bags. A winding-1 bag is very unlikely.
+- Still open: what fixes n and t, the shape cycle's own dynamics and energy, a localized particle, and every
+  gravity-side regulator job.

@@ -77,7 +77,8 @@ microscopic rule that fixes the geometry rather than assuming one.
   masses; no balance point for ring size. Surviving route: spinor following a winding-2 shape cycle per tick. [Plan](spec/EX-GC170_plan.md).
 - **EX-GC171** (2026-12-22, Stage A done, PI closure pending): a true spinor riding its cell's winding-2 shape cycle.
   Registered dispersion and winding tests failed (frame turned the wrong way in the frozen operator); post hoc the
-  consistent rule is exactly the GC164 pi ring (isotropic) and the vacuum prefers winding 2, weakly over 0. [Plan](spec/EX-GC171_plan.md).
+  consistent rule is exactly the GC164 pi ring (isotropic) and the vacuum prefers winding 2, weakly over 0. A2
+  re-run registered this: margin over winding 0 1.8e-7 per site at n 12 (~n^-5.4); winding 1 costs ~3000x more. [Plan](spec/EX-GC171_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
