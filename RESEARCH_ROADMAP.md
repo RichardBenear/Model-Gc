@@ -71,8 +71,9 @@ microscopic rule that fixes the geometry rather than assuming one.
   ring 8 at 0.18% survives): a tuned window next to a vacuum instability.
 - **EX-GC170** (2026-12-22): replace the ring/twist model's regulators with a coupling in the vacuum's geometry
   (circulation + deformation). D0 PI CLOSED 2026-12-22: without regulators the twist is still picked and stable,
-  but 20-28x stiffer, and no bag forms on rings 4-20 (the 165-169 bag came from the regulators). Next: desk algebra for
-  options 1b, 3, 5. [Plan](spec/EX-GC170_plan.md).
+  but 20-28x stiffer, and no bag forms on rings 4-20 (the 165-169 bag came from the regulators). Desk checks (closure pending):
+  half-turn twist from rotation needs true spinors; shape cycles of winding 2 give it topologically; deformation modes
+  cannot replace the regulators (STr 1 = -11). [Plan](spec/EX-GC170_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
