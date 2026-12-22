@@ -53,3 +53,25 @@ to the planar-wall approximation.
   tension", "determinant"; closest: EX-GC165 (this is its follow-up), EX-GC164, GC39B, GC97/100, P20.
 - New: exact determinant wall energy; regulators above the ring spectrum. Existing data: no.
 - Class: extension (robustness of a new result). Recommendation: run.
+
+## Pre-run implementation addendum (2026-12-22, committed before any production run)
+Found while building the engine (verification only, no production numbers seen):
+1. **Exact transverse reduction replaces the Chebyshev interpolation in S_perp.** For the 4-component form
+   D(s) = [[mu, A], [-A^dag, mu*]], A = [[B, s], [-s, B^dag]], one has D(s)^dag D(s) = D(0)^dag D(0) + s^2 exactly
+   (checked to 4e-14), and D(0) splits into two 2Lx blocks [[mu, B], [-B^dag, mu*]] and the same with B^dag. So
+   ln|det D| = 1/2 sum_i ln(lambda_i + S_perp) with lambda_i the eigenvalues at S_perp = 0; the S_perp average uses
+   E4.nodes3(32) via a tabulated g1(lambda) = <ln(lambda + S)> (cubic spline in ln lambda, error <= 1.3e-10 per
+   eigenvalue). The plan's Chebyshev interpolation would converge badly near the light field's tiny interior gap.
+2. **Gate G5 becomes** a transverse-order check: sigma with nodes3(32) vs nodes3(48) within 1e-4 relative at
+   (n 8, w 2, theta_in pi/8). **Gate G3** compares the two blocks (B and B^dag): same sum ln(lambda + S) to 1e-10
+   (they are the analogue of the opposite sector); production uses block 1 twice.
+3. **Box: Lx = 160** (not 96), R' = 24, so the w = 6 tail at the box edge is e^-9.3; G4 compares Lx 160 vs 224.
+4. Engine verification: for a small sinusoidal twist the exact determinant reproduces the EX-GC165 kernel Pi(q) to
+   ~1e-6 relative (one field and mode, two cases), so exact and gradient-expansion energies share one model.
+5. sigma_GE uses the same lattice sites and profile: sum_x [Z(theta)/2 theta'(x)^2 + V(theta) - V(pi)] with analytic
+   theta', Z from the kernel on theta in pi x {1, 7/8, 3/4, 5/8, 1/2, 3/8, 1/4, 1/8, 1/16, 1/32, 1/64} (cubic spline,
+   Grid(128, 32)), V from the closed form (grid4). The exact sigma uses V(theta_in) and V(pi) from the same
+   determinant code (uniform profiles). G1 compares that determinant V(pi/2) - V(pi) with the closed form.
+6. Bag: eps0 tabulated on 60 geometric R values in [1.5, 80] at each table (w, theta_in) node; E minimised over R by
+   spline per node; then refined by Nelder-Mead in (R, w, ln theta_in) with sigma bilinear in (w, ln theta_in)
+   (clamped to the table) and eps0 computed directly. Scores use the refined optimum; node optimum also reported.
