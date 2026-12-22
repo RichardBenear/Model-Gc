@@ -1,7 +1,7 @@
 # EX-GC169 — does the vacuum-made bag weigh what it should? (+ regulator-shift band check) (EXPLORATORY)
 
 2026-12-22 · Claude · plan `spec/EX-GC169_plan.md` (+ pre-run amendment) · ~0.85 cloud core-h of 1.3 · Our construction.
-Follow-up of EX-GC167/168. PI closure pending.
+Follow-up of EX-GC167/168. PI CLOSED 2026-12-22 (20:19 UTC, "close 169").
 
 ## Result in one paragraph
 **Yes, the bag weighs its energy.** Under the counting rules (mass and ring hop weight N, spatial hops N^2, vacuum
