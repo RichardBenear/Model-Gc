@@ -1,7 +1,7 @@
 # EX-GC170 options 2 and 4 — rings around curvature hinges, and a balance point for the ring size (EXPLORATORY)
 
 2026-12-22 · Claude · plan [spec/EX-GC170_plan.md](../../spec/EX-GC170_plan.md) section 8 (frozen before the run) ·
-go-ahead Richard 21:28 UTC ("go ahead") · cap 0.3 cloud core-h, **used 0.028** · status: done, PI closure pending ·
+go-ahead Richard 21:28 UTC ("go ahead") · cap 0.3 cloud core-h, **used 0.028** · status: done, **PI CLOSED 2026-12-22 (21:42 UTC, "close those checks")** ·
 Our construction. Code `src/exgc170_t2t4.py`, record `t2t4.json`.
 
 ## Result in one paragraph

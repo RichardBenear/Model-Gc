@@ -1,7 +1,7 @@
 # EX-GC170 desk checks T1, T3, T5 — rotation sign, deformation-cycle phase, mode balance (EXPLORATORY)
 
 2026-12-22 · Claude · plan [spec/EX-GC170_plan.md](../../spec/EX-GC170_plan.md) section 4 · go-ahead Richard 21:21 UTC
-("close D0 and then do the next checks") · desk algebra, seconds of CPU · status: done, PI closure pending · Our
+("close D0 and then do the next checks") · desk algebra, seconds of CPU · status: done, **PI CLOSED 2026-12-22 (21:42 UTC, "close those checks")** · Our
 construction. Code `src/exgc170_desk.py`, record `desk_T1_T3_T5.json`. No forecasts were frozen for these checks (the
 plan called them desk algebra), so nothing below is scored.
 
