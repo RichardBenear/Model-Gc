@@ -1,0 +1,148 @@
+{
+ "A1": {
+  "12": {
+   "W": 0.9983299983086692,
+   "W_recompute": 0.9970838059066095,
+   "pass_": true
+  },
+  "14": {
+   "W": 1.0015574920087835,
+   "W_recompute": 1.0004161582677125,
+   "pass_": true
+  }
+ },
+ "A2": {
+  "12": {
+   "diff": 8.800457419311236e-05,
+   "pass_": true
+  },
+  "14": {
+   "diff": 6.803591399151543e-05,
+   "pass_": true
+  }
+ },
+ "B1": {
+  "12": {
+   "S": 0.0037065250092233773,
+   "pass_": false
+  },
+  "14": {
+   "S": -8.637184286261068e-05,
+   "pass_": true
+  }
+ },
+ "B2": {
+  "12": {
+   "residual": -0.00537652670055418
+  },
+  "14": {
+   "residual": 0.0016438638516461338
+  }
+ },
+ "C1": {
+  "bound_rings_s0p8": [],
+  "bound_rings_s1p25": [
+   8
+  ],
+  "set_B": [
+   12,
+   14,
+   16
+  ],
+  "pass_": false,
+  "why": "x0.8: no ring has a valid twist-pi vacuum (Z(pi) < 0 at 8-12, vacuum at 0 for 14-18); x1.25: only ring 8 binds (0.18%)"
+ },
+ "C2": {
+  "n10_setB_vacuum_ok": false,
+  "pass_": false
+ },
+ "G1": {
+  "12": {
+   "V_rel": 3.8228918605981944e-21,
+   "Zpi_rel": 1.9996056750766953e-06,
+   "Zhalf_rel": 5.165610151631847e-05
+  },
+  "14": {
+   "V_rel": 6.484835894170244e-22,
+   "Zpi_rel": 8.875615765157766e-06,
+   "Zhalf_rel": 9.567380337283727e-05
+  }
+ },
+ "G2": {
+  "12": 1.6234273634961341e-07,
+  "14": 1.813775224191996e-07
+ },
+ "G3": 0.00014961383896738845,
+ "G4": 3.0314551450505714e-05,
+ "G5": {
+  "12": 4.440892098500626e-16,
+  "14": 9.992007221626409e-16
+ },
+ "band": {
+  "0.8_12": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "0.8_16": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "1.25_10": {
+   "vacuum_ok": true,
+   "bound": false,
+   "best_ratio": 0.9999971630653048
+  },
+  "0.8_8": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "1.0_10": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "1.25_12": {
+   "vacuum_ok": true,
+   "bound": false,
+   "best_ratio": 0.9999993874495459
+  },
+  "1.25_14": {
+   "vacuum_ok": true,
+   "bound": false,
+   "best_ratio": 0.9999987816189455
+  },
+  "0.8_18": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "1.25_18": {
+   "vacuum_ok": true,
+   "bound": false,
+   "best_ratio": 0.999999473679599
+  },
+  "0.8_14": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "0.8_10": {
+   "vacuum_ok": false,
+   "bound": false,
+   "best_ratio": null
+  },
+  "1.25_8": {
+   "vacuum_ok": true,
+   "bound": true,
+   "best_ratio": 0.9981757971120424
+  },
+  "1.25_16": {
+   "vacuum_ok": true,
+   "bound": false,
+   "best_ratio": 0.9999991790648383
+  }
+ }
+}
