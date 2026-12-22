@@ -1,7 +1,7 @@
 # EX-GC168 — ring-length window of the trapped-fermion bag (EXPLORATORY)
 
 2026-12-22 · Claude · plan `spec/EX-GC168_plan.md` · ~0.64 cloud core-h (default cap 2, own stop 1) · Our construction.
-Follow-up of EX-GC167. PI closure pending.
+Follow-up of EX-GC167. PI CLOSED 2026-12-22 (18:10 UTC, "go ahead and close 168").
 
 ## Result in one paragraph
 **The bag is not a one-ring accident, but it lives in a narrow band of ring lengths, and binding falls steeply with
