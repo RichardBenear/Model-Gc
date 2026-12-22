@@ -9,3 +9,4 @@ and link the plan. The prior-work column is required (see the prior-work rule in
 
 | Date | ID | Question (one line) and plan link | Prior work and class | Who | Cap | PI go-ahead (quote, time) | Outcome (one line, note link) |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22 | EX-GC164 | Does the signed counted vacuum pick a twist on an internal ring that gives fermions a mass (Heim/Hosotani screen)? [plan](../spec/EX-GC164_plan.md) | P20, P25, GC160/P26, GC07, GC97-101; discovery (screen); none of holonomy/Kaluza/Hosotani found | Claude | 0.5 cloud core-h | "I'm inclined to have you run the quick desk screen first ... Compute cap of 0.5 core-hour." (2026-12-22 00:36 UTC) | Paired vacuum picks the massive twist on every ring; mass falls universally only with weight N; ~0.03 core-h ([note](../results/EX-GC164/EX-GC164_note.md)) |
