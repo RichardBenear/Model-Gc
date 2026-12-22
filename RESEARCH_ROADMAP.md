@@ -2,7 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
-Last updated 2026-12-21 (Claude, repo reorganization). Update this page whenever a priority, an active study or a
+Last updated 2026-12-22 (Claude, after EX-GC167/168). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -62,6 +62,10 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC165** (2026-12-22, PI CLOSED): fermions trapped where that twist is reversed form a self-held bag
   (8 fermions, 3.8% binding, 16-site ring only); fragile (stiffness sign fails on small rings, gradient expansion poor).
 - **EX-GC166** (2026-12-22, PI CLOSED): the EX-GC165 bag survives exact (determinant) walls and regulators heavier than the ring modes on the 16-site ring (8 fermions bind 3.8%); on 4- and 8-site rings heavy regulators flip the vacuum to the massless twist, so the mass mechanism needs rings long compared with the regulator length. Next if wanted: wider walls, inertia and gravity of the bag.
+- **EX-GC167** (2026-12-22, PI CLOSED): computed fully in spherical geometry with a free profile, the 16-site bag stays
+  bound by 1.8% +- 0.3% (not 3.8%); a smooth lump, stable to shape and size changes; the 24-site ring has no bag.
+- **EX-GC168** (2026-12-22, PI CLOSED): 8 fermions bind 20% / 7.1% / 1.8% on 12- / 14- / 16-site rings, none at 18-24;
+  the band (~12-16) sits just above the regulator vacuum flip. Ring length acts as a chosen coupling, not a prediction.
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
