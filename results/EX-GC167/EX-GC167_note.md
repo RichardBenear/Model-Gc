@@ -1,7 +1,7 @@
 # EX-GC167 — the trapped-fermion bag computed fully in spherical geometry (EXPLORATORY)
 
 2026-12-22 · Claude · plan `spec/EX-GC167_plan.md` (+ pre-run amendment) · ~0.62 cloud core-h of 0.7 · Our construction.
-Follow-up of EX-GC166, after Codex's GC167 proposal and Claude's desk review of it. PI closure pending.
+Follow-up of EX-GC166, after Codex's GC167 proposal and Claude's desk review of it. PI CLOSED 2026-12-22 (16:00 UTC, "close 167").
 
 ## Result in one paragraph
 On the 16-site ring the eight trapped fermions **stay bound when everything is done in spherical geometry: 1.8%
