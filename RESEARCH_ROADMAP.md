@@ -66,7 +66,7 @@ microscopic rule that fixes the geometry rather than assuming one.
   bound by 1.8% +- 0.3% (not 3.8%); a smooth lump, stable to shape and size changes; the 24-site ring has no bag.
 - **EX-GC168** (2026-12-22, PI CLOSED): 8 fermions bind 20% / 7.1% / 1.8% on 12- / 14- / 16-site rings, none at 18-24;
   the band (~12-16) sits just above the regulator vacuum flip. Ring length acts as a chosen coupling, not a prediction.
-- **EX-GC169** (2026-12-22, PI closure pending): the bag's vacuum-made mass, binding included, weighs its energy under the
+- **EX-GC169** (2026-12-22, PI CLOSED): the bag's vacuum-made mass, binding included, weighs its energy under the
   counting rules to ~0.3% (von Laue). But the bag disappears when the regulator masses are scaled by 0.8 or 1.25 (only
   ring 8 at 0.18% survives): a tuned window next to a vacuum instability.
 - **EX-GC170** (2026-12-22, PLANNED, not run): replace the ring/twist model's regulators with a coupling in the vacuum's
