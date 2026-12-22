@@ -79,6 +79,8 @@ microscopic rule that fixes the geometry rather than assuming one.
   Registered dispersion and winding tests failed (frame turned the wrong way in the frozen operator); post hoc the
   consistent rule is exactly the GC164 pi ring (isotropic) and the vacuum prefers winding 2, weakly over 0. A2
   re-run registered this: margin over winding 0 1.8e-7 per site at n 12 (~n^-5.4); winding 1 costs ~3000x more. [Plan](spec/EX-GC171_plan.md).
+- **EX-GC172** (2026-12-22, plan only): untwisted boson ring as the fermion ring's regulator (Scherk-Schwarz).
+  Desk: vacuum terms cancel with no tuning, but the forecast G has the wrong sign (bosons lighter). [Plan](spec/EX-GC172_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
