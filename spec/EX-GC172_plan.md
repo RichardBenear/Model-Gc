@@ -112,3 +112,6 @@ Cap 1.0 cloud core-h (as requested in section 4); own stop 0.8. Driver `src/exgc
 - Recomputation path: `src/exgc172_recompute.py` evaluates the same per-flavour responses by direct summation over the
   unmapped (a = 0) grid at L = 24 for the n = 4 masses only, as a shared-engine consistency check (not independent of
   the GC106 engine; the shared dependency is stated in the note).
+- **Pre-run deviation (recorded before the production run, after G1):** G1 passed exactly (0.0 relative) but took 66 s
+  at L = 20 on this container, 1.5x the GC110 timing. With L = 16 included the run would be about 0.9 core-h, above the
+  own stop. L = 16 is used by no gate or forecast, so it is dropped: grids are L = 20, 24 for all masses, plus 28 for m = 0.
