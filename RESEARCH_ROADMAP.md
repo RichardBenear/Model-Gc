@@ -70,7 +70,7 @@ microscopic rule that fixes the geometry rather than assuming one.
   counting rules to ~0.3% (von Laue). But the bag disappears when the regulator masses are scaled by 0.8 or 1.25 (only
   ring 8 at 0.18% survives): a tuned window next to a vacuum instability.
 - **EX-GC170** (2026-12-22): replace the ring/twist model's regulators with a coupling in the vacuum's geometry
-  (circulation + deformation). D0 done (PI closure pending): without regulators the twist is still picked and stable,
+  (circulation + deformation). D0 PI CLOSED 2026-12-22: without regulators the twist is still picked and stable,
   but 20-28x stiffer, and no bag forms on rings 4-20 (the 165-169 bag came from the regulators). Next: desk algebra for
   options 1b, 3, 5. [Plan](spec/EX-GC170_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.

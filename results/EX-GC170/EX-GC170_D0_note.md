@@ -2,7 +2,7 @@
 
 2026-12-22 · Claude · plan [spec/EX-GC170_plan.md](../../spec/EX-GC170_plan.md) section 7 (frozen before any D0 record)
 · go-ahead Richard 20:40 UTC ("go ahead with D0"), cap 0.3 cloud core-h, **used 0.294** (own stop 0.27 was passed
-during the parallel bag searches) · status: done, PI closure pending · Our construction.
+during the parallel bag searches) · status: done, **PI CLOSED 2026-12-22 (21:21 UTC, "close D0")** · Our construction.
 
 ## Result in one paragraph
 **Without the regulators the ring vacuum is healthy, but the bag is gone on every ring tested (4-20 sites).** The bare
