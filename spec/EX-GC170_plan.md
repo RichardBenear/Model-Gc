@@ -238,3 +238,62 @@ No option here removes the cosmological-constant subtraction (LNO stays a choice
 particle; removing the reversed-twist bag (1b, 3) removes the only particle the 164-169 line found, so a new
 localization mechanism (spatially varying n, t or winding) would be needed. The numbers in section 4 (n_h, the option 1a
 estimate) are rough desk figures, to be measured before any are relied on.
+
+## 7. Stage D0 frozen pre-run specification (2026-12-22, before any D0 record)
+Go-ahead: Richard, 2026-12-22 20:40 UTC, "go ahead with D0". Cap: the 0.3 cloud core-h requested in section 3 (no other
+cap named); own stop 0.27. Claude runs all roles. These items supersede the draft wording in section 3 where they differ.
+
+**Engine.** `src/exgc170_d0.py` reuses the GC166/167/168 engines with the field list replaced by the light field only
+(weight +1, M = 0; no PV, no pairing). t = 0.5. Z table on GC166's 11-point theta grid (pi ... pi/64), Grid(128, 32);
+V on 257 points in [0, pi], GC165 grid4; GC167 spherical free-profile Bag (19 nodes, clamp pi/64), GC168 Fermi starts.
+
+**Rings.** Tables (D0b, D0c): n = 4, 6, 8, 10, 12, 14, 16, 18, 20, 24. Bag searches (D0d), to fit the cap: n = 4, 6, 8,
+10, 12, 16, 20. Job order per ring: N = 8 at rho = 0.868 (GC167's exact-slab x curvature factor for the gradient energy,
+the more binding-friendly value; measured with PV, used here as a reading) then N = 8 at rho = 1 (gradient expansion,
+main) **only if** rho 0.868 binds; N = 4 at the binding rho only if N = 8 binds. A search runs only on rings whose vacuum
+passes GC168's check (V(0) > V(pi), V''(pi) > 0, Z(pi) > 0, minimum at pi).
+
+**Frozen forecasts.**
+- F1: V(theta) minimum at pi (last grid point) on all 10 rings.
+- F2: Z(pi) > 0 on all 10 rings.
+- F3: V(0) - V(pi) larger than GC166-168's set B value on every ring where both exist (n 4, 8, 12, 14, 16, 18, 20, 24;
+  set B entries for 4/8 are negative).
+- F4 (main): no N = 8 bag (ratio < 1 - 1e-3) at rho 0.868 or rho 1 on any searched ring with n >= 10.
+- F5: if any bag exists, |W - 1| <= 0.02 with GC169's weight code (run only then; otherwise "not applicable").
+
+**Gates.** G1: light-field V(0) - V(pi) from the closed form vs GC164's explicit mode-sum path (`exgc164.V_field`, own
+grid) <= 1e-5 relative, all 10 rings. G2: Pi(0) vs finite-difference V''(theta) at theta = pi and pi/2 <= 1e-4 relative
+(n 4, 12, 24). G3: Z(pi) at Grid(128, 32) vs Grid(192, 48) <= 1e-3 relative (n 4, 12, 24). G4: every bag optimum
+reported with its node values; if the centre node sits on the clamp pi/64 the point is "clamped" (reported, not
+re-scored). **Recompute** (`src/exgc170_d0_recompute.py`): for the best N = 8 point of 3 rings (the bound ones if any),
+B from committed node values with a different spline, Simpson integration and the shooting level solver (GC168 path).
+
+## 8. Options 2 and 4 frozen pre-run specification (2026-12-22, before any record)
+Go-ahead: Richard, 2026-12-22 21:28 UTC, "go ahead" (to "the curvature-loop option on existing random samples (about
+0.2 core-hours) and the balance option"). Cap 0.3 cloud core-h for both together; own stop 0.25. Code
+`src/exgc170_t2t4.py`, record `results/EX-GC170/t2t4.json`.
+
+**T2 (option 2, hinge loops).** Fresh Poisson samples (numpy seed 20261222), Delaunay by scipy/qhull, not the GC137
+periodic builder (a deviation from section 4's "existing samples": the hinge count needs only the complex, and qhull is
+cheaper). Interior hinges only: every simplex around them lies at least 2 mean spacings from the box faces.
+- 3D: 20,000 points in a unit-density cube; hinges are edges; n_h = tetrahedra around an edge.
+- 4D: 20,000 points in a unit-density hypercube; hinges are triangles; n_h = 4-simplices around a triangle.
+- Curved: 4,000 points uniform on S^3 of radius r = 1, convex hull = a triangulated 3-sphere (flat chordal
+  tetrahedra); hinges are edges; deficit eps_h = 2 pi - sum of dihedral angles.
+- Report distributions of n_h, implied lightest ring masses 2t sin((pi - |eps|/2)/(2 n_h)) at t = 0.5, deficit
+  statistics.
+Forecasts:
+- T2-F1 (gate): 3D mean tetrahedra per edge = 5.228 +- 0.05 (Poisson-Delaunay value 6 x (24 pi^2/35) / (1 + 24 pi^2/35)).
+- T2-F2: 4D mean 4-simplices per triangle in [4.7, 5.3].
+- T2-F3 (gate): flat samples have |eps_h| <= 1e-9 on every interior hinge.
+- T2-F4: on S^3, sum_h eps_h l_h (Regge) = 6 pi^2 r within 3%, and the mean deficit is positive.
+- T2-F5: the spread of n_h dominates the mass spread: the standard deviation of ln(mass) from n_h alone is at least
+  10 times that from eps on S^3 at r = 1 with 4,000 points.
+
+**T4 (option 4, balance).** Light field only, GC164 explicit mode sum `exgc164.V_field`, nodes3(48), full vacuum energy
+per 4D cell E = n x V_field (no subtraction). (a) fixed n = 12, t in 0.05 ... 2 (40 log-spaced values): E(t).
+(b) fixed t = 0.5, n = 2 ... 32: E(n) and the per-site e(n) = E/n.
+Forecasts:
+- T4-F1: E(t) at fixed n is monotonic decreasing in t (no interior minimum): the ring shrinks to the lattice scale.
+- T4-F2: E(n) at fixed t is monotonic (no interior minimum in n).
+- T4-F3: e(n) - e(32) at theta = pi is negative for every n < 32 (antiperiodic Casimir pulls the ring smaller per site).

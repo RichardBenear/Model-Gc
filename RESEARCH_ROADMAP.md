@@ -69,9 +69,16 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC169** (2026-12-22, PI CLOSED): the bag's vacuum-made mass, binding included, weighs its energy under the
   counting rules to ~0.3% (von Laue). But the bag disappears when the regulator masses are scaled by 0.8 or 1.25 (only
   ring 8 at 0.18% survives): a tuned window next to a vacuum instability.
-- **EX-GC170** (2026-12-22, PLANNED, not run): replace the ring/twist model's regulators with a coupling in the vacuum's
-  geometry (circulation + deformation). First step D0: the ring vacuum with no regulators (cap 0.3 requested); then desk
-  algebra for five options. [Plan](spec/EX-GC170_plan.md).
+- **EX-GC170** (2026-12-22): replace the ring/twist model's regulators with a coupling in the vacuum's geometry
+  (circulation + deformation). D0 PI CLOSED 2026-12-22: without regulators the twist is still picked and stable,
+  but 20-28x stiffer, and no bag forms on rings 4-20 (the 165-169 bag came from the regulators). Desk checks (PI CLOSED):
+  half-turn twist from rotation needs true spinors; shape cycles of winding 2 give it topologically; deformation modes
+  cannot replace the regulators (STr 1 = -11). Options 2/4 (PI CLOSED): hinge rings give spread lattice-scale
+  masses; no balance point for ring size. Surviving route: spinor following a winding-2 shape cycle per tick. [Plan](spec/EX-GC170_plan.md).
+- **EX-GC171** (2026-12-22, Stage A done, PI closure pending): a true spinor riding its cell's winding-2 shape cycle.
+  Registered dispersion and winding tests failed (frame turned the wrong way in the frozen operator); post hoc the
+  consistent rule is exactly the GC164 pi ring (isotropic) and the vacuum prefers winding 2, weakly over 0. A2
+  re-run registered this: margin over winding 0 1.8e-7 per site at n 12 (~n^-5.4); winding 1 costs ~3000x more. [Plan](spec/EX-GC171_plan.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
