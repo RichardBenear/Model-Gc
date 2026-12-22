@@ -75,11 +75,11 @@ microscopic rule that fixes the geometry rather than assuming one.
   half-turn twist from rotation needs true spinors; shape cycles of winding 2 give it topologically; deformation modes
   cannot replace the regulators (STr 1 = -11). Options 2/4 (PI CLOSED): hinge rings give spread lattice-scale
   masses; no balance point for ring size. Surviving route: spinor following a winding-2 shape cycle per tick. [Plan](spec/EX-GC170_plan.md).
-- **EX-GC171** (2026-12-22, Stage A done, PI closure pending): a true spinor riding its cell's winding-2 shape cycle.
+- **EX-GC171** (2026-12-22, Stages A and A2, PI CLOSED): a true spinor riding its cell's winding-2 shape cycle.
   Registered dispersion and winding tests failed (frame turned the wrong way in the frozen operator); post hoc the
   consistent rule is exactly the GC164 pi ring (isotropic) and the vacuum prefers winding 2, weakly over 0. A2
   re-run registered this: margin over winding 0 1.8e-7 per site at n 12 (~n^-5.4); winding 1 costs ~3000x more. [Plan](spec/EX-GC171_plan.md).
-- **EX-GC172** (2026-12-22, Stage A done, PI closure pending): untwisted boson ring as the fermion ring's regulator
+- **EX-GC172** (2026-12-22, Stage A, PI CLOSED): untwisted boson ring as the fermion ring's regulator
   (Scherk-Schwarz). Vacuum terms cancel with no tuning, but G has the wrong sign (lattice = supertrace rule to 2-4%).
   Ring-regulator route closed unless something else makes bosons heavier. [Note](results/EX-GC172/EX-GC172_note.md).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.

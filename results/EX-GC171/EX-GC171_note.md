@@ -2,7 +2,7 @@
 
 2026-12-22 · Claude · plan [spec/EX-GC171_plan.md](../../spec/EX-GC171_plan.md) (Stage A section frozen before any
 record) · go-ahead Richard 21:55 UTC ("go ahead and cap at 0.4 ch") · **used about 0.035 cloud core-h** of 0.4 ·
-status: done, PI closure pending · Our construction. No Pauli-Villars fields.
+status: done, PI CLOSED 2026-12-22 · Our construction. No Pauli-Villars fields.
 
 ## Result in one paragraph
 **As registered, Stage A fails its main tests, because the frozen operator turned the spinor's frame the wrong way
@@ -90,7 +90,7 @@ re-scored; the corrected reading is post hoc only.
 # Stage A2 — re-run with the consistent frame reading (EXPLORATORY)
 
 2026-12-22 · go-ahead Richard 22:06 UTC ("yes, go ahead with the re-run") · frozen section "Stage A2" of the plan
-(commit 302fd56, before any A2 record) · cap 0.1, **used 0.031 cloud core-h** · status: done, PI closure pending.
+(commit 302fd56, before any A2 record) · cap 0.1, **used 0.031 cloud core-h** · status: done, PI CLOSED 2026-12-22.
 Code `src/exgc171_a2.py`, `src/exgc171_a2_score.py`; records `exgc171_A2.json`, `exgc171_A2_score.json`.
 
 ## Result in one paragraph
@@ -133,3 +133,5 @@ Fit of the r = +1 margin over n = 8-24: slope -5.37 in log-log.
   more than trapped fermions gained in the old bags. A winding-1 bag is very unlikely.
 - Still open: what fixes n and t, the shape cycle's own dynamics and energy, a localized particle, and every
   gravity-side regulator job.
+
+**PI CLOSED 2026-12-22 (23:26 UTC): "close 171 and 172".**

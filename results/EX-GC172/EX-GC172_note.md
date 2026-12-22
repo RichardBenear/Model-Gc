@@ -2,7 +2,7 @@
 
 Our construction. Run 2026-12-22 by Claude on the PI's go-ahead ("run the stage A", 23:03 UTC). The frozen spec is
 `spec/EX-GC172_plan.md` section 6. Used 0.911 of the 1.0 core-h cap: 0.839 for the run and G1, 0.072 for the
-recomputation. Platform: Linux cloud container, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. PI closure pending.
+recomputation. Platform: Linux cloud container, Python 3.13.18, numpy 2.5.3, scipy 1.18.1. PI CLOSED 2026-12-22.
 
 ## Conclusion
 
@@ -47,3 +47,5 @@ uncancelled lattice-scale tadpole about 3x its stiffness.
 - The PI's alternating fermion/boson ring has the same spectrum, so the same verdict applies to it.
 - Caveat: this uses the Dirac-Kähler Whitney sea as the stand-in for each ring mode's 4D response, as in GC108-111.
   The supertrace rule it confirms is generic, so a true-spinor sea is not expected to change the sign.
+
+**PI CLOSED 2026-12-22 (23:26 UTC): "close 171 and 172".**
