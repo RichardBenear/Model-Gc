@@ -238,3 +238,32 @@ No option here removes the cosmological-constant subtraction (LNO stays a choice
 particle; removing the reversed-twist bag (1b, 3) removes the only particle the 164-169 line found, so a new
 localization mechanism (spatially varying n, t or winding) would be needed. The numbers in section 4 (n_h, the option 1a
 estimate) are rough desk figures, to be measured before any are relied on.
+
+## 7. Stage D0 frozen pre-run specification (2026-12-22, before any D0 record)
+Go-ahead: Richard, 2026-12-22 20:40 UTC, "go ahead with D0". Cap: the 0.3 cloud core-h requested in section 3 (no other
+cap named); own stop 0.27. Claude runs all roles. These items supersede the draft wording in section 3 where they differ.
+
+**Engine.** `src/exgc170_d0.py` reuses the GC166/167/168 engines with the field list replaced by the light field only
+(weight +1, M = 0; no PV, no pairing). t = 0.5. Z table on GC166's 11-point theta grid (pi ... pi/64), Grid(128, 32);
+V on 257 points in [0, pi], GC165 grid4; GC167 spherical free-profile Bag (19 nodes, clamp pi/64), GC168 Fermi starts.
+
+**Rings.** Tables (D0b, D0c): n = 4, 6, 8, 10, 12, 14, 16, 18, 20, 24. Bag searches (D0d), to fit the cap: n = 4, 6, 8,
+10, 12, 16, 20. Job order per ring: N = 8 at rho = 0.868 (GC167's exact-slab x curvature factor for the gradient energy,
+the more binding-friendly value; measured with PV, used here as a reading) then N = 8 at rho = 1 (gradient expansion,
+main) **only if** rho 0.868 binds; N = 4 at the binding rho only if N = 8 binds. A search runs only on rings whose vacuum
+passes GC168's check (V(0) > V(pi), V''(pi) > 0, Z(pi) > 0, minimum at pi).
+
+**Frozen forecasts.**
+- F1: V(theta) minimum at pi (last grid point) on all 10 rings.
+- F2: Z(pi) > 0 on all 10 rings.
+- F3: V(0) - V(pi) larger than GC166-168's set B value on every ring where both exist (n 4, 8, 12, 14, 16, 18, 20, 24;
+  set B entries for 4/8 are negative).
+- F4 (main): no N = 8 bag (ratio < 1 - 1e-3) at rho 0.868 or rho 1 on any searched ring with n >= 10.
+- F5: if any bag exists, |W - 1| <= 0.02 with GC169's weight code (run only then; otherwise "not applicable").
+
+**Gates.** G1: light-field V(0) - V(pi) from the closed form vs GC164's explicit mode-sum path (`exgc164.V_field`, own
+grid) <= 1e-5 relative, all 10 rings. G2: Pi(0) vs finite-difference V''(theta) at theta = pi and pi/2 <= 1e-4 relative
+(n 4, 12, 24). G3: Z(pi) at Grid(128, 32) vs Grid(192, 48) <= 1e-3 relative (n 4, 12, 24). G4: every bag optimum
+reported with its node values; if the centre node sits on the clamp pi/64 the point is "clamped" (reported, not
+re-scored). **Recompute** (`src/exgc170_d0_recompute.py`): for the best N = 8 point of 3 rings (the bound ones if any),
+B from committed node values with a different spline, Simpson integration and the shooting level solver (GC168 path).
