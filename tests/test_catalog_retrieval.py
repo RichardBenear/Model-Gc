@@ -19,6 +19,7 @@ cases = {
     'facet rank permutation holonomy': ['174T'],
     'registry heat trace rank crossing': ['174U'],
     'Clifford commutant parity character': ['174V'],
+    'support count mismatch face incidence': ['174W'],
 }
 failed = []
 for terms, expected in cases.items():

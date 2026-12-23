@@ -1,0 +1,74 @@
+{
+  "study": "EX-GC174W follow-up",
+  "data": [
+    {
+      "points": 12,
+      "cells": 39,
+      "cases": {
+        "initial": {
+          "edge": [
+            0,
+            3
+          ],
+          "complete_both": false,
+          "excess": {
+            "full": -0.040017427634211344,
+            "symmetric_ring_only": 2.1439504768395636,
+            "alternative_distance_W": -0.05482350157944893,
+            "positive_graph": 2.006076199595782
+          }
+        },
+        "complete_star": {
+          "edge": [
+            2,
+            5
+          ],
+          "complete_both": true,
+          "excess": {
+            "full": -0.2682514983216606,
+            "symmetric_ring_only": 2.4288900954034034,
+            "alternative_distance_W": -0.4009441528487514,
+            "positive_graph": 2.0910279571266983
+          }
+        }
+      }
+    },
+    {
+      "points": 18,
+      "cells": 107,
+      "cases": {
+        "initial": {
+          "edge": [
+            0,
+            1
+          ],
+          "complete_both": false,
+          "excess": {
+            "full": -0.02456289716246829,
+            "symmetric_ring_only": 0.9302534476719302,
+            "alternative_distance_W": 0.02361110923357046,
+            "positive_graph": 1.091096981816463
+          }
+        },
+        "complete_star": {
+          "edge": [
+            3,
+            51
+          ],
+          "complete_both": true,
+          "excess": {
+            "full": -0.578233325902147,
+            "symmetric_ring_only": 1.3441560363135068,
+            "alternative_distance_W": -0.4192663298954358,
+            "positive_graph": 1.060047915972973
+          }
+        }
+      }
+    }
+  ],
+  "positive_graph_check": true,
+  "initial_reproduction_maxerr": 0.0,
+  "process_cpu_seconds": 0.40625,
+  "processes": 1,
+  "numerical_threads": 1
+}
