@@ -108,7 +108,7 @@ if __name__ == '__main__':
             L = G8.CONF[name][0]; c = combi(L)
             if c: log(dict(task=['combi', L], cpu_s=c))
             todo = [t for t in tasks() if t[0] == name and not rec_path(t[0], t[1], t[3]).exists()]
-            nw = min(NW, 3) if L >= 256 else NW          # L = 256 combi ~8 GB peak in GC158: keep RAM under 13 GB
+            nw = min(NW, 3) if L >= 256 else (min(NW, 5) if L >= 128 else NW)   # GC158: L = 256 combi ~8 GB peak; keep RAM < 13 GB
             if used_h() >= STOP_H: print('stop reached'); break
             with Pool(nw) as pool:
                 for r in pool.imap_unordered(task, todo): log(r)
