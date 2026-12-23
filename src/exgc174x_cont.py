@@ -50,11 +50,11 @@ def values(met, L, Lt, m, Lam, Nz):
     return out
 
 
-def D_all(L, Lt=2.0, m=0.3, Lam=6.0, zf=4.0):
+def D_all(L, Lt=2.0, m=0.3, Lam=6.0, zf=4.0, kind='tt1'):
     Nz = int(zf * L); f0 = values(B.Metric('flat', L=L, d=4), L, Lt, m, Lam, Nz); Pi = {}
     for n in (1, 2):
-        fp = values(B.Metric('tt1', eps=DL, n=n, L=L, d=4), L, Lt, m, Lam, Nz)
-        fm = values(B.Metric('tt1', eps=-DL, n=n, L=L, d=4), L, Lt, m, Lam, Nz)
+        fp = values(B.Metric(kind, eps=DL, n=n, L=L, d=4), L, Lt, m, Lam, Nz)
+        fm = values(B.Metric(kind, eps=-DL, n=n, L=L, d=4), L, Lt, m, Lam, Nz)
         Pi[n] = {k: (fp[k] + fm[k] - 2 * f0[k]) / DL ** 2 for k in f0}
     return {k: 2 * (Pi[2][k] - Pi[1][k]) for k in Pi[1]}
 

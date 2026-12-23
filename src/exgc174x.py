@@ -15,20 +15,20 @@ import exgc137b as B
 G4 = B.gam(4); G5 = G4[0] @ G4[1] @ G4[2] @ G4[3]          # Hermitian, anticommutes with all gamma_a (checked)
 
 
-def fermion(g, m, mu=0.0):
-    D = g.operator(m)
+def fermion(g, m, mu=0.0, r=1.0):
+    D = g.operator(m, r)
     if mu: D = D + sp.kron(sp.diags(g.V), sp.csc_matrix(1j * mu * G5), format='csc')
     return D.tocsc()
 
 
-def spinfree(g, m):
+def spinfree(g, m, r=1.0):
     U = g.U; g.U = np.broadcast_to(np.eye(4, dtype=complex), U.shape).copy()
-    try: return g.operator(m).tocsc()
+    try: return g.operator(m, r).tocsc()
     finally: g.U = U
 
 
-def boson(g, m, mu=0.0):
-    D0 = spinfree(g, m); DD = (D0.conj().T @ D0).tocsr(); N = g.N
+def boson(g, m, mu=0.0, r=1.0):
+    D0 = spinfree(g, m, r); DD = (D0.conj().T @ D0).tocsr(); N = g.N
     P = sum(DD[a::4, a::4] for a in range(4)) / 4.0
     if mu: P = P + sp.diags((mu * g.V) ** 2)
     return P.tocsc(), DD
