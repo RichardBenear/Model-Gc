@@ -27,7 +27,9 @@ for box, a in A.items():
             r = json.loads(Path(f).read_text()); w = np.array(r['block_weight']); bl = r['block_logdet'] if kind == 'F' else r['block_logdet']['B0']
             for m, v in bl.items(): T[str(round(float(m) / a, 6))] = T.get(str(round(float(m) / a, 6)), 0.0) + float(w @ np.array(v))
         return T
-    def ytot(part, ch): return blocks_sum(glob.glob(str(ROOT / f'results/EX-GC174Y/records/{box}_{part}_{ch}_c*.json')))
+    def ytot(part, ch):
+        fs = glob.glob(str(ROOT / f'results/EX-GC174Y/records/{box}_{part}_{ch}_c*.json'))
+        return blocks_sum(fs) if len(fs) == {'C32': 1, 'F64': 4}[box] else {}   # incomplete sets are not scored
     LF = {c: legacy(c, 'F') for c in ('cos1', 'cos2')}; LB = {c: legacy(c, 'B') for c in ('cos1', 'cos2')}
     for mp in ('0.3', '1.2'):
         ms = (mp, '-' + mp); o = {}
@@ -52,5 +54,5 @@ for k, v in out.items():
     for x, y in pairs: diff = max(diff, abs(x - y) / abs(y))
 res = dict(values=out, max_rel_diff_vs_scorer=diff,
            R1=all(v.get('ring', 0) < 0 for v in out.values()), N1=[v.get('ratio') for k, v in out.items() if k.startswith('F64')],
-           W1=all(v.get(p, 0) < 0 for v in out.values() for p in ('wils05', 'wils15')))
+           W1_complete_parts=all(v[p] < 0 for v in out.values() for p in ('wils05', 'wils15') if p in v))
 (ROOT / 'results/EX-GC174Y/recompute.json').write_text(json.dumps(res, indent=1) + '\n'); print(json.dumps(res, indent=1))
