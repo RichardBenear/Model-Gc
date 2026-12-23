@@ -2,7 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
-Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174B/C desk checks). Update this page whenever a priority, an active study or a
+Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174T transport desk check). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -86,7 +86,8 @@ microscopic rule that fixes the geometry rather than assuming one.
   works in the continuum, which then shows the Einstein sign at long waves (R +0.33/+0.75 at ripple 16/32). The
   lattice (spacing 1/8) runs 7-32% above the continuum at small side momenta. PI: line not pursued. [Note](results/EX-GC173/EX-GC173_note.md).
 - **EX-GC174** (2026-12-23, Codex owner, PI closure pending): scalar length-pair Hessian and hardening quartic; positive smooth scalar/spinor reference, single-mode count insufficient (~75% flat residual). [Note](results/EX-GC174/EX-GC174_note.md), [Claude review](review/EX-GC174_claude_review.md), [response](review/EX-GC174_response.md).
-- **EX-GC174B/C** (2026-12-23, desk complete, PI closure pending): B: five normalized child volumes give four local invariant modes, but shared-face transport has a one-mode sign flip at odd hinges (52.3% of GC170's flat sample by parity). [B](results/EX-GC174/EX-GC174B_note.md). C: combined external Wilson + internal strain reproduces GC171's full regular flat squared spectrum at equal twists and preserves h<n moments at opposite twists, conditional on common coefficients and transport. [C](results/EX-GC174/EX-GC174C_note.md). No combined physical multiplet or finite-grain gravity. Next: resolve internal transport and physical common strain before D/E or breather simulation.
+- **EX-GC174B/C** (2026-12-23, desk complete, PI closure pending): B: five normalized child volumes give four local invariant modes, but shared-face transport has a one-mode sign flip at odd hinges (52.3% of GC170's flat sample by parity). [B](results/EX-GC174/EX-GC174B_note.md). C: combined external Wilson + internal strain reproduces GC171's full regular flat squared spectrum at equal twists and preserves h<n moments at opposite twists, conditional on common coefficients and transport. [C](results/EX-GC174/EX-GC174C_note.md). No combined physical multiplet or finite-grain gravity. Next: see GC174T for the conditional transport alternative.
+- **EX-GC174T** (2026-12-23, desk complete, PI closure pending): shared-face holonomy S5 on two tiny flat complexes (zero exact invariant sum-zero modes); intrinsic facet-rank matching minimizes the GC174 convex mismatch and gives trivial holonomy/four modes. Conditional new rule; ties, shape stress and physical dynamics unresolved. [Note](results/EX-GC174/EX-GC174T_note.md). Next: derive/reject conservative matching interaction and common strain before D/E or breather simulation.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |

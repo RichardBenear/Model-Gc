@@ -1,0 +1,385 @@
+{
+  "study": "EX-GC174T",
+  "kind": "tiny flat geometry desk checks; no gravity calculation",
+  "seed": 17420261223,
+  "samples": [
+    {
+      "points": 48,
+      "cells": 535,
+      "edges": 1265,
+      "shared_connection": {
+        "cycle_basis": 731,
+        "nonidentity_basis_loops": 624,
+        "odd_basis_loops": 396,
+        "distinct_nonidentity_generators": 107,
+        "holonomy_group_order": 120,
+        "group_orbits": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "exact_invariant_sumzero_modes": 0
+      },
+      "rank_connection": {
+        "cycle_basis": 731,
+        "nonidentity_basis_loops": 0,
+        "odd_basis_loops": 0,
+        "distinct_nonidentity_generators": 0,
+        "holonomy_group_order": 1,
+        "group_orbits": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "exact_invariant_sumzero_modes": 4
+      },
+      "hinges": {
+        "hist": {
+          "3": 173,
+          "4": 302,
+          "5": 303,
+          "6": 160,
+          "7": 39,
+          "8": 8,
+          "9": 2
+        },
+        "closed_hinges": 987,
+        "odd_hinges": 517,
+        "odd_fraction": 0.5238095238095238,
+        "excluded_open_or_noncycle": 290,
+        "shared_parity_fail": 0,
+        "rank_holonomy_fail": 0
+      },
+      "facet_adjacent_sorted_gap": {
+        "min": 3.618369893898521e-05,
+        "median": 0.008193133598110774,
+        "max": 0.06037265442792031,
+        "mean": 0.011980669774998773
+      },
+      "assignment_second_best_gap": {
+        "min": 3.6440640929086277e-07,
+        "median": 0.00012006656993273843,
+        "max": 0.003165071191947682,
+        "mean": 0.0002490756533395505
+      },
+      "rank_minimizer_max_abs": 0.0,
+      "numerical_ties_gap_below_1e_12": 0,
+      "shared_cost_total": 17.13032366171379,
+      "rank_cost_total": 5.718455393711575,
+      "shared_to_rank_cost_ratio": 2.995620754609982,
+      "shared_vertex_preservation_mean": 1.457707509881423,
+      "full_shared_face_matches": 104,
+      "rotation_frac_error": 6.106226635438361e-16,
+      "relabel_frac_error": 4.996003610813204e-16,
+      "transport_equivariance_fail_links": 0,
+      "rank_q_cost_max_abs": 3.469446951953614e-18,
+      "rank_q_quadratic_max_abs": 6.938893903907228e-18,
+      "shears": [
+        {
+          "eps": 0.0001,
+          "cells_changed": 0,
+          "edges_changed": 0,
+          "rank_cell_fraction": 0.0,
+          "rank_edge_fraction": 0.0
+        },
+        {
+          "eps": 0.001,
+          "cells_changed": 0,
+          "edges_changed": 0,
+          "rank_cell_fraction": 0.0,
+          "rank_edge_fraction": 0.0
+        },
+        {
+          "eps": 0.01,
+          "cells_changed": 7,
+          "edges_changed": 35,
+          "rank_cell_fraction": 0.013084112149532711,
+          "rank_edge_fraction": 0.02766798418972332
+        }
+      ],
+      "affine_and_polar": {
+        "affine_fraction_norm_defect": {
+          "min": 0.14945359940510303,
+          "median": 1.9801900093907452,
+          "max": 2924.286580168136,
+          "mean": 20.5278415200705
+        },
+        "pullback_metric_relative_error": 1.6709149198027783e-13,
+        "polar_norm_error": 3.774758283725532e-15,
+        "rotation_equivariance_error": 1.1865630225254345e-13,
+        "relabel_equivariance_error": 8.366529648396296e-14,
+        "affine_loop_error": 2.2010481418712163e-14,
+        "polar_loop_error": 3.1086244689504383e-15,
+        "loop_controls": 4,
+        "J_condition": {
+          "min": 1.7114647585479879,
+          "median": 5.96314467698407,
+          "max": 649.6345059901139,
+          "mean": 13.380236217617714
+        }
+      }
+    },
+    {
+      "points": 96,
+      "cells": 1548,
+      "edges": 3732,
+      "shared_connection": {
+        "cycle_basis": 2185,
+        "nonidentity_basis_loops": 1863,
+        "odd_basis_loops": 1165,
+        "distinct_nonidentity_generators": 119,
+        "holonomy_group_order": 120,
+        "group_orbits": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "exact_invariant_sumzero_modes": 0
+      },
+      "rank_connection": {
+        "cycle_basis": 2185,
+        "nonidentity_basis_loops": 0,
+        "odd_basis_loops": 0,
+        "distinct_nonidentity_generators": 0,
+        "holonomy_group_order": 1,
+        "group_orbits": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "exact_invariant_sumzero_modes": 4
+      },
+      "hinges": {
+        "hist": {
+          "3": 608,
+          "4": 868,
+          "5": 735,
+          "6": 450,
+          "7": 201,
+          "8": 65,
+          "9": 17,
+          "10": 8,
+          "11": 1
+        },
+        "closed_hinges": 2953,
+        "odd_hinges": 1562,
+        "odd_fraction": 0.5289536065018625,
+        "excluded_open_or_noncycle": 552,
+        "shared_parity_fail": 0,
+        "rank_holonomy_fail": 0
+      },
+      "facet_adjacent_sorted_gap": {
+        "min": 1.4094972237171932e-05,
+        "median": 0.008630705673079692,
+        "max": 0.07333379534716344,
+        "mean": 0.011929972610568695
+      },
+      "assignment_second_best_gap": {
+        "min": 1.3648069002638458e-08,
+        "median": 0.00012086112158629647,
+        "max": 0.00445702043733667,
+        "mean": 0.0002528433413575548
+      },
+      "rank_minimizer_max_abs": 0.0,
+      "numerical_ties_gap_below_1e_12": 0,
+      "shared_cost_total": 58.36279954042102,
+      "rank_cost_total": 18.86179105355064,
+      "shared_to_rank_cost_ratio": 3.0942342312414977,
+      "shared_vertex_preservation_mean": 1.3992497320471597,
+      "full_shared_face_matches": 292,
+      "rotation_frac_error": 9.992007221626409e-16,
+      "relabel_frac_error": 5.551115123125783e-16,
+      "transport_equivariance_fail_links": 0,
+      "rank_q_cost_max_abs": 1.734723475976807e-18,
+      "rank_q_quadratic_max_abs": 6.938893903907228e-18,
+      "shears": [
+        {
+          "eps": 0.0001,
+          "cells_changed": 0,
+          "edges_changed": 0,
+          "rank_cell_fraction": 0.0,
+          "rank_edge_fraction": 0.0
+        },
+        {
+          "eps": 0.001,
+          "cells_changed": 1,
+          "edges_changed": 5,
+          "rank_cell_fraction": 0.0006459948320413437,
+          "rank_edge_fraction": 0.0013397642015005359
+        },
+        {
+          "eps": 0.01,
+          "cells_changed": 21,
+          "edges_changed": 103,
+          "rank_cell_fraction": 0.013565891472868217,
+          "rank_edge_fraction": 0.02759914255091104
+        }
+      ],
+      "affine_and_polar": {
+        "affine_fraction_norm_defect": {
+          "min": 0.07962723900260063,
+          "median": 2.0151022553006213,
+          "max": 10570.230590083276,
+          "mean": 26.669671846566814
+        },
+        "pullback_metric_relative_error": 5.207825637449163e-13,
+        "polar_norm_error": 3.9968028886505635e-15,
+        "rotation_equivariance_error": 1.6640991637602966e-13,
+        "relabel_equivariance_error": 2.1883479380377982e-13,
+        "affine_loop_error": 2.9477476367219994e-13,
+        "polar_loop_error": 4.218847493575595e-15,
+        "loop_controls": 4,
+        "J_condition": {
+          "min": 1.69875433273777,
+          "median": 6.603006695625368,
+          "max": 11818.004951909677,
+          "mean": 42.822561341516504
+        }
+      }
+    }
+  ],
+  "regular_control": {
+    "equal_fractions": [
+      0.20000000000000004,
+      0.20000000000000004,
+      0.19999999999999998,
+      0.19999999999999998,
+      0.19999999999999998
+    ],
+    "equal_range": 5.551115123125783e-17,
+    "perturbation": 1e-07,
+    "plus_order": [
+      0,
+      1,
+      4,
+      2,
+      3
+    ],
+    "minus_order": [
+      3,
+      2,
+      4,
+      1,
+      0
+    ],
+    "plus_fraction_range": 1.856676959399728e-08,
+    "minus_fraction_range": 1.8566770121353215e-08,
+    "orders_differ": true
+  },
+  "isolated_cycle": {
+    "rows": [
+      {
+        "n": 3,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.9999999999999998,
+        "spectrum_match_abs": 1.5260290213315921e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      },
+      {
+        "n": 5,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.3819660112501051,
+        "spectrum_match_abs": 1.9984014443252818e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      },
+      {
+        "n": 7,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.19806226419516118,
+        "spectrum_match_abs": 3.9968028886505635e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      },
+      {
+        "n": 9,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.12061475842818313,
+        "spectrum_match_abs": 2.706168622523819e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      },
+      {
+        "n": 11,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.08101405277100522,
+        "spectrum_match_abs": 7.105427357601002e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      },
+      {
+        "n": 13,
+        "zero_modes": 3,
+        "twisted_branch_min_sq": 0.05811636514789594,
+        "spectrum_match_abs": 2.6645352591003757e-15,
+        "twist_holonomy_eigenvalues": [
+          -0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ]
+      }
+    ],
+    "maxerr": 7.105427357601002e-15
+  },
+  "check_pass": true,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1",
+  "worker_processes": 1,
+  "process_cpu_seconds": 0.875
+}
