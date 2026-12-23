@@ -1,0 +1,561 @@
+{
+  "study": "EX-GC174U",
+  "seed": 17420261224,
+  "triangle": {
+    "1+1+1+1+1": {
+      "count": 1,
+      "excess_min": 0.0,
+      "excess_max": 0.0,
+      "zeros": [
+        4
+      ],
+      "min_heat_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "2+1+1+1": {
+      "count": 10,
+      "excess_min": 0.2679491924311215,
+      "excess_max": 0.267949192431125,
+      "zeros": [
+        3
+      ],
+      "min_heat_gaps": [
+        0.00022635077070454201,
+        0.09786371763498014,
+        0.7339514752522054,
+        0.9993290748196846
+      ]
+    },
+    "2+2+1": {
+      "count": 15,
+      "excess_min": 0.5358983848622447,
+      "excess_max": 0.5358983848622474,
+      "zeros": [
+        2
+      ],
+      "min_heat_gaps": [
+        0.00045270154140908403,
+        0.19572743526996028,
+        1.4679029505044108,
+        1.9986581496393696
+      ]
+    },
+    "3+1+1": {
+      "count": 20,
+      "excess_min": 0.47512939691107636,
+      "excess_max": 0.4751293969110808,
+      "zeros": [
+        2
+      ],
+      "min_heat_gaps": [
+        0.00033952650963442466,
+        0.14694445600600137,
+        1.15116610427168,
+        1.9526441654345157
+      ]
+    },
+    "3+2": {
+      "count": 20,
+      "excess_min": 0.7430785893421996,
+      "excess_max": 0.7430785893422023,
+      "zeros": [
+        1
+      ],
+      "min_heat_gaps": [
+        0.000565877280340743,
+        0.2448081736409815,
+        1.8851175795238846,
+        2.9519732402542003
+      ]
+    },
+    "4+1": {
+      "count": 30,
+      "excess_min": 0.6675508824496408,
+      "excess_max": 0.6675508824496434,
+      "zeros": [
+        1
+      ],
+      "min_heat_gaps": [
+        0.00045270201284886014,
+        0.19592599005916522,
+        1.5358018664174442,
+        2.7648632409755427
+      ]
+    },
+    "5": {
+      "count": 24,
+      "excess_min": 0.8541104163781972,
+      "excess_max": 0.8541104163781998,
+      "zeros": [
+        0
+      ],
+      "min_heat_gaps": [
+        0.0005658775160597429,
+        0.24490748757968994,
+        1.9197586857593545,
+        3.488411070642561
+      ]
+    }
+  },
+  "cycles": [
+    {
+      "n": 3,
+      "zero_modes": [
+        4,
+        3
+      ],
+      "excess": 0.26794919243112236,
+      "analytic_excess": 0.2679491924311228,
+      "spectrum_error": 5.329070518200751e-15
+    },
+    {
+      "n": 5,
+      "zero_modes": [
+        4,
+        3
+      ],
+      "excess": 0.15838444032453758,
+      "analytic_excess": 0.15838444032453625,
+      "spectrum_error": 2.220446049250313e-15
+    },
+    {
+      "n": 9,
+      "zero_modes": [
+        4,
+        3
+      ],
+      "excess": 0.08748866352592799,
+      "analytic_excess": 0.08748866352592444,
+      "spectrum_error": 2.220446049250313e-15
+    }
+  ],
+  "crossing": {
+    "c0": 0.0016006400000000008,
+    "analytic_one_sided": [
+      0.080064,
+      -0.080064
+    ],
+    "numerical": [
+      {
+        "step": 0.001,
+        "left": 0.07906163975000043,
+        "right": -0.07906163975000043
+      },
+      {
+        "step": 1e-05,
+        "left": 0.08005397600398516,
+        "right": -0.08005397600398516
+      },
+      {
+        "step": 1e-07,
+        "left": 0.08006389976347728,
+        "right": -0.08006389976347728
+      }
+    ],
+    "exchanged_edge_cost": 0.0036032399999999997,
+    "physical_kinetic_jump_norm_sq": 0.0072,
+    "rank_exchange_det": -1.0,
+    "averaged_transport_singular_values": [
+      1.0,
+      1.0,
+      1.0,
+      1.1102230246251565e-16
+    ],
+    "full_fraction_gradient_norm": 0.04952779188630171
+  },
+  "graphs": [
+    {
+      "cells": 6,
+      "edges": 9,
+      "base_energy": 20.42222235724424,
+      "mass_range": [
+        0.6,
+        1.7
+      ],
+      "weight_range": [
+        0.3,
+        2.2
+      ],
+      "max_diagonal": 7.0,
+      "scaled_heat_times": [
+        0.05,
+        0.5,
+        2,
+        8,
+        32
+      ],
+      "cases": {
+        "identity": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 20.42222235724424,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 0.0,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "site_gauge_flat": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 20.422222357244237,
+          "excess": -3.552713678800501e-15,
+          "excess_per_cell": -5.921189464667501e-16,
+          "eigen_match_abs": 7.993605777301127e-15,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            -1.7763568394002505e-15,
+            -1.7763568394002505e-15,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "single_nonbridge_twist": {
+          "zeros": 3,
+          "expected_zeros": 3,
+          "holonomy_order": 2,
+          "nonidentity_loops": 3,
+          "energy": 20.60476506244938,
+          "excess": 0.18254270520514027,
+          "excess_per_cell": 0.030423784200856712,
+          "eigen_match_abs": 0.3870582456254441,
+          "heat_gaps": [
+            7.405078150668487e-08,
+            8.083413452553145e-05,
+            0.005411167379214987,
+            0.15466210545118653,
+            0.6674115718877425
+          ],
+          "shifted_logdet_gap": 0.0006035539181858951,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "random_links": {
+          "zeros": 0,
+          "expected_zeros": 0,
+          "holonomy_order": 120,
+          "nonidentity_loops": 4,
+          "energy": 21.33644292309902,
+          "excess": 0.9142205658547802,
+          "excess_per_cell": 0.15237009430913004,
+          "eigen_match_abs": 0.7005755005584786,
+          "heat_gaps": [
+            5.734971647797238e-06,
+            0.004237750429840759,
+            0.11513028941177161,
+            1.0871572619675423,
+            3.3238479954577116
+          ],
+          "shifted_logdet_gap": 0.012321313561209024,
+          "same_spectrum_signed_pair_gap": 0.0
+        }
+      }
+    },
+    {
+      "points": 12,
+      "cells": 39,
+      "edges": 81,
+      "base_energy": 168.95870293816878,
+      "mass_range": [
+        0.04112495407774297,
+        5.64944184736161
+      ],
+      "weight_range": [
+        0.13362707222091072,
+        2.664464727100578
+      ],
+      "max_diagonal": 39.96541452210447,
+      "scaled_heat_times": [
+        0.05,
+        0.5,
+        2,
+        8,
+        32
+      ],
+      "cases": {
+        "identity": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 168.95870293816878,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 0.0,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "site_gauge_flat": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 168.95870293816878,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 4.973799150320701e-14,
+          "heat_gaps": [
+            0.0,
+            2.842170943040401e-14,
+            0.0,
+            -1.4210854715202004e-14,
+            -1.4210854715202004e-14
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "single_nonbridge_twist": {
+          "zeros": 3,
+          "expected_zeros": 3,
+          "holonomy_order": 2,
+          "nonidentity_loops": 18,
+          "energy": 169.0479808160125,
+          "excess": 0.08927787784372754,
+          "excess_per_cell": 0.0022891763549673727,
+          "eigen_match_abs": 0.07203047712613397,
+          "heat_gaps": [
+            0.0,
+            9.805489753489383e-12,
+            9.190159744321136e-09,
+            6.601220448487766e-06,
+            0.0019798250795552974
+          ],
+          "shifted_logdet_gap": 2.9091324904584326e-09,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "random_links": {
+          "zeros": 0,
+          "expected_zeros": 0,
+          "holonomy_order": 120,
+          "nonidentity_loops": 43,
+          "energy": 170.23751437661468,
+          "excess": 1.2788114384458993,
+          "excess_per_cell": 0.03279003688322819,
+          "eigen_match_abs": 1.3503727547748188,
+          "heat_gaps": [
+            4.120831817999715e-07,
+            0.0003592240745717845,
+            0.015208849147370529,
+            0.2887354997904765,
+            1.5935437891027853
+          ],
+          "shifted_logdet_gap": 0.0016379622180693332,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "shared_face": {
+          "zeros": 0,
+          "expected_zeros": 0,
+          "holonomy_order": 120,
+          "nonidentity_loops": 27,
+          "energy": 169.64601377941386,
+          "excess": 0.687310841245079,
+          "excess_per_cell": 0.017623354903719975,
+          "eigen_match_abs": 1.3984666126113936,
+          "heat_gaps": [
+            2.0137369460826449e-07,
+            0.00017633168286579348,
+            0.00753801252577091,
+            0.14113732279248836,
+            0.6302468139376245
+          ],
+          "shifted_logdet_gap": 0.0008109092767654147,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "facet_rank_flat": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 168.95870293816876,
+          "excess": -2.842170943040401e-14,
+          "excess_per_cell": -7.287617802667694e-16,
+          "eigen_match_abs": 4.263256414560601e-14,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            -1.4210854715202004e-14,
+            -1.4210854715202004e-14,
+            -1.0658141036401503e-14
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        }
+      }
+    },
+    {
+      "points": 18,
+      "cells": 107,
+      "edges": 240,
+      "base_energy": 518.7053784761413,
+      "mass_range": [
+        0.05246403727968842,
+        9.80678191180565
+      ],
+      "weight_range": [
+        0.025604981755823125,
+        5.046299526124625
+      ],
+      "max_diagonal": 98.61571606406669,
+      "scaled_heat_times": [
+        0.05,
+        0.5,
+        2,
+        8,
+        32
+      ],
+      "cases": {
+        "identity": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 518.7053784761413,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 0.0,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "site_gauge_flat": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 518.7053784761413,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 2.4158453015843406e-13,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "single_nonbridge_twist": {
+          "zeros": 3,
+          "expected_zeros": 3,
+          "holonomy_order": 2,
+          "nonidentity_loops": 25,
+          "energy": 518.7500943822166,
+          "excess": 0.04471590607533926,
+          "excess_per_cell": 0.00041790566425550714,
+          "eigen_match_abs": 0.039143995710048785,
+          "heat_gaps": [
+            5.684341886080802e-14,
+            5.652509571518749e-10,
+            1.153184143731778e-07,
+            1.2845547189499484e-05,
+            0.0003470990947107566
+          ],
+          "shifted_logdet_gap": 1.6867943486431614e-08,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "random_links": {
+          "zeros": 0,
+          "expected_zeros": 0,
+          "holonomy_order": 120,
+          "nonidentity_loops": 132,
+          "energy": 521.4962305025186,
+          "excess": 2.7908520263773653,
+          "excess_per_cell": 0.02608272921848005,
+          "eigen_match_abs": 0.8046070455677405,
+          "heat_gaps": [
+            2.3484204803025932e-07,
+            0.00020669898952974108,
+            0.009095021153939342,
+            0.2123848509876325,
+            2.0605479219448455
+          ],
+          "shifted_logdet_gap": 0.0009961105585034602,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "shared_face": {
+          "zeros": 0,
+          "expected_zeros": 0,
+          "holonomy_order": 120,
+          "nonidentity_loops": 117,
+          "energy": 520.2452486548565,
+          "excess": 1.539870178715205,
+          "excess_per_cell": 0.014391310081450514,
+          "eigen_match_abs": 0.913964553785485,
+          "heat_gaps": [
+            1.1439709624028183e-07,
+            0.00010099327397483648,
+            0.004493490476647821,
+            0.10842197772706186,
+            1.0286811957432462
+          ],
+          "shifted_logdet_gap": 0.000493745346147989,
+          "same_spectrum_signed_pair_gap": 0.0
+        },
+        "facet_rank_flat": {
+          "zeros": 4,
+          "expected_zeros": 4,
+          "holonomy_order": 1,
+          "nonidentity_loops": 0,
+          "energy": 518.7053784761413,
+          "excess": 0.0,
+          "excess_per_cell": 0.0,
+          "eigen_match_abs": 2.2737367544323206e-13,
+          "heat_gaps": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "shifted_logdet_gap": 0.0,
+          "same_spectrum_signed_pair_gap": 0.0
+        }
+      }
+    }
+  ],
+  "checks": {
+    "triangle_classes": true,
+    "cycles": true,
+    "crossing": true,
+    "graph": true
+  },
+  "pass_all": true,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1",
+  "processes": 1,
+  "numerical_threads": 1,
+  "process_cpu_seconds": 0.15625
+}
