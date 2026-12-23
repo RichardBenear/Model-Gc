@@ -1,6 +1,6 @@
 # EX-GC174X — Shared-strain bosons for the construction-B spinor, with no Pauli–Villars (results)
 
-2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI closure pending.
+2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI CLOSED 2026-12-23 23:23 UTC ("close 174Y and X").
 [Plan and pre-run spec](../../spec/EX-GC174X_plan.md) (pre-run spec aee3f009, addendum 1 398048e3 before any lattice record).
 Engine `src/exgc174x.py`; driver `src/exgc174x_run.py`; continuum `src/exgc174x_cont.py`; gates `src/exgc174x_gates.py`;
 scorer `src/exgc174x_score.py` → [scores.json](scores.json); recompute `src/exgc174x_recompute.py` → [recompute.json](recompute.json).
