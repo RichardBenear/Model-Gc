@@ -3,6 +3,7 @@
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
 Last updated 2026-12-23 (Claude, after EX-GC173). Update this page whenever a priority, an active study or a
+Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174 desk derivation). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -88,6 +89,8 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC174** (2026-12-23, reserved): vacuum-microstructure branch (fixing the boson ring; discrete breathers).
   ChatGPT/Codex does the initial parts (PI).
 - Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
+- **EX-GC173** (2026-12-23, PI CLOSED according to Claude's [open PR #231](https://github.com/RichardBenear/Model-Gc/pull/231); record awaiting merge): wide-box continuum recovers the Einstein sign at long waves; 7–32% lattice excess at small transverse momenta; wider-box line not pursued.
+- **EX-GC174** (2026-12-23, Codex owner, analytical operator derived; PI closure pending): constrained complementary length mismatch yields a positive scalar operator and hardening quartic. Smooth true-spinor + scalar reference has attractive curvature coefficient, but an actual single boson branch fails flat-vacuum count (~75% residual). Four branches are only a diagnostic, not derived. [Note](results/EX-GC174/EX-GC174_note.md). Next: Claude reviews physical mode count, transport and curvature assumptions; no production or breather run yet.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
