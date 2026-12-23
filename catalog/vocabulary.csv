@@ -38,3 +38,4 @@ stress / pressure sources,stress|pressure|rho ?\+ ?3p
 real-time dynamics,real[- ]time|real frequency|time evolution|leapfrog
 binding energy,binding energy|bound (pair|state)
 local normal ordering,normal ordering|\bLNO\b
+vacuum ordering / condensate,condensate|four-fermion|Nambu|\bNJL\b|Goldstone|spontaneous (ordering|symmetry breaking|mass)|gap equation|composite (boson|scalar)|Hubbard-Stratonovich|auxiliary[- ]field|dynamical mass
