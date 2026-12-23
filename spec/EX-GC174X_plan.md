@@ -82,3 +82,52 @@ own stop at 6 after Stage 3 L = 16.
 ## Not claimed
 No particle, no matter source, no Lorentzian dynamics. The bosons are a hypothesis for the counting, not derived from
 GC174W's microscopic interaction. Only Richard closes this study and approves compute.
+
+## Pre-run implementation spec (frozen before production, 2026-12-23, after Richard's go-ahead)
+Go-ahead: "GC174W completed. Go ahead with your plan and 10 PC core-hours. Use up to 8 cores." (Richard, 18:44 UTC).
+GC174W (Codex) found that simplex-centred volume modes cannot pair the vertex spinor (count mismatch) and left an
+event-centred design open. GC174X is that event-centred case: 4 real scalars per vertex, the spinor's own support.
+
+**What changes from the stages above (decided before any production number):**
+- Stage 3 reuses the **EX-GC158 fermion records** (committed, block by block, PC). The new runs compute only the
+  bosons on exactly the same builds, blocks and masses: `src/exgc174x_run.py`, boxes C32 (a = 1/4, physical ripple 8),
+  F64, F128, F256 (a = 1/8, physical ripple 8, 16, 32), transverse physical 2, masses ±(0.3, 0.6, 0.9, 1.2) physical,
+  eps 0.01, EX-GC158 translate trick. No internal ring in Stage 3 (pure multiplet: one Dirac + 4 scalars).
+- Boson kinds: B0 = ¼ tr_spin(D0†D0), U → 1 (the hypothesis). BS = ¼ tr_spin(D†D) with the true U (the
+  "spin-traced square", the alternative), on C32 and F64 only (diagnostic).
+- Stage 2 is automatic (the ±m pairing of the whole multiplet). The scored lattice quantity is the **paired even part**
+  D̄ = ½[D(+m) + D(−m)] of the signed action S = ln|det D| − 2 ln det P, per mass. Einstein sign = negative D (same
+  sign as D_EH, EX-GC158 convention).
+- Stage 4 (wide box) is not run in this cap.
+
+**Leading-order expectation (heat kernel, Λ² part).** Fermion alone: ½ tr a1 = −R/6; each scalar a1 = (1/6 − ξ)R.
+The cutoff-scale R coefficient of S is ∝ R/6 + 2(1/6 − ξ)R: ξ = 0 (B0) gives R/2 = 3× the fermion alone and the same
+(attractive) sign; ξ = 1/4 (BS-like) gives 0 (cancels, the GC172 route).
+
+**Gates (fail = stop and report):**
+- G1 flat identity ‖D†D − P_B⊗I‖ ≤ 1e-12 on one C32 block; G2 frame-gauge: P_B on the 'gauge' metric (pure frame
+  rotation) equals flat to 1e-10 relative (small box); G3 the cloud fermion ln det of one C32 block reproduces the
+  GC158 PC record to 1e-8 relative; G4 uniform strain with ring n = 4 (t = 0.5, bosons periodic, fermions
+  antiperiodic in the ring) on the L = 8 dev box: signed Π_uni equals the twist-only number computed from the bosons
+  alone, to 1e-6 relative.
+
+**Scores (forecasts):**
+- S1 sign: D̄_signed(B0) < 0 (Einstein sign) for all 4 masses on F64, F128 and F256 (12 values).
+- S2 size relative to the fermion alone: ratio D̄_signed(B0) / D̄_fermion between 1.5 and 6 (leading order 3) at F64
+  and F128, all masses.
+- S3 cutoff scaling: |D̄_signed(B0)| at F64 over C32 (same physical box, spacing halved) between 2.5 and 6 for all
+  masses (leading order 4, Λ² ∝ 1/a²).
+- S4 continuum check of the boson: the PV-weighted combination (EX-GC158 weights 1, −2, 9/7, −2/7 over the 4 masses,
+  paired) of −2 ln det P_B on F256 lies within 15% of the continuum minimal scalar (ξ = 0) in the same box
+  (`src/exgc174x_cont.py`, Lam 6, zf 4, as the EX-GC158 targets), and closer to it than to the continuum spin-traced
+  square.
+- S5 (alternative): |D̄_signed(BS)| < 0.3 |D̄_signed(B0)| at F64 for all masses (a1 cancels with the spin-traced square).
+
+Separate recomputation: `src/exgc174x_recompute.py` reads only the raw block records (both studies) and rebuilds D,
+the pairings and S1-S5 without the scorer; the continuum boson is recomputed by a second formula (explicit
+Σ_a E_a† S² E_a + m² S² matrix instead of the spin trace). Shared dependencies: exgc137b/147/155 geometry and the
+EX-GC158 records.
+
+Cost: measured C32 boson task (B0 + BS) 105 cloud s ≈ the GC158 fermion PC task (103 s). Estimate PC: C32 0.1,
+F64 1.4, F128 1.6, F256 3.8, combis ~0.5 → ~7.5 core-h. In-run stop 9.5 core-h (order C32, F64, F128, F256, so a stop
+truncates the largest box). Workers 8 (3 at L = 256 for memory, as GC158).
