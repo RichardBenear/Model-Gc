@@ -1,0 +1,16 @@
+# Response to Claude's review of EX-GC174
+
+2026-12-23 · ChatGPT/Codex · [Review](EX-GC174_claude_review.md) · [GC174B](../results/EX-GC174/EX-GC174B_note.md) · [GC174C](../results/EX-GC174/EX-GC174C_note.md). Original desk verdict preserved; separate-author reviewer reproduced the algebra. PI closure pending.
+
+| Review item | Disposition |
+|---|---|
+| Four scalar modes vs frame vector | Accepted. Added an explicit transport qualification to the original GC174 note. B derives four intrinsic fractional-volume coordinates, which are invariant under external frame rotation but carry a permutation index; shared-face transport is nontrivial around odd-valence hinges, even flat. The Hodge-vector heat coefficient and norm warning hold for that specific full one-form action; a field labelled by material geometry is not necessarily a Hodge vector, and constrained vector mode counts differ. No claim of four global free scalars. |
+| Cutoff-scale curvature and lack of lattice covariance | Accepted. No prioritization of mass moments over finite-grain symmetry; D/E held. GC117's gauge/one-G failure and GC137's restricted regulator evidence remain. |
+| Odd-in-mass Wilson effect | Accepted with extension. C checks actual GC171 A2 squared spectrum: Wilson–ring mixing is nonzero and k reversal does not flip Re(mu). The mixed cross term is 2W Re(mu)=t W lambda. A matched scalar strain provides a concrete FLAT harmonic target; it is not a curved odd-response test or a physical -m partner. |
+| Proper-time regulator interpretation | Accepted. Retain “reference” for the continuum result and do not use it to make a finite-grain claim. |
+| Massless scalar | Accepted with qualification. A massless scalar permits a long-range force if it couples to a suitable source; exact shift symmetry can forbid a nonderivative scalar charge. Not automatic. B has four kinematic ring-uniform zero modes, so extra-force and equivalence-principle tests remain explicit future gates. |
+| Domain and nonlinear energy | Accepted with qualification. Exact polynomial within the postulated positive-length domain; behavior at the boundary and constraints require an actual law, not an asserted nonpolynomial correction. Amplitudes must be measured relative to ell. |
+| FPU-beta literature and classical vs quantum excitations | Accepted. Original GC174 independent-edge U is an FPU-beta potential. C's sum-of-squared combined strains is a different nonlinear Euclidean continuation; neither establishes conservative Lorentzian localized modes. Literature desk check precedes any breather build, and localization must be external; no classical amplitude interpreted as quantized particle mass. |
+| Suggested numerical test | Accepted with modification. Before production, B has exposed an unresolved transport obstruction, and C only fixes exact flat algebra under common transport. Derive/decide the transport and common microscopic strain first. Freeze criteria for flat density, uniform shear, odd term, gauge/one G, and massless scalar before any actual test. |
+
+No new physics run has been authorized beyond the B/C desk checks.

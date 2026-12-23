@@ -1,0 +1,2761 @@
+{
+  "study": "EX-GC174B/C",
+  "kind": "EXPLORATORY desk rank, transport and flat operator identities; no production",
+  "check_pass": true,
+  "B": {
+    "fractions": [
+      0.12999999999999995,
+      0.18000000000000008,
+      0.19,
+      0.2300000000000001,
+      0.2700000000000001
+    ],
+    "sum": 1.0000000000000002,
+    "rank": 4,
+    "jacobian_singular_values": [
+      1.8385911366235559,
+      1.2369686479178001,
+      1.0071866752325962,
+      0.8092875343962962
+    ],
+    "fd_jacobian_max_abs": 4.053979374418759e-12,
+    "affine_and_rotation_max_abs": 2.498001805406602e-16,
+    "relabel_max_abs": 1.6653345369377348e-16,
+    "basis_orthonormal_error": 2.220446049250313e-16,
+    "sum_zero_basis_error": 1.1102230246251565e-16,
+    "invariant_map_equal_vacuum_rank": 0,
+    "invariant_map_generic_rank": 4,
+    "invariant_map_generic_fd_error": 9.308713522226952e-12,
+    "invariant_map_generic_singular_values": [
+      0.2536521365399968,
+      0.016738841802099187,
+      0.0006323148613586064,
+      4.835826366387241e-06
+    ],
+    "projected_ring_modes": 32,
+    "projected_ring_zero_modes": 4,
+    "projected_ring_lowest": -1.2197765136326146e-15,
+    "loop_rows": [
+      {
+        "n": 3,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -1.0,
+          0.9999999999999999,
+          1.0,
+          1.0000000000000002
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 4,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      },
+      {
+        "n": 5,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 6,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      },
+      {
+        "n": 7,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -1.0,
+          0.9999999999999997,
+          1.0000000000000004,
+          1.0000000000000007
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 8,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      },
+      {
+        "n": 9,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -1.0,
+          0.9999999999999997,
+          1.0000000000000004,
+          1.0000000000000007
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 10,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      },
+      {
+        "n": 11,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -1.0,
+          0.9999999999999999,
+          0.9999999999999999,
+          1.0000000000000002
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 12,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      },
+      {
+        "n": 13,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          -1.0,
+          0.9999999999999998,
+          1.0,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          -0.9999999999999998,
+          0.9999999999999999,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        "det_H": -1.0,
+        "neg_modes": 1
+      },
+      {
+        "n": 14,
+        "H": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "four_mode_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "relabel_eigenvalues": [
+          0.9999999999999998,
+          1.0,
+          1.0000000000000002,
+          1.0000000000000004
+        ],
+        "det_H": 1.0,
+        "neg_modes": 0
+      }
+    ],
+    "parity_prediction_max_abs": 4.440892098500626e-16,
+    "relabel_holonomy_max_abs": 4.440892098500626e-16,
+    "archived_GC170_4D_histogram": {
+      "3": 7819,
+      "4": 11933,
+      "5": 10600,
+      "6": 7105,
+      "7": 3825,
+      "8": 1624,
+      "9": 599,
+      "10": 193,
+      "11": 47,
+      "12": 15,
+      "14": 1
+    },
+    "archived_total": 43761,
+    "archived_odd": 22890,
+    "archived_odd_fraction": 0.5230684856378968,
+    "archived_max_abs_flat_Regge_deficit": 1.971756091734278e-13
+  },
+  "C": {
+    "checks": {
+      "actual_GC171_spectrum_abs": 8.526512829121202e-14,
+      "scalar_square_spectrum_abs": 8.526512829121202e-14,
+      "edge_mixed_form_abs": 1.4210854715202004e-14,
+      "normalized_moments_below_n_abs": 3.9968028886505635e-15,
+      "first_unmatched_moment_abs": 4.507404261050543e-15,
+      "euclidean_min": -2.1467203015212988e-16,
+      "time_factor_min": 1.0,
+      "time_affine_abs": 1.4210854715202004e-14,
+      "sign_reversal_cross_check_abs": 2.1316282072803006e-14
+    },
+    "rows": [
+      {
+        "n": 4,
+        "probe": 0,
+        "p": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.0,
+        "W": 0.0,
+        "mixed_to_ring_ratio": 0.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0,
+        "periodic_sq": [
+          0.0,
+          0.49999999999999994,
+          1.0,
+          0.5000000000000001
+        ],
+        "antiperiodic_sq": [
+          0.1464466094067262,
+          0.8535533905932737,
+          0.8535533905932738,
+          0.14644660940672632
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": null,
+        "logdet_separable_same_external_minus_Fantiperiodic": null,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": null,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.0625
+      },
+      {
+        "n": 4,
+        "probe": 1,
+        "p": [
+          0.1,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.009966711079379185,
+        "W": 0.0049958347219741794,
+        "mixed_to_ring_ratio": 0.009991669443948359,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0024979173609870897,
+        "periodic_sq": [
+          0.009991669443948468,
+          0.5149875041659225,
+          1.0199833388878967,
+          0.5149875041659228
+        ],
+        "antiperiodic_sq": [
+          0.1579015249630537,
+          0.8720734833687915,
+          0.8720734833687916,
+          0.15790152496305382
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.9481120033840926,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.9774527042844672,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.9774527042844778,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.06008677195668823
+      },
+      {
+        "n": 4,
+        "probe": 2,
+        "p": [
+          1.5707963267948966,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 1.0,
+        "W": 0.9999999999999999,
+        "mixed_to_ring_ratio": 1.9999999999999998,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.49999999999999994,
+        "periodic_sq": [
+          1.9999999999999998,
+          3.4999999999999996,
+          5.0,
+          3.5
+        ],
+        "antiperiodic_sq": [
+          2.4393398282201786,
+          4.560660171779821,
+          4.560660171779821,
+          2.4393398282201786
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.010278626119826662,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.194048723128243,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.194048723128243,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.0081
+      },
+      {
+        "n": 4,
+        "probe": 3,
+        "p": [
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "S": 4.0,
+        "W": 3.9999999999999996,
+        "mixed_to_ring_ratio": 7.999999999999999,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.9999999999999998,
+        "periodic_sq": [
+          19.999999999999996,
+          24.499999999999996,
+          28.999999999999996,
+          24.499999999999996
+        ],
+        "antiperiodic_sq": [
+          21.31801948466053,
+          27.68198051533946,
+          27.68198051533946,
+          21.31801948466053
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0002944190910749711,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.6795642741667631,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.203870311724305,
+        "normalized_moment_max_abs": 0.0,
+        "first_unmatched_normalized_moment_pred": 0.0005797731029110075
+      },
+      {
+        "n": 4,
+        "probe": 4,
+        "p": [
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "S": 5.99903913064743e-32,
+        "W": 8.0,
+        "mixed_to_ring_ratio": 16.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 4.0,
+        "periodic_sq": [
+          64.0,
+          72.5,
+          81.0,
+          72.5
+        ],
+        "antiperiodic_sq": [
+          66.48959235991434,
+          78.51040764008565,
+          78.51040764008566,
+          66.48959235991435
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -4.7892146888273146e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.4539524530414951,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -5.908030425791187,
+        "normalized_moment_max_abs": 0.0,
+        "first_unmatched_normalized_moment_pred": 0.00012126504362550631
+      },
+      {
+        "n": 4,
+        "probe": 5,
+        "p": [
+          0.6100117188868515,
+          -2.177433685097172,
+          1.110843915284403,
+          0.25788241863337724
+        ],
+        "S": 1.8711550094249008,
+        "W": 2.339629074792513,
+        "mixed_to_ring_ratio": 4.679258149585026,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.1698145373962565,
+        "periodic_sq": [
+          7.345019217039371,
+          10.184648291831884,
+          13.024277366624396,
+          10.184648291831884
+        ],
+        "antiperiodic_sq": [
+          8.176727316991617,
+          12.192569266672152,
+          12.192569266672152,
+          8.176727316991617
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0016367876832745765,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9687923960312315,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -2.6349534911207124,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.0022596017958697113
+      },
+      {
+        "n": 4,
+        "probe": 6,
+        "p": [
+          0.18046626309566394,
+          -1.1913012953146063,
+          -3.0052664315534314,
+          1.1794754146659505
+        ],
+        "S": 1.7679782992198443,
+        "W": 3.2551005698055993,
+        "mixed_to_ring_ratio": 6.5102011396111985,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.6275502849027996,
+        "periodic_sq": [
+          12.363658018768582,
+          16.11875858857418,
+          19.87385915837978,
+          16.11875858857418
+        ],
+        "antiperiodic_sq": [
+          13.463501511627173,
+          18.77401566552119,
+          18.77401566552119,
+          13.463501511627175
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0007783320301957275,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.8487998471703584,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.280547012662458,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 0.0012745517112972018
+      },
+      {
+        "n": 4,
+        "probe": 7,
+        "p": [
+          -0.5111178924440662,
+          -1.240472638447626,
+          2.7063711877832297,
+          -0.6567204671882401
+        ],
+        "S": 1.684561880876177,
+        "W": 2.9182305085783327,
+        "mixed_to_ring_ratio": 5.836461017156665,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.4591152542891663,
+        "periodic_sq": [
+          10.200631182073533,
+          13.618861690651865,
+          17.037092199230198,
+          13.618861690651865
+        ],
+        "antiperiodic_sq": [
+          11.201807718377385,
+          16.035915662926346,
+          16.035915662926346,
+          11.201807718377387
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0010583064100568862,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9027870198317576,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.0027765561216793,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.0016204046825180163
+      },
+      {
+        "n": 4,
+        "probe": 8,
+        "p": [
+          -2.8615550622492614,
+          2.0360303690956787,
+          -1.4471377451264447,
+          2.066112281735717
+        ],
+        "S": 2.6339888273160112,
+        "W": 5.7616430188128565,
+        "mixed_to_ring_ratio": 11.523286037625713,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.8808215094064282,
+        "periodic_sq": [
+          35.830519103550934,
+          42.09216212236379,
+          48.35380514117665,
+          42.09216212236379
+        ],
+        "antiperiodic_sq": [
+          37.664511882391814,
+          46.51981236233576,
+          46.51981236233577,
+          37.664511882391814
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.00012519293355595096,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.5667501183047481,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.991543031431608,
+        "normalized_moment_max_abs": 0.0,
+        "first_unmatched_normalized_moment_pred": 0.0002812098922581196
+      },
+      {
+        "n": 4,
+        "probe": 9,
+        "p": [
+          1.0018731340797205,
+          -0.9030199172268882,
+          -0.35588083503478396,
+          2.1267958867114
+        ],
+        "S": 2.169143905146995,
+        "W": 2.432485882013715,
+        "mixed_to_ring_ratio": 4.86497176402743,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.2162429410068576,
+        "periodic_sq": [
+          8.086131471343037,
+          11.018617353356753,
+          13.951103235370468,
+          11.018617353356753
+        ],
+        "antiperiodic_sq": [
+          8.945036700451041,
+          13.092198006262464,
+          13.092198006262464,
+          8.945036700451041
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0013489232091448145,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9290343701244037,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -2.8153897955485006,
+        "normalized_moment_max_abs": 0.0,
+        "first_unmatched_normalized_moment_pred": 0.0019521334811604212
+      },
+      {
+        "n": 4,
+        "probe": 10,
+        "p": [
+          2.0159871672965695,
+          -2.526510346452859,
+          2.588605251327217,
+          0.45642105003354727
+        ],
+        "S": 1.617635059779568,
+        "W": 5.200679703143307,
+        "mixed_to_ring_ratio": 10.401359406286614,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.6003398515716536,
+        "periodic_sq": [
+          28.664704434466323,
+          34.36538413760963,
+          40.06606384075294,
+          34.36538413760963
+        ],
+        "antiperiodic_sq": [
+          30.33439486214448,
+          38.39637341307478,
+          38.39637341307478,
+          30.334394862144485
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0001946425347600922,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.6289475076156013,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.567046351446804,
+        "normalized_moment_max_abs": 0.0,
+        "first_unmatched_normalized_moment_pred": 0.0004098263209693388
+      },
+      {
+        "n": 4,
+        "probe": 11,
+        "p": [
+          -0.3144821929899222,
+          0.5679800607619798,
+          -0.8046109236155212,
+          0.8329671546897148
+        ],
+        "S": 1.4517557683034186,
+        "W": 0.839979165904515,
+        "mixed_to_ring_ratio": 1.67995833180903,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.4199895829522575,
+        "periodic_sq": [
+          2.1573207674570636,
+          3.497299933361578,
+          4.837279099266094,
+          3.497299933361579
+        ],
+        "antiperiodic_sq": [
+          2.549791578501802,
+          4.444808288221354,
+          4.444808288221355,
+          2.5497915785018024
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.006294814616945921,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9822690746289524,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.7923149576507886,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.00588826843578847
+      },
+      {
+        "n": 4,
+        "probe": 12,
+        "p": [
+          -2.100842961977734,
+          -0.19557557110804824,
+          0.6797063650513051,
+          0.3638756822353302
+        ],
+        "S": 1.303917477244642,
+        "W": 1.81235578124737,
+        "mixed_to_ring_ratio": 3.62471156249474,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.906177890623685,
+        "periodic_sq": [
+          4.588550955065407,
+          6.900906736312777,
+          9.213262517560146,
+          6.900906736312777
+        ],
+        "antiperiodic_sq": [
+          5.265824282876845,
+          8.535989189748708,
+          8.53598918974871,
+          5.265824282876845
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0035439495027116408,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.112787358152982,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.9578769731780685,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.003967937655415364
+      },
+      {
+        "n": 6,
+        "probe": 0,
+        "p": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.0,
+        "W": 0.0,
+        "mixed_to_ring_ratio": 0.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0,
+        "periodic_sq": [
+          0.0,
+          0.24999999999999994,
+          0.7499999999999999,
+          1.0,
+          0.7500000000000002,
+          0.24999999999999994
+        ],
+        "antiperiodic_sq": [
+          0.06698729810778065,
+          0.49999999999999994,
+          0.9330127018922194,
+          0.9330127018922194,
+          0.5000000000000001,
+          0.06698729810778081
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": null,
+        "logdet_separable_same_external_minus_Fantiperiodic": null,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": null,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.005859375
+      },
+      {
+        "n": 6,
+        "probe": 1,
+        "p": [
+          0.1,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.009966711079379185,
+        "W": 0.0049958347219741794,
+        "mixed_to_ring_ratio": 0.009991669443948359,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0024979173609870897,
+        "periodic_sq": [
+          0.009991669443948468,
+          0.2624895868049355,
+          0.7674854215269096,
+          1.0199833388878967,
+          0.76748542152691,
+          0.2624895868049355
+        ],
+        "antiperiodic_sq": [
+          0.07764828249136528,
+          0.5149875041659225,
+          0.9523267258404801,
+          0.9523267258404801,
+          0.5149875041659228,
+          0.07764828249136546
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.254525430550566,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.303117309733211,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.3031173097332234,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 0.005523312012582355
+      },
+      {
+        "n": 6,
+        "probe": 2,
+        "p": [
+          1.5707963267948966,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 1.0,
+        "W": 0.9999999999999999,
+        "mixed_to_ring_ratio": 1.9999999999999998,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.49999999999999994,
+        "periodic_sq": [
+          1.9999999999999998,
+          2.7499999999999996,
+          4.249999999999999,
+          5.0,
+          4.250000000000001,
+          2.7499999999999996
+        ],
+        "antiperiodic_sq": [
+          2.2009618943233416,
+          3.4999999999999996,
+          4.799038105676658,
+          4.799038105676658,
+          3.5,
+          2.200961894323342
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0005210401336643855,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.783324197339648,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -1.783324197339648,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 0.00027337499999999996
+      },
+      {
+        "n": 6,
+        "probe": 3,
+        "p": [
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "S": 4.0,
+        "W": 3.9999999999999996,
+        "mixed_to_ring_ratio": 7.999999999999999,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.9999999999999998,
+        "periodic_sq": [
+          19.999999999999996,
+          22.249999999999996,
+          26.749999999999996,
+          28.999999999999996,
+          26.75,
+          22.249999999999996
+        ],
+        "antiperiodic_sq": [
+          20.602885682970022,
+          24.499999999999996,
+          28.39711431702997,
+          28.39711431702997,
+          24.499999999999996,
+          20.602885682970022
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.5259162974577976e-06,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.0191268016293655,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -6.30558367291701,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 5.235020214304953e-06
+      },
+      {
+        "n": 6,
+        "probe": 4,
+        "p": [
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "S": 5.99903913064743e-32,
+        "W": 8.0,
+        "mixed_to_ring_ratio": 16.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 4.0,
+        "periodic_sq": [
+          64.0,
+          68.25,
+          76.75,
+          81.0,
+          76.75,
+          68.25
+        ],
+        "antiperiodic_sq": [
+          65.13878406783228,
+          72.5,
+          79.86121593216772,
+          79.86121593216772,
+          72.5,
+          65.13878406783228
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.6571677363685922e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.680892842848376,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -8.862009644423992,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 5.007658551636278e-07
+      },
+      {
+        "n": 6,
+        "probe": 5,
+        "p": [
+          0.6100117188868515,
+          -2.177433685097172,
+          1.110843915284403,
+          0.25788241863337724
+        ],
+        "S": 1.8711550094249008,
+        "W": 2.339629074792513,
+        "mixed_to_ring_ratio": 4.679258149585026,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.1698145373962565,
+        "periodic_sq": [
+          7.345019217039371,
+          8.764833754435628,
+          11.60446282922814,
+          13.024277366624396,
+          11.604462829228142,
+          8.764833754435628
+        ],
+        "antiperiodic_sq": [
+          7.725457375736666,
+          10.184648291831884,
+          12.643839207927103,
+          12.643839207927103,
+          10.184648291831884,
+          7.725457375736667
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -3.310994737404371e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.4519747049533454,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.951203038694354,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 4.0279042172801586e-05
+      },
+      {
+        "n": 6,
+        "probe": 6,
+        "p": [
+          0.18046626309566394,
+          -1.1913012953146063,
+          -3.0052664315534314,
+          1.1794754146659505
+        ],
+        "S": 1.7679782992198443,
+        "W": 3.2551005698055993,
+        "mixed_to_ring_ratio": 6.5102011396111985,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.6275502849027996,
+        "periodic_sq": [
+          12.363658018768582,
+          14.241208303671382,
+          17.99630887347698,
+          19.87385915837978,
+          17.996308873476984,
+          14.241208303671382
+        ],
+        "antiperiodic_sq": [
+          12.866746101357112,
+          16.11875858857418,
+          19.370771075791254,
+          19.370771075791254,
+          16.11875858857418,
+          12.866746101357112
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.085718781723699e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.2726210785939074,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.920237382266521,
+        "normalized_moment_max_abs": 1.3322676295501878e-15,
+        "first_unmatched_normalized_moment_pred": 1.706347412998793e-05
+      },
+      {
+        "n": 6,
+        "probe": 7,
+        "p": [
+          -0.5111178924440662,
+          -1.240472638447626,
+          2.7063711877832297,
+          -0.6567204671882401
+        ],
+        "S": 1.684561880876177,
+        "W": 2.9182305085783327,
+        "mixed_to_ring_ratio": 5.836461017156665,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.4591152542891663,
+        "periodic_sq": [
+          10.200631182073533,
+          11.909746436362699,
+          15.327976944941032,
+          17.037092199230198,
+          15.327976944941033,
+          11.909746436362699
+        ],
+        "antiperiodic_sq": [
+          10.658587234232028,
+          13.618861690651865,
+          16.579136147071704,
+          16.579136147071704,
+          13.618861690651865,
+          10.658587234232028
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.7214211283089753e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.353394616592439,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.503372509231198,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 2.4460565994516368e-05
+      },
+      {
+        "n": 6,
+        "probe": 8,
+        "p": [
+          -2.8615550622492614,
+          2.0360303690956787,
+          -1.4471377451264447,
+          2.066112281735717
+        ],
+        "S": 2.6339888273160112,
+        "W": 5.7616430188128565,
+        "mixed_to_ring_ratio": 11.523286037625713,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.8808215094064282,
+        "periodic_sq": [
+          35.830519103550934,
+          38.96134061295736,
+          45.22298363177022,
+          48.35380514117665,
+          45.22298363177022,
+          38.96134061295736
+        ],
+        "antiperiodic_sq": [
+          36.66942019864238,
+          42.09216212236379,
+          47.514904046085206,
+          47.514904046085206,
+          42.09216212236379,
+          36.66942019864238
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -7.003896627111317e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.8500316276934718,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -7.487220442527235,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 1.7683863694088563e-06
+      },
+      {
+        "n": 6,
+        "probe": 9,
+        "p": [
+          1.0018731340797205,
+          -0.9030199172268882,
+          -0.35588083503478396,
+          2.1267958867114
+        ],
+        "S": 2.169143905146995,
+        "W": 2.432485882013715,
+        "mixed_to_ring_ratio": 4.86497176402743,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.2162429410068576,
+        "periodic_sq": [
+          8.086131471343037,
+          9.552374412349895,
+          12.48486029436361,
+          13.951103235370468,
+          12.48486029436361,
+          9.552374412349895
+        ],
+        "antiperiodic_sq": [
+          8.479010083293659,
+          11.018617353356753,
+          13.558224623419846,
+          13.558224623419846,
+          11.018617353356753,
+          8.47901008329366
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.477141528878235e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.3925502567158254,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -4.222071308802752,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 3.234413439714718e-05
+      },
+      {
+        "n": 6,
+        "probe": 10,
+        "p": [
+          2.0159871672965695,
+          -2.526510346452859,
+          2.588605251327217,
+          0.45642105003354727
+        ],
+        "S": 1.617635059779568,
+        "W": 5.200679703143307,
+        "mixed_to_ring_ratio": 10.401359406286614,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.6003398515716536,
+        "periodic_sq": [
+          28.664704434466323,
+          31.515044286037977,
+          37.215723989181285,
+          40.06606384075294,
+          37.215723989181285,
+          31.515044286037977
+        ],
+        "antiperiodic_sq": [
+          29.428450695849193,
+          34.36538413760963,
+          39.30231757937007,
+          39.30231757937007,
+          34.36538413760963,
+          29.428450695849197
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.3577713211532227e-06,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9432759457580886,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -6.850423396477639,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 3.1112222700058903e-06
+      },
+      {
+        "n": 6,
+        "probe": 11,
+        "p": [
+          -0.3144821929899222,
+          0.5679800607619798,
+          -0.8046109236155212,
+          0.8329671546897148
+        ],
+        "S": 1.4517557683034186,
+        "W": 0.839979165904515,
+        "mixed_to_ring_ratio": 1.67995833180903,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.4199895829522575,
+        "periodic_sq": [
+          2.1573207674570636,
+          2.827310350409321,
+          4.167289516313836,
+          4.837279099266094,
+          4.167289516313836,
+          2.827310350409321
+        ],
+        "antiperiodic_sq": [
+          2.3368439351463857,
+          3.497299933361578,
+          4.657755931576771,
+          4.657755931576771,
+          3.497299933361579,
+          2.336843935146386
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.0002497145707653914,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.4685689159812076,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -2.683337255115294,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 0.00016943872254299413
+      },
+      {
+        "n": 6,
+        "probe": 12,
+        "p": [
+          -2.100842961977734,
+          -0.19557557110804824,
+          0.6797063650513051,
+          0.3638756822353302
+        ],
+        "S": 1.303917477244642,
+        "W": 1.81235578124737,
+        "mixed_to_ring_ratio": 3.62471156249474,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.906177890623685,
+        "periodic_sq": [
+          4.588550955065407,
+          5.7447288456890915,
+          8.057084626936462,
+          9.213262517560146,
+          8.057084626936463,
+          5.7447288456890915
+        ],
+        "antiperiodic_sq": [
+          4.898347887164742,
+          6.900906736312777,
+          8.903465585460811,
+          8.903465585460811,
+          6.900906736312777,
+          4.898347887164743
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.00010548752955230611,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.666559375400297,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -2.9341704304014318,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 9.372998068303726e-05
+      },
+      {
+        "n": 8,
+        "probe": 0,
+        "p": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.0,
+        "W": 0.0,
+        "mixed_to_ring_ratio": 0.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0,
+        "periodic_sq": [
+          0.0,
+          0.1464466094067262,
+          0.49999999999999994,
+          0.8535533905932737,
+          1.0,
+          0.8535533905932738,
+          0.5000000000000001,
+          0.14644660940672632
+        ],
+        "antiperiodic_sq": [
+          0.03806023374435663,
+          0.3086582838174551,
+          0.6913417161825448,
+          0.9619397662556434,
+          0.9619397662556435,
+          0.6913417161825451,
+          0.30865828381745497,
+          0.03806023374435674
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": null,
+        "logdet_separable_same_external_minus_Fantiperiodic": null,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": null,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 0.00048828125
+      },
+      {
+        "n": 8,
+        "probe": 1,
+        "p": [
+          0.1,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.009966711079379185,
+        "W": 0.0049958347219741794,
+        "mixed_to_ring_ratio": 0.009991669443948359,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0024979173609870897,
+        "periodic_sq": [
+          0.009991669443948468,
+          0.1579015249630537,
+          0.5149875041659225,
+          0.8720734833687915,
+          1.0199833388878967,
+          0.8720734833687916,
+          0.5149875041659228,
+          0.15790152496305382
+        ],
+        "antiperiodic_sq": [
+          0.04843218846283812,
+          0.32173396480444394,
+          0.7082410435274012,
+          0.9815428198690072,
+          0.9815428198690073,
+          0.7082410435274016,
+          0.32173396480444383,
+          0.048432188462838234
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.8283304939070053,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.8959464791574945,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -0.8959464791575051,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 0.000451302520521882
+      },
+      {
+        "n": 8,
+        "probe": 2,
+        "p": [
+          1.5707963267948966,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 1.0,
+        "W": 0.9999999999999999,
+        "mixed_to_ring_ratio": 1.9999999999999998,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.49999999999999994,
+        "periodic_sq": [
+          1.9999999999999998,
+          2.4393398282201786,
+          3.4999999999999996,
+          4.560660171779821,
+          5.0,
+          4.560660171779821,
+          3.5,
+          2.4393398282201786
+        ],
+        "antiperiodic_sq": [
+          2.1141807012330696,
+          2.925974851452365,
+          4.074025148547634,
+          4.88581929876693,
+          4.88581929876693,
+          4.074025148547635,
+          2.9259748514523647,
+          2.11418070123307
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.6412422458932383e-05,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.377428652673901,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -2.377428652673901,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 8.201249999999997e-06
+      },
+      {
+        "n": 8,
+        "probe": 3,
+        "p": [
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "S": 4.0,
+        "W": 3.9999999999999996,
+        "mixed_to_ring_ratio": 7.999999999999999,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.9999999999999998,
+        "periodic_sq": [
+          19.999999999999996,
+          21.31801948466053,
+          24.499999999999996,
+          27.68198051533946,
+          28.999999999999996,
+          27.68198051533946,
+          24.499999999999996,
+          21.31801948466053
+        ],
+        "antiperiodic_sq": [
+          20.342542103699206,
+          22.777924554357092,
+          26.2220754456429,
+          28.657457896300787,
+          28.657457896300787,
+          26.2220754456429,
+          22.777924554357092,
+          20.342542103699206
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.167065460412232e-08,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.3588340623887056,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -8.407443222380259,
+        "normalized_moment_max_abs": 1.3322676295501878e-15,
+        "first_unmatched_normalized_moment_pred": 4.2017106357382225e-08
+      },
+      {
+        "n": 8,
+        "probe": 4,
+        "p": [
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "S": 5.99903913064743e-32,
+        "W": 8.0,
+        "mixed_to_ring_ratio": 16.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 4.0,
+        "periodic_sq": [
+          64.0,
+          66.48959235991434,
+          72.5,
+          78.51040764008565,
+          81.0,
+          78.51040764008566,
+          72.5,
+          66.48959235991435
+        ],
+        "antiperiodic_sq": [
+          64.64702397365406,
+          69.24719082489673,
+          75.75280917510327,
+          80.35297602634594,
+          80.35297602634594,
+          75.75280917510327,
+          69.24719082489673,
+          64.64702397365406
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -5.734150931857585e-10,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.9078570136066872,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -11.816012749008546,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 1.8381513506869937e-09
+      },
+      {
+        "n": 8,
+        "probe": 5,
+        "p": [
+          0.6100117188868515,
+          -2.177433685097172,
+          1.110843915284403,
+          0.25788241863337724
+        ],
+        "S": 1.8711550094249008,
+        "W": 2.339629074792513,
+        "mixed_to_ring_ratio": 4.679258149585026,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.1698145373962565,
+        "periodic_sq": [
+          7.345019217039371,
+          8.176727316991617,
+          10.184648291831884,
+          12.192569266672152,
+          13.024277366624396,
+          12.192569266672152,
+          10.184648291831884,
+          8.176727316991617
+        ],
+        "antiperiodic_sq": [
+          7.561173109707119,
+          9.097969290846581,
+          11.271327292817187,
+          12.808123473956648,
+          12.808123473956648,
+          11.271327292817189,
+          9.09796929084658,
+          7.56117310970712
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -6.697684078460497e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.9359445321406277,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -5.268248945790967,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 6.382250344872029e-07
+      },
+      {
+        "n": 8,
+        "probe": 6,
+        "p": [
+          0.18046626309566394,
+          -1.1913012953146063,
+          -3.0052664315534314,
+          1.1794754146659505
+        ],
+        "S": 1.7679782992198443,
+        "W": 3.2551005698055993,
+        "mixed_to_ring_ratio": 6.5102011396111985,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.6275502849027996,
+        "periodic_sq": [
+          12.363658018768582,
+          13.463501511627173,
+          16.11875858857418,
+          18.77401566552119,
+          19.87385915837978,
+          18.77401566552119,
+          16.11875858857418,
+          13.463501511627175
+        ],
+        "antiperiodic_sq": [
+          12.649498029609319,
+          14.68174381364487,
+          17.55577336350349,
+          19.588019147539043,
+          19.588019147539047,
+          17.555773363503494,
+          14.68174381364487,
+          12.649498029609319
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.514501839494642e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.6968209422575988,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -6.560309341775959,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.0306025809632822e-07
+      },
+      {
+        "n": 8,
+        "probe": 7,
+        "p": [
+          -0.5111178924440662,
+          -1.240472638447626,
+          2.7063711877832297,
+          -0.6567204671882401
+        ],
+        "S": 1.684561880876177,
+        "W": 2.9182305085783327,
+        "mixed_to_ring_ratio": 5.836461017156665,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.4591152542891663,
+        "periodic_sq": [
+          10.200631182073533,
+          11.201807718377385,
+          13.618861690651865,
+          16.035915662926346,
+          17.037092199230198,
+          16.035915662926346,
+          13.618861690651865,
+          11.201807718377387
+        ],
+        "antiperiodic_sq": [
+          10.460828486370698,
+          12.310761507014043,
+          14.926961874289688,
+          16.776894894933033,
+          16.776894894933033,
+          14.92696187428969,
+          12.310761507014043,
+          10.460828486370698
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.800031033700634e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.8045148189070588,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -6.004485332719213,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 3.2821391689078915e-07
+      },
+      {
+        "n": 8,
+        "probe": 8,
+        "p": [
+          -2.8615550622492614,
+          2.0360303690956787,
+          -1.4471377451264447,
+          2.066112281735717
+        ],
+        "S": 2.6339888273160112,
+        "W": 5.7616430188128565,
+        "mixed_to_ring_ratio": 11.523286037625713,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.8808215094064282,
+        "periodic_sq": [
+          35.830519103550934,
+          37.664511882391814,
+          42.09216212236379,
+          46.51981236233576,
+          48.35380514117665,
+          46.51981236233577,
+          42.09216212236379,
+          37.664511882391814
+        ],
+        "antiperiodic_sq": [
+          36.30715829739041,
+          39.695935079679586,
+          44.488389165048,
+          47.877165947337176,
+          47.877165947337176,
+          44.488389165048,
+          39.69593507967958,
+          36.30715829739041
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -3.918312785344824e-09,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.1333750386237718,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -9.982960124853069,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 9.884875437977904e-09
+      },
+      {
+        "n": 8,
+        "probe": 9,
+        "p": [
+          1.0018731340797205,
+          -0.9030199172268882,
+          -0.35588083503478396,
+          2.1267958867114
+        ],
+        "S": 2.169143905146995,
+        "W": 2.432485882013715,
+        "mixed_to_ring_ratio": 4.86497176402743,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.2162429410068576,
+        "periodic_sq": [
+          8.086131471343037,
+          8.945036700451041,
+          11.018617353356753,
+          13.092198006262464,
+          13.951103235370468,
+          13.092198006262464,
+          11.018617353356753,
+          8.945036700451041
+        ],
+        "antiperiodic_sq": [
+          8.309353667585974,
+          9.896403590665576,
+          12.140831116047927,
+          13.727881039127531,
+          13.727881039127533,
+          12.14083111604793,
+          9.896403590665576,
+          8.309353667585974
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -4.548984193775141e-07,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.8567173872124272,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -5.6294120973438915,
+        "normalized_moment_max_abs": 4.440892098500626e-16,
+        "first_unmatched_normalized_moment_pred": 4.76353141033438e-07
+      },
+      {
+        "n": 8,
+        "probe": 10,
+        "p": [
+          2.0159871672965695,
+          -2.526510346452859,
+          2.588605251327217,
+          0.45642105003354727
+        ],
+        "S": 1.617635059779568,
+        "W": 5.200679703143307,
+        "mixed_to_ring_ratio": 10.401359406286614,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.6003398515716536,
+        "periodic_sq": [
+          28.664704434466323,
+          30.33439486214448,
+          34.36538413760963,
+          38.39637341307478,
+          40.06606384075294,
+          38.39637341307478,
+          34.36538413760963,
+          30.334394862144485
+        ],
+        "antiperiodic_sq": [
+          29.098642838473012,
+          32.18382846199675,
+          36.54693981322251,
+          39.63212543674625,
+          39.63212543674625,
+          36.546939813222515,
+          32.18382846199675,
+          29.098642838473012
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -9.471428086271771e-09,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.257700360564705,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -9.133896961136195,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 2.099470166990794e-08
+      },
+      {
+        "n": 8,
+        "probe": 11,
+        "p": [
+          -0.3144821929899222,
+          0.5679800607619798,
+          -0.8046109236155212,
+          0.8329671546897148
+        ],
+        "S": 1.4517557683034186,
+        "W": 0.839979165904515,
+        "mixed_to_ring_ratio": 1.67995833180903,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.4199895829522575,
+        "periodic_sq": [
+          2.1573207674570636,
+          2.549791578501802,
+          3.497299933361578,
+          4.444808288221354,
+          4.837279099266094,
+          4.444808288221355,
+          3.497299933361579,
+          2.5497915785018024
+        ],
+        "antiperiodic_sq": [
+          2.259320607990851,
+          2.9845121068555285,
+          4.010087759867629,
+          4.735279258732306,
+          4.735279258732306,
+          4.010087759867629,
+          2.9845121068555285,
+          2.2593206079908517
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -9.906156408945321e-06,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.9579284317640155,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.577614980456654,
+        "normalized_moment_max_abs": 1.3322676295501878e-15,
+        "first_unmatched_normalized_moment_pred": 4.333963146487849e-06
+      },
+      {
+        "n": 8,
+        "probe": 12,
+        "p": [
+          -2.100842961977734,
+          -0.19557557110804824,
+          0.6797063650513051,
+          0.3638756822353302
+        ],
+        "S": 1.303917477244642,
+        "W": 1.81235578124737,
+        "mixed_to_ring_ratio": 3.62471156249474,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.906177890623685,
+        "periodic_sq": [
+          4.588550955065407,
+          5.265824282876845,
+          6.900906736312777,
+          8.535989189748708,
+          9.213262517560146,
+          8.53598918974871,
+          6.900906736312777,
+          5.265824282876845
+        ],
+        "antiperiodic_sq": [
+          4.764568558134186,
+          6.0160064890957745,
+          7.785806983529779,
+          9.037244914491367,
+          9.03724491449137,
+          7.78580698352978,
+          6.0160064890957745,
+          4.764568558134186
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -3.1398928772574664e-06,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.2220103750728697,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.9121583515961085,
+        "normalized_moment_max_abs": 8.881784197001252e-16,
+        "first_unmatched_normalized_moment_pred": 1.968066154657897e-06
+      },
+      {
+        "n": 12,
+        "probe": 0,
+        "p": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.0,
+        "W": 0.0,
+        "mixed_to_ring_ratio": 0.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0,
+        "periodic_sq": [
+          0.0,
+          0.06698729810778065,
+          0.24999999999999994,
+          0.49999999999999994,
+          0.7499999999999999,
+          0.9330127018922194,
+          1.0,
+          0.9330127018922194,
+          0.7500000000000002,
+          0.5000000000000001,
+          0.24999999999999994,
+          0.06698729810778081
+        ],
+        "antiperiodic_sq": [
+          0.017037086855465844,
+          0.1464466094067262,
+          0.37059047744873963,
+          0.6294095225512604,
+          0.8535533905932737,
+          0.9829629131445341,
+          0.9829629131445341,
+          0.853553390593274,
+          0.6294095225512604,
+          0.37059047744873985,
+          0.14644660940672632,
+          0.017037086855465955
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": null,
+        "logdet_separable_same_external_minus_Fantiperiodic": null,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": null,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.86102294921875e-06
+      },
+      {
+        "n": 12,
+        "probe": 1,
+        "p": [
+          0.1,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 0.009966711079379185,
+        "W": 0.0049958347219741794,
+        "mixed_to_ring_ratio": 0.009991669443948359,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.0024979173609870897,
+        "periodic_sq": [
+          0.009991669443948468,
+          0.07764828249136528,
+          0.2624895868049355,
+          0.5149875041659225,
+          0.7674854215269096,
+          0.9523267258404801,
+          1.0199833388878967,
+          0.9523267258404801,
+          0.76748542152691,
+          0.5149875041659228,
+          0.2624895868049355,
+          0.07764828249136546
+        ],
+        "antiperiodic_sq": [
+          0.027198985239561962,
+          0.1579015249630537,
+          0.38428496444243093,
+          0.6456900438894144,
+          0.8720734833687915,
+          1.0027760230922833,
+          1.0027760230922833,
+          0.8720734833687918,
+          0.6456900438894144,
+          0.38428496444243115,
+          0.15790152496305382,
+          0.027198985239562073
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -0.3700771462348822,
+        "logdet_separable_same_external_minus_Fantiperiodic": -0.475154420390151,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -0.47515442039016875,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.5422479656947125e-06
+      },
+      {
+        "n": 12,
+        "probe": 2,
+        "p": [
+          1.5707963267948966,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "S": 1.0,
+        "W": 0.9999999999999999,
+        "mixed_to_ring_ratio": 1.9999999999999998,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.49999999999999994,
+        "periodic_sq": [
+          1.9999999999999998,
+          2.2009618943233416,
+          2.7499999999999996,
+          3.4999999999999996,
+          4.249999999999999,
+          4.799038105676658,
+          5.0,
+          4.799038105676658,
+          4.250000000000001,
+          3.5,
+          2.7499999999999996,
+          2.200961894323342
+        ],
+        "antiperiodic_sq": [
+          2.0511112605663975,
+          2.4393398282201786,
+          3.1117714323462184,
+          3.8882285676537807,
+          4.560660171779821,
+          4.9488887394336025,
+          4.9488887394336025,
+          4.560660171779822,
+          3.8882285676537807,
+          3.1117714323462193,
+          2.4393398282201786,
+          2.0511112605663975
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -6.787070461200528e-08,
+        "logdet_separable_same_external_minus_Fantiperiodic": -3.566123171158493,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -3.566123171158493,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 6.227824218749997e-09
+      },
+      {
+        "n": 12,
+        "probe": 3,
+        "p": [
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "S": 4.0,
+        "W": 3.9999999999999996,
+        "mixed_to_ring_ratio": 7.999999999999999,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.9999999999999998,
+        "periodic_sq": [
+          19.999999999999996,
+          20.602885682970022,
+          22.249999999999996,
+          24.499999999999996,
+          26.749999999999996,
+          28.39711431702997,
+          28.999999999999996,
+          28.39711431702997,
+          26.75,
+          24.499999999999996,
+          22.249999999999996,
+          20.602885682970022
+        ],
+        "antiperiodic_sq": [
+          20.15333378169919,
+          21.31801948466053,
+          23.335314297038654,
+          25.66468570296134,
+          27.68198051533946,
+          28.846666218300804,
+          28.846666218300804,
+          27.68198051533946,
+          25.66468570296134,
+          23.335314297038657,
+          21.31801948466053,
+          20.15333378169919
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.5987211554602254e-12,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.0382510773308624,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -12.611164817316496,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.283786387015123e-12
+      },
+      {
+        "n": 12,
+        "probe": 4,
+        "p": [
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "S": 5.99903913064743e-32,
+        "W": 8.0,
+        "mixed_to_ring_ratio": 16.0,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 4.0,
+        "periodic_sq": [
+          64.0,
+          65.13878406783228,
+          68.25,
+          72.5,
+          76.75,
+          79.86121593216772,
+          81.0,
+          79.86121593216772,
+          76.75,
+          72.5,
+          68.25,
+          65.13878406783228
+        ],
+        "antiperiodic_sq": [
+          64.28963047654292,
+          66.48959235991434,
+          70.30003811662857,
+          74.69996188337143,
+          78.51040764008565,
+          80.71036952345708,
+          80.71036952345708,
+          78.51040764008566,
+          74.69996188337143,
+          70.30003811662857,
+          66.48959235991435,
+          64.28963047654292
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.4210854715202004e-14,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.3617855199799678,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -17.724019123082762,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.089720347481328e-14
+      },
+      {
+        "n": 12,
+        "probe": 5,
+        "p": [
+          0.6100117188868515,
+          -2.177433685097172,
+          1.110843915284403,
+          0.25788241863337724
+        ],
+        "S": 1.8711550094249008,
+        "W": 2.339629074792513,
+        "mixed_to_ring_ratio": 4.679258149585026,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.1698145373962565,
+        "periodic_sq": [
+          7.345019217039371,
+          7.725457375736666,
+          8.764833754435628,
+          10.184648291831884,
+          11.60446282922814,
+          12.643839207927103,
+          13.024277366624396,
+          12.643839207927103,
+          11.604462829228142,
+          10.184648291831884,
+          8.764833754435628,
+          7.725457375736667
+        ],
+        "antiperiodic_sq": [
+          7.441777231408463,
+          8.176727316991617,
+          9.449698206248732,
+          10.919598377415037,
+          12.192569266672152,
+          12.927519352255304,
+          12.927519352255304,
+          12.192569266672153,
+          10.919598377415037,
+          9.449698206248733,
+          8.176727316991617,
+          7.441777231408464
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.7405988589634944e-10,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.9039162960184903,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -7.902372916407135,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 1.3520010319652738e-10
+      },
+      {
+        "n": 12,
+        "probe": 6,
+        "p": [
+          0.18046626309566394,
+          -1.1913012953146063,
+          -3.0052664315534314,
+          1.1794754146659505
+        ],
+        "S": 1.7679782992198443,
+        "W": 3.2551005698055993,
+        "mixed_to_ring_ratio": 6.5102011396111985,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.6275502849027996,
+        "periodic_sq": [
+          12.363658018768582,
+          12.866746101357112,
+          14.241208303671382,
+          16.11875858857418,
+          17.99630887347698,
+          19.370771075791254,
+          19.87385915837978,
+          19.370771075791254,
+          17.996308873476984,
+          16.11875858857418,
+          14.241208303671382,
+          12.866746101357112
+        ],
+        "antiperiodic_sq": [
+          12.491609967886157,
+          13.463501511627173,
+          15.146867044833165,
+          17.090650132315197,
+          18.77401566552119,
+          19.745907209262207,
+          19.745907209262207,
+          18.77401566552119,
+          17.090650132315197,
+          15.146867044833167,
+          13.463501511627175,
+          12.491609967886157
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.9473312679328956e-11,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.545231299813441,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -9.840463899083097,
+        "normalized_moment_max_abs": 2.6645352591003757e-15,
+        "first_unmatched_normalized_moment_pred": 2.426351244873062e-11
+      },
+      {
+        "n": 12,
+        "probe": 7,
+        "p": [
+          -0.5111178924440662,
+          -1.240472638447626,
+          2.7063711877832297,
+          -0.6567204671882401
+        ],
+        "S": 1.684561880876177,
+        "W": 2.9182305085783327,
+        "mixed_to_ring_ratio": 5.836461017156665,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.4591152542891663,
+        "periodic_sq": [
+          10.200631182073533,
+          10.658587234232028,
+          11.909746436362699,
+          13.618861690651865,
+          15.327976944941032,
+          16.579136147071704,
+          17.037092199230198,
+          16.579136147071704,
+          15.327976944941033,
+          13.618861690651865,
+          11.909746436362699,
+          10.658587234232028
+        ],
+        "antiperiodic_sq": [
+          10.317104562206838,
+          11.201807718377385,
+          12.734158534481317,
+          14.503564846822414,
+          16.035915662926346,
+          16.920618819096894,
+          16.920618819096894,
+          16.035915662926346,
+          14.503564846822414,
+          12.734158534481319,
+          11.201807718377387,
+          10.317104562206838
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -7.407408020299044e-11,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.7067720183950357,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -9.006727789095706,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 4.985994073100755e-11
+      },
+      {
+        "n": 12,
+        "probe": 8,
+        "p": [
+          -2.8615550622492614,
+          2.0360303690956787,
+          -1.4471377451264447,
+          2.066112281735717
+        ],
+        "S": 2.6339888273160112,
+        "W": 5.7616430188128565,
+        "mixed_to_ring_ratio": 11.523286037625713,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.8808215094064282,
+        "periodic_sq": [
+          35.830519103550934,
+          36.66942019864238,
+          38.96134061295736,
+          42.09216212236379,
+          45.22298363177022,
+          47.514904046085206,
+          48.35380514117665,
+          47.514904046085206,
+          45.22298363177022,
+          42.09216212236379,
+          38.96134061295736,
+          36.66942019864238
+        ],
+        "antiperiodic_sq": [
+          36.043879415489805,
+          37.664511882391814,
+          40.47152965546178,
+          43.7127945892658,
+          46.51981236233576,
+          48.14044482923777,
+          48.14044482923777,
+          46.51981236233577,
+          43.7127945892658,
+          40.47152965546179,
+          37.664511882391814,
+          36.043879415489805
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.2079226507921703e-13,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.7000625549969897,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -14.974440184340828,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.60599195959253e-13
+      },
+      {
+        "n": 12,
+        "probe": 9,
+        "p": [
+          1.0018731340797205,
+          -0.9030199172268882,
+          -0.35588083503478396,
+          2.1267958867114
+        ],
+        "S": 2.169143905146995,
+        "W": 2.432485882013715,
+        "mixed_to_ring_ratio": 4.86497176402743,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 1.2162429410068576,
+        "periodic_sq": [
+          8.086131471343037,
+          8.479010083293659,
+          9.552374412349895,
+          11.018617353356753,
+          12.48486029436361,
+          13.558224623419846,
+          13.951103235370468,
+          13.558224623419846,
+          12.48486029436361,
+          11.018617353356753,
+          9.552374412349895,
+          8.47901008329366
+        ],
+        "antiperiodic_sq": [
+          8.186053504691628,
+          8.945036700451041,
+          10.25963415759734,
+          11.777600549116165,
+          13.092198006262464,
+          13.851181202021877,
+          13.851181202021877,
+          13.092198006262466,
+          11.777600549116165,
+          10.25963415759734,
+          8.945036700451041,
+          8.186053504691628
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.5340262393692683e-10,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.785075739719993,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -8.44411780485088,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 8.717858582505997e-11
+      },
+      {
+        "n": 12,
+        "probe": 10,
+        "p": [
+          2.0159871672965695,
+          -2.526510346452859,
+          2.588605251327217,
+          0.45642105003354727
+        ],
+        "S": 1.617635059779568,
+        "W": 5.200679703143307,
+        "mixed_to_ring_ratio": 10.401359406286614,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 2.6003398515716536,
+        "periodic_sq": [
+          28.664704434466323,
+          29.428450695849193,
+          31.515044286037977,
+          34.36538413760963,
+          37.215723989181285,
+          39.30231757937007,
+          40.06606384075294,
+          39.30231757937007,
+          37.215723989181285,
+          34.36538413760963,
+          31.515044286037977,
+          29.428450695849197
+        ],
+        "antiperiodic_sq": [
+          28.85895038494161,
+          30.33439486214448,
+          32.88993966040676,
+          35.8408286148125,
+          38.39637341307478,
+          39.87181789027765,
+          39.87181789027765,
+          38.396373413074784,
+          35.8408286148125,
+          32.88993966040676,
+          30.334394862144485,
+          28.85895038494161
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -4.689582056016661e-13,
+        "logdet_separable_same_external_minus_Fantiperiodic": -1.8865505337437298,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -13.700845434600726,
+        "normalized_moment_max_abs": 3.552713678800501e-15,
+        "first_unmatched_normalized_moment_pred": 8.066420011150504e-13
+      },
+      {
+        "n": 12,
+        "probe": 11,
+        "p": [
+          -0.3144821929899222,
+          0.5679800607619798,
+          -0.8046109236155212,
+          0.8329671546897148
+        ],
+        "S": 1.4517557683034186,
+        "W": 0.839979165904515,
+        "mixed_to_ring_ratio": 1.67995833180903,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.4199895829522575,
+        "periodic_sq": [
+          2.1573207674570636,
+          2.3368439351463857,
+          2.827310350409321,
+          3.497299933361578,
+          4.167289516313836,
+          4.657755931576771,
+          4.837279099266094,
+          4.657755931576771,
+          4.167289516313836,
+          3.497299933361579,
+          2.827310350409321,
+          2.336843935146386
+        ],
+        "antiperiodic_sq": [
+          2.2029794503251234,
+          2.549791578501802,
+          3.1504878051848997,
+          3.844112061538257,
+          4.444808288221354,
+          4.791620416398034,
+          4.791620416398034,
+          4.444808288221355,
+          3.844112061538257,
+          3.1504878051849006,
+          2.5497915785018024,
+          2.202979450325124
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -1.5589343149713386e-08,
+        "logdet_separable_same_external_minus_Fantiperiodic": -2.936885206052237,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -5.366414948957731,
+        "normalized_moment_max_abs": 1.7763568394002505e-15,
+        "first_unmatched_normalized_moment_pred": 2.3924567247501456e-09
+      },
+      {
+        "n": 12,
+        "probe": 12,
+        "p": [
+          -2.100842961977734,
+          -0.19557557110804824,
+          0.6797063650513051,
+          0.3638756822353302
+        ],
+        "S": 1.303917477244642,
+        "W": 1.81235578124737,
+        "mixed_to_ring_ratio": 3.62471156249474,
+        "coefficient_t_squared": 0.25,
+        "mixed_coefficient": 0.906177890623685,
+        "periodic_sq": [
+          4.588550955065407,
+          4.898347887164742,
+          5.7447288456890915,
+          6.900906736312777,
+          8.057084626936462,
+          8.903465585460811,
+          9.213262517560146,
+          8.903465585460811,
+          8.057084626936463,
+          6.900906736312777,
+          5.7447288456890915,
+          4.898347887164743
+        ],
+        "antiperiodic_sq": [
+          4.667342567637107,
+          5.265824282876845,
+          6.30242502107304,
+          7.499388451552514,
+          8.535989189748708,
+          9.134470904988447,
+          9.134470904988447,
+          8.53598918974871,
+          7.499388451552514,
+          6.302425021073041,
+          5.265824282876845,
+          4.667342567637108
+        ],
+        "logdet_Bperiodic_minus_Fantiperiodic": -2.7819098136205866e-09,
+        "logdet_separable_same_external_minus_Fantiperiodic": -3.3330132089777003,
+        "logdet_nearest_neighbor_GC174_minus_Fantiperiodic": -5.868235173303621,
+        "normalized_moment_max_abs": 3.9968028886505635e-15,
+        "first_unmatched_normalized_moment_pred": 7.321091065702113e-10
+      }
+    ],
+    "t": 0.5,
+    "r": 1.0,
+    "probes": 13
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.2",
+  "numpy": "2.2.4",
+  "scipy": "1.16.1",
+  "GC171_source": "src/exgc171.py, consistent frame reading of exgc171_a2.py",
+  "worker_processes": 1,
+  "process_cpu_seconds": 0.0625
+}

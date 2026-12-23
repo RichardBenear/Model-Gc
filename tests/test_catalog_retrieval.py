@@ -14,6 +14,8 @@ cases = {
     'relabelling': ['141'],
     'GC62': ['62'],
     'exchange sign': ['13'],
+    'barycentric permutation holonomy': ['174B'],
+    'mixed difference ring Wilson': ['174C'],
 }
 failed = []
 for terms, expected in cases.items():

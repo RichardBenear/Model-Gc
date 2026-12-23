@@ -2,8 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
-Last updated 2026-12-23 (Claude, after EX-GC173). Update this page whenever a priority, an active study or a
-Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174 desk derivation). Update this page whenever a priority, an active study or a
+Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174B/C desk checks). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -86,11 +85,8 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC173** (2026-12-23, PI CLOSED): an infinitely wide side box by integration over side momenta (~3,000 points)
   works in the continuum, which then shows the Einstein sign at long waves (R +0.33/+0.75 at ripple 16/32). The
   lattice (spacing 1/8) runs 7-32% above the continuum at small side momenta. PI: line not pursued. [Note](results/EX-GC173/EX-GC173_note.md).
-- **EX-GC174** (2026-12-23, reserved): vacuum-microstructure branch (fixing the boson ring; discrete breathers).
-  ChatGPT/Codex does the initial parts (PI).
-- Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
-- **EX-GC173** (2026-12-23, PI CLOSED according to Claude's [open PR #231](https://github.com/RichardBenear/Model-Gc/pull/231); record awaiting merge): wide-box continuum recovers the Einstein sign at long waves; 7–32% lattice excess at small transverse momenta; wider-box line not pursued.
-- **EX-GC174** (2026-12-23, Codex owner, analytical operator derived; PI closure pending): constrained complementary length mismatch yields a positive scalar operator and hardening quartic. Smooth true-spinor + scalar reference has attractive curvature coefficient, but an actual single boson branch fails flat-vacuum count (~75% residual). Four branches are only a diagnostic, not derived. [Note](results/EX-GC174/EX-GC174_note.md). Next: Claude reviews physical mode count, transport and curvature assumptions; no production or breather run yet.
+- **EX-GC174** (2026-12-23, Codex owner, PI closure pending): scalar length-pair Hessian and hardening quartic; positive smooth scalar/spinor reference, single-mode count insufficient (~75% flat residual). [Note](results/EX-GC174/EX-GC174_note.md), [Claude review](review/EX-GC174_claude_review.md), [response](review/EX-GC174_response.md).
+- **EX-GC174B/C** (2026-12-23, desk complete, PI closure pending): B: five normalized child volumes give four local invariant modes, but shared-face transport has a one-mode sign flip at odd hinges (52.3% of GC170's flat sample by parity). [B](results/EX-GC174/EX-GC174B_note.md). C: combined external Wilson + internal strain reproduces GC171's full regular flat squared spectrum at equal twists and preserves h<n moments at opposite twists, conditional on common coefficients and transport. [C](results/EX-GC174/EX-GC174C_note.md). No combined physical multiplet or finite-grain gravity. Next: resolve internal transport and physical common strain before D/E or breather simulation.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
