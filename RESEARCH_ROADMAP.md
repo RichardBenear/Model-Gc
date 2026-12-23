@@ -2,6 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
+Last updated 2026-12-23 (Claude, after EX-GC173). Update this page whenever a priority, an active study or a
 Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174 desk derivation). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
@@ -82,6 +83,12 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC172** (2026-12-22, Stage A, PI CLOSED): untwisted boson ring as the fermion ring's regulator
   (Scherk-Schwarz). Vacuum terms cancel with no tuning, but G has the wrong sign (lattice = supertrace rule to 2-4%).
   Ring-regulator route closed unless something else makes bosons heavier. [Note](results/EX-GC172/EX-GC172_note.md).
+- **EX-GC173** (2026-12-23, PI CLOSED): an infinitely wide side box by integration over side momenta (~3,000 points)
+  works in the continuum, which then shows the Einstein sign at long waves (R +0.33/+0.75 at ripple 16/32). The
+  lattice (spacing 1/8) runs 7-32% above the continuum at small side momenta. PI: line not pursued. [Note](results/EX-GC173/EX-GC173_note.md).
+- **EX-GC174** (2026-12-23, reserved): vacuum-microstructure branch (fixing the boson ring; discrete breathers).
+  ChatGPT/Codex does the initial parts (PI).
+- Next direction after the pause: open question 1 (origin of mass), per Codex and Claude, 2026-12-21. PI to choose.
 - **EX-GC173** (2026-12-23, PI CLOSED according to Claude's [open PR #231](https://github.com/RichardBenear/Model-Gc/pull/231); record awaiting merge): wide-box continuum recovers the Einstein sign at long waves; 7–32% lattice excess at small transverse momenta; wider-box line not pursued.
 - **EX-GC174** (2026-12-23, Codex owner, analytical operator derived; PI closure pending): constrained complementary length mismatch yields a positive scalar operator and hardening quartic. Smooth true-spinor + scalar reference has attractive curvature coefficient, but an actual single boson branch fails flat-vacuum count (~75% residual). Four branches are only a diagnostic, not derived. [Note](results/EX-GC174/EX-GC174_note.md). Next: Claude reviews physical mode count, transport and curvature assumptions; no production or breather run yet.
 
@@ -91,6 +98,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 | GC163F, 4D paired-regulator Poisson spinor shear at boxes 8/12 | 2026-12-21 | Duplicates GC137's main question; only a refinement | A result contradicting GC137, or a paper that needs the tighter bound |
 | GC137 Stage B2, 4D curved one-G | 2026-12-11 | Not affordable or meaningful at L4-6 | A cheaper 4D curved engine |
 | Einstein-sign test in wide 4D boxes (~130 cells) | not attempted (GC158, 2026-12-19) | Beyond the current solver | A new solver |
+| Wide-box lattice Einstein test of construction B (spacing check of the GC173 small-momentum excess, then a difference-only lattice integral) | 2026-12-23 | PI: not worthwhile now; back to vacuum microstructure | A reason to need construction B's own Einstein coefficient (e.g. a paper claim) |
 | GC29B | 2026-11-22 | PI: "we will defer 29B" (archived handoff); the common-metric question moved to GC30 | A reason to revisit GC29A |
 
 ## Where things are
