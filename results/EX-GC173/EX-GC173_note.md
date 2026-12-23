@@ -54,6 +54,9 @@ record. CVM, our construction. Construction B on the GC155-158 regular points; c
 - Ripple 32 continuum used npan 2 (at ripple 8 npan 2 differed from npan 3 by 3e-4 in R).
 - No separate recompute (no verdicts rest on it); the torus mode reproduces the GC158 target (R -0.13991 vs -0.14004).
 
+## Closure
+**PI CLOSED 2026-12-23 15:11 UTC (Richard: "close GC173").** He judged this line (wide-box Einstein test of construction B) not worth pursuing now; the suggested spacing check was not run. Work returns to the vacuum-microstructure branch (EX-GC174, ChatGPT/Codex leads the initial part).
+
 ## Files
 `src/exgc173_cont.py` (continuum, torus and infinite rules), `src/exgc173_lat.py` (lattice per-theta integrand),
 `cont.json`, `cont_inf.jsonl`, `cont_points.txt`, `lat_points.jsonl`, `ledger.jsonl`.
