@@ -1,6 +1,6 @@
 # EX-GC174Y — Shared-strain multiplet: internal ring, conformal channel, Wilson strength (results)
 
-2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI closure pending.
+2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI CLOSED 2026-12-23 23:23 UTC ("close 174Y and X").
 [Frozen plan](../../spec/EX-GC174Y_plan.md) (44b0b525). Driver `src/exgc174y_run.py`, scorer `src/exgc174y_score.py` →
 [scores.json](scores.json), recompute `src/exgc174y_recompute.py` → [recompute.json](recompute.json), gates
 [gates.json](gates.json), Einstein–Hilbert reference [eh.json](eh.json).
