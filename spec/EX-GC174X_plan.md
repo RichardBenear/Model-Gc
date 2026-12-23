@@ -131,3 +131,17 @@ EX-GC158 records.
 Cost: measured C32 boson task (B0 + BS) 105 cloud s ≈ the GC158 fermion PC task (103 s). Estimate PC: C32 0.1,
 F64 1.4, F128 1.6, F256 3.8, combis ~0.5 → ~7.5 core-h. In-run stop 9.5 core-h (order C32, F64, F128, F256, so a stop
 truncates the largest box). Workers 8 (3 at L = 256 for memory, as GC158).
+
+## Addendum 1 (before any lattice production record was seen, 2026-12-23 ~19:40 UTC)
+Gates G1-G4 pass (`results/EX-GC174X/gates.json`: 1.8e-15, 9.6e-16, 1.8e-16, 1.8e-7). Continuum targets done
+(`results/EX-GC174X/cont.json`). Two things in the continuum bear on frozen scores; the scores stay as frozen and are
+scored as written, with these facts reported beside them:
+1. **The spin-traced square equals the minimal scalar for these ripples** (BS = B0 to 1e-8 at all L and masses;
+   the second formula B0b agrees to 1e-8). Reason: for a TT ripple the first-order scalar curvature is zero, so only
+   the integrated second-order local terms enter, and in the spin trace R/4 and the ω² term cancel there. My
+   "ξ = 1/4 cancels a1" premise for S5 does not hold for TT ripples, so S5 is expected to fail, and S4's "closer
+   than BS" clause cannot discriminate.
+2. Continuum ratio signed/fermion-alone (cutoff Lam 6) is 1.28-1.33 (L 8), 1.18-1.21 (16), 1.10-1.12 (32), below the
+   S2 window (1.5-6), because the fermion's box-cutoff number is not Λ²-dominated in this thin box. The continuum signed
+   value is negative (Einstein sign) at every L and mass, as S1 forecasts. PV-weighted continuum (diagnostic only): fermion
+   +0.00262 (anti-Einstein, the GC158 thin-box result), scalars −0.00543, sum −0.00281 (Einstein sign) at L 8.
