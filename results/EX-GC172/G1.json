@@ -1,0 +1,12 @@
+{
+ "x": 0.0,
+ "uni": 0.0,
+ "cpu_s": 65.889639953,
+ "meta": {
+  "platform": "Linux-6.18.44-fc-v4990-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "pass_": true
+}
