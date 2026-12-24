@@ -2,7 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
-Last updated 2026-12-23 (ChatGPT/Codex, EX-GC174W intrinsic contact and action desk check). Update this page whenever a priority, an active study or a
+Last updated 2026-12-24 (Claude, EX-GC179 uniform sector). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -47,7 +47,8 @@ microscopic rule that fixes the geometry rather than assuming one.
    gravitational response? P20 and P25 give criteria only with an added attraction; no spontaneous gap in the signed
    CVM vacuum (GC159 P19-P21, P25, GC160).
 2. **Sourcing and dynamics.** Why must geometry respond to matter? Test whether the same constraints support the
-   exterior response and remove the growing constraint modes (GC132, GC135, GC127, P17).
+   exterior response and remove the growing constraint modes (GC132, GC135, GC127, P17). GC179: the uniform part of
+   P17/P18's obstruction is GR's own no-static-closed-box rule (the CVM's homogeneous sector gives Friedmann).
 3. **The microscopic rule for geometry.** What fixes the point process and connectivity, rather than assuming
    Poisson-Delaunay? (GC161-162 screens; GC128 number = volume.)
 4. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule (GC120, GC159).
@@ -97,6 +98,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC176** (2026-12-24, Claude, PI CLOSED): event-displacement (spring) bosons with fixed rest lengths cancel the fermion's uniform-shear term at a tuned stiffness ratio (k2/k1 ~ 2; 95-102%); twist-charged ring bosons always give G <= 0 (closed). Tested in GC177: on the random substrate it fails. [Note](results/EX-GC176/EX-GC176_note.md)
 - **EX-GC177** (2026-12-24, Claude, PI CLOSED): on the random substrate, springs that remember a reference shape add an extensive shear (graviton-mass) term; intrinsic springs (relaxed, rebuilt) give none, like the fermion. GC176's match was artefact vs artefact; displacement bosons closed for the uniform term. [Note](results/EX-GC177/EX-GC177_note.md)
 - **EX-GC178** (2026-12-24, Claude, PI closure pending): the +-m regulator pairing is a twisted-mass fermion doublet up to a small m^2 lattice term (curved response agrees 1-5%); the pairing reads as a flavour partner, with a positive determinant. PV fields remain. [Note](results/EX-GC178/EX-GC178_note.md)
+- **EX-GC179** (2026-12-24, Claude, desk, PI closure pending): the CVM's uniform sector is GR's: at zero spatial momentum the clock has no stiffness and the scale-factor term is -5.94 vs EH -6 (half spacing), same G; GC129's NI family is the same mode nonlinearly (growth 1.0452 vs 1.0454). With number = volume this gives Friedmann with Newton's G and Lambda as an integration constant, so P17/P18's missing mean force is the expansion GR requires. Planned Stage B dropped (duplicate of GC129 N4). [Note](results/EX-GC179/EX-GC179_note.md)
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
