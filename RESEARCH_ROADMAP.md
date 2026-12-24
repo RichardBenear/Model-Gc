@@ -104,6 +104,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC181** (2026-12-24, desk, PI CLOSED 17:02 UTC): physical vacuum entanglement per area (one scalar, no PV) is isotropic (1.9%) and self-averaging on the random Delaunay substrate, 30% anisotropic on the cubic grid; the entropy route has a positive, direction-free G from physical fields. Next: does matter on that substrate gravitate with G = 1/(4 eta)?
 - **EX-GC182** (2026-12-24, desk, PI CLOSED 17:59 UTC): same field on the random substrate gravitates attractively and isotropically, but eta*4G = 1.94 (Jacobson identity fails by ~2; grid 0.34-0.44 and anisotropic). Open: is the factor universal (other masses, rebuilt mesh)?
 - **EX-GC183** (2026-12-24, desk, PI CLOSED 19:20 UTC): FEM factor mass-independent (1.93 vs 1.94); a mesh-free substrate kills the uniform term but gives eta*4G 4.6-7.2 (mass-dependent): the ratio is rule-dependent, Jacobson identity holds on none. Open: a coupling rule with eta*4G = 1 (selection rule).
+- **EX-GC184** (2026-12-24, desk, closure pending): volume-preserving control (Codex 183 review): fixed mesh has a genuine graviton mass (0.27/vol, half its old uniform term); mesh-free one is ~0 but weakly bounded. Slab entropy: FEM eta*4G 2.06 / 2.26 (m 0.5 / 1), ~10% mass dependence; Jacobson ratio 1 on no substrate. Open: a principle that fixes the coupling (test, not tune).
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
