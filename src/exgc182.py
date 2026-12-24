@@ -87,3 +87,20 @@ if __name__ == '__main__' and sys.argv[1:] == ['run']:
         x, P, T = periodic_grid(PLAN['L']) if seed is None else periodic_random(PLAN['L'], seed)
         res['runs'][key] = dict(seed=seed, **sample(x, P, T, PLAN['L'], PLAN['m'], PLAN['eps'])); save(); print(key, flush=True)
     save(); print('done', res['cpu_s'])
+
+# Amendment 1 (post hoc, after the frozen score; see the note): eps extrapolation. The large uniform (fixed-mesh) term
+# leaves an eps^4 remainder in the phase pair that is k-independent; Richardson P0 = (4 P(eps/2) - P(eps)) / 3 per eps^2.
+AMEND = dict(eps_all=0.01, eps_extra=0.005, extra_runs=('grid', 'random_s0'))
+if __name__ == '__main__' and sys.argv[1:] == ['amend']:
+    f0 = Path('results/EX-GC182/EX-GC182_results.json'); base_res = json.loads(f0.read_text())
+    f = Path('results/EX-GC182/EX-GC182_amend1.json'); res = json.loads(f.read_text()) if f.exists() else dict(amend=AMEND, runs={}, cpu_s=0.0)
+    t0 = time.process_time(); b0 = res['cpu_s']
+    def save(): res['cpu_s'] = b0 + time.process_time() - t0; f.write_text(json.dumps(res, indent=1) + '\n')
+    jobs = [(k, AMEND['eps_all']) for k in base_res['runs']] + [(k, AMEND['eps_extra']) for k in AMEND['extra_runs']]
+    for key, eps in jobs:
+        kk = f'{key}_eps{eps}'
+        if kk in res['runs']: continue
+        seed = base_res['runs'][key]['seed']
+        x, P, T = periodic_grid(PLAN['L']) if seed is None else periodic_random(PLAN['L'], seed)
+        res['runs'][kk] = dict(seed=seed, eps=eps, **sample(x, P, T, PLAN['L'], PLAN['m'], eps)); save(); print(kk, flush=True)
+    save(); print('done', res['cpu_s'])
