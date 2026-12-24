@@ -20,6 +20,7 @@ Model Gc is our own construction: always say so, and never present it as LaViole
 - Follow `RESEARCH_PROTOCOL.md` (version 2, adopted from ModelG).
   - **Exploratory track:** the PI's go-ahead in words, an `explore/LOG.md` row before running (with the prior-work
     check from `AGENTS.md`), a 2 core-hour cap, and the label EXPLORATORY.
+    Closure = the PI merging the record PR (write "PI CLOSED on merge of PR #N" into it) unless the PI says "keep open".
   - **Confirmatory track:** a frozen spec plus a GATES entry committed before production, a separate recomputation
     path, and PI closure.
 - Study numbers: GC001, GC002, … for registered stages; EX-GC01, EX-GC02, … for explorations. Inherited ModelG labels
