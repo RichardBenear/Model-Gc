@@ -62,7 +62,7 @@ propose a duplicate. Search synonyms: e.g. "graviton mass", "uniform shear", "sh
 ## Standing rules (unchanged)
 - Only the PI (Richard Benear) closes studies and approves compute. A "go ahead" is not a closure.
   Exploratory studies close when the PI merges the record PR (write "PI CLOSED on merge of PR #N" in that PR, unless the
-  PI says "keep open"); confirmatory studies need the PI's written sign-off. See `RESEARCH_PROTOCOL.md`, exploratory track.
+  PI says "it's open"; the PI writes nothing); confirmatory studies need the PI's written sign-off. See `RESEARCH_PROTOCOL.md`, exploratory track.
 - Registered results are never re-scored. Deviations are recorded. Archive rather than delete.
 - Write for the PI in plain language: conclusion first, then evidence. Model Gc and the CVM are our construction.
 - Pull before you push. Commit messages start with the study id (e.g. `EX-GC164: ...`).

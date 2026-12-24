@@ -46,16 +46,15 @@ For quick questions: mapping a parameter window, checking a mechanism, a feasibi
 - **Output:** a short note with the result, the code and the records needed to reproduce it, labelled EXPLORATORY.
 - **Limit on use:** exploratory results generate hypotheses and choose operating points. They cannot by themselves
   support a programme claim. A claim needs a confirmatory test. Exploratory work never rescores a registered result.
-- **Closure (amendment 2026-12-24, drafted at the PI's request: "yes, draft 'merging is closing' for exploratory
-  studies"; in force once the PI merges it):** the PI's merge of the pull request that carries an exploratory study's record (note, records, LOG outcome) is the
-  PI's closure sign-off. The AI writes the closure line into that same pull request, as "PI CLOSED on merge of PR #N".
-  The LOG outcome cell and the catalog status say the same. No separate closure row or pull request is needed.
-  - The PI can hold a study open with "keep open" (in words, or in the pull request). The AI then writes
-    "closure pending" instead, and the study closes only in the PI's words.
-  - Work merged for review only (a plan or a desk draft the PI wants another AI to read first) is not a closure if the
-    pull request says "not for closure".
+- **Closure (amendment 2026-12-24, the PI's rule: "if I merge it and don't say anything, it's closed by default. Only
+  when I type 'it's open' will it be open."; in force once the PI merges it):** an exploratory study is closed when
+  the PI merges the pull request that carries its record (note, records, LOG outcome). The PI writes nothing.
+  - The AI writes "PI CLOSED on merge of PR #N" into that pull request beforehand. The LOG outcome cell and the
+    catalog status say the same. No separate closure row or pull request is needed.
+  - The study stays open only if the PI says "it's open" (in the thread or on the pull request). The AI then records
+    "open (PI)", and the study closes only in the PI's words.
   - A change after closure is a dated addendum, never an edit of the result.
-  - The AI still never closes anything itself. A merge by anyone other than the PI is not a closure. The confirmatory
+  - The AI never closes anything itself, and a merge by anyone other than the PI is not a closure. The confirmatory
     track keeps the explicit written sign-off (step 7).
 
 ### Confirmatory track
