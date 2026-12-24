@@ -86,3 +86,11 @@ CVM vacuum includes PV partners with negative weights. The weighted scale-factor
 −(3/8πG)ȧ² with the tensor sector's G (lattice/continuum 1.03–1.12). R4 is therefore **not ruled out by sign**; the
 open question moves to what microscopic counting supplies the PV partners' minus sign. Section 2 is kept as written
 and superseded by this addendum.
+
+## Addendum 2 (2026-12-24, after Codex review)
+
+Addendum 1's reinstatement of R4 holds only for a formal PV-regulated action. With physical positive-norm degrees of
+freedom and geometry as an external slow coordinate, the positivity obstruction of section 2 stands. Codex recommends
+running neither R1 nor more homogeneous precision on these results. The open question is whether a constrained,
+event-based rule realises the response with physical degrees of freedom. The one-flavour check (spacetime lattice, no
+PV partners) tests whether the sign can come from a spacetime cutoff instead of PV weights.
