@@ -1,5 +1,7 @@
 # EX-GC181: physical vacuum entanglement per area on a random substrate vs the cubic grid (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 17:02 UTC ("close 181").**
+
 Date 2026-12-24. Go-ahead: "close 180 and do the 1 check" (Richard, 16:09 UTC). This is check 1 of the entropy-route
 note `spec/EX-GC180_entropy_route.md`. The LOG row with frozen forecasts, and the engine, were committed before the run
 (6e54dfb4). CVM project, our construction. Code `src/exgc181.py`, `src/exgc181_score.py`, `src/exgc181_recompute.py`;
