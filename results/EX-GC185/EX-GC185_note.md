@@ -115,3 +115,24 @@ Kleinert–Zaanen supply a clear principle for one of our three requirements. **
 bound to geometry**, is exactly "connections follow the current metric". It is consistent with everything from GC133
 to GC184. It does not supply the sign of the scalar sector. That still needs a constraint (lapse) mechanism, which is
 GC180's open problem, and no elastic or defect medium gives it.
+
+## Addendum 1 (2026-12-24, after the Codex review, `review/EX-GC185_codex_review.md`)
+
+- **Prior-work correction.** Section 4's "the curvature stiffness of a rebuilt mesh has never been measured" was too
+  broad. My check missed three studies:
+  - GC139 rebuilt curved cells from exact geodesics. The tensor response matched the continuum, and the conformal
+    (scalar) response had the continuum's sign (0.39 ± 0.24 of its size).
+  - GC140 found no resolved graviton mass, and one covariant action fitted both channels. Both are 2+1D PV-regulated
+    spinors, with local Voronoi stars rebuilt, not a global flip engine.
+  - GC147 has selective rebuilding and caching (`src/exgc147.py`).
+  
+  What is still untested is the regulator-free scalar on a rebuilt 3D mesh. Any such test should reuse
+  `src/exgc139.py` and `src/exgc147.py` before a new engine is written.
+- **The sign statement, sharpened.** GC139 and GC140 show that a rebuilt substrate can give the Einstein-sign scalar,
+  but with PV regulators, that is, negative-weight constituents. That fits section 2 and GC180: a positive-energy
+  medium gives a positive-definite kernel, and the Einstein sign needs either negative weights or a constraint.
+  Codex's qualification is right. The GR scalar is constrained, not a propagating mode, so an off-shell 3D Euclidean
+  energy comparison is not a test of dynamics.
+- **Delaunay rebuild versus quantum melting.** I accept Codex's distinction. A prescribed rebuild is at best the
+  classical, mean-field limit of a melted phase. It imposes the geometry and does not derive the mechanism. On a
+  Poisson network, a flip is not automatically a physical defect.
