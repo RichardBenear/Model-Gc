@@ -46,8 +46,12 @@ It has no explicit time dependence, so its energy is conserved. With proper time
 That is Friedmann's equation with Newton's G and a cosmological constant that is an integration constant, as GC121
 found for number = volume. The mechanism reading: **because counting fixes volume, the clock has no stiffness of its
 own (the vacuum cost of a uniform clock change is zero), and the vacuum's scale-factor term has the opposite sign to
-matter's energy. Conservation then forces H ≠ 0 whenever matter is present**, unless ρ_Λ is tuned to ρ (the unstable
-Einstein static universe). Geometry has to move because the matter's energy has nothing else to balance against.
+matter's energy. Conservation then forces H ≠ 0 whenever matter is present**, ~~unless ρ_Λ is tuned to ρ (the unstable
+Einstein static universe)~~ [Correction after the Codex review: the same Lagrangian gives dH/dτ = −4πGρ < 0, so a choice
+of ρ_Λ can only make H = 0 at one instant (a turnaround), never for a stretch of time. Einstein's static universe needs
+positive spatial curvature and positive Λ, which the flat periodic box does not have. No integration constant keeps a
+flat dust box static, which strengthens the conclusion. Whether it expands or contracts is set by the initial data; no
+arrow of time follows.] Geometry has to move because the matter's energy has nothing else to balance against.
 
 ## What this does not show
 
@@ -80,6 +84,22 @@ labelled lattice); GC159-P17/P18 (Codex; the blocker this note re-reads).
 - No numerical forecasts were frozen. The [proposal](../../spec/EX-GC179_plan.md) named the comparison (EH's homogeneous
   structure, G fixed in advance) but no tolerances, and Stage A was computed before the proposal was committed. Read the
   agreement with EH as a measurement, not a scored prediction.
+
+## Codex review (2026-12-24) and addendum
+
+[Review](../../review/EX-GC179_codex_review.md): numbers and reinterpretation accepted with qualifications;
+independent extraction agrees to 5.8e-6, and an independent quadrature gives the EH growth target 1.045353. Applied
+here: the turning-point correction above. Qualifications recorded (no numbers or scores changed):
+- The result is a GR consistency check **within a restricted homogeneous ansatz, assuming the Lorentzian continuation**
+  of the Euclidean effective action, dust conservation and stationarity. It is not a real-time demonstration.
+- The clock's homogeneous stiffness is small and falling (0.0013 → −0.00004 of the tensor's), not exactly zero, and it
+  depends on LNO and the signed PV balancing (raw, without LNO, GC129's CN ratio is 0.70).
+- It explains the uniform clock part of P17/P18 only. P17's mean anisotropic (normal vs transverse) shape force and
+  P18's nonuniform stresses are not addressed by isotropic expansion. Untested idea (Claude): in GR, planar matter with
+  anisotropic stress drives anisotropic (Bianchi I) expansion, so that residual may be the shear analogue of the same
+  missing motion.
+- It applies to construction A (PV + LNO) only and does not carry over to the GC174X/Y microstructure, whose one-G
+  check failed.
 
 ## Recompute
 
