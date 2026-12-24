@@ -1,5 +1,7 @@
 # EX-GC185: can Kleinert and Zaanen's "world nematic" explain why CVM's vacuum should resist curvature but not shear? (desk note, EXPLORATORY)
 
+**PI CLOSED 2026-12-24 22:43 UTC ("Go ahead and close 184 and 185").**
+
 Date 2026-12-24. Go-ahead: "go ahead and do the desk check" (Richard, 22:08 UTC). Codex ran the literature search
 that Richard relayed; Claude commented, and this note is the desk check Claude proposed. Desk only: no run except a
 seconds-long algebra check (`src/exgc185_helicity.py` gives `results/EX-GC185/EX-GC185_helicity.json`). CVM project,
