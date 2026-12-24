@@ -1,5 +1,7 @@
 # EX-GC184: volume versus shear in the uniform term, and entanglement per area without a rim fit (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 22:43 UTC ("Go ahead and close 184 and 185").**
+
 Date 2026-12-24. Go-ahead: "go ahead" (Richard, 20:11 UTC), after Claude proposed the two checks in reply to the
 Codex review of EX-GC183 (`review/EX-GC183_codex_review.md`, section 5). The LOG row with frozen forecasts and the
 engine were committed before the run (67adf705). CVM project, our construction.

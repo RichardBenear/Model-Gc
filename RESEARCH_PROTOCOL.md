@@ -46,6 +46,16 @@ For quick questions: mapping a parameter window, checking a mechanism, a feasibi
 - **Output:** a short note with the result, the code and the records needed to reproduce it, labelled EXPLORATORY.
 - **Limit on use:** exploratory results generate hypotheses and choose operating points. They cannot by themselves
   support a programme claim. A claim needs a confirmatory test. Exploratory work never rescores a registered result.
+- **Closure (amendment 2026-12-24, the PI's rule: "if I merge it and don't say anything, it's closed by default. Only
+  when I type 'it's open' will it be open."; in force once the PI merges it):** an exploratory study is closed when
+  the PI merges the pull request that carries its record (note, records, LOG outcome). The PI writes nothing.
+  - The AI writes "PI CLOSED on merge of PR #N" into that pull request beforehand. The LOG outcome cell and the
+    catalog status say the same. No separate closure row or pull request is needed.
+  - The study stays open only if the PI says "it's open" (in the thread or on the pull request). The AI then records
+    "open (PI)", and the study closes only in the PI's words.
+  - A change after closure is a dated addendum, never an edit of the result.
+  - The AI never closes anything itself, and a merge by anyone other than the PI is not a closure. The confirmatory
+    track keeps the explicit written sign-off (step 7).
 
 ### Confirmatory track
 
