@@ -1,5 +1,7 @@
 # EX-GC182: does the random substrate's induced G match its entanglement, 1/(4G) = η? (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 17:59 UTC ("close gc182").**
+
 Date 2026-12-24. Go-ahead: "go ahead" (Richard, 17:02 UTC, after Claude proposed this test at EX-GC181's closure).
 The LOG row with frozen forecasts and the engine were committed before the run (388b3bdf). Amendment 1 was committed
 before its rerun (6d78eed6). CVM project, our construction.
