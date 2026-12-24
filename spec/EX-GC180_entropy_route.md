@@ -1,5 +1,7 @@
 # EX-GC180: the entropy (Padmanabhan / Jacobson) route mapped onto the counted vacuum (desk note, no run)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 Date 2026-12-24. Request: "The Padmanabhan entropy idea is interesting. Go ahead and check that." (Richard, 15:57 UTC).
 CVM, our construction. This note checks each ingredient of the argument against committed records. Most were already
 tested; no new run was needed to find that out.

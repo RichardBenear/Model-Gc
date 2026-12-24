@@ -1,5 +1,7 @@
 # EX-GC180 T2 — can a Euclidean sum over geometries be dominated by flat geometry? (answered from records)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 2026-12-24 · EXPLORATORY desk record · Claude · Counted-Vacuum Model (CVM), our construction · PI closure pending.
 Design: [spec/EX-GC180_design.md](../../spec/EX-GC180_design.md), test T2. Richard asked for the T2 plan (13:56 UTC);
 writing it showed the committed GC129 records already answer the question. He chose "Record T2, design real time" on

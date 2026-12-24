@@ -1,5 +1,7 @@
 # EX-GC180 R0: adiabatic inertia of the scale factor in the space-only counted sea (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 Date 2026-12-24. Go-ahead: "do R0" (Richard, 14:07 UTC). Engine: the GC102 8x8 Dirac–Kähler Bloch Hamiltonian. CVM,
 our construction. Code `src/exgc180_r0.py` and `src/exgc180_r0_recompute.py`. Records `EX-GC180_R0.json` and
 `EX-GC180_R0_recompute.json`. Cost 0.16 + 0.03 core-h on the cloud, against our own stop of 0.2.

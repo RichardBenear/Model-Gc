@@ -1,5 +1,7 @@
 # EX-GC180 R0b: the uniform sector (scale and lapse) from real-time adiabatic response (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 Date 2026-12-24. Go-ahead: "go ahead with the cheap next step (uniform sector)" (Richard, 14:26 UTC). The LOG row
 with frozen forecasts was committed before the run (378c3e72). CVM, our construction. Code `src/exgc180_r0b.py`,
 `src/exgc180_r0b_recompute.py`; records `EX-GC180_R0b.json`, `EX-GC180_R0b_recompute.json`. Cost 0.13 + 0.03 cloud

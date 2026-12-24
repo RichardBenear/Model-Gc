@@ -1,5 +1,7 @@
 # EX-GC180 R0d: does creating new elements evade the positivity obstruction? (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 Date 2026-12-24. Go-ahead: "ok, go ahead with the steps you propose" (Richard, 15:38 UTC). The LOG row with frozen
 forecasts was committed before the run (3ff8fab2). CVM, our construction. Code `src/exgc180_r0d.py`,
 `src/exgc180_r0d_recompute.py`; records `EX-GC180_R0d.json`, `EX-GC180_R0d_recompute.json`. Cost under 0.01 core-h.
