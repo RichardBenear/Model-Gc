@@ -20,6 +20,8 @@ cases = {
     'registry heat trace rank crossing': ['174U'],
     'Clifford commutant parity character': ['174V'],
     'support count mismatch face incidence': ['174W'],
+    'Friedmann': ['129','132','179'],
+    'minisuperspace': ['129','179'],
 }
 failed = []
 for terms, expected in cases.items():
