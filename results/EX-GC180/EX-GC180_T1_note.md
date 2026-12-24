@@ -1,5 +1,7 @@
 # EX-GC180 T1 — where does the stationary geometry win the sum over geometries?
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 2026-12-24 · EXPLORATORY desk calculation · Claude · Counted-Vacuum Model (CVM), our construction · PI closure pending.
 Design note: [spec/EX-GC180_design.md](../../spec/EX-GC180_design.md), test T1. Go-ahead: "yes, go with T1" (Richard,
 2026-12-24 13:42 UTC). Compute: seconds, committed GC132/GC124 records only. Code `src/exgc180_t1.py` →

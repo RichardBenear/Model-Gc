@@ -1,5 +1,7 @@
 # EX-GC180 real-time design — what kind of real-time history sum could make geometry stationary?
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 2026-12-24 · Claude · design note, no runs · Counted-Vacuum Model (CVM), our construction. Follows
 [EX-GC180_design.md](EX-GC180_design.md), T1 ([note](../results/EX-GC180/EX-GC180_T1_note.md)) and T2
 ([note](../results/EX-GC180/EX-GC180_T2_note.md)). Richard chose this direction on a decision card (14:03 UTC).

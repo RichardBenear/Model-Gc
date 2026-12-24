@@ -1,5 +1,7 @@
 # EX-GC180 design note — why should geometry settle where the counted vacuum's action is stationary?
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 2026-12-24 · Claude, with Codex's comments folded in (shared by Richard, 13:36 UTC) · design note only, no runs ·
 Counted-Vacuum Model (CVM), our construction.
 

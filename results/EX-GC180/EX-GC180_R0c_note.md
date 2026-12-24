@@ -1,5 +1,7 @@
 # EX-GC180 R0c: one physical flavour on the 4D spacetime lattice, no PV partners (EXPLORATORY, desk, records only)
 
+**PI CLOSED 2026-12-24 16:09 UTC ("close 180"; covers the design notes, T1, T2, R0, R0b, R0c, R0d and the entropy-route note).**
+
 Date 2026-12-24. Go-ahead: "add the corrections then go ahead with the one flavour check" (Richard, 15:14 UTC). No new
 compute: the committed GC132 per-mass records already hold each flavour's kernel. CVM, our construction. Code
 `src/exgc180_r0c.py`, `src/exgc180_r0c_recompute.py`; records `EX-GC180_R0c.json`, `EX-GC180_R0c_recompute.json`.
