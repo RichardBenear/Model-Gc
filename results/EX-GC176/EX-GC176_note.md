@@ -1,6 +1,6 @@
 # EX-GC176 — Can the substrate supply the bosons that cancel the fermion vacuum term?
 
-2026-12-24 · EXPLORATORY desk screen · Claude · CVM, our construction · PI closure pending.
+2026-12-24 · EXPLORATORY desk screen · Claude · CVM, our construction · PI CLOSED 2026-12-24 03:35 UTC ("close 176 and 177").
 [Plan](../../spec/EX-GC176_plan.md) (committed before the go-ahead "go ahead with your 176 plan", Richard, 2026-12-24
 00:34 UTC). Code: `src/exgc176a.py` → [A_results.json](A_results.json); `src/exgc176b.py` → [B_desk.json](B_desk.json),
 [B_lattice.json](B_lattice.json), `records/`; recompute `src/exgc176_recompute.py` → [recompute.json](recompute.json).
