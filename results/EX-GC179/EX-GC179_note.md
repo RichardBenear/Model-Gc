@@ -1,6 +1,6 @@
 # EX-GC179 — Must a counted box of matter expand? The uniform (Friedmann) sector of the CVM
 
-2026-12-24 · EXPLORATORY desk study · Claude · Counted-Vacuum Model (CVM), our construction · PI closure pending.
+2026-12-24 · EXPLORATORY desk study · Claude · Counted-Vacuum Model (CVM), our construction · **PI CLOSED 2026-12-24 13:27 UTC ("close gc179")**.
 Roadmap open question 2 (why geometry must respond to matter). Richard chose this on a decision card (2026-12-24
 04:07 UTC, "Test the uniform (Friedmann) sector"). Compute: seconds, on committed records only. Code
 `src/exgc179.py` → [EX-GC179_results.json](EX-GC179_results.json); separate recompute `src/exgc179_recompute.py` →
