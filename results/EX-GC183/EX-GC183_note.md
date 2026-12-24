@@ -1,5 +1,7 @@
 # EX-GC183: does the entanglement-to-gravity factor survive a substrate with no mesh memory, and a second mass? (EXPLORATORY, desk)
 
+**PI CLOSED 2026-12-24 19:20 UTC ("close 183").**
+
 Date 2026-12-24. Go-ahead: "close gc182 and go ahead with the mesh rebuild test" (Richard, 17:59 UTC). The LOG row
 with frozen forecasts and the engine were committed before the run (f66daef0). Amendment 1 was committed before its
 rerun (c2c2ace2). CVM project, our construction.
