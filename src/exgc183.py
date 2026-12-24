@@ -17,7 +17,7 @@ import numpy as np
 def _load(name, path):
     sp = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 G181 = _load('g181', 'src/exgc181.py'); G182 = _load('g182', 'src/exgc182.py')
-SIG, CUT = 1.0, 5.0
+SIG = 1.0; CUT = float(os.environ.get('GC183_CUT', '5.0'))   # Amendment 1: 'inf' removes the hard cutoff
 
 def kernel_KM(x, box=None, eps=0.0, pol='cross', f='uni', k=0.0):
     d = x[None] - x[:, None]                                            # d[i, j] = x_j - x_i
@@ -57,7 +57,8 @@ def stiffness(E0fun, L, epss=(0.01, 0.005), ns=(1, 2), pols=('cross', 'plus')):
         out[pol] = d
     return out
 
-PARTS = {'kernel_m0.5': ('kernel', 0.5), 'kernel_m1.0': ('kernel', 1.0), 'fem_m1.0': ('fem', 1.0)}
+PARTS = {'kernel_m0.5': ('kernel', 0.5), 'kernel_m1.0': ('kernel', 1.0), 'fem_m1.0': ('fem', 1.0),
+         'kernel_nocut_m0.5': ('kernel', 0.5), 'kernel_nocut_m1.0': ('kernel', 1.0)}   # nocut parts: Amendment 1, run with GC183_CUT=inf
 PLAN = dict(L=16, ent_samples={8: 6, 10: 4, 12: 3}, B_samples=3, seed_ent=20261224, seed_B=20261225, stop_core_h_per_part=0.65)
 if __name__ == '__main__' and sys.argv[1] == 'time':
     t = time.process_time(); x = G181.random_ball(10, 1); K, M = kernel_KM(x); G181.entropies(x, K, M, 0.5); print('kernel ent R10', time.process_time() - t)
@@ -66,6 +67,8 @@ if __name__ == '__main__' and sys.argv[1] == 'time':
     f = np.cos(0.4 * xb[:, 0]); print('Laplacian check (interior): Kf/(M f) vs k^2 = 0.16:', float(np.median((K @ f)[r & (np.abs(f) > 0.5)] / (M * f)[r & (np.abs(f) > 0.5)])))
 if __name__ == '__main__' and sys.argv[1] == 'run':
     part = sys.argv[2]; kind, m = PARTS[part]; L = PLAN['L']
+    if 'nocut' in part:
+        assert CUT == float('inf'); PLAN.update(ent_samples={8: 3, 10: 2}, stop_core_h_per_part=0.32)
     o = Path('results/EX-GC183'); o.mkdir(parents=True, exist_ok=True); fpath = o / f'EX-GC183_{part}.json'
     res = json.loads(fpath.read_text()) if fpath.exists() else dict(part=part, kind=kind, m=m, plan={k: (v if not isinstance(v, dict) else {str(a): b for a, b in v.items()}) for k, v in PLAN.items()}, ent={}, B={}, cpu_s=0.0)
     t0 = time.process_time(); b0 = res['cpu_s']
