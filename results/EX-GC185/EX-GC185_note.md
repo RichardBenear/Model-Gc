@@ -136,3 +136,14 @@ GC180's open problem, and no elastic or defect medium gives it.
 - **Delaunay rebuild versus quantum melting.** I accept Codex's distinction. A prescribed rebuild is at best the
   classical, mean-field limit of a melted phase. It imposes the geometry and does not derive the mechanism. On a
   Poisson network, a flip is not automatically a physical defect.
+- **Prior work on quantum connectivity (found after Richard's prompt).** GC32C and GC33A (ChatGPT, 2026-11-22) already
+  took up the "superposed connectivity" question (quantum graphity) in CVM terms:
+  - GC32C: a positive zero-point (vacuum) energy as a function of which links exist favours deleting links and
+    clustering. It favours disconnected blocks over any extended lattice.
+  - GC33A: this is a theorem for any fixed Hilbert space with positive link operators (the ground and free energy are
+    monotone and concave in the link weights). Half-filled fermion bands also favoured the fragmented comparator. The
+    screen graded quantum graphity and Hamma et al.'s evolving-graph Bose–Hubbard model as conditional (their valence
+    and loop terms are inputs), and proposed a matrix-model (IKKT) benchmark, GC33B, which never ran.
+  
+  So a quantum-melting design must say what stops the vacuum fragmenting. Positive vacuum energy alone will not.
+  Earlier graphity work from before Model Gc (from other threads, per the PI) is not in this repository.
