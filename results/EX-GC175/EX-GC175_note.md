@@ -1,6 +1,6 @@
 # EX-GC175 — Do condensate (composite) bosons cancel the fermion's uniform-shear vacuum term?
 
-2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI closure pending.
+2026-12-23 · EXPLORATORY · Claude · CVM, our construction · PI CLOSED 2026-12-24 00:04 UTC ("close 175").
 [Plan](../../spec/EX-GC175_plan.md) (committed f0945b75 before the run). Engine `src/exgc175.py` → [results.json](results.json);
 separate real-space recompute `src/exgc175_recompute.py` → [recompute.json](recompute.json). Cost ~0.01 cloud core-h
 (main run 0.4 s, recompute 33 s). Source: point 1 of the [review](../../review/discussion_2026-12-23_vacuum_ordering_claude_review.md)
