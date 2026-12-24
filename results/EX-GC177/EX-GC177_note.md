@@ -1,6 +1,6 @@
 # EX-GC177 — Uniform springs on the random 4D substrate
 
-2026-12-24 · EXPLORATORY · Claude · CVM, our construction · PI closure pending.
+2026-12-24 · EXPLORATORY · Claude · CVM, our construction · PI CLOSED 2026-12-24 03:35 UTC ("close 176 and 177").
 [Plan](../../spec/EX-GC177_plan.md) (committed 4da68f36 before the run). Code `src/exgc177.py` → [G0.json](G0.json),
 [results.json](results.json); post hoc `src/exgc177_posthoc.py` → [posthoc.json](posthoc.json). Cost about 0.15 cloud
 core-h (own stop 0.5, default cap 2).
