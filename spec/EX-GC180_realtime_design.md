@@ -78,3 +78,11 @@ growth, not spatial evolution). Then write the R1 plan with a realistic PC cap i
 - Could existing data answer it? Partly: GC102 covers the clock, not the scale direction.
 - Would the result change our direction? Yes: R0 fixes the class of allowed rules; R1 tests the constraint.
 - Class: discovery (R0 small, R1 extension of GC122). Recommendation: R0 now; R1 after a plan and cap.
+
+## Addendum 1 (2026-12-24, after R0): section 2 is wrong for the PV-weighted vacuum
+
+R0 (`results/EX-GC180/EX-GC180_R0_note.md`) found the positivity argument holds per positive-norm flavour, but the
+CVM vacuum includes PV partners with negative weights. The weighted scale-factor inertia is **negative**, equal to GR's
+−(3/8πG)ȧ² with the tensor sector's G (lattice/continuum 1.03–1.12). R4 is therefore **not ruled out by sign**; the
+open question moves to what microscopic counting supplies the PV partners' minus sign. Section 2 is kept as written
+and superseded by this addendum.
