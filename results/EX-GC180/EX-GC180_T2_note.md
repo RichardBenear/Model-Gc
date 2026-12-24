@@ -32,3 +32,12 @@ failures the lattice picks. The PI chose not to run it.
 
 The mechanism has to be a real-time (causal) history sum, or a Euclidean sum made well-defined by causality, as CDT
 does. That is the subject of [spec/EX-GC180_realtime_design.md](../../spec/EX-GC180_realtime_design.md).
+
+## Addendum 1 (2026-12-24, after Codex review `review/EX-GC180_codex_review.md`)
+
+T2 is a **strong conditional warning, not a no-go** for Euclidean history sums. The records show that construction A's
+determinant-only weight (with PV and LNO) has a negative cost direction along the conformal mode, so a flat
+configuration is not a local maximum of that weight in that direction. They do not measure what the proposed random
+history ensemble does. Its measure, support, multiplicities and subtraction differ. A bounded cost could favour other
+smooth or non-flat configurations, not necessarily collapse. The reading above is kept as written and is qualified by
+this addendum.

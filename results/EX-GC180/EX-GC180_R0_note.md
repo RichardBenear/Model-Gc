@@ -74,3 +74,18 @@ R4 is reinstated as a candidate. The cheap next step is a desk check of the full
 adiabatic response (scale and lapse together, the PV-weighted GC102 clock term, and whether the lapse enters as a
 multiplier), before any CDT run (R1). The rule question then becomes: what microscopic counting gives the PV partners'
 minus sign.
+
+## Addendum 1 (2026-12-24, after Codex review `review/EX-GC180_codex_review.md`)
+
+- **R4 is reinstated only as a formal regulated effective action.** The negative sign comes from giving whole positive
+  response functions negative PV weights. No ordinary positive-norm system (fermion or boson) can supply it. For
+  example, a positive-norm oscillator with ω(a) gives M = ω'²/(8ω³) > 0, and a physical ghost is not an answer. So
+  "what microscopic counting gives the PV minus sign" should read "which premise of the positivity theorem fails": the
+  geometry is not an independent slow coordinate, or lapse and scale are constrained spacetime variables, or the
+  interactions depend on spacetime derivatives.
+- **Claude's addition (a reading, tested next as the one-flavour check):** for a massless sea, a uniform spatial
+  rescaling only rescales the energies, so the adiabatic inertia is exactly zero, and a mass adds only an m² ln Λ term.
+  Covariant induced gravity with the same fields has a Λ² part of 1/G, which a cutoff in space alone never produces.
+  The positivity obstruction may therefore be tied to a space-only (non-covariant) cutoff.
+- Codex's closed-spectrum check, M = mean_k m² b/(a⁴E⁵) and E0 = mean_k(−4E), reproduces the records to 3e-17
+  (M) and 3e-14 (E0).

@@ -64,3 +64,17 @@ The uniform sector is now complete in real time, within the counted sea: constra
 GR's. What remains is not the homogeneous dynamics but (a) where the PV minus sign comes from microscopically, and
 (b) inhomogeneous real-time modes (the lapse constraint at k ≠ 0, the shift, waves), which is where R1 or a space-only
 k-dependent version would go.
+
+## Addendum 1 (2026-12-24, after Codex review `review/EX-GC180_codex_review.md`)
+
+- **F1 is a structural identity of the tick prescription, not a test.** With H = N h(a), ∂_N H = h is diagonal in h's
+  own eigenbasis, so it creates no pairs by construction. Its PASS is kept as recorded, but it carries no evidence
+  beyond the input.
+- **There is no one-G claim.** R0b's G (about 250–253 lattice units, 2 Dirac fields per site) is close to its own
+  two-field continuum value of 266. T1's G of 132 is for 4 tastes, so the raw numbers differ by that field count. No
+  tensor G of this space-only sea was measured.
+- **Keep the two Λ formulations separate.** With the lapse varied independently, the measured positive ρ_vac
+  gravitates as a Λ. The integration-constant reading needs the extra number = volume prescription (N a³ fixed), and
+  then the lapse is not varied independently. Neither prescription is derived here.
+- No dust response, trajectory, non-uniform lapse or shift was computed. The result is a conditional benchmark for the
+  same signed (PV) vacuum.
