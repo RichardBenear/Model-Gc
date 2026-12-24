@@ -90,3 +90,16 @@ recomputed from Cholesky-symplectic eigenvalues of the covariance matrices and a
 - The question Codex put first is still open: what microscopic principle should fix the coupling, so that η·4G can be
   tested rather than tuned. A cheap related check: does the FEM ratio drift with mass because the stiffness picks up
   m-dependent finite parts (fit B vs m² at three masses)? That would separate the cutoff part from the IR part.
+
+## Addendum 1 (2026-12-24, after the Codex review relayed by Richard)
+
+- **Correction to the limits.** "Roughly 30× more samples" was wrong: I used the ratio of the standard error to the
+  curvature signal (about 24 at m 0.5) instead of its square. The sample count needed to bring the standard error
+  below 2Bk² at L 16 is about 24² ≈ 600 times the present 3 boxes at m 0.5, and about 96² ≈ 9,000 times at m 1.0, as
+  Codex found. Larger boxes don't help either: the signal at the longest wave falls as 1/L². No such run is proposed.
+- The mean pure-shear response of the mesh-free substrate is zero exactly, by symmetry. The couplings depend only on
+  metric distances, and a volume-preserving uniform strain maps a Poisson set to a Poisson set of the same density.
+  What remains in a single box is sample noise, not an extensive (graviton-mass) term.
+- Codex's per-geometry check of the FEM mass dependence (the same three boxes at both masses: +10.6 %, +9.0 %, +10.2 %)
+  supports reading E2 as a real mass dependence of about 10 %.
+
