@@ -1,0 +1,30 @@
+{
+ "TT_cross": {
+  "trace": -1.1102230246251565e-16,
+  "EH_per_k2h2": 1.0,
+  "EH_raw_over_k2": 2.0000000000000013,
+  "KZ_GG_over_k2": 0.5000000000000003,
+  "curvature_same_as_sP": null
+ },
+ "scalar_sP (volume-changing)": {
+  "trace": 2.0,
+  "EH_per_k2h2": -1.0,
+  "EH_raw_over_k2": -2.0,
+  "KZ_GG_over_k2": 0.4999999999999999,
+  "curvature_same_as_sP": true
+ },
+ "scalar_unimodular s(P-2kk)": {
+  "trace": -1.1102230246251565e-16,
+  "EH_per_k2h2": -0.3333333333333334,
+  "EH_raw_over_k2": -2.0000000000000004,
+  "KZ_GG_over_k2": 0.4999999999999997,
+  "curvature_same_as_sP": true
+ },
+ "longitudinal_kk (volume-changing gauge)": {
+  "trace": 1.0,
+  "EH_per_k2h2": 0.0,
+  "EH_raw_over_k2": 0.0,
+  "KZ_GG_over_k2": 6.844710971651075e-34,
+  "curvature_same_as_sP": null
+ }
+}
