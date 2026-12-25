@@ -108,6 +108,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC185** (2026-12-24, desk, PI CLOSED 22:43 UTC): Kleinert-Zaanen world nematic = connections follow the current metric; gives Einstein on tensor modes but wrong-sign scalar (GC180 obstruction stays). Untested: tensor stiffness on a Delaunay-in-metric rebuilt mesh (needs a 3D flip engine).
 - **EX-GC186** (2026-12-25, desk): counting (number = volume) neither holds a quantum network together nor fixes the scalar sign; the one known cohesion mechanism (causal sets) is Lorentzian interference of an inserted EH action. Open: does a matter vacuum on a causal set induce it?
 - **EX-GC187** (2026-12-25, screen): first causal sets in the repo. One scalar vacuum separates layered from geometric orders by ~0.001 N^2 against their entropy 0.17 N^2 (BD action 0.5 N^2), and its log-det favours layered orders: matter does not induce causal-set cohesion at one loop.
+- **EX-GC188** (2026-12-25, screen): phase-geometry exchange rules (Codex's plus three probes). None sees a mass at rest and uniform matter while ignoring a vacuum-energy shift; a volume-preserving flip is blind to uniform matter by symmetry; with dark ring modes removed (post hoc) the patch heats to a geometry lottery. Points to a volume-changing move whose rate is set by the tick count, i.e. a constraint, not a flip rate.
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
