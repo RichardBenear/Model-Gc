@@ -1,0 +1,48 @@
+{
+ "F1": true,
+ "F2": true,
+ "F3": true,
+ "F4": true,
+ "F5": true,
+ "F6": true,
+ "F7": true,
+ "F8": true,
+ "F9": false,
+ "F10": {
+  "R1": false,
+  "R3": true
+ },
+ "F10_all": false,
+ "table": {
+  "mass": {
+   "R1": false,
+   "R2": true,
+   "R3": true,
+   "R4": true
+  },
+  "uniform": {
+   "R1": true,
+   "R2": false,
+   "R3": false,
+   "R4": true
+  },
+  "vacuum_null": {
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "R4": false
+  }
+ },
+ "S2_values": {
+  "R1_N2_dis": {
+   "r": 0.36385691983901935,
+   "absZ": 0.4083389905487582,
+   "purity": 0.41046226056265867
+  },
+  "R3_N2_dis": {
+   "r": 0.40622288385156574,
+   "absZ": 0.0016934576442712843,
+   "purity": 0.35863667300175456
+  }
+ }
+}
