@@ -106,6 +106,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 - **EX-GC183** (2026-12-24, desk, PI CLOSED 19:20 UTC): FEM factor mass-independent (1.93 vs 1.94); a mesh-free substrate kills the uniform term but gives eta*4G 4.6-7.2 (mass-dependent): the ratio is rule-dependent, Jacobson identity holds on none. Open: a coupling rule with eta*4G = 1 (selection rule).
 - **EX-GC184** (2026-12-24, desk, PI CLOSED 22:43 UTC): volume-preserving control (Codex 183 review): fixed mesh has a genuine graviton mass (0.27/vol, half its old uniform term); mesh-free one is ~0 but weakly bounded. Slab entropy: FEM eta*4G 2.06 / 2.26 (m 0.5 / 1), ~10% mass dependence; Jacobson ratio 1 on no substrate. Open: a principle that fixes the coupling (test, not tune).
 - **EX-GC185** (2026-12-24, desk, PI CLOSED 22:43 UTC): Kleinert-Zaanen world nematic = connections follow the current metric; gives Einstein on tensor modes but wrong-sign scalar (GC180 obstruction stays). Untested: tensor stiffness on a Delaunay-in-metric rebuilt mesh (needs a 3D flip engine).
+- **EX-GC186** (2026-12-25, desk): counting (number = volume) neither holds a quantum network together nor fixes the scalar sign; the one known cohesion mechanism (causal sets) is Lorentzian interference of an inserted EH action. Open: does a matter vacuum on a causal set induce it?
 
 ## Deferred (with the reason, so it is not re-proposed by accident)
 | Item | Deferred | Why | What would reopen it |
