@@ -1,7 +1,7 @@
 """EX-GC197 separate recompute.  (a) dense path: own correlator loop over ordered pairs with t > 0 and a sparse solve, on a few networks, against
 src/exgc197.py.  (b) continuum check of the target c = 1 - J without the bubble formula: exact determinants of
 -d_x^2 + k_y^2 + m^2 e^{2 phi(x)} in a Fourier basis, with three heavy regulators (sums of m^0, m^2, m^4 cancel, so the mode cutoff converges), against flat space of equal area.
-python src/exgc197_recompute.py corr | cont"""
+python src/exgc197_recompute.py corr | cont | stats"""
 import sys, json, os
 os.environ['OMP_NUM_THREADS'] = '1'
 from pathlib import Path
@@ -38,4 +38,17 @@ def cont(cut=60, eps=.5):
             row.append(val / (-np.pi * n * n * eps * eps / 12))
         s = np.sqrt(1 + 4 * r * r); J = 24 * np.pi * (r * r / 4 / np.pi - r ** 4 / (2 * np.pi * s) * np.log((s + 1) / (s - 1))); out.append(dict(m_over_k=r, c_regulator_6_12=row, extrapolated=row[1] + (row[1] - row[0]) / 3, one_minus_J=1 - J)); print(out[-1], flush=True)
     return out
+def stats():
+    """scores again from the raw records without exgc197_score.py: wider spacing, bootstrap over blocks, half-sample regression"""
+    rng = np.random.default_rng(5); out = {}
+    for name, B, ms in (('flat', 30., (.2, .4)), ('held', 40., (.15, .3))):
+        C = np.load(OUT / f'{name}.npz')['C']; n = len(C); bs = np.array([C[rng.integers(0, n, n)].mean(0) for _ in range(1000)]); c0 = C.mean(0); f = lambda c: c[..., 6:19] * c[..., 10:23] / c[..., 8:21] ** 2 - 1        # C(t-1)C(t+1)/C(t)^2 - 1, t = 4..10
+        g = lambda c: c[..., 0:5] * c[..., 2:7] / c[..., 1:6] ** 2 - 1; e = lambda c: np.log(c[..., 8] / c[..., 16]) / 4; k = 2 * np.pi * np.arange(4) / B
+        ch = np.array([np.log(np.cosh(E * (B / 2 - 4)) / np.cosh(E * (B / 2 - 8))) / 4 for E in np.sqrt(k ** 2 + np.array(ms)[:, None] ** 2)]); out[name] = dict(min_z_spacing1=float((f(c0) / f(bs).std(0)).min()), max_z_at_t1=float((g(c0) / g(bs).std(0))[..., 1].max()), E_over_box=(e(c0) / ch).tolist())
+    d = np.load(OUT / 'mass.npz')['d'].astype(float); T = -np.pi * 4 * .25 / 12; h = len(d) // 2; r = []
+    for q in range(5):
+        v = []
+        for a, b in ((slice(0, h), slice(h, None)), (slice(h, None), slice(0, h))): A = np.c_[np.ones(h), d[a, 5:]]; v.append((d[b, q] - d[b, 5:] @ np.linalg.lstsq(A, d[a, q], rcond=None)[0][1:]).mean() / T)
+        r.append([*v, float(np.mean(v))])
+    out['c_half_samples_and_mean'] = r; out['mass_part_no_noise_reduction'] = ((d[:, 0] - d[:, 1:5].T).mean(1) / T).tolist(); print(json.dumps(out, indent=0)); return out
 if __name__ == '__main__': (OUT / f'EX-GC197_recompute_{sys.argv[1]}.json').write_text(json.dumps(globals()[sys.argv[1]](), indent=1))
