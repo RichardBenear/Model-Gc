@@ -79,3 +79,23 @@ was computed.
   term. It says nothing about its size in 2+1 or 3+1.
 - The counting needs slices. A locally causal version would need the same count done locally.
 - No matter was put on the strip.
+
+## Addendum 1 (2026-12-25, after the Codex review)
+
+Review: `review/EX-GC190_codex_review.md`. The scores and the counts are unchanged. Three readings are corrected.
+
+1. **Conclusion 1 was too strong.** Summing over the tent height gives a stationarity equation. That equation is a
+   constraint only if the local time is a gauge freedom. If it is a physical degree of freedom, the same equation is an
+   ordinary equation of motion. In Regge gravity the gauge freedom is exact at linear order about flat space and
+   breaks at nonlinear order (Dittrich and Höhn; also Bahr and Dittrich 2009). EX-GC34Z met the same difficulty.
+   Corrected wording: *summing over local time gives an equation that plays the role of the Hamiltonian constraint;
+   whether it remains a true constraint beyond linear order is open.*
+2. **The "uniform matter energy per cell" in conclusion 4 was the wrong matter.** At fixed spacetime volume, a constant
+   energy per cell is a vacuum-energy offset, and it drops out by construction. Matter has to be a fixed number of
+   particle histories, each weighted by its own proper time.
+3. **The Dasgupta–Loll attribution was loose.** Their cure is a Faddeev–Popov determinant in the continuum path-integral
+   measure (Codex's reading of hep-th/0103186; not re-read here). The gluing count is a lattice analogue of a measure
+   effect. This note did not show that the two are the same thing.
+
+The open question in conclusion 4 (the sign relative to matter) has since been worked out on paper in
+`spec/EX-GC191_plan.md`. The gluing term has the **opposite** sign to the one Friedmann's equation needs.

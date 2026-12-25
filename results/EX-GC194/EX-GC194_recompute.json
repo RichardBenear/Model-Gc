@@ -1,0 +1,14 @@
+{
+ "beta_solutions": [
+  "1/2"
+ ],
+ "potential_from_relabelling": {
+  "a2": "-2*a1",
+  "a3": "2*a1",
+  "a4": "-a1"
+ },
+ "constraint_kept_for_any_a1": "0",
+ "closure_factor": "kappa*zeta",
+ "flip": "0",
+ "nonlinear_B_minus_kz_D_minus_anomaly": "0"
+}
