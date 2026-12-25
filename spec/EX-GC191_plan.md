@@ -1,8 +1,7 @@
 # EX-GC191 plan: does counting gluings give gravity the right sign relative to matter?
 
-2026-12-25 | Claude | EXPLORATORY | **PLAN ONLY, NOT RUN.** Richard, 2026-12-25 17:39 UTC: "go ahead with both" (the GC190
-addendum and this plan). A run needs his separate go-ahead and a LOG row. Merging this plan does not approve the run and
-does not close EX-GC191. CVM, our construction.
+2026-12-25 | Claude | EXPLORATORY | Plan: Richard, 2026-12-25 17:39 UTC, "go ahead with both". **Run approved** 2026-12-25
+18:14 UTC: "yes, add the signed-weights and let's see what patterns arise. Go ahead." CVM, our construction.
 
 ## Conclusion of the paper step
 
@@ -116,3 +115,31 @@ F3's first half is an identity and only checks the code.
 ## Cost and checks
 Dense linear algebra, seconds; own stop 0.02 core-h. Separate recompute: solve the constraint equation by a power-series sum
 over layers instead of the matrix inverse, and compare κ² with the known 1+1 CDT continuum Hamiltonian −l ∂² + λ l.
+
+## Amendment 1 (2026-12-25, before any code was run): signed weights, and two corrections
+
+**Corrections to the set-up above**
+- **Missing factor.** T0 must carry an extra 1/2 per layer. The sum of C(l1+l2, l1) 2^−(l1+l2) over l2 is exactly 2, and
+  that constant would act as a negative mass of ln 2 and make the sum over layers diverge.
+- **Arm B offset.** The link factor (l1+l2)/l1 is about 2, so Arm B is run at m = ln 2 + M, with the same M as Arm A.
+- **Arm C reader.** The outgoing complex solution is used, so that nodes of a real oscillating ψ do not spoil the reading.
+
+**Arm D: signed and complex weights.** Let S(p) be the sum over size changes d of weight × exp(ipd). The kinetic
+coefficient is k = −(1/2l) d² ln S/dp², so positive weights give k > 0 at p = 0. Patterns tested:
+
+| | Pattern | Forecast |
+|---|---|---|
+| D1 | Changing size carries a relative minus: T = (1+a) − a T0, a = 0.5 and 1 | S1: R = −1/a (GR's sign), mean within 15% |
+| D2 | Signed inverse of the count, T0^−1 (the inclusion–exclusion inverse) | S2: R = −1 within 10% |
+| D3 | A minus for each exchange of an up cell and a down cell (q-binomial at q = −1) | S3: R > 0, still not GR's sign |
+| D4 | A minus for each switch between up and down cells round a closed slice | S4: exactly no effect |
+| D5 | Phase exp(iβd²/4l), β = ±2, with real matter weight e^−M and with matter phase e^−iM | S5: Re R = +1 for real matter; Re R = β for phase matter, within 15% |
+| D6 | Catalogue at l = 100: every sign rule periodic in d with period 2 to 8, plus 2000 random sign patterns | S6 (main): GR's sign appears at p = 0 in at least 10% of random patterns, but **never at the dominant mode** (the largest \|S(p)\|) |
+
+**Why S6 is expected.** At the largest |S(p)| the curvature of ln|S| cannot be positive, so k ≥ 0 there. A sign rule can
+give the smooth universe GR's sign only if other, rapidly oscillating modes outweigh it. If this holds, signs alone are
+not enough for a sum that is dominated by its largest term. The escape is pure phases, where |S| = 1 for every mode and
+nothing dominates. The catalogue tests the code and measures how common the pattern is; the first half is a theorem.
+
+**Reading of Arm D.** Any pattern with R < 0 describes what a natural rule would have to supply. It is not evidence that
+the vacuum supplies it.
