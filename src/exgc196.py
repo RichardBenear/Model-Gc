@@ -34,13 +34,19 @@ def points(u, eps, n):
 
 def mesh(P, B):
     """periodic Delaunay in coordinates: triangles (2N,3) of indices and unwrapped positions"""
-    N = len(P); w = min(.5, 7 / np.sqrt(N) * 1.0 + .06) * B; Q, I = [P], [np.arange(N)]
+    N = len(P); f = min(.5, 7 / np.sqrt(N) + .06)
+    for w in (f * B, B):                             # a wider margin is needed when a large void touches the edge of the box
+        J, X = tiled(P, B, w)
+        if len(J) == 2 * N: return J, X
+    raise RuntimeError('mesh')
+
+def tiled(P, B, w):
+    N = len(P); Q, I = [P], [np.arange(N)]
     for a in (-1, 0, 1):
         for b in (-1, 0, 1):
             if a or b:
                 R = P + np.array([a, b]) * B; m = ((R > -w) & (R < B + w)).all(1); Q.append(R[m]); I.append(np.where(m)[0])
     Q, I = np.vstack(Q), np.concatenate(I); T = Delaunay(Q).simplices; J = I[T]; lo = J.argmin(1); keep = T[np.arange(len(T)), lo] < N; T, J = T[keep], J[keep]
-    if len(T) != 2 * N: raise RuntimeError('mesh')
     return J, Q[T]
 
 def cots(l):
