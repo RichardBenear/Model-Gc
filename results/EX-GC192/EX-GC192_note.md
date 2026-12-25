@@ -78,3 +78,6 @@ diagonal one. So F4 is an imitation of PV partners by tuning.
 The next test should try to kill the lead cheaply: add a weak interaction to the walk in a small box and see whether the vacuum
 stays put in the window or decays. If it decays quickly, the lead is closed. If it survives, the next question is
 whether slow spatial ripples have GR's pattern too.
+
+**Follow-up (2026-12-25):** the kill test was run as EX-GC193. The vacuum decays throughout the window, so this lead is closed
+for a single band of particles (`results/EX-GC193/EX-GC193_note.md`).
