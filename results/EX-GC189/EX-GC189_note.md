@@ -66,3 +66,12 @@ GC122 already ran in 2+1 dimensions. This note re-reads those records. Records u
 - The Stage 2 G-independence (B3) has realistic errors of about 27%. It rules out the 5.7× scaling clearly, but not a
   weak dependence.
 - 2+1 dimensions only. The locally causal references have not been read in full.
+
+## Addendum 1 (2026-12-25): "CDT gets the sign right" is wrong once matter is present
+
+Conclusion 4 says that CDT gets the sign of the scale mode right by counting histories. That holds only for the empty
+universe. CDT's volume-profile action is *minus* the Einstein minisuperspace action, and an overall sign does not change
+the vacuum solutions, so the de Sitter shape comes out. Ordinary matter enters with a fixed positive weight, and then
+the overall sign matters. Relative to that matter, a positive scale kinetic term is the wrong sign. The derivation and
+the GC122 numbers behind this are in `spec/EX-GC191_plan.md`. The main result of this note (the GC122 deficit does not
+follow G) is unaffected.
