@@ -1,0 +1,24 @@
+{
+ "contact_1p1": "-2*h00*h11*k**2 - 4*h01**2*k**2 + 4*h01*h11*k*w - h11**2*k**2 - h11**2*s - h11**2*w**2",
+ "is_polynomial": true,
+ "scale_part": "k**2 - s - w**2",
+ "12pi_int_c": "1",
+ "total_minus_(1-J)": [
+  1.2924697071141057e-26,
+  -4.8467614016778965e-26,
+  -3.174628718099022e-25,
+  -2.4948704315136972e-24
+ ],
+ "d2": {
+  "time_term_change": "0",
+  "space_term_change": "0",
+  "space_term_is_zero": true
+ },
+ "d3": {
+  "time_term_change": "0",
+  "space_term_change": "0",
+  "space_term_is_zero": false
+ },
+ "massless_pair_sum": "n*(n - 1)*(n + 1)/6",
+ "massless_ratio_large_n": "1"
+}

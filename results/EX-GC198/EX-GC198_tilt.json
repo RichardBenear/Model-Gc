@@ -1,0 +1,79 @@
+{
+ "d1_spin0": {
+  "level": {
+   "misfit": 2.0551365739300426e-15,
+   "free": 0
+  },
+  "tilt": {
+   "misfit": 1.0982672137743354e-14,
+   "free": 0
+  }
+ },
+ "d2_spin0": {
+  "level": {
+   "misfit": 2.133297509319718e-15,
+   "free": 1
+  },
+  "tilt": {
+   "misfit": 2.099964949755951e-16,
+   "free": 1
+  }
+ },
+ "d2_spin2": {
+  "level": {
+   "misfit": 7.576815423382721e-16,
+   "free": 1
+  },
+  "tilt": {
+   "misfit": 3.369084859506837e-12,
+   "free": 1
+  }
+ },
+ "d3_spin0": {
+  "level": {
+   "misfit": 1.316286384196763e-14,
+   "free": 2
+  },
+  "tilt": {
+   "misfit": 6.767145085490631e-15,
+   "free": 1
+  }
+ },
+ "d3_spin2": {
+  "level": {
+   "misfit": 1.5741985203919352e-15,
+   "free": 2
+  },
+  "tilt": {
+   "misfit": 6.9115603716952035e-15,
+   "free": 1
+  }
+ },
+ "d4_spin0": {
+  "level": {
+   "misfit": 2.0885836520025406e-15,
+   "free": 2
+  },
+  "tilt": {
+   "misfit": 1.3475057712278363e-14,
+   "free": 1
+  }
+ },
+ "d4_spin2": {
+  "level": {
+   "misfit": 6.91789037290612e-15,
+   "free": 2
+  },
+  "tilt": {
+   "misfit": 9.099716850124227e-14,
+   "free": 1
+  }
+ },
+ "K3b_singular_values_of_dependence_on_w_h00_h0i": [
+  84.06240791975237,
+  8.745680042277615e-14
+ ],
+ "K3c_wave_speed_squared_of_remaining_term": 1.000000000000004,
+ "K3b_ok": true,
+ "K3c_ok": true
+}
