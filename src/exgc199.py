@@ -74,6 +74,26 @@ def held():
             for q in range(1, int(min(.2, .8 / max(w, 1)) * N / 2 / np.pi) + 1): B, i, k = tick(P, r['o'], r['e'], m, q); t = (np.abs(P) <= .2) & (np.abs(P + k) <= .2); rhs = (E + E[i])[t] * B[t]; res.append(float(np.linalg.norm(k * k * A[i, np.arange(N)][t] + rhs) / np.linalg.norm(rhs)))
             out[f'w{w}_m{m}'] = res
     out['ok'] = bool(max(out['w3_m0.15'] + out['w3_m0.25']) < .15 and max(out['w6_m0.15'] + out['w6_m0.25']) < .1 and min(out['w0_m0.15'] + out['w0_m0.25']) > 1); (OUT / 'EX-GC199_held.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out))
+def scan():
+    """post hoc: which widths satisfy row 1, and the add-add coefficient for each (units of 1/24 pi)"""
+    out = {}
+    for w in (0, .3, 1, 1.25, 1.5, 2, 3, 4, 8, 16):
+        for m in (.1, .2):
+            n = 199; r = amplitudes(n, m, w); P, E, A = r['P'], r['E'], r['A']; N = n + 1; a = np.diag(A); b = np.diag(r['A_rem']); at = lambda x: np.interp(P, r['P_rem'], x, period=2 * np.pi); b = at(b.real) + 1j * at(b.imag); B, i, k = tick(P, r['o'], r['e'], m, 1); t = (np.abs(P) <= .2) & (np.abs(P + k) <= .2); rhs = (E + E[i])[t] * B[t]
+            out[f'w{w}_m{m}'] = dict(row1_residual=float(np.linalg.norm(k * k * A[i, np.arange(N)][t] + rhs) / np.linalg.norm(rhs)), add_add=float((-(b.conj() * a).real / (2 * E)).sum() / N / CSTAR), add_remove=float((np.abs(a) ** 2 / (2 * E)).sum() / N / CSTAR))
+    (OUT / 'EX-GC199_scan.json').write_text(json.dumps(out, indent=1)); [print(k, v) for k, v in out.items()]
+def sim2(R):
+    """Amendment 2: width 2, new seeds"""
+    global W4; W4 = 2
+    with Pool(4) as p: r = np.array(p.map(one, range(500000, 500000 + R), chunksize=8))
+    x = r[:, 0] / r[:, 2] / CSTAR * ADD / (ADD - 1); c, se = x.mean(), x.std(ddof=1) / R ** .5; out = dict(runs=R, C_sim=c, se=se, add_add=.865, add_remove=1.18, ok=bool(abs(c - .865) < .05 and 1.18 - c > 5 * se)); (OUT / 'EX-GC199_sim2.json').write_text(json.dumps(out, indent=1)); np.savez_compressed(OUT / 'sim2.npz', r=r); print(out)
+def absorb():
+    """post hoc: the second added cell absorbs the pair with the REMOVAL amplitude, so the exact pair coefficient is -sum A A_rem / E, not sum A^2 / E"""
+    out = {}
+    for w in (0, 2, 4, 16):
+        for m in (.1, .2, .4):
+            r = amplitudes(199, m, w); a, P = np.diag(r['A']), r['P']; b = np.diag(r['A_rem']); at = lambda x: np.interp(P, r['P_rem'], x, period=2 * np.pi); b = at(b.real) + 1j * at(b.imag); E = 2 * r['E']; out[f'w{w}_m{m}'] = dict(A2=float((np.abs(a) ** 2 / E).sum() / len(P) / CSTAR), A_Arem=float((-(b.conj() * a).real / E).sum() / len(P) / CSTAR))
+    (OUT / 'EX-GC199_absorb.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=0))
 M4, W4, N0, ADD, T = .4, 4, 48, 24, 24.
 @lru_cache(None)
 def eig(n): return np.linalg.eigh(ham(n, M4))
@@ -95,4 +115,4 @@ def sim(R):
     n = N0 + ADD // 2; a = amplitudes(n - 1, M4, W4); Ck = float((np.abs(np.diag(a['A'])) ** 2 / (2 * a['E'])).sum() / n); E2, w2 = 2 * a['E'], np.abs(np.diag(a['A'])) ** 2 / n; fin = float((w2 * (1 / E2 - np.sin(E2 * T) / E2 ** 2 / T)).sum())
     x = r[:, 0] / r[:, 2]; out = dict(runs=R, C_sim=x.mean() / CSTAR, se=x.std(ddof=1) / R ** .5 / CSTAR, C_pred=Ck / CSTAR, C_pred_finite_T=fin / CSTAR, mean_log_norm=r[:, 1].mean(), phase_mean=r[:, 0].mean(), phase_sd=r[:, 0].std(), core_h=4 * (time.time() - t) / 3600); out['ok'] = bool(abs(out['C_sim'] / out['C_pred'] - 1) < .2)
     (OUT / 'EX-GC199_sim.json').write_text(json.dumps(out, indent=1)); np.savez_compressed(OUT / 'sim.npz', r=r); print(json.dumps(out, indent=0))
-if __name__ == '__main__': sim(int(sys.argv[2])) if sys.argv[1:2] == ['sim'] else held() if sys.argv[1:2] == ['held'] else main()
+if __name__ == '__main__': sim(int(sys.argv[2])) if sys.argv[1:2] == ['sim'] else held() if sys.argv[1:2] == ['held'] else sim2(int(sys.argv[2])) if sys.argv[1:2] == ['sim2'] else scan() if sys.argv[1:2] == ['scan'] else absorb() if sys.argv[1:2] == ['absorb'] else main()
