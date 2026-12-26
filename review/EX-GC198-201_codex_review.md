@@ -1,5 +1,7 @@
 # Codex review of EX-GC198 through EX-GC201
 
+> **Correction (GC202).** I withdraw the GC201 single-fermion attraction claim below. The geometric volume factor accounted for more than the entire positive response. See the [combined GC202 and GC203 review](EX-GC202-203_codex_review.md).
+
 2026-12-26 | Reviewer: ChatGPT/Codex | Scope: exploratory study notes, source code, frozen forecasts, committed records and recomputations; desk arithmetic and independent analysis of the principal GC201 archived results, no production reruns. CVM is our construction.
 
 ## Overall assessment
