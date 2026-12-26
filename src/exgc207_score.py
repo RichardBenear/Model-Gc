@@ -29,7 +29,8 @@ def reduce(y, X, means, ns):
 
 
 def kappa(ns, Y, e, add=0.):
-    p = min(4, len(ns) - (len(ns) < 5)); x, C, chi = fit(ns, Y, e, p); a, _, _ = fit(ns[1:], Y[1:], e[1:], p - 1 if p > 3 else 2); q, _, _ = fit(ns, Y, e, p - 1); return dict(kappa=float(x[1] / IR + add), stat=float(C[1, 1] ** .5 / IR), syst=float(max(abs(a[1] - x[1]) if len(ns) == 5 else 0, abs(q[1] - x[1]) if len(ns) < 5 else 0) / IR), chi2=chi, means=Y.tolist(), errors=e.tolist())
+    """five sizes: four terms, checked by three terms without n = 96; four sizes: three terms, checked by four; three sizes: two terms, checked without n = 96"""
+    N = len(ns); x, C, chi = fit(ns, Y, e, {5: 4, 4: 3, 3: 2}[N]); a = fit(ns, Y, e, 4)[0] if N == 4 else fit(ns[1:], Y[1:], e[1:], N - 2 if N == 5 else 2)[0]; return dict(kappa=float(x[1] / IR + add), stat=float(C[1, 1] ** .5 / IR), syst=float(abs(a[1] - x[1]) / IR), chi2=chi, means=Y.tolist(), errors=e.tolist())
 
 
 def main():
@@ -43,8 +44,10 @@ def main():
     Z = np.load(OUT / 'link.npz'); nl = sorted(int(k[1:]) for k in Z.files if len(Z[k]) > 2); D = {n: Z[f'n{n}'][:, 1:] for n in nl}; o['link_networks'] = {n: len(D[n]) for n in nl}; EL = {n: mean_links(n) for n in nl}; o['links_mean_minus_exact_over_error'] = {n: float((D[n][:, 0].mean() - EL[n]) / D[n][:, 0].std(ddof=1) * len(D[n]) ** .5) for n in nl}
     lg = lambda n: -31 / 90 * .5 * math.log(3 * n / (8 * math.pi ** 2)); free = lambda d, n: d[:, 0] - n + 1
     Q = {'-(1/2) ln det K': (lambda d, n: d[:, 6], nl), '(1/2) sum ln w2': (lambda d, n: d[:, 4], nl), '(1/2) sum ln w1': (lambda d, n: d[:, 3], nl), 'sum ln V': (lambda d, n: 2 * d[:, 5], nl)}; nf = [n for n in nl if n <= 384]
-    for i, e in enumerate(ES): Q[f'angle small-charge e{e}'] = (lambda d, n, e=e: d[:, 6] + free(d, n) * math.log(e / math.sqrt(2 * math.pi)), nl); Q[f'flux small-charge e{e}'] = (lambda d, n, e=e: d[:, 6] + free(d, n) * math.log(e / math.sqrt(2 * math.pi)) + d[:, 4] + d[:, 1] * math.log(math.sqrt(2 * math.pi) / e), nl); Q[f'angle e{e}'] = (lambda d, n, i=i: d[:, 7 + 2 * i], nf); Q[f'flux e{e}'] = (lambda d, n, i=i: d[:, 8 + 2 * i], nf)
-    for k, (f, sz) in Q.items(): s = np.array(sz, float); Y, e = reduce([f(D[n], n) for n in sz], [D[n][:, :1] for n in sz], [(np.array([EL[n]]), None) for n in sz], s); o['link'][k] = kappa(s, Y - np.array([lg(n) if k[0] in '-af' else 0. for n in sz]), e)
+    for i, e in enumerate(ES): Q[f'angle small-charge e{e}'] = (lambda d, n, e=e: d[:, 6] + free(d, n) * math.log(e / math.sqrt(2 * math.pi)), nl); Q[f'flux small-charge e{e}'] = (lambda d, n, e=e: d[:, 6] + free(d, n) * math.log(e / math.sqrt(2 * math.pi)) + d[:, 4] + d[:, 1] * math.log(math.sqrt(2 * math.pi) / e), nl); Q[f'angle finite - small-charge e{e}'] = (lambda d, n, i=i, f=Q[f'angle small-charge e{e}'][0]: d[:, 7 + 2 * i] - f(d, n), nf); Q[f'flux finite - small-charge e{e}'] = (lambda d, n, i=i, f=Q[f'flux small-charge e{e}'][0]: d[:, 8 + 2 * i] - f(d, n), nf)
+    for k, (f, sz) in Q.items(): s = np.array(sz, float); y = [f(D[n], n) for n in sz]; ok = [np.isfinite(v) for v in y]; Y, e = reduce([v[q] for v, q in zip(y, ok)], [D[n][q, :1] for n, q in zip(sz, ok)], [(np.array([EL[n]]), None) for n in sz], s); o['link'][k] = kappa(s, Y - np.array([lg(n) if k[0] in '-af' and 'finite' not in k else 0. for n in sz]), e)
+    for e in ES:
+        for l in ('angle', 'flux'): x, y = o['link'][f'{l} small-charge e{e}'], o['link'][f'{l} finite - small-charge e{e}']; o['link'][f'{l} e{e}'] = dict(kappa=x['kappa'] + y['kappa'], stat=math.hypot(x['stat'], y['stat']), syst=math.hypot(x['syst'], y['syst']), chi2=x['chi2'] + y['chi2'])
     g = lambda k, q: (o[k][q]['kappa'], math.hypot(o[k][q]['stat'], o[k][q]['syst'])); p = g('site', 'photon m0.6'); a, b = g('link', 'angle e0.303'), g('link', 'flux e0.303'); r = g('site', 'Ricci term m0.6'); v = g('site', 'vector without Ricci - 4 scalars m0.6'); c = g('link', 'angle small-charge e0.303'); f = g('link', 'flux small-charge e0.303')
     o['mix'] = dict(nature_site=4 * SCALAR[0] + 22.5 * FERMION[0] + 12 * p[0], needed_per_photon=-(4 * SCALAR[0] + 22.5 * FERMION[0]) / 12)
     o['scores'] = dict(Q1=bool(p[0] < -3 * p[1] and -.10 <= p[0] <= -.03), Q2=bool(abs(v[0]) < .010), Q3=bool(-.10 <= r[0] <= -.05), Q4=bool(a[0] > 3 * a[1] and b[0] < -3 * b[1]), Q5=bool(2 <= a[0] <= 5 and -8 <= b[0] <= -2), Q6=bool(abs(a[0] / c[0] - 1) < .2 and abs(b[0] / f[0] - 1) < .2)); (OUT / 'score.json').write_text(json.dumps(o, indent=1) + '\n')

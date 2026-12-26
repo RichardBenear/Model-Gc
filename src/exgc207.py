@@ -5,7 +5,7 @@ link   the exactly gauge-invariant form: one angle per link, energy w2 (flux)^2 
        angle law  weight exp(-energy)                        -> (e/sqrt(2 pi))^(N1-N0+1) det(K_red)^(-1/2) for small e
        flux law   whole-number fluxes, sum over m of exp(-e^2 m^2/(2 w2) + i m flux)   -> the same times prod sqrt(2 pi w2)/e
        at finite e: det(1 + 2 pi K_red)^(-1/2) with each triangle's exact value and exact curvature at zero flux; a link that costs nothing then counts exactly 1
-python src/exgc207.py test | site <stop core-h> | link <stop core-h>"""
+python src/exgc207.py test | site <stop core-h> | link <stop core-h> | fix | big <stop> | geo <stop>"""
 import os; os.environ['OPENBLAS_NUM_THREADS'] = os.environ['OMP_NUM_THREADS'] = '1'
 import itertools, json, math, platform, sys, time
 from multiprocessing import Pool
@@ -30,11 +30,11 @@ def site(a):
 
 
 def solid(a, b, c):
-    """area of the unit-sphere triangle a b c (rows of vectors)"""
-    x, y, z = (a * b).sum(1), (b * c).sum(1), (a * c).sum(1); g = 1 + 2 * x * y * z - x * x - y * y - z * z; return 2 * np.arctan2(np.sqrt(np.maximum(g, 0)), 1 + x + y + z)
+    """area of the unit-sphere triangle a b c (rows of vectors); differences are taken from b, so thin triangles with a right angle at b keep full precision"""
+    e, f = a - b, c - b; e, f = e - (e * b).sum(1)[:, None] * b, f - (f * b).sum(1)[:, None] * b; g = (e * e).sum(1) * (f * f).sum(1) - (e * f).sum(1) ** 2; return 2 * np.arctan2(np.sqrt(np.maximum(g, 0)), 1 + (a * b).sum(1) + (b * c).sum(1) + (a * c).sum(1))
 
 
-def network(X, R):
+def network(X, R, cells=True):
     """links, triangles (three links each, signs + + -), w1 = dual volume / length, w2 = dual area / area, V"""
     n = len(X); H = ConvexHull(X); I = np.sort(H.simplices, 1); Y = X[I]; cen = {}
     for k in (3, 4, 5):
@@ -42,7 +42,9 @@ def network(X, R):
     def side(f, g): v = next(iter(set(g) - set(f))); A = Y[:, list(f)]; q = Y[:, v]; e = q - np.einsum('tk,tkx->tx', np.linalg.solve(A @ np.swapaxes(A, 1, 2), (A @ q[..., None]))[..., 0], A); return np.sign((cen[g] * e).sum(1))
     full = tuple(range(5)); key, w = [], []
     for f in itertools.combinations(range(5), 3): key.append(I[:, list(f)]); w.append(sum(side(f, g) * side(g, full) * solid(cen[f], cen[g], cen[full]) for g in (tuple(sorted(f + (v,))) for v in full if v not in f)))
-    U, inv = np.unique(np.concatenate(key), axis=0, return_inverse=True); D2 = np.bincount(inv.ravel(), np.concatenate(w)); w2 = D2 / solid(X[U[:, 0]], X[U[:, 1]], X[U[:, 2]]); L, s, V = E.cells(X, R); s = (s + s.T) / 2
+    U, inv = np.unique(np.concatenate(key), axis=0, return_inverse=True); D2 = np.bincount(inv.ravel(), np.concatenate(w)); w2 = D2 / solid(X[U[:, 0]], X[U[:, 1]], X[U[:, 2]])
+    if not cells: return dict(U=U, w2=w2, n4=len(I))
+    L, s, V = E.cells(X, R); s = (s + s.T) / 2
     lk = np.unique(np.concatenate([U[:, [0, 1]], U[:, [1, 2]], U[:, [0, 2]]]), axis=0); ix = np.zeros((n, n), int); ix[lk[:, 0], lk[:, 1]] = np.arange(len(lk)); t = np.stack([ix[U[:, 0], U[:, 1]], ix[U[:, 1], U[:, 2]], ix[U[:, 0], U[:, 2]]], 1); a, b = lk.T
     return dict(lk=lk, U=U, t=t, w1=s[a, b] / L[a, b], w2=w2, V=V, n4=len(I), missing=int((s > 0).sum() // 2 - len(lk)), hull=H)
 
@@ -70,8 +72,33 @@ def link(a, root=0):
     return n, seed, o + [0.] * (7 + 2 * len(ES) - len(o)), time.process_time() - t
 
 
+def repair(a):
+    """amendment: half sum ln w2 and smallest w2 with the precise triangle areas; networks whose first run failed are redone in full"""
+    n, seed, bad = a; t = time.process_time(); w = network(F.points(n, seed), radius(n))['w2']; return n, seed, .5 * float(np.log(w).sum()), float(w.min()), link((n, seed))[2] if bad else None, time.process_time() - t
+
+
+def fix():
+    Z = {k: v.copy() for k, v in np.load(OUT / 'link.npz').items()}
+    with Pool(4) as P: Rr = P.map(repair, [(int(k[1:]), int(r[0]), bool(np.isnan(r).any())) for k in Z for r in Z[k]], chunksize=1)
+    ch = []; bad = 0
+    for n, seed, h, lo, full, _ in Rr:
+        i = np.flatnonzero(Z[f'n{n}'][:, 0] == seed)[0]; r = Z[f'n{n}'][i]
+        if full: bad += 1; r[1:] = full
+        else: ch.append(abs(r[5] - h))
+        r[5] = h
+    np.savez_compressed(OUT / 'link.npz', **Z); m = dict(redone=bad, smallest_w2=min(r[3] for r in Rr), largest_change=max(ch), changed_over_1e_3=int((np.array(ch) > 1e-3).sum()), nan_left=int(sum(np.isnan(z).sum() for z in Z.values())), core_h=sum(r[5] for r in Rr) / 3600); (OUT / 'fix.json').write_text(json.dumps(m, indent=1) + '\n'); print(m)
+
+
+CH = (.1, .303, .6, 1., 2., 4.); BIG = {192: 600, 384: 350, 768: 200, 1536: 110, 3072: 56, 6144: 24}
+
+
+def big(a):
+    """amendment 1: geometry part of the flux law only; [N1, N2, half sum ln w2, then sum ln (sum over m) for each charge in CH]"""
+    n, seed = a; t = time.process_time(); N = network(F.points(n, seed), radius(n), False); return n, seed, [3 * n - 6 + N['n4'] / 2, len(N['U']), .5 * float(np.log(N['w2']).sum()), *(float(flux_law(N['w2'] / e ** 2)[0].sum()) for e in CH)], time.process_time() - t
+
+
 def run(kind, stop):
-    f, C = dict(site=(site, SITE), link=(link, LINK))[kind]; todo = sorted(((k + .5) / c, n, k) for n, c in C.items() for k in range(c)); used = 0.; Rr = []; t0 = time.time()
+    f, C = dict(site=(site, SITE), link=(link, LINK), big=(big, BIG), geo=(big, LINK))[kind]; todo = sorted(((k + .5) / c, n, k) for n, c in C.items() for k in range(c)); used = 0.; Rr = []; t0 = time.time()
     with Pool(4) as P:
         for r in P.imap(f, [(n, k) for _, n, k in todo], chunksize=1):
             Rr.append(r); used += r[3] / 3600
@@ -88,4 +115,4 @@ def test():
     x = np.array([.01, .3, .999, 1., 3.]); print('flux law, both series agree at 1:', flux_law(x)[:, 2:4]); [print(k, n, 'time %.2f' % r[3]) for k, n in (('site', 384), ('site', 1536), ('link', 96), ('link', 192), ('link', 384)) for r in [(site if k == 'site' else link)((n, 10 ** 6))]]; print('root 0 / 50 at finite e:', np.subtract(link((96, 3), 0)[2], link((96, 3), 50)[2]).round(3))
 
 
-if __name__ == '__main__': OUT.mkdir(parents=True, exist_ok=True); test() if sys.argv[1] == 'test' else run(sys.argv[1], float(sys.argv[2]))
+if __name__ == '__main__': OUT.mkdir(parents=True, exist_ok=True); globals()[sys.argv[1]]() if sys.argv[1] in ('test', 'fix') else run(sys.argv[1], float(sys.argv[2]))
