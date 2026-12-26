@@ -1,7 +1,7 @@
 # EX-GC203: one ordinary scalar field attracts on the 4D random network; the same-G test is not passed
 
 2026-12-26 | Claude | EXPLORATORY | Go-ahead: "go ahead with your suggested next step" (Richard, 2026-12-26 18:12 UTC) |
-**PI CLOSED on merge of PR #262** (unless Richard writes "it's open"). CVM, our construction.
+**PI CLOSED on merge of PR #263** (unless Richard writes "it's open"). CVM, our construction.
 
 - **Forecasts:** LOG row, commit 7d67fbc1, before the run.
 - **Code:** `src/exgc203.py`, `exgc203_score.py`, `exgc203_recompute.py`; cells and geodesics from `exgc202.py`.
