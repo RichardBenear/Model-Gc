@@ -7,6 +7,8 @@
 - **Code:** `src/exgc203.py`, `exgc203_score.py`, `exgc203_recompute.py`; cells and geodesics from `exgc202.py`.
 - **Cost:** about 1.8 of 2 core-hours, cloud, 4 workers (tests about 0.5, main run 1.35).
 
+> **Added after [EX-GC205](../EX-GC205/EX-GC205_note.md):** the scalar's attraction holds with true curved cells too, and random spheres give the same G as the shear ripple (ratio 1.04 ± 0.15). The registered FAIL below stands as scored. The cell-volume row and the remark that the scalar would repel without the volume scaling hold only for flat-built cells.
+
 ## Conclusion
 
 1. **One ordinary scalar field attracts by itself on the random network**, with the cell volumes divided out. In the shear ripple κ = +0.00582 ± 0.00004

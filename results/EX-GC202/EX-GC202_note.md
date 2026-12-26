@@ -7,6 +7,8 @@
 - **Code:** `src/exgc202.py` (engine), `exgc202_geo.cpp`, `exgc202_gate.py`, `exgc202_run.py`, `exgc202_score.py`, `exgc202_recompute.py`, `exgc202_2p1.py`, `exgc202_2p1_score.py`.
 - **Cost:** about 3.5 of 4 core-hours, cloud, 4 workers (tests about 0.6, main run 2.64, 2+1 check 0.20).
 
+> **Added after [EX-GC205](../EX-GC205/EX-GC205_note.md):** the attraction from the cell volumes alone came from building each cell in flat coordinates. With true curved cells it vanishes (−0.0015 ± 0.0012, post hoc). The lead that "roomy cells count more" could give gravity is withdrawn.
+
 ## Conclusion
 
 1. **EX-GC201's main claim was wrong.** One ordinary fermion field on the random network does not attract by itself. It gives weak **repulsion** in
