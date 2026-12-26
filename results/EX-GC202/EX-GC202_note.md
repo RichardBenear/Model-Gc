@@ -8,6 +8,8 @@
 - **Cost:** about 3.5 of 4 core-hours, cloud, 4 workers (tests about 0.6, main run 2.64, 2+1 check 0.20).
 
 > **Added after [EX-GC205](../EX-GC205/EX-GC205_note.md):** the attraction from the cell volumes alone came from building each cell in flat coordinates. With true curved cells it vanishes (−0.0015 ± 0.0012, post hoc). The lead that "roomy cells count more" could give gravity is withdrawn.
+>
+> **Added after [EX-GC206](../EX-GC206/EX-GC206_note.md):** the fermion's repulsion is confirmed on random 4-spheres, with the same strength as the shear ripple here (ratio 1.07 ± 0.16), so the one-G question left open below is answered for these cells. With true curved cells the repulsion is stronger (−0.035 ± 0.003).
 
 ## Conclusion
 

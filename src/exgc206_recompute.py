@@ -51,7 +51,16 @@ def main():
     for k in ('built r1', 'true r1', 'true r0.5'):
         y = dict(zip(S.NS, J[k]['means'])); el = lambda t: float(np.linalg.solve([[n, n ** .5, 1, n ** -.5] for n in t], [y[n] for n in t])[1] / S.IR + add); c0 = 0 if 'built' in k else 6; q = 0 if 'r1' in k else 1
         raw = [Z[f'n{n}'][:, 1 + c0 + q] - 4 * Z[f'n{n}'][:, 6 + c0] for n in S.NS]; ns = np.array(S.NS, float); Y = np.array([v.mean() for v in raw]) - [S.smooth(n) for n in S.NS]; e = np.array([v.std(ddof=1) / len(v) ** .5 for v in raw]); A = np.stack([ns, ns ** .5, ns ** 0, ns ** -.5], 1); w = 1 / e ** 2; C = np.linalg.inv(A.T @ (w[:, None] * A)); o['kappa'][k] = dict(quadruples=[el(t) for t in ((96, 192, 768, 1536), (96, 384, 768, 1536), (192, 384, 768, 1536))], no_controls=[float((C @ A.T @ (w * Y))[1] / S.IR + add), float(C[1, 1] ** .5 / S.IR)])
-    print(json.dumps(o['kappa'], indent=1)); (F.OUT / "recompute.json").write_text(json.dumps(o, indent=1, default=float) + '\n')
+    D = np.load(F.OUT / 'exact_shift.npz'); o['exact_cells_shift'] = {}
+    for q, name in enumerate(('r1', 'r0.5', 'scalar', 'ln V')): y = {n: D[f'n{n}'][:, q].mean() for n in S.NS}; o['exact_cells_shift'][name] = [float(np.linalg.solve([[n ** .5, 1, n ** -.5] for n in t], [y[n] for n in t])[0] / S.IR) for t in ((96, 384, 1536), (192, 384, 768), (192, 768, 1536), (384, 768, 1536))]
+    import exgc206_exact as E  # link areas by random sampling: share of the sphere within delta R of each boundary between a point's nearest and second-nearest network points
+    g = np.random.default_rng(7); n = 96; X = F.points(n, 3); R = (3 * n / (8 * np.pi ** 2)) ** .25; _, s, _ = E.cells(X, R); X = X / np.linalg.norm(X, axis=1)[:, None]; W = (.02, .01, .005); A = np.zeros((3, n, n)); T = 0
+    for _ in range(120):
+        y = g.normal(size=(100000, 5)); y /= np.linalg.norm(y, axis=1)[:, None]; d = y @ X.T; k = np.argpartition(-d, 1, axis=1)[:, :2]; i, j = k.T; r = np.arange(len(y)); q = abs(d[r, i] - d[r, j]) / np.linalg.norm(X[i] - X[j], axis=1); T += len(y)
+        for m, de in enumerate(W): np.add.at(A[m], (i[q < de], j[q < de]), 1)
+    A = np.array([(a + a.T) * n / T / (2 * de * R) for a, de in zip(A, W)]); t = A.sum((1, 2)) / s.sum(); u = np.triu_indices(n, 1)  # strips overlap at the corners of a boundary, a loss proportional to their width: extrapolate to zero width
+    o['areas_by_sampling'] = dict(strip_half_width=W, total_ratio=t.tolist(), counting_error=[(s.sum() * de * R * T / n) ** -.5 for de in W], zero_width=[2 * t[1] - t[0], 2 * t[2] - t[1]], correlation=np.corrcoef(A[1][u], s[u])[0, 1], area_on_unlinked_pairs=A[1][s == 0].sum() / A[1].sum()); print(o['areas_by_sampling'])
+    print(json.dumps({k: o[k] for k in ('kappa', 'exact_cells_shift')}, indent=1)); (F.OUT / "recompute.json").write_text(json.dumps(o, indent=1, default=float) + '\n')
 
 
 if __name__ == '__main__': main()
