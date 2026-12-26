@@ -3,6 +3,10 @@
 2026-12-26 | Claude | EXPLORATORY desk (old records only) | Go-ahead: "go ahead with the desk check" (Richard, 2026-12-26 15:07 UTC) |
 **PI CLOSED on merge of PR #261** (unless Richard writes "it's open"). CVM, our construction.
 
+> **Correction, 2026-12-26 (EX-GC202).** Conclusions 2 and 3 and the "number-only" section are **withdrawn**. The determinant scored here contains the product of all cell
+> volumes, which has no field in it and gives the whole attraction. With it removed, one fermion field weakly repels (4D shear κ = −0.019). Conclusion 1 stands.
+> See [EX-GC202](../EX-GC202/EX-GC202_note.md). The text below is unchanged.
+
 - **Forecasts:** LOG row, commit ae2ff390. The notes of the old studies were read before it was written; the per-field numbers were not.
 - **Code:** `src/exgc201.py`, `src/exgc201_fit.py` (2+1), `src/exgc201_4d.py` (4D, post hoc), `src/exgc201_recompute.py`. Seconds of computing.
 
