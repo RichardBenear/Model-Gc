@@ -61,7 +61,7 @@ def Kmat(N, w, root=0):
 
 def flux_law(x):
     """x = w2 / e^2: ln of sum_m exp(-m^2/(2x)) and the mean of m^2 (the curvature at zero flux)"""
-    m = np.arange(1, 9)[:, None]; o = np.empty((2, len(x))); k = x < 1; q = 2 * np.exp(-m * m / (2 * x[k])); z = 1 + q.sum(0); o[0, k] = np.log(z); o[1, k] = (m * m * q).sum(0) / z
+    x = np.maximum(x, 1e-12); m = np.arange(1, 9)[:, None]; o = np.empty((2, len(x))); k = x < 1; q = 2 * np.exp(-m * m / (2 * x[k])); z = 1 + q.sum(0); o[0, k] = np.log(z); o[1, k] = (m * m * q).sum(0) / z
     y = x[~k]; q = 2 * np.exp(-2 * np.pi ** 2 * m * m * y); z = 1 + q.sum(0); o[0, ~k] = .5 * np.log(2 * np.pi * y) + np.log(z); o[1, ~k] = y - 4 * np.pi ** 2 * y * y * (m * m * q).sum(0) / z; return o
 
 
@@ -94,7 +94,14 @@ CH = (.1, .303, .6, 1., 2., 4.); BIG = {192: 600, 384: 350, 768: 200, 1536: 110,
 
 def big(a):
     """amendment 1: geometry part of the flux law only; [N1, N2, half sum ln w2, then sum ln (sum over m) for each charge in CH]"""
-    n, seed = a; t = time.process_time(); N = network(F.points(n, seed), radius(n), False); return n, seed, [3 * n - 6 + N['n4'] / 2, len(N['U']), .5 * float(np.log(N['w2']).sum()), *(float(flux_law(N['w2'] / e ** 2)[0].sum()) for e in CH)], time.process_time() - t
+    n, seed = a; t = time.process_time(); N = network(F.points(n, seed), radius(n), False); return n, seed, [3 * n - 6 + N['n4'] / 2, len(N['U']), .5 * float(np.log(np.abs(N['w2'])).sum()), *(float(flux_law(N['w2'] / e ** 2)[0].sum()) for e in CH)], time.process_time() - t
+
+
+def fixbig():
+    for f in ('big', 'geo'):
+        Z = {k: v.copy() for k, v in np.load(OUT / f'{f}.npz').items()}; q = [(k, i) for k in Z for i in np.flatnonzero(np.isnan(Z[k]).any(1))]
+        for k, i in q: Z[k][i, 1:] = big((int(k[1:]), int(Z[k][i, 0])))[2]
+        np.savez_compressed(OUT / f'{f}.npz', **Z); print(f, 'networks redone', len(q))
 
 
 def run(kind, stop):
@@ -115,4 +122,4 @@ def test():
     x = np.array([.01, .3, .999, 1., 3.]); print('flux law, both series agree at 1:', flux_law(x)[:, 2:4]); [print(k, n, 'time %.2f' % r[3]) for k, n in (('site', 384), ('site', 1536), ('link', 96), ('link', 192), ('link', 384)) for r in [(site if k == 'site' else link)((n, 10 ** 6))]]; print('root 0 / 50 at finite e:', np.subtract(link((96, 3), 0)[2], link((96, 3), 50)[2]).round(3))
 
 
-if __name__ == '__main__': OUT.mkdir(parents=True, exist_ok=True); globals()[sys.argv[1]]() if sys.argv[1] in ('test', 'fix') else run(sys.argv[1], float(sys.argv[2]))
+if __name__ == '__main__': OUT.mkdir(parents=True, exist_ok=True); globals()[sys.argv[1]]() if sys.argv[1] in ('test', 'fix', 'fixbig') else run(sys.argv[1], float(sys.argv[2]))

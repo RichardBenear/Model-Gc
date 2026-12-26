@@ -55,6 +55,21 @@ def main():
     print({k: x for k, x in o.items() if k not in ('site', 'link')})
 
 
+def amend():
+    """amendment 1: flux law = geometry part (sum over triangles, 192 to 6,144 points) + determinant part (recorded networks, 96 to 768)"""
+    CH = (.1, .303, .6, 1., 2., 4.); B, Ge, Z = (np.load(OUT / f'{f}.npz') for f in ('big', 'geo', 'link')); S = json.loads((OUT / 'score.json').read_text())['link']; nb = sorted(int(k[1:]) for k in B.files); s = np.array(nb, float); EL = [mean_links(n) for n in nb]; o = dict(networks={n: len(B[f'n{n}']) for n in nb}, links_mean_minus_exact_over_error=[float((B[f'n{n}'][:, 1].mean() - e) / B[f'n{n}'][:, 1].std(ddof=1) * len(B[f'n{n}']) ** .5) for n, e in zip(nb, EL)], geometry={}, flux={}, small_charge={})
+    def far(col): Y, e = reduce([B[f'n{n}'][:, col] for n in nb], [B[f'n{n}'][:, 1:2] for n in nb], [(np.array([x]), None) for x in EL], s); x, C, chi = fit(s, Y, e, 4); a = fit(s[1:], Y[1:], e[1:], 4)[0]; q = fit(s, Y, e, 5)[0]; return dict(kappa=float(x[1] / IR), stat=float(C[1, 1] ** .5 / IR), syst=float(max(abs(a[1] - x[1]), abs(q[1] - x[1])) / IR), chi2=chi, per_point=float(x[0]), means=Y.tolist(), errors=e.tolist())
+    o['geometry']['half sum ln w2'] = far(3); [o['geometry'].__setitem__(f'e{e}', far(4 + i)) for i, e in enumerate(CH)]; base = S['-(1/2) ln det K']; n3 = [96, 192, 384]; sq = math.sqrt(2 * math.pi)
+    for j, e in enumerate(ES):
+        i = CH.index(e); y, x = [], []
+        for n in n3: g = {int(r[0]): r[4 + i] for r in Ge[f'n{n}']}; z = Z[f'n{n}']; y.append(z[:, 1 + 8 + 2 * j] - np.array([g[int(r)] for r in z[:, 0]]) - z[:, 7] - (z[:, 1] - n + 1) * math.log(e / sq)); x.append(z[:, 1:2])
+        Y, er = reduce(y, x, [(np.array([mean_links(n)]), None) for n in n3], np.array(n3, float)); d = kappa(np.array(n3, float), Y, er); a = S[f'angle small-charge e{e}']; g = o['geometry'][f'e{e}']; o['flux'][f'e{e}'] = dict(kappa=a['kappa'] + d['kappa'] + g['kappa'], error=math.sqrt(sum(t[k] ** 2 for t in (a, d, g) for k in ('stat', 'syst'))), determinant_correction=d)
+    a, h = base, o['geometry']['half sum ln w2']
+    for e in (.03, .1, .303): c2 = -1.1555 * 4; c = -1.1555; o['small_charge'][f'e{e}'] = [a['kappa'] + c * math.log(e / sq) + h['kappa'] + c2 * math.log(sq / e), math.sqrt(a['stat'] ** 2 + a['syst'] ** 2 + h['stat'] ** 2 + h['syst'] ** 2)]
+    f, g = o['flux']['e0.303'], o['flux']['e1.0']; ang = [S[f'angle e{e}'] for e in ES]; o['scores'] = dict(B1=bool(f['kappa'] < -3 * f['error'] and -3 <= f['kappa'] <= -.3), B2=bool(g['kappa'] > -3 * g['error']), B3=bool(all(x['kappa'] > 3 * math.hypot(x['stat'], x['syst']) for x in ang))); (OUT / 'amend.json').write_text(json.dumps(o, indent=1) + '\n')
+    print({k: v for k, v in o.items() if k not in ('geometry', 'flux')}); [print('geometry', k, {a: round(b, 4) for a, b in v.items() if a not in ('means', 'errors')}) for k, v in o['geometry'].items()]; [print('flux law', k, round(v['kappa'], 4), '+-', round(v['error'], 4), {a: round(b, 4) for a, b in v['determinant_correction'].items() if a in ('kappa', 'stat', 'syst', 'chi2')}) for k, v in o['flux'].items()]
+
+
 if __name__ == '__main__':
     for u in (30., 300.): L = math.log(u); print('long-wave check', u, transverse(u) - (-u * u * L / 8 - u * L / 2 - 19 / 60 * L + 3 * u * u / 16 + u / 2), scalar_long(u) - (-u * u * L / 24 + u * L / 6 - 29 / 180 * L + u * u / 16 - u / 6))
-    print('exact links', mean_links(6), mean_links(200)); main()
+    print('exact links', mean_links(6), mean_links(200)); main(); (OUT / 'big.npz').exists() and amend()
