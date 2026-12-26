@@ -92,3 +92,21 @@ This part is an argument, not a computation.
 
 - Barbour, Foster and Ó Murchadha, [Relativity without relativity](https://arxiv.org/abs/gr-qc/0012089): closure and the shared light cone.
 - Hojman, Kuchař and Teitelboim, Annals of Physics 96, 88 (1976), cited from memory, not re-read.
+
+## Addendum, 2026-12-25 (after Codex's review; go-ahead "do both", Richard, 19:49 UTC). Scores unchanged.
+
+Source: `review/EX-GC191-194_codex_review.md`. I agree with its corrections.
+
+1. **The any-order rule is an assumption here, not a result.** GC194 puts the rule in and works out what follows. Nothing in it shows that
+   the CVM obeys the rule. "Two questions become one" (conclusion 4) and "the open question is now a single sign" hold only
+   if the rule holds, with standard matter coupling. J8 is a uniform energy check, not a force or gravitational-wave measurement.
+2. **The −3 is not the target for a static ripple.** It belongs to uniform rates of change. For a frozen ripple the Einstein value of
+   the scale-type ripple relative to the shear ripple is **−1** at equal indicated amplitude, for (1,1,0) or (1,1,−2) against
+   (1,−1,0), and 0 for a purely lengthwise ripple (EX-GC186, rechecked). "GR's ratio" in *What follows* should have said this.
+3. **The suggested test is withdrawn.** EX-GC182's mesh is fixed, so it remembers its original shape and adds a large false stiffness.
+   On the intrinsic random substrate, EX-GC141 found relabelling invariance for each field separately, without partners. That
+   largely fixes the ratio in advance, so the test would mostly check the code.
+4. **"The balancing partners are essential, as the argument above suggests" is wrong.** The argument covers only ordinary particles in
+   smooth time with a fixed cutoff. It says nothing about substrates with no built-in slicing, or about theories in which the
+   scale is a redundant variable. In 1+1 dimensions there is a known counterexample (EX-GC195, section 5).
+5. **J6 is narrow.** It rules out adding the spatial R² alone to this H. It does not rule out covariant curvature-squared gravity.
