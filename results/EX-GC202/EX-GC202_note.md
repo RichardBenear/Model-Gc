@@ -73,6 +73,8 @@ U4 was shaped by the gate, which I had seen (disclosed in the row).
 The "fermion alone" numbers of EX-GC174X and EX-GC174Y (regular 4D lattice: wrong sign at r = 1, attractive at r = 0.5) were not separated from the cell volumes either. I have not
 checked how large the factor is there, so those single-field signs should not be relied on until someone does.
 
+**Added after EX-GC203:** with a new noise reduction, the size ripple of this fermion is clearly negative too (−0.0218 ± 0.0015 at n = 3). Whether it shares one G with the shear ripple is still unresolved.
+
 ## A lead, not a result
 
 The cell-volume factor is interesting in itself. It is a local rule of pure geometry, "roomy cells count more", and it gives an Einstein-type attraction in the shear ripple. Its size ripple
