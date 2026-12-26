@@ -1,0 +1,57 @@
+{
+ "lattice_two_flavours": {
+  "m0.1": {
+   "sawtooth": {
+    "c1": 0.34640917589233755,
+    "A": -0.14953791377501727,
+    "ratio": -0.43168000209524754,
+    "half_stretch_squeeze_minus_c1_plus_A": -4.375820769325286e-09
+   },
+   "periodic": {
+    "c1": 0.19762927708742734,
+    "A": -0.07171673232388735,
+    "ratio": -0.3628851624658895,
+    "half_stretch_squeeze_minus_c1_plus_A": -2.9798207794765017e-09
+   }
+  },
+  "m0.3": {
+   "sawtooth": {
+    "c1": 0.3389447548290275,
+    "A": -0.1368887633526309,
+    "ratio": -0.4038674781135974,
+    "half_stretch_squeeze_minus_c1_plus_A": -4.026123985731999e-09
+   },
+   "periodic": {
+    "c1": 0.19066215339926992,
+    "A": -0.06265195812019578,
+    "ratio": -0.32860196427654365,
+    "half_stretch_squeeze_minus_c1_plus_A": -2.565916991125731e-09
+   }
+  },
+  "m1.0": {
+   "sawtooth": {
+    "c1": 0.27434001493337057,
+    "A": -0.07863516188056978,
+    "ratio": -0.2866339491148166,
+    "half_stretch_squeeze_minus_c1_plus_A": -2.550218119516232e-09
+   },
+   "periodic": {
+    "c1": 0.14128321591027823,
+    "A": -0.030204486387648385,
+    "ratio": -0.21378679833300024,
+    "half_stretch_squeeze_minus_c1_plus_A": -1.304965178496984e-09
+   }
+  }
+ },
+ "continuum_massless": {
+  "ratio": -0.49999350447690766,
+  "exact": -0.5
+ },
+ "scalar_massless_shell_ratio": {
+  "value": 0.7504615275550427,
+  "exact": 0.75
+ },
+ "G_number_only": "[1/(16*pi*(-A + c))]",
+ "G_same_direction": "[-1/(16*pi*A)]",
+ "uniform_over_shear_after_number_only": "-3"
+}
