@@ -9,6 +9,8 @@
 
 κ is 1/(16πG) in network units. Positive means the field's vacuum attracts, negative means it repels.
 
+> **Added after [EX-GC208](../EX-GC208/EX-GC208_note.md):** the cutting rule suggested under "What it means" does not decide. It selects the flux law if triangles are cut and the angle law if their dual polygons are cut.
+
 ## Conclusion
 
 1. **Like for like, the photon repels: κ = −0.060 ± 0.002.** Here the field is an arrow at each point, built the same way as the scalar and the fermion. That is ten scalars' worth, with the opposite sign.
