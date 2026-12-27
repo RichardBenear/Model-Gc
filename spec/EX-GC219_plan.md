@@ -1,0 +1,9 @@
+# EX-GC219 exploratory plan
+
+Prior catalog search through GC218 includes GC26A2 (outer edge), 34A (periodic centroid), 34T, 34U, 159-P18 (forces), 163E, 197 (finite periodic forecasts), 214 and 216?218. No paired test found for GC218 dynamics. A periodic box still has discrete wavelengths and recurrences.
+
+Pair clipped and fully periodic simple Voronoi neighbor graphs on identical GC217 sites and detunings, N=128,512,2048, seeds 0?3. Use each graph's mean degree as before. Run g=8 through 200. Repeat GC217 jitter and GC218 A at energy/site .00082 and B at .60 radians RMS with each graph's first nonuniform eigenmode. Add the same centered .60 RMS cosine of 2 pi x/side on both, compatible with both boundaries. Compare 100?200 mean R, minimum, phase-only order, neighbor agreement, and boundary bands vs core (>1 from every face, primary at 2048). Record regional energy by splitting links equally. In periodic runs bands are coordinate labels only.
+
+Use GC218 high-order criterion (mean >= .95 and minimum >= .90). For strong starts separately score recurrent oscillation of R and signed phase displacement projected onto the starting pattern in the mean-field frame. Require at least 4 cycles in 100 time units, dominant rectangular-window Fourier bin plus immediate neighbors carrying >=40% of non-DC power, peak-to-peak >=.02 for R or .1 for projection. Compare early and late; check for frequency doubling in R. Report counts and amplitudes even if gates fail. No claim of an infinite-medium mode.
+
+Check step halving at seed zero 512, compare clipped repeats to archived R and check periodic geometry by enlarged image search. Flag >.01 mean R shifts or >.001 energy/site error. Supplement with a localized phase probe for boundary sensitivity; do not infer a reflection coefficient from standing waves.
