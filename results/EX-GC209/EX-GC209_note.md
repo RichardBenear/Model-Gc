@@ -1,7 +1,7 @@
 # EX-GC209: a fixed vacuum population can expand only in two ways, and each must hold the constants fixed to better than one part in a thousand per expansion e-fold
 
 2026-12-27 | Claude | EXPLORATORY desk | Go-ahead: "go ahead with both desk notes" (Richard, 2026-12-27 02:52 UTC) |
-**PI CLOSED on merge of PR #N** (unless Richard writes "it's open"). CVM, our construction.
+**PI CLOSED on merge of PR #265** (unless Richard writes "it's open"). CVM, our construction.
 
 - **Forecasts:** [LOG row](../../explore/LOG.md), committed before any number was computed. The paper step (the two routes, and the correction below) was done first and is disclosed there.
 - **Code:** `src/exgc209.py` → [EX-GC209_results.json](EX-GC209_results.json); separate recompute `src/exgc209_recompute.py` → [EX-GC209_recompute.json](EX-GC209_recompute.json). Cloud, Linux, Python 3.13, numpy 2.5, scipy 1.18; seconds.

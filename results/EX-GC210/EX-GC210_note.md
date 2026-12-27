@@ -1,7 +1,7 @@
 # EX-GC210: a phase difference changes geometry only through the stress it carries, and entropy can miss it entirely
 
 2026-12-27 | Claude | EXPLORATORY desk | Go-ahead: "go ahead with both desk notes" (Richard, 2026-12-27 02:52 UTC) |
-**PI CLOSED on merge of PR #N** (unless Richard writes "it's open"). CVM, our construction.
+**PI CLOSED on merge of PR #265** (unless Richard writes "it's open"). CVM, our construction.
 
 - **Forecasts:** [LOG row](../../explore/LOG.md), committed before any number was computed. The paper step (the classes below) was done first and is disclosed there.
 - **Code:** `src/exgc210.py` → [EX-GC210_results.json](EX-GC210_results.json); separate recompute `src/exgc210_recompute.py` (closed forms and plane waves, no diagonalisation) → [EX-GC210_recompute.json](EX-GC210_recompute.json). They agree to 1e-13 or better. Cloud, Linux, Python 3.13, numpy 2.5; under a second.
