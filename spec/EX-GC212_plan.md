@@ -1,0 +1,19 @@
+# EX-GC212 — Internal circulation on irregular networks
+
+2026-12-27 · Codex · EXPLORATORY · Richard requested this study and publication. Frozen before running. Follow-up to [GC211](../results/EX-GC211/EX-GC211_note.md).
+
+Prior check: searched 393 catalog rows (including GC209–210 pointers), earlier ring notes and GC174 transport entries for twists, doublets, circulation, internal symmetry and holonomy. GC164 and GC170-D0 selected π in other models. GC165–169 tested binding, GC170 T2/T4 found irregular hinge sizes, GC171 considered spinor transport. GC174T–W tested registry, holonomy and stability, not the GC211 doublet across a disordered graph. Here the six-position internal ring and π twist are supplied. No claim of spontaneous formation.
+
+## Model and forecasts
+
+Use connected planar Delaunay graphs of uniform unit-square points, 9, 17 and 33 vertices, 12 seeds each (NumPy default_rng(212000 + 100*N + seed), seed 0..11). Each vertex has six spinless modes. S shifts them by one with a minus sign across the seam. Onsite block εI − t(S+Sᵀ) with independent uniform ε in [-0.4,0.4], t in [0.7,1.3]. Each undirected link carries a real hopping −w S^k and its transpose, w uniform [0.15,0.55], k uniform 0..5. Half fill (3N particles, odd). Test the middle two single-particle levels, which determine the free many-body ground gap. Internal current is the derivative with respect to a common additional internal flux distributed over intraring hops, keeping external maps fixed. Record the two projected currents, not just energies.
+
+Analytical expectation disclosed in advance: real H commuting with B = S³ simultaneously on all rings admits an antiunitary B times conjugation squaring to −1 on a single particle. It pairs the spectrum without spatial translation. This is weaker than requiring one-step internal shifts. Nontrivial rotation around a loop is permitted. A reflection reverses B and a single inconsistent loop obstructs this particular global symmetry.
+
+- A. All 36 rotation networks: maximum gap across consecutive pairs <1e−9, isolated middle pair (both neighboring gaps >1e−7), current magnitude 1/3 or 2/3 within 1e−8 by ring momentum. At least 30 have a nonidentity loop product.
+- B. Add independent onsite offsets uniform [-0.25,0.25] repeated after three internal positions per ring. All pairs persist (<1e−9), one-step symmetry broken. Forecast >90% of samples have middle-pair current magnitude >0.01. This threshold is empirical, not a theorem.
+- C. Starting from B reverse coordinates at alternating vertices using the reflection F fixing position 0 and satisfying FSF = S inverse. Transform the current and symmetry with the frames. Spectra and current magnitudes unchanged within 1e−9. Then on the original B graph reflect one non-tree link (first lexicographic chord of a sorted spanning tree). Forecast middle gap >1e−8 on at least 90% of samples. Also test independent offsets on all six sites instead of repeated triples with the same gap criterion.
+- D. On the first 9-vertex sample add one-site energy 0.1 to the first internal site of vertex zero in B. No protection expected, but no minimum gap forecast (a local defect can have small overlap). Compare to adding it also at the opposite site, predicting pairing to 1e−9.
+- E. Interacting check on the first three vertices (triangle with the first seed's ring data, complete links, three particles). Add unit repulsion for each occupied neighboring pair on a ring. Predict a lowest pair within 1e−9 with B offsets and splitting >1e−8 with independent offsets. Check residual <1e−8.
+
+Recompute A via independent momentum blocks, B via the complex half-turn sector and check C via loop orientation parity. Check the interacting paired energy in the half-turn sector. Report all failures. No geometry, gravitational response, or spatial propagation inferred.
