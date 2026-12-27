@@ -1,0 +1,155 @@
+{
+ "rows": [
+  {
+   "seed": 215200,
+   "frequency_error": 4.884981308350689e-15,
+   "rate_error": 3.194302461428933e-13,
+   "posthoc_low_cycles": 2.4291939046312683
+  },
+  {
+   "seed": 215201,
+   "frequency_error": 5.10702591327572e-15,
+   "rate_error": 4.0299632120960327e-13,
+   "posthoc_low_cycles": 2.9086788190676165
+  },
+  {
+   "seed": 215202,
+   "frequency_error": 1.0880185641326534e-14,
+   "rate_error": 1.212363542890671e-13,
+   "posthoc_low_cycles": 3.8474521717853056
+  },
+  {
+   "seed": 215203,
+   "frequency_error": 2.886579864025407e-15,
+   "rate_error": 1.709743457922741e-14,
+   "posthoc_low_cycles": 3.510141387666734
+  },
+  {
+   "seed": 215204,
+   "frequency_error": 5.10702591327572e-15,
+   "rate_error": 2.7866164237222435e-13,
+   "posthoc_low_cycles": 7.03701189104105
+  },
+  {
+   "seed": 215205,
+   "frequency_error": 7.926992395823618e-14,
+   "rate_error": 7.502063206765719e-13,
+   "posthoc_low_cycles": 17.19361096496802
+  },
+  {
+   "seed": 215206,
+   "frequency_error": 5.551115123125783e-15,
+   "rate_error": 1.1996008637935214e-12,
+   "posthoc_low_cycles": 1.6451721359327662
+  },
+  {
+   "seed": 215207,
+   "frequency_error": 3.3306690738754696e-15,
+   "rate_error": 5.096281469746389e-14,
+   "posthoc_low_cycles": 21.60605752434611
+  },
+  {
+   "seed": 216000,
+   "frequency_error": 2.233768725545815e-13,
+   "rate_error": 1.2441159213949504e-12,
+   "posthoc_low_cycles": 3.3668304401840796
+  },
+  {
+   "seed": 216001,
+   "frequency_error": 7.083222897108499e-14,
+   "rate_error": 3.4719286907264335e-12,
+   "posthoc_low_cycles": 5.801955801908972
+  },
+  {
+   "seed": 216002,
+   "frequency_error": 1.199040866595169e-14,
+   "rate_error": 6.116288031599026e-14,
+   "posthoc_low_cycles": 3.4381457055047377
+  },
+  {
+   "seed": 216003,
+   "frequency_error": 1.2212453270876722e-14,
+   "rate_error": 5.176088778511417e-13,
+   "posthoc_low_cycles": 5.578589231746413
+  },
+  {
+   "seed": 216004,
+   "frequency_error": 3.1530333899354446e-14,
+   "rate_error": 1.620031529986441e-11,
+   "posthoc_low_cycles": 5.422461462971958
+  },
+  {
+   "seed": 216005,
+   "frequency_error": 4.9960036108132044e-15,
+   "rate_error": 2.900769359957811e-13,
+   "posthoc_low_cycles": 6.779669136385591
+  },
+  {
+   "seed": 216006,
+   "frequency_error": 1.1546319456101628e-14,
+   "rate_error": 1.4718690540460252e-11,
+   "posthoc_low_cycles": 7.133991635248133
+  },
+  {
+   "seed": 216007,
+   "frequency_error": 2.9976021664879227e-14,
+   "rate_error": 1.5629301821393042e-11,
+   "posthoc_low_cycles": 4.162138749240537
+  },
+  {
+   "seed": 217200,
+   "frequency_error": 2.398081733190338e-14,
+   "rate_error": 1.108043148065948e-11,
+   "posthoc_low_cycles": 2.954924018966692
+  },
+  {
+   "seed": 217201,
+   "frequency_error": 8.304468224196171e-13,
+   "rate_error": 1.2842225252782027e-10,
+   "posthoc_low_cycles": 8.315039320000302
+  },
+  {
+   "seed": 217202,
+   "frequency_error": 1.2878587085651816e-14,
+   "rate_error": 3.8258285428582894e-13,
+   "posthoc_low_cycles": 27.817762077634136
+  },
+  {
+   "seed": 217203,
+   "frequency_error": 3.6415315207705135e-14,
+   "rate_error": 6.200605811136975e-12,
+   "posthoc_low_cycles": 4.693076423447475
+  },
+  {
+   "seed": 217204,
+   "frequency_error": 5.88418203051333e-14,
+   "rate_error": 1.9263577576622212e-11,
+   "posthoc_low_cycles": 8.7813725047372
+  },
+  {
+   "seed": 217205,
+   "frequency_error": 3.752553823233029e-14,
+   "rate_error": 1.7115069954267044e-11,
+   "posthoc_low_cycles": 6.475478617604395
+  },
+  {
+   "seed": 217206,
+   "frequency_error": 1.942890293094024e-14,
+   "rate_error": 1.5302303152907315e-12,
+   "posthoc_low_cycles": 13.345096422071867
+  },
+  {
+   "seed": 217207,
+   "frequency_error": 1.0880185641326534e-14,
+   "rate_error": 3.0185613394701633e-12,
+   "posthoc_low_cycles": 8.29831396054322
+  }
+ ],
+ "max_frequency_error": 8.304468224196171e-13,
+ "max_rate_error": 1.2842225252782027e-10,
+ "ring_errors": [
+  5.798671229777237e-14,
+  1.3400832556440132e-13
+ ],
+ "pass_check": true
+}
