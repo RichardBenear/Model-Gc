@@ -54,7 +54,7 @@ AREAS = [
     (136, 146, "Random (Poisson-Delaunay) substrate"),
     (147, 158, "Scale and continuum convergence"),
     (159, 159, "Analytical programme (entanglement, stress, mass)"),
-    (211, 216, "Fixed population and ring symmetry"),
+    (211, 217, "Fixed population and ring symmetry"),
     (160, 999, "Torsion and uniform-shear refinements"),
 ]
 
