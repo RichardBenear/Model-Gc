@@ -1,0 +1,49 @@
+{
+ "note": "Stage-0 dev numbers for spec/EX-GC227_plan.md; 45 random 4-spheres of 96 points (seeds 0-44), mass 0.6, chord simplices. Reproduce with src/exgc227_dev.py noise <rule> 96 15 <0|15|30>.",
+ "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "identity": {
+  "voronoi_random_stars": [
+   10812.150165783893,
+   10812.15016578388
+  ],
+  "whitney": [
+   23163.450778963277,
+   23163.450778963386
+  ]
+ },
+ "voronoi": {
+  "sd_lnW": 738.8356209307051,
+  "sd_after_counts": 263.16613624175716,
+  "sd_after_counts_and_ln_stars": 40.002222802089726
+ },
+ "whitney": {
+  "sd_lnW": 428.54956668664806,
+  "sd_after_counts": 43.57194183158704,
+  "sd_after_counts_and_lndetM": 12.472517521176519
+ },
+ "scalar_GC205_sd_n96": 0.96,
+ "voronoi_star_spread_seed3": {
+  "ln_star_sd": [
+   0.28,
+   3.03,
+   2.35,
+   1.46,
+   0.87
+  ],
+  "tiny_or_negative_star1": 6
+ },
+ "timing_cloud_s": {
+  "voronoi_solve": {
+   "384": 4.8,
+   "1536": 141.3
+  },
+  "whitney_solve_96": 0.45,
+  "python_build": {
+   "voronoi_384": 23.1,
+   "voronoi_1536": 101.8,
+   "whitney_96": 18.5
+  }
+ }
+}
