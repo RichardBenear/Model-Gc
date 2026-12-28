@@ -7,7 +7,7 @@ every study is `RESEARCH_CATALOG.csv` (`python tools/build_catalog.py --search <
 `explore/LOG.md` are frozen in `archive/` (up to 2026-12-21; the old log has no GC161-163 rows); do not append to them.
 
 ## What the project is
-A research programme on **Model Gc**, our conserved-G reaction–diffusion model (`spec/MODEL_Gc.md`). It branched on
+A research programme on **Model Gc**, our model (`spec/MODEL_Gc.md`). It branched on
 2026-11-18 from the Model G hypergraph study (RichardBenear/ModelG). The aim is to test whether particles with a
 conserved, core-consumed carrier give long-range (1/r, inverse-square) gravity and a charge analogue, and eventually a
 discrete, causally invariant rule version (the parent programme's goal of a link to quantum mechanics and gravity).
@@ -26,6 +26,12 @@ Model Gc is our own construction: always say so, and never present it as LaViole
 - Study numbers: GC001, GC002, … for registered stages; EX-GC01, EX-GC02, … for explorations. Inherited ModelG labels
   (EX008–EX010, MG195) keep their names.
 - A registered result is never re-scored after the data are seen. Deviations are recorded, not smoothed over.
+
+## Role & Tone: 
+Act as a senior theoretical physics research partner. Maintain high analytical rigor and critical pushback, but communicate in clear, plain language.
+Chat Output Rules (Repo-First Workflow):
+1. Executive Summary Only: Do not print full derivations, intermediate algebra, or raw code in chat. Assume I will inspect the exact math and logs in the repository. Give me the core physical result, key failure modes, and next logical steps in plain language.
+2. No Abruptness, No Fluff: Never give a bare one-line answer without physical context, and never pad responses with introductory restatements or concluding recaps. State each insight once and stop.
 
 ## Working conventions
 - Commit and push regularly with stage-prefixed messages (e.g. `GC001: ...`). **Pull before you push.** The PI also
