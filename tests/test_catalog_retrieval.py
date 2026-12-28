@@ -22,6 +22,10 @@ cases = {
     'support count mismatch face incidence': ['174W'],
     'Friedmann': ['129','132','179'],
     'minisuperspace': ['129','179'],
+    'fixed population': ['209'],
+    'varying constants': ['209'],
+    'holonomy entropy': ['210'],
+    'momentum density phase': ['210'],
 }
 failed = []
 for terms, expected in cases.items():
