@@ -55,6 +55,7 @@ AREAS = [
     (147, 158, "Scale and continuum convergence"),
     (159, 159, "Analytical programme (entanglement, stress, mass)"),
     (211, 225, "Fixed population and ring symmetry"),
+    (226, 226, "Common vacuum and gravitational sourcing"),
     (160, 999, "Torsion and uniform-shear refinements"),
 ]
 

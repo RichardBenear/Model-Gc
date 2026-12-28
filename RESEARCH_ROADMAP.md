@@ -11,13 +11,15 @@ particles cause matter to "curve spacetime", or show that curvature is a summary
 Model Gc and the Counted-Vacuum Model (CVM) are steps toward that. All are our construction. Flag work that drifts
 from this goal.
 
+**Proposed secondary objective for Richard's decision.** Follow reproducible surprises beyond gravity when they suggest a common microscopic origin for gravity and Standard Model fields. Phase coherence and microscopic information are legitimate leads. Ask what measurable relation between distinct fields a shared vacuum predicts that independently fitted fields would miss. Keep this question open even when a particular gravity mechanism fails. See the [published CVM paper and its scope](docs/publications/CVM_v3.4.md).
+
 ## Strategic checkpoint through GC225
 
 [Strategic review](review/Model_Gc_strategic_review_GC001-GC225.md) · [All 407 catalog records](review/Model_Gc_catalog_coverage_GC001-GC225.md) · 2026-12-27, Codex recommendation pending PI decision.
 
 The strongest conditional benchmarks are the isolated-knot prediction of pair force (GC96/123), the clock and light rule (GC37B), and the tensor response (GC132/135). They use different supplied ingredients. The latest fixed-population model explains aspects of phase memory, but no gravitational source or physical time has been derived in it. GC205's curved-cell check also removed the earlier volume-only attraction. Field and measure choices still affect the sign.
 
-**Proposed next decision.** Pause further sensitivity and entropy sweeps. Before allocating compute to GC226, check on paper whether the existing GC216–225 dynamics lets localized energy source an attractive long-range response. If it cannot in the required regime, keep it as a dynamics benchmark and return to the sign and constraint problem in GC180/194/198 and GC205–208. The review gives the prior-work check and stopping criteria. No run is authorized or closed here.
+**[GC226 update](results/EX-GC226/EX-GC226_note.md).** The aligned detuned model fails the direct static source test for localized nonlinear corrections. Retain the phase dynamics benchmark. For gravity, prioritize the sign and constraint problem in GC180/194/198 and GC205-208. Reopen this source route if a self-consistent exterior evades the localization assumption or an independent coupling is derived.
 
 ## Settled enough to build on (do not re-test without a new reason)
 | Finding | Main evidence | Strength |
