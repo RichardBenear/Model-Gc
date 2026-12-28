@@ -43,6 +43,24 @@ def tri_links(cx, g, keep=None):
     t = np.array(rows, np.int64); return t[:, 0], t[:, 1:3], t[:, 3:5], t[:, 5:7], t[:, 7:9]
 
 
+BLK = 1024
+
+
+def bsum(A, B_):
+    """sum(A * B_.T) in row blocks (no n x n temporaries)"""
+    return sum((A[a:a + BLK] * B_[:, a:a + BLK].T).sum() for a in range(0, len(A), BLK))
+
+
+def brow(A, B_):
+    """(A * B_.T).sum(1) in row blocks"""
+    return np.concatenate([(A[a:a + BLK] * B_[:, a:a + BLK].T).sum(1) for a in range(0, len(A), BLK)])
+
+
+def bquad(G, v):
+    """v . (G * G.T) . v in row blocks"""
+    return sum(v[a:a + BLK] @ (G[a:a + BLK] * G[:, a:a + BLK].T) @ v for a in range(0, len(G), BLK))
+
+
 def common(*gs):
     s = set(gs[0].keys)
     for g in gs[1:]: s &= set(g.keys)
@@ -70,14 +88,14 @@ def holo_R(tl, g):
 def network(seed, box=BOX, dl=DL, chs=CHS, log=lambda *a: None, direct=False):
     t0 = time.process_time(); Lz = float(box[2]); rng = np.random.default_rng(seed); Y = rng.random((rng.poisson(box.prod()), 4)) * box
     flat = Ripple('tt1', 0., 1, Lz); cb = F.Combi(Y, flat, box); cx = attach_vertices(Cx(cb)); g0 = F.Geo(cb, Y, flat, risky=np.zeros(cb.N, bool))
-    K0 = g0.operator(MASS, R_W); G = np.linalg.inv(K0.toarray()); GT = G.T.copy(); dG = np.diag(G).copy(); GG = G * GT
+    K0 = g0.operator(MASS, R_W); G = np.linalg.inv(K0.toarray()); GT = G.T; dG = np.diag(G).copy()                               # GT is a view (memory)
     tl = tri_links(cx, g0); R0 = holo_R(tl, g0); s0 = lnw(g0); lV0 = 4 * np.log(g0.V).sum()
     out = dict(seed=int(seed), N=cb.N, incomplete=int(cb.incomplete), box=box.tolist(), dl=dl, mass=MASS, r=R_W, flat_R_max=float(np.abs(R0).max()), n_tri_used=int(len(tl[0])),
                t_setup=time.process_time() - t0, d1={}, d2={}, risky={}, holo_mean={}); log('setup %.0f s' % out['t_setup'])
     for ch in chs:
         M = [met203(ch, e, Lz) for e in (dl, -dl)]; X = [m.remap(Y) for m in M]; Gs = [F.Geo(cb, x, m) for x, m in zip(X, M)]; K = [g.operator(MASS, R_W) for g in Gs]
-        K1 = (K[0] - K[1]) / (2 * dl); K2 = (K[0] + K[1] - 2 * K0) / dl ** 2; P = (K1.T @ GT).T                                  # P = G K1
-        d1p = K1.multiply(GT).sum(); d2p = K2.multiply(GT).sum() - (P * P.T).sum(); PGd = (P * GT).sum(1)
+        K1 = (K[0] - K[1]) / (2 * dl); K2 = (K[0] + K[1] - 2 * K0) / dl ** 2; P = np.asarray(G @ K1)                                  # P = G K1
+        d1p = K1.multiply(GT).sum(); d2p = K2.multiply(GT).sum() - bsum(P, P); PGd = brow(P, G)
         lv = [4 * np.log(g.V).sum() for g in Gs]; sc = [lnw(g)[0] for g in Gs]
         ck = common(g0, *Gs); rg = [holo_R(tri_links(cx, g, ck), g) for g in Gs]; R0 = holo_R(tri_links(cx, g0, ck), g0)
         Dm = [(R_W / 8) * alen(g) * g.V * metR(ch, m, x, e, Lz) for g, m, x, e in zip(Gs, M, X, (dl, -dl))]
@@ -86,7 +104,7 @@ def network(seed, box=BOX, dl=DL, chs=CHS, log=lambda *a: None, direct=False):
         for name, D, D0 in (('metric', Dm, 0.), ('holonomy', Dg, Dg0)):
             v1 = np.repeat((D[0] - D[1]) / (2 * dl), NS); v2 = np.repeat((D[0] + D[1] - 2 * D0) / dl ** 2, NS)
             res1[name] = res1['wilson'] + float(np.real(dG @ v1))
-            res2[name] = res2['wilson'] + float(np.real(dG @ v2 - 2 * PGd @ v1 - v1 @ GG @ v1))
+            res2[name] = res2['wilson'] + float(np.real(dG @ v2 - 2 * PGd @ v1 - bquad(G, v1)))
         res1['scalar'] = float((sc[0] - sc[1]) / (2 * dl)); res2['scalar'] = float((sc[0] + sc[1] - 2 * s0[0]) / dl ** 2)
         if direct:                                                                                                               # separate path: dense slogdet of the assembled operators
             ld = lambda A: float(np.linalg.slogdet(A.toarray())[1]); w = [ld(k) for k in K]; w0 = ld(K0)
