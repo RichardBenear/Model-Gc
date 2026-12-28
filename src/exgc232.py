@@ -43,6 +43,15 @@ def spectrum():
     (OUT / 'spectrum.json').write_text(json.dumps(o, indent=1) + '\n'); print(o['continuum'])
 
 
+def wilson_sv():
+    """singular values of the massless Wilson operator (V-symmetrised) on spectrum network 0 at r = 0, 0.25, 0.5, 1: count below each L (Wilson D is not normal)"""
+    flat = Ripple('tt1', 0., 1, SBOX[2]); rng = np.random.default_rng(seed_of(0)); Y = rng.random((rng.poisson(SBOX.prod()), 4)) * SBOX; cb = F.Combi(Y, flat, SBOX, spin=SPIN)
+    g = F.Geo(cb, Y, flat, risky=np.zeros(cb.N, bool)); s_ = np.repeat(g.V ** -0.5, 4); o = {}
+    for r in (0.0, 0.25, 0.5, 1.0):
+        K = g.operator(0.0, r).toarray(); sv = np.linalg.svd(s_[:, None] * K * s_[None, :], compute_uv=False); o[str(r)] = {str(l): int((sv < l).sum()) for l in LAMS}; print('r', r, o[str(r)], flush=True)
+    d = json.loads((OUT / 'spectrum.json').read_text()); d['wilson_singular_net0'] = o; (OUT / 'spectrum.json').write_text(json.dumps(d, indent=1) + '\n')
+
+
 def job(a):
     s, r = a; E.R_W = r; t = E.network(seed_of(100 + s), box=KBOX, chs=KCH); t.update(s=s, r=r, meta=dict(platform=platform.platform(), python=platform.python_version(), numpy=np.__version__)); return t
 
@@ -59,4 +68,4 @@ def kappa(stop, res):
 
 
 if __name__ == '__main__':
-    spectrum() if sys.argv[1] == 'spectrum' else kappa(float(sys.argv[2]), float(sys.argv[3]))
+    {'spectrum': spectrum, 'sv': wilson_sv}[sys.argv[1]]() if sys.argv[1] in ('spectrum', 'sv') else kappa(float(sys.argv[2]), float(sys.argv[3]))
