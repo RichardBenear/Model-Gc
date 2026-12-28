@@ -1,6 +1,6 @@
 # EX-GC226 — Can the fixed-graph phase model source gravity?
 
-2026-12-27 · Codex · EXPLORATORY · Analysis and checks by ChatGPT/Codex. No independent review by Claude. [Plan, 9f225be](../../spec/EX-GC226_plan.md) · [Checks](checks.json) · [Code](../../src/exgc226.py)
+2026-12-27 · Codex · EXPLORATORY · Analysis and checks by ChatGPT/Codex. Independent review pending. [Plan, 9f225be](../../spec/EX-GC226_plan.md) · [Checks](checks.json) · [Code](../../src/exgc226.py)
 
 **Negative for the direct static mechanism tested.** A localized, isolated excitation on the aligned branch cannot source the ordinary unscreened static monopole through either of this model's two field components, under the exterior conditions below. The magnitude responds locally but has a finite restoring stiffness. The phase has a soft mode, but the nonlinear source for its average is a divergence of internal currents. A localized current of this kind has no net source. This eliminates the simplest route from a GC225 wave to a Newtonian field. It does not settle whether several distinct fields can emerge from a common substrate.
 
