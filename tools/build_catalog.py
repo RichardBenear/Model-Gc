@@ -3,7 +3,7 @@
 
 One row per study record: every result note or README under results/ (EX-GC studies, their stages and
 the EX-GC159 analytical pieces), plus the extra rows in catalog/annotations.csv (studies that were planned,
-deferred or aborted and so have no note). Most columns are read from the records themselves, so the
+deferred or aborted and so have no note), and publication metadata from catalog/publications.csv. Most columns are read from the records themselves, so the
 catalog cannot drift from them:
 
   id, series, area, date, owner, status, title, finding   - read from the note
@@ -54,6 +54,8 @@ AREAS = [
     (136, 146, "Random (Poisson-Delaunay) substrate"),
     (147, 158, "Scale and continuum convergence"),
     (159, 159, "Analytical programme (entanglement, stress, mass)"),
+    (211, 225, "Fixed population and ring symmetry"),
+    (226, 226, "Common vacuum and gravitational sourcing"),
     (160, 999, "Torsion and uniform-shear refinements"),
 ]
 
@@ -267,8 +269,10 @@ def load_vocab():
 
 def load_annotations():
     rows = {}
-    if ANNOT.exists():
-        with open(ANNOT, newline="", encoding="utf-8-sig") as f:
+    for source in (ANNOT, ANNOT.with_name("publications.csv")):
+        if not source.exists():
+            continue
+        with open(source, newline="", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 rid = row["id"].strip()
                 if rid in rows:
@@ -303,6 +307,8 @@ def links_for(series, rid, all_spec, all_src, all_review):
         rpat = re.compile(rf"EX-GC(\d+[A-Za-z]*)?[-_]?.*")
         for r in all_review:
             name = Path(r).name
+            if name.startswith("Model_Gc_") and "GC001-GC225" in name:
+                continue  # Programme-wide index and review are not specific to GC01.
             nums = [int(x) for x in re.findall(r"(?:EX-GC|GC|-|_)(\d{2,3})(?=[A-Za-z_-]|$)", name)]
             m = re.match(r"(?:EX-)?GC(\d+)[A-Za-z]*-(\d+)", name)  # ranges like EX-GC95-103
             if m and int(m.group(1)) < int(m.group(2)) and int(m.group(1)) <= num <= int(m.group(2)):

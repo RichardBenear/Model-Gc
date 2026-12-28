@@ -1,0 +1,9 @@
+# EX-GC224 exploratory plan
+
+Catalog checked through GC223 (405 rows). GC34F growing modes and GC35C long-time drift, GC39A/159/181?184 entropy and entanglement, GC215?222 phase dynamics and GC223 recovery are relevant. No prior multi-delay precision forecast found.
+
+Primary prediction fixed before new data: GC223 phase bits with exact amplitudes imply Bweak=6 and Bstrong=1+0.70t from t=20,40. Reuse the eight GC223 1024-site graphs, one direction each, phase RMS .06 and .60, standard detuning. Delays 5:5:50. Recompute 20 and 40 as calibration checks, never score those as new predictions. Test 5?35 excluding 20 as interpolation/backcast and 45,50 as forward extrapolations. Compare absolute errors with constant 22 strong and a logarithmic law through the same two points. Also fit a line on 5..25 and forecast 30..50, explicitly noting 40 was known. No independent graph generalization.
+
+Use GC223 energy-matched phase rounding, exact amplitude, reverse and score direction with signed amplitude within 10%, requiring 7/8 through all finer tested levels. Weak bits 4..9; strong consecutive bits around rounded forecast ?6 (minimum 3), plus 44 and exact controls. Count out-of-grid or failed exact checks explicitly. Primary descriptive gate: all eight new delays within 2 bits weak or 4 bits strong, strong mean absolute error below both alternatives. If the strong transition lies outside grid extend it where numerically credible. Report group sensitivity to 6/8 and 8/8. Check seed zero at half step on 10,30,45; flag drift >.003, energy mismatch >1e-9, threshold changes >4 bits and exact failures.
+
+Independently evolve nearby trajectories with a random phase perturbation of RMS 1e-7, project off global phase, renormalize separation each time unit and accumulate log2 growth. Compare finite-time growth slopes with precision slopes. Not an asymptotic Lyapunov exponent or entropy measurement. No fit to entropy, physical time or other sizes.

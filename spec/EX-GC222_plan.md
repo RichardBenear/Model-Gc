@@ -1,0 +1,13 @@
+# EX-GC222 exploratory plan
+
+Catalog through GC221 checked first. GC38?40 and GC159 concern entanglement, equilibrium and cuts, GC181?185 substrate entropy and gravity, GC188 phase exchange, GC215 close pairs and GC216?221 classical phase dynamics. No matching phase-memory and matched intervention study found.
+
+Use periodic GC221 1024-site networks (seeds 0?3 plus new 4?7), standard detuning, g=8. Four orthogonal integer directions of equal wavelength four, centered unit RMS cosines. Launch each separately at .06 and .60 rad RMS. At t=40 assess the following, reporting weak and strong separately and counting graphs as replicates.
+
+A/D. Blind to launch label, identify which of four directions was sent using maximum normalized overlap with the independent linear phase predictions at known time, subtracting linear detuning response. Compare direct starting templates, 16 spatial block averages, all relative phases (sines in mean frame), phase plus density (linear inverse), and shuffled labels of sites. Score balanced accuracy and confusion tables; chance 25%. Also evaluate the subset with absolute original projection below 25% of launch. Test graph-level consistency via exact independent within-graph label permutations. This measures accessible classical information, not quantum entropy.
+
+B/C. Continue original, conjugated (exact reversal in this real Hamiltonian), and randomly permuted phase states with phases rescaled to match link energy. Hold each amplitude fixed. Use scrambled conjugate for the scrambled echo. Track return to original template after another 40 units relative to launch. Include explicit realignment to known template at fixed amplitudes and energy as a writing control. Conjugation preserves each GC221 modal energy as well as all pair cosines. A failed long echo may be numerical. Check seed 0 at half step.
+
+E. Test whether signed microscopic information predicts GC221 low-band share changes. Compute instantaneous rate by differentiating exact energy along the equations, before propagation. Forecast changes at .1 and 1 by rate times horizon. Compare sign and squared error to zero change on original/conjugate pairs (all sign-blind data identical). Report pair separation and scrambled shift. Test link to collective fading by same paired comparison of future squared template projection. A successful local rate need not predict long-term damping.
+
+Use symmetric splitting dt .02. Flag intervention energy or norm mismatch above 1e-9/site, trajectory drift above .003/site and seed-zero normalized echo changes above .1 at dt .01. No fitted predictors or irreversible-loss claim.

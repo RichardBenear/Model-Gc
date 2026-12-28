@@ -36,5 +36,10 @@ for terms, expected in cases.items():
     print(terms, 'missing', sorted(missing))
     if missing:
         failed.append(terms)
+for query in ("Induced Gravity from a Counted-Vacuum Model", "white paper Codex", "zenodo.24909221"):
+    hits = subprocess.check_output([sys.executable, "tools/build_catalog.py", "--search", *query.split()],
+                                   env=dict(os.environ, PYTHONUTF8="1"), encoding="utf-8", cwd=ROOT)
+    if not any(line.startswith("PUB-CVM-3.4 ") for line in hits.splitlines()):
+        failed.append(query)
 if failed:
     sys.exit('Failed: ' + str(failed))

@@ -1,0 +1,9 @@
+# EX-GC220 exploratory plan
+
+Checked 401 catalog rows through GC219. Relevant precedents include GC29A, GC34A/r (periodic readout), GC102/103 (inertia and stretch), GC143 (random-substrate light), GC197 (box corrections), GC218/219 (GC216 phase dynamics). No matching fixed-wavelength size test found.
+
+Unit density periodic 4D GC219 graphs N=256,1024,4096 (sides 4,4 sqrt(2),8), four independent seeds each. For m=1,2,3,4 use cosine starts with integer wavevector squared length m,2m,4m respectively. Thus wavelengths 4/sqrt(m) are identical across sizes. Rotating directions at the intermediate size is a limitation. Unit density amplitudes, centered uniform detuning as before, g=8. Primary RMS phase .06 radians; repeat .60 for GC219-scale nonlinear response. Match amplitude and wavelength, record actual energy per site.
+
+Signed projection as GC219, sample every .2 for 60 time units. Use rectangular power spectrum excluding DC. Report dominant frequency, power centroid, width (standard deviation), and power within one bin of peak. A distinct line needs >=40% in those bins. For each amplitude, use four smallest-graph median peak frequencies as wavelength-only predictions, no tuning on larger sizes. For a resolved transferable curve require each held-out size and wavelength to have >=3/4 distinct lines and median peak within 10% of prediction. Separately score centroid transfer within 10% and test constant phase speed using the longest wavelength to predict the others. Compare GC219 small-wave formula using the initial pattern Rayleigh quotient (a graph-dependent diagnostic, not a wavelength-only forecast).
+
+Use symmetric splitting dt .04, halve on seed 0 each size. Flag changes >1 bin in peak or >3% centroid, norm errors >1e-7 or energy drift/site >.003. Check projection against a no-detuning small-amplitude eigenmode on a small graph. No extrapolation outside these boxes or wavelengths.

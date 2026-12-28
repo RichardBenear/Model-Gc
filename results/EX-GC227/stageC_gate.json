@@ -1,0 +1,62 @@
+{
+ "note": "R check: tt1 is TT, so R is second order; sum over a uniform grid of d2R(cos) + d2R(sin) = mean, compared with the second variation of the integrated R",
+ "R_first_order_max": 0.0,
+ "mean_d2R_cos_plus_sin_over_k2": -0.9999885776603189,
+ "network": {
+  "seed": 2397878593,
+  "N": 503,
+  "incomplete": 0,
+  "box": [
+   4.0,
+   4.0,
+   8.0,
+   4.0
+  ],
+  "dl": 0.0003,
+  "mass": 0.6,
+  "r": 1.0,
+  "mean_a": 1.1469003319678854,
+  "mean_trS_over_V": 0.9667516831458106,
+  "d2": {
+   "tt1_uni": {
+    "wilson": -2.9493195244059387,
+    "scalar": 0.47871253627818083,
+    "shift_local": 0.0,
+    "shift_mean_a": 0.0,
+    "sum_V_d2R": 0.0
+   },
+   "tt1_cos1": {
+    "wilson": 3.919528050270553,
+    "scalar": -0.8694895667657775,
+    "shift_local": -19.319638034192685,
+    "shift_mean_a": -18.935750795697906,
+    "sum_V_d2R": -155.98522188429507,
+    "lich_direct": -15.40016051472372
+   },
+   "tt1_sin1": {
+    "wilson": -0.28074080344393026,
+    "scalar": -0.49078355207004487,
+    "shift_local": -20.62975998810979,
+    "shift_mean_a": -20.55565312933853,
+    "sum_V_d2R": -159.83301297732646,
+    "lich_direct": -20.910596908328852
+   }
+  },
+  "risky": {
+   "tt1_uni": [
+    33,
+    59
+   ],
+   "tt1_cos1": [
+    52,
+    24
+   ],
+   "tt1_sin1": [
+    36,
+    36
+   ]
+  },
+  "cpu_s": 43.578894752000004
+ },
+ "cpu_s": 43.585695193999996
+}

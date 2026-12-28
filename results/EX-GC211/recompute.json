@@ -1,0 +1,7 @@
+{
+  "free_cases": 13,
+  "free_max_error": 8.676045992750403e-14,
+  "dense_interacting_cases": 4,
+  "dense_max_error": 6.328271240363392e-15,
+  "largest_residual": 4.948110543177588e-13
+}

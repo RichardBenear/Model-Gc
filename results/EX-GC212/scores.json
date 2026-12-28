@@ -1,0 +1,71 @@
+{
+  "scores": {
+    "A_pair": true,
+    "A_current": false,
+    "A_loops": true,
+    "B_pair": true,
+    "B_current": true,
+    "C_frames": true,
+    "C_gaps": true,
+    "D": true,
+    "E": true
+  },
+  "networks": 36,
+  "nontrivial_rotation": 36,
+  "inconsistent_orientation": 36,
+  "split": {
+    "reflected": 36,
+    "full": 36
+  },
+  "frame_error": 6.661338147750939e-15,
+  "sector_error": 7.105427357601002e-15,
+  "interacting_sector_error": 3.6415315207705135e-14,
+  "raw_current_passes": 0,
+  "posthoc_weighted_error": 1.1102230246251565e-16,
+  "A": {
+    "max_pair_error": 6.217248937900877e-15,
+    "max_comm": 0.0,
+    "gap_range": [
+      4.163336342344337e-17,
+      4.0592529337857286e-16,
+      1.1379786002407855e-15
+    ],
+    "current_range": [
+      0.14385707446717927,
+      0.3288229127921375,
+      0.3797793522053459
+    ]
+  },
+  "B": {
+    "max_pair_error": 6.217248937900877e-15,
+    "max_comm": 0.0,
+    "gap_range": [
+      0.0,
+      2.220446049250313e-16,
+      1.0408340855860843e-15
+    ],
+    "current_range": [
+      0.010568046525222991,
+      0.3048506686445176,
+      0.3803443729145814
+    ]
+  },
+  "reflected": {
+    "max_pair_error": 0.4326342720839307,
+    "max_comm": 1.0773802724379922,
+    "gap_range": [
+      0.001360750633722145,
+      0.03126524236231841,
+      0.2941454171361037
+    ]
+  },
+  "full": {
+    "max_pair_error": 0.14504975553767707,
+    "max_comm": 0.4931793023734179,
+    "gap_range": [
+      0.0024910030825039536,
+      0.03135591121602925,
+      0.12480927321342253
+    ]
+  }
+}

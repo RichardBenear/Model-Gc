@@ -2,7 +2,7 @@
 
 **Read this first (five minutes).** Then search [`RESEARCH_CATALOG.csv`](RESEARCH_CATALOG.csv) before proposing any
 run, and use [`CVM_research_status.md`](CVM_research_status.md) for the evidence behind each finding.
-Last updated 2026-12-24 (Claude, EX-GC179 uniform sector). Update this page whenever a priority, an active study or a
+Strategic checkpoint 2026-12-27 (Codex, through GC225). Update this page whenever a priority, an active study or a
 deferral changes. Keep it to one page: details belong in the catalog, the status document or the study notes.
 
 ## The goal
@@ -11,15 +11,15 @@ particles cause matter to "curve spacetime", or show that curvature is a summary
 Model Gc and the Counted-Vacuum Model (CVM) are steps toward that. All are our construction. Flag work that drifts
 from this goal.
 
-## Where we are, in one paragraph
-Conserved sourcing gives 1/r fields and inverse-square pull (MG195). Counting events gives the weak-field metric and
-light bending (GC37B). With no gravity action put in, the vacuum of counted lattice matter (the CVM) induces an
-attractive, Einstein-like response: one Newton constant for static and tensor parts, light-speed tensor waves, no
-ghost below the regulator threshold, and knot-knot forces forecast in advance (GC90-GC135). On a random
-Poisson-Delaunay substrate built intrinsically, the lattice's spurious graviton-mass (uniform shape) term disappears
-and the vacuum does not care how points are labelled (GC133D/E, GC137, GC140, GC141). What is **not** shown: where
-matter and its mass come from, why the geometry must respond to matter (sourcing with stable dynamics), and a
-microscopic rule that fixes the geometry rather than assuming one.
+**Proposed secondary objective for Richard's decision.** Follow reproducible surprises beyond gravity when they suggest a common microscopic origin for gravity and Standard Model fields. Phase coherence and microscopic information are legitimate leads. Ask what measurable relation between distinct fields a shared vacuum predicts that independently fitted fields would miss. Keep this question open even when a particular gravity mechanism fails. See the [published CVM paper and its scope](docs/publications/CVM_v3.4.md).
+
+## Strategic checkpoint through GC225
+
+[Strategic review](review/Model_Gc_strategic_review_GC001-GC225.md) · [All 407 catalog records](review/Model_Gc_catalog_coverage_GC001-GC225.md) · 2026-12-27, Codex recommendation pending PI decision.
+
+The strongest conditional benchmarks are the isolated-knot prediction of pair force (GC96/123), the clock and light rule (GC37B), and the tensor response (GC132/135). They use different supplied ingredients. The latest fixed-population model explains aspects of phase memory, but no gravitational source or physical time has been derived in it. GC205's curved-cell check also removed the earlier volume-only attraction. Field and measure choices still affect the sign.
+
+**[GC226 update](results/EX-GC226/EX-GC226_note.md).** The aligned detuned model fails the direct static source test for localized nonlinear corrections. Retain the phase dynamics benchmark. For gravity, prioritize the sign and constraint problem in GC180/194/198 and GC205-208. Reopen this source route if a self-consistent exterior evades the localization assumption or an independent coupling is derived.
 
 ## Settled enough to build on (do not re-test without a new reason)
 | Finding | Main evidence | Strength |
@@ -42,7 +42,7 @@ microscopic rule that fixes the geometry rather than assuming one.
 - Torsion as a mass mechanism: feedback 1/8 of what is needed, no light mode; paused, not proven impossible (GC160, P26).
 - Everpresent Lambda in 4D: amplitude ~100x too large; 4D run aborted (GC144-146).
 
-## Open questions, in priority order
+## Earlier priorities for PI reconsideration
 1. **Origin of mass.** Can one set of microscopic rules give a localized massive excitation, its inertia and its
    gravitational response? P20 and P25 give criteria only with an added attraction; no spontaneous gap in the signed
    CVM vacuum (GC159 P19-P21, P25, GC160).
@@ -54,7 +54,9 @@ microscopic rule that fixes the geometry rather than assuming one.
    Poisson-Delaunay? (GC161-162 screens; GC128 number = volume.)
 4. **Entropy.** Return to fixed-volume stationarity only with an independent microscopic rule (GC120, GC159).
 
-## Active and pending
+## Historical activity and pending items through GC208
+
+Dated next steps below describe the decision at that time. For GC209–225 and the current recommendation, use the strategic checkpoint above.
 - GC163A-E PI CLOSED 2026-12-21 23:51 UTC; GC163F deferred (see below).
 - **Pause (2026-12-21):** no new physics runs until this reorganization is merged and Codex has audited the catalog.
 - GC159 analytical programme (Codex): PI closure open.
