@@ -1,7 +1,7 @@
 # EX-GC228 (EXPLORATORY): the curvature-corrected Wilson fermion is consistent with one G (size/shear 1.05 ± 0.14, unresolved by the frozen rule); network deficit angles are unusable on this network
 
 Model Gc / CVM work is our own construction. 2026-12-28 | Claude | Go-ahead: "try the ripple test and the deficit-angle test" (Richard, 13:37 UTC) | about 1.9 core-h of the default 2.
-Closure: PI CLOSED on merge of the record PR, unless the PI says "it's open".
+Closure: PI CLOSED on merge of PR #267, unless the PI says "it's open".
 
 ## Conclusion
 
