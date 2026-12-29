@@ -1,7 +1,7 @@
 # EX-GC234 (EXPLORATORY): one unpaired Kähler–Dirac fermion on equal-sided 2+1D triangulations: no knob in the rule, but its "G" moves with the measure normalisation
 
 Our construction (CVM). 2026-12-29 | Claude | Go-ahead: Richard picked "Reuse 2+1D engine first" (decision card, 15:06 UTC), after asking to build the Kähler–Dirac fermion on an equal-sided random triangulation. Compute: seconds (re-analysis of committed EX-GC122 Stage 2 records; no new configurations).
-Closure: PI CLOSED on merge of the record PR, unless the PI says "it's open".
+Closure: PI CLOSED on merge of PR #269, unless the PI says "it's open".
 
 **Deviation:** the re-analysis took seconds and was run before the LOG row was written. No forecast was frozen, so every reading below is post hoc.
 
