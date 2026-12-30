@@ -31,12 +31,14 @@ def quantile(P,dt,q):
     v=np.arange(len(k))
     return dt*(k+1-(acc[k,v]-target)/mass[k,v]),acc[-1]
 
-def probe(L,eps,kick,emit,pairs,dt=.025,h=.0001):
+def probe(L,eps,kick,emit,pairs,dt=.025,h=.0001,background=None):
     # 12 positive, 12 negative and a single source-only background.
     phase=np.zeros((N,25))+kick[:,None]
     phase[emit,np.arange(12)]+=h
     phase[emit,12+np.arange(12)]-=h
     z=np.exp(1j*phase)
+    if background is not None:
+        z*=background[:,None]
     lam,V=np.linalg.eigh(L.toarray())
     H=(V*np.exp(-.5j*dt*lam))@V.T
     def energy(z):

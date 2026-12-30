@@ -56,7 +56,7 @@ AREAS = [
     (159, 159, "Analytical programme (entanglement, stress, mass)"),
     (211, 225, "Fixed population and ring symmetry"),
     (226, 226, "Common vacuum and gravitational sourcing"),
-    (236, 236, "Spatial geometry from microscopic correlations"),
+    (236, 237, "Spatial geometry from microscopic correlations"),
     (160, 999, "Torsion and uniform-shear refinements"),
 ]
 
