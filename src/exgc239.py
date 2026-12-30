@@ -44,6 +44,7 @@ def run(seed,mode,X,L,old):
         slots[0]=np.flatnonzero((left==a)&(right==b))[0]%m
     tie=np.random.default_rng(239100+seed)
     G=np.linalg.inv(operator(A))
+    initial=G.copy()
     report=dict(seed=seed,mode=mode,edges=m,snap={0:snapshot(A,ref,D,cut)},inverseError=0.,excluded=0)
     moves=[]
     for step,l in enumerate(slots,1):
@@ -60,7 +61,14 @@ def run(seed,mode,X,L,old):
         valid=ratio>1e-9
         report['excluded']+=int((~valid).sum())
         assert valid.any() and ratio.min()>-1e-7
-        score=ratio if mode=='free' else xx*yy+2*xy**2
+        if mode=='memory':
+            diag=initial.diagonal()
+            mx=diag[a]+diag[v]-2*initial[a,v]
+            my=diag[b]+diag[u]-2*initial[b,u]
+            mc=initial[a,b]-initial[a,u]-initial[b,v]+initial[v,u]
+            score=mx*my+2*mc**2
+        else:
+            score=ratio if mode in ('free','stay') else xx*yy+2*xy**2
         choices=valid if mode=='random' else valid&(score<=score[valid].min()+1e-13)
         k=tie.choice(np.flatnonzero(choices))
         # Selection is complete. Coordinates enter only here.
@@ -74,6 +82,11 @@ def run(seed,mode,X,L,old):
         u,v=left[ids[k]],right[ids[k]]
         idx=ids[k]%m
         moves.append([a,b,u,v,percentile,lengths[k],ratio[k],xx[k]*yy[k]+2*xy[k]**2])
+        if mode=='stay' and ratio[k]>=1-1e-12:
+            moves[-1][4]=-1.
+            if step in (128,512,1024,2048):
+                report['snap'][step]=snapshot(A,ref,D,cut)
+            continue
         U=G[:,[a,b]]-G[:,[v,u]]
         T=np.array([[-yy[k],1+xy[k]],[1+xy[k],-xx[k]]])/ratio[k]
         G-= (U@T)@U.T
@@ -91,7 +104,9 @@ def run(seed,mode,X,L,old):
             report['snap'][step]=snapshot(A,ref,D,cut)
     arr=np.array(moves)
     np.savez_compressed(OUT/f'{mode}{seed}.npz',moves=arr)
-    report['pct']=float(np.median(arr[:,4]))
+    if mode in ('stay','memory'):
+        report['accepted']=int((arr[:,4]>=0).sum())
+    report['pct']=float(np.median(arr[arr[:,4]>=0,4]))
     report['repeated']=len(arr)-len(set(tuple(sorted(row[:4])) for row in arr))
     print(mode,seed,round(report['pct'],2),round(report['snap'][2048]['rank'],3),flush=True)
     return report
@@ -99,10 +114,12 @@ def run(seed,mode,X,L,old):
 if __name__=='__main__':
     t=time.process_time()
     old=json.loads((OUT.parent/'EX-GC238/scores.json').read_text())['graphs']
+    import sys
+    controls='--controls' in sys.argv
     rows=[]
     for seed in range(8):
         X,L,_=geometry(N,seed,4)
-        for mode in ('quiet','free','random','mixed'):
+        for mode in (('stay','memory') if controls else ('quiet','free','random','mixed')):
             rows.append(run(seed,mode,X,L,old[seed]))
-        (OUT/'scores.json').write_text(json.dumps(rows,indent=2,allow_nan=False)+'\n')
+        (OUT/('controls.json' if controls else 'scores.json')).write_text(json.dumps(rows,indent=2,allow_nan=False)+'\n')
     print('CPU seconds',time.process_time()-t)

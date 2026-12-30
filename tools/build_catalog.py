@@ -57,7 +57,7 @@ AREAS = [
     (211, 225, "Fixed population and ring symmetry"),
     (226, 226, "Common vacuum and gravitational sourcing"),
     (236, 237, "Spatial geometry from microscopic correlations"),
-    (238, 238, "Stationary action and adaptive connections"),
+    (238, 239, "Stationary action and adaptive connections"),
     (160, 999, "Torsion and uniform-shear refinements"),
 ]
 
