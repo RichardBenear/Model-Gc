@@ -3,6 +3,8 @@ Run from anywhere: python tests/test_catalog_retrieval.py"""
 import subprocess, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cases = {
+    'least action': ['238'],
+    'edge weights': ['238'],
     'probe timing': ['237'],
     'mutual information': ['236'],
     'geometry reconstruction': ['236'],
